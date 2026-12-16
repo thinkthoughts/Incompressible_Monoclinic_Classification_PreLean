@@ -1,0 +1,2 @@
+Current 345 pages 12898 sentence fragments, 10079 with candidate original line
+Flags [('ii', 'short'), (9, 'gap'), (17, 'check last bottom'), (55, 'check last bottom'), (93, 'check last bottom'), (120, 'gap'), (132, 'gap'), (171, 'short'), (172, 'gap'), (188, 'short'), (189, 'gap'), (234, 'check last bottom'), (246, 'check last bottom'), (248, 'short'), (337, 'short')]

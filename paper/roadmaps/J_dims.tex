@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (xr0c0) at (0.0,0);
+\node[road box,anchor=north,text width=14.36cm] (r0c0) at (xr0c0) {Normal cone along the forced curve. The slice has dimension at most four.};
+\node[fit=(r0c0),inner sep=0pt] (f0) {};
+\coordinate (xr1c0) at (0.0,0);
+\node[road box,anchor=north,text width=14.36cm] (r1c0) at ([yshift=-14pt]f0.south -| xr1c0) {Positive grading at the contact. Cutting by the pressure leaves dimension at most two, hence the slice has dimension at most three.};
+\node[fit=(r1c0),inner sep=0pt] (f1) {};
+\draw[road arrow] (r0c0.south) -- (r0c0.south |- r1c0.north);
+\coordinate (xr2c0) at (-3.75,0);
+\node[road branch,anchor=north,text width=6.86cm] (r2c0) at ([yshift=-14pt]f1.south -| xr2c0) {Sliced dimension three\\A common endpoint on a surface of lines.};
+\coordinate (xr2c1) at (3.75,0);
+\node[road branch,anchor=north,text width=6.86cm] (r2c1) at ([yshift=-14pt]f1.south -| xr2c1) {Sliced dimension two\\A projective curve with common rates.};
+\node[fit=(r2c0)(r2c1),inner sep=0pt] (f2) {};
+\draw[road arrow] (r2c0.north |- r1c0.south) -- (r2c0.north);
+\draw[road arrow] (r2c1.north |- r1c0.south) -- (r2c1.north);
+\coordinate (xr3c0) at (0.0,0);
+\node[road return,anchor=north,text width=14.36cm] (r3c0) at ([yshift=-14pt]f2.south -| xr3c0) {Both possibilities contradict the transverse equations.};
+\node[fit=(r3c0),inner sep=0pt] (f3) {};
+\draw[road arrow] (r2c0.south) -- (r2c0.south |- r3c0.north);
+\draw[road arrow] (r2c1.south) -- (r2c1.south |- r3c0.north);\end{tikzpicture}

@@ -1,0 +1,34 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries Case 2.2: Twist with shear}\\[-.5pt]No surface to follow; seek two independent similarities.};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r1c0) at ([yshift=-13pt]floor0.south -| c10) {{\bfseries \appFull{F}, \S\S\ref{s:F4}--\ref{s:rotation}: Closed frame state}\\[-.5pt]23 readings; three walks, one scale change, one constant phase change.};
+\node[fit=(r1c0),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\coordinate (c20) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r2c0) at ([yshift=-13pt]floor1.south -| c20) {{\bfseries Algebraic module: \appsFull{H}{K}}\\[-.5pt]The actual augmented closure has complex dimension at most three.\\[-.5pt]Hence the real differential rank is at most three.};
+\node[fit=(r2c0),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r2c0.north |- r1c0.south) -- (r2c0.north);
+\coordinate (c30) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r3c0) at ([yshift=-13pt]floor2.south -| c30) {{\bfseries \appFull{F}, \S\ref{s:kernel}: Transport on the actual body}\\[-.5pt]Transport two kernel relations. Prove independence of the spatial velocities.};
+\node[fit=(r3c0),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r3c0.north |- r2c0.south) -- (r3c0.north);
+\coordinate (c40) at (-5.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r4c0) at ([yshift=-13pt]floor3.south -| c40) {{\bfseries \appFull{G}}\\[-.5pt]At least two translations};
+\coordinate (c41) at (0.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r4c1) at ([yshift=-13pt]floor3.south -| c41) {{\bfseries \appFull{G}}\\[-.5pt]One translation};
+\coordinate (c42) at (5.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r4c2) at ([yshift=-13pt]floor3.south -| c42) {{\bfseries \appFull{G}}\\[-.5pt]No translations};
+\node[fit=(r4c0)(r4c1)(r4c2),inner sep=0pt] (floor4) {};
+\draw[road arrow] (r4c0.north |- r3c0.south) -- (r4c0.north);
+\draw[road arrow] (r4c1.north |- r3c0.south) -- (r4c1.north);
+\draw[road arrow] (r4c2.north |- r3c0.south) -- (r4c2.north);
+\coordinate (c50) at (0.000,0);
+\node[road return,anchor=north,text width=14.550cm] (r5c0) at ([yshift=-13pt]floor4.south -| c50) {{\bfseries Euclidean exclusion}\\[-.5pt]Pressure equations contradict twist and shear in every allowed symmetry geometry.};
+\node[fit=(r5c0),inner sep=0pt] (floor5) {};
+\draw[road arrow] (r4c0.south) -- (r4c0.south |- r5c0.north);
+\draw[road arrow] (r4c1.south) -- (r4c1.south |- r5c0.north);
+\draw[road arrow] (r4c2.south) -- (r4c2.south |- r5c0.north);
+\end{tikzpicture}

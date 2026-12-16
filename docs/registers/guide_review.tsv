@@ -1,0 +1,29 @@
+key	page	edge	scope	editable source	reader check
+road:constitutive	53	top	collective map	paper/roadmaps/constitutive.tex	branch on spatial variation
+road:family	55	bottom	collective map	paper/roadmaps/family.tex	fixed constants and overlaps
+road:family5	59	bottom	collective map	paper/roadmaps/family5.tex	zero logarithmic coefficient and affine overlap
+road:paths	85	bottom	collective map	paper/roadmaps/paths.tex	Reconstruction in Appendix F, dimension in Appendices H–K, transport in Appendix F, and obstruction in Appendix G.
+road:pressure_grid	95	bottom	local proof guide	paper/roadmaps/pressure_grid.tex	Stationary profiles and tests of both drifts in Appendix D
+road:obstruction	100	bottom	local proof guide	paper/roadmaps/obstruction.tex	Translation subspaces and the conditional conclusion of Appendix G
+road:dimension_path	111	bottom	collective map	paper/roadmaps/dimension_path.tex	One component, two group directions, two lifts
+road:case_tree	131	bottom	collective map	paper/roadmaps/case_tree.tex	Name the purely normal forces. Name the tangential forces. Place the return segments below the lowest box of the five.
+road:case1	132	bottom	collective map	paper/roadmaps/case1.tex	Appendices B–D supply straightness for Appendix A through continuity
+road:A	134	top	opening after Appendix A	paper/roadmaps/A.tex	Specify constancy on each leaf. Read area as a function of offset.
+road:B	138	top	opening after Appendix B	paper/roadmaps/B.tex	Identify the remaining geometry after the exclusions.
+road:C	142	top	opening after Appendix C	paper/roadmaps/C.tex	no division by J
+road:D	145	top	opening after Appendix D	paper/roadmaps/D.tex	Name Case 1.3.1 and link its local guide. Name Case 1.3.2 and link its local guide.
+road:D_parallel	155	top	local proof guide	paper/roadmaps/D_parallel.tex	Identify the moving parallel grid with Case 1.3.1.
+road:D_radial	160	bottom	local proof guide	paper/roadmaps/D_radial.tex	Identify the moving radial grid with Case 1.3.2.
+road:E	165	top	opening after Appendix E	paper/roadmaps/E.tex	full frame beyond screw
+road:geometry_bridge	172	bottom	collective map	paper/roadmaps/geometry_bridge.tex	Link the endpoints of F.1 through F.3. Distinguish complex dimension and real differential rank. Link the return to F.4 after the bound.
+road:F	174	top	opening after Appendix F	paper/roadmaps/F.tex	rank required only for return
+road:G	178	top	opening after Appendix G	paper/roadmaps/G.tex	Branch by dimension of the translation ideal and specify coordinate dependence. Keep simultaneous rotation and dilation visible. Distinguish rotation algebra from rotation plus dilation.
+road:algebra	189	bottom	collective map	paper/roadmaps/algebra.tex	Show full and sliced dimensions before the stationary test. Identify the contacts excluded as intermediate.
+road:H	191	top	opening after Appendix H	paper/roadmaps/H.tex	Link the range H.1 through H.10. Locate the projective step in H.11. Indicate the sliced dimension bound in H.12 and H.13. Show the exclusion of the moving minimal family. Identify the remaining contact in H.14 and retain the component.
+road:I	213	top	opening after Appendix I	paper/roadmaps/I.tex	Start with the full stationary lift from H. Place the common null direction in the first reduction. Link the spin, comparison and isolated mark ranges. Link I.27 through I.33. Name both endpoints above their appendix destinations.
+road:incidence	222	bottom	local proof guide	paper/roadmaps/incidence.tex	Link both endpoints and keep the direct arrivals.
+road:I_counts	256	bottom	local proof guide	paper/roadmaps/I_counts.tex	Put the contracting lift at left and the nilpotent lift at right, with links to J and K.
+road:J	273	top	opening after Appendix J	paper/roadmaps/J.tex	Identify the positive lift from Appendix I. Link the equilibrium curve argument. Link the bound from the normal cone. Distinguish the divisor bound from the slice bound. Link the dimension-three exclusion. Link the dimension-two exclusion. Return to I for the alternative treated in K.
+road:J_dims	290	top	local proof guide	paper/roadmaps/J_dims.tex	Name both branch dimensions as sliced dimensions.
+road:K	323	top	opening after Appendix K	paper/roadmaps/K.tex	Link the two preceding appendices. Link the leading data and motion. Link the exact comparisons and deformation. Separate the two departures and the use of K.7 in K.8.
+road:L	335	top	opening after Appendix L	paper/roadmaps/L.tex	Use a verification title only on the last guide.

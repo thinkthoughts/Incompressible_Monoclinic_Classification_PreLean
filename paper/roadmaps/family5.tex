@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[road box,text width=14.64cm] (in) at (0,0) {\textbf{Nonaffine logarithmic cylinder}\\The stretches are constant. Does any of the eight readings change regularly?};
+\node[road branch,text width=4.3cm] (reg) at (-5.07,-1.68) {\textbf{A regular level}\\Straight normals and a parallel pair force a radial normal.};
+\node[road branch,text width=4.35cm] (pr) at (0,-1.68) {\textbf{Constant readings}\\Principal plane\\Test the tangent block.};
+\node[road branch,text width=4.35cm] (fu) at (5.07,-1.68) {\textbf{Constant readings}\\Nonprincipal plane\\Test every symmetric block.};
+\foreach \b in {reg,pr,fu}\draw[road arrow](\b.north|-in.south)--(\b.north);
+\node[road box,text width=9.47cm] (split) at (2.535,-3.13){\textbf{Count the distinct stretches in both constant cases}};
+\foreach \b in {pr,fu}\draw[road arrow](\b.south)--(\b.south|-split.north);
+\node[road branch,text width=4.35cm] (three) at (0,-4.64){\textbf{Three stretches}\\All axes fixed in the frame.\\Full test fails. Test the vertical mixed stress.};
+\node[road branch,text width=4.35cm] (two) at (5.07,-4.64){\textbf{Two stretches}\\One simple line remains.\\Is it normal or tangent to the test plane?};
+\foreach \b in {three,two}\draw[road arrow](\b.north|-split.south)--(\b.north);
+\node[road return,text width=4.3cm] (r) at (-5.07,-4.64){\textbf{Only two candidates}\\Horizontal plane or shell tangent plane. The shell requires $K=0$.};
+\draw[road arrow](reg)--(r);
+\draw[road arrow](three)--(r);
+\node[road branch,text width=6.94cm] (nor) at (-3.8,-6.88){\textbf{Normal, including a trial for the full test}\\The two in-plane forces leave a radial line. The extra mixed forces exclude the full test.};
+\node[road branch,text width=6.94cm] (tan) at (3.8,-6.88){\textbf{Tangent in a principal plane}\\One tilt fixes the plane. Constant tilt gives the candidates. Can the tilt vary?};
+\draw[road rule](two.south)--++(0,-.28)coordinate(t);
+\draw[road arrow](t)-|(nor.north);
+\draw[road arrow](t)-|(tan.north);
+\node[road branch,text width=6.94cm] (az) at (-3.8,-9.03){\textbf{Azimuthal simple line}\\A bracket identity fails at the two ends of a half-turn.};
+\node[road branch,text width=6.94cm] (ot) at (3.8,-9.03){\textbf{All other simple lines}\\Finitely many rates per tilt. Brackets leave cone, angular, or radial variation. Each fails.};
+\draw[road arrow](tan.south)--(ot.north);
+\draw[road arrow](tan.south)--++(0,-.25)-|(az.north);
+\node[road return,text width=14.64cm] (out) at (0,-10.93){\textbf{Return to the reference body}\\Pass the two normal choices through critical levels. Pull back to polar angles Q or, at $K=0$, shell profiles R.};
+\foreach \b in {az,ot}\draw[road arrow](\b.south)--(\b.south|-out.north);
+\end{tikzpicture}

@@ -1,0 +1,131 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.99in,top=0.93in,bottom=.93in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm,booktabs,tabularx,array,longtable,graphicx,xcolor,float,hyperref}
+\usepackage{enumitem,lmodern,fix-cm}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric,3d}
+\hypersetup{bookmarksdepth=2,colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!55!black,pdfauthor={John A. Evans},pdftitle={Universal deformations of incompressible monoclinic solids}}
+\definecolor{teal}{HTML}{24555C}\definecolor{navy}{HTML}{253C4B}\definecolor{wash}{HTML}{EDF2F3}\definecolor{amber}{HTML}{7C4D23}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\lead}[1]{\smallskip\noindent\textit{#1}\enspace}\newcommand{\sublead}[1]{\lead{#1}}\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}\providecommand{\mathscr}{\mathcal}
+\allowdisplaybreaks[2]\setlength{\emergencystretch}{3em}\setcounter{tocdepth}{1}\raggedbottom
+\title{Universal Deformations of\\Incompressible Monoclinic Solids\\[.4em]\large Material layouts for prescribed placements}
+\author{John A. Evans\\[.2em]
+  {\small Ann and H.J. Smead Department of Aerospace Engineering Sciences}\\
+  {\small University of Colorado Boulder}\\[.1em]
+  {\small\href{mailto:john.a.evans@colorado.edu}{\nolinkurl{john.a.evans@colorado.edu}}}}\date{}
+\definecolor{firstline}{HTML}{006F70}\definecolor{secondline}{HTML}{AD3C1E}
+\definecolor{patchgold}{HTML}{986311}\definecolor{faceblue}{HTML}{22384F}
+\newcommand{\inkword}[2]{\textcolor{#1}{\textbf{#2}}}
+\DeclareUnicodeCharacter{25A1}{\ensuremath{\square}}\DeclareUnicodeCharacter{2212}{\ensuremath{-}}\DeclareUnicodeCharacter{2192}{\ensuremath{\to}}\DeclareUnicodeCharacter{2264}{\ensuremath{\le}}\DeclareUnicodeCharacter{2265}{\ensuremath{\ge}}\DeclareUnicodeCharacter{221E}{\ensuremath{\infty}}
+
+\renewcommand{\labelitemi}{\ensuremath{\bullet}}\renewcommand{\textbullet}{\ensuremath{\bullet}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\tabletext}{\small\renewcommand{\arraystretch}{1.22}}
+\definecolor{water}{HTML}{12646D}\definecolor{clay}{HTML}{9B4629}
+\usepackage{fancyhdr,placeins,flafter}
+\pdfstringdefDisableCommands{\def\DefFamily#1{F#1}\def\G{reference metric}\def\HH{deformed metric}\def\Ds{D}\def\pPi#1{projector potential #1}}
+\newcommand{\proofentry}[5]{\par\addvspace{.5\baselineskip}\noindent #1\par\medskip\noindent\textit{Hypotheses.} #2\par\noindent\textit{Claim.} #3\par\noindent\textit{Why it is needed.} #4\par\noindent\textit{Local notation.} #5\par}
+\newcommand{\dependencies}[1]{\noindent\textit{Dependencies.} #1\par\addvspace{9pt}}
+\newcommand{\deliver}[1]{\par\medskip\noindent\textit{Conclusion for the classification.} #1\par}
+
+\newcommand{\crumb}[1]{\markboth{#1}{#1}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\itshape\nouppercase{\leftmark}}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}\renewcommand{\headrulewidth}{.3pt}
+\renewcommand{\sectionmark}[1]{}\renewcommand{\subsectionmark}[1]{}
+\renewcommand{\topfraction}{.9}\renewcommand{\bottomfraction}{.8}\renewcommand{\textfraction}{.08}
+\hypersetup{bookmarksnumbered=true}
+\newwrite\figurepos\immediate\openout\figurepos=\jobname.figpos
+\newcommand{\figmark}[2]{\par\pdfsavepos\write\figurepos{#1 #2 \thepage\space\the\pdflastypos}\relax}
+\makeatletter\let\technicalfloatplacement\@addtocurcol\makeatother
+\colorlet{ink}{navy}\colorlet{purple}{clay}
+\input{float-policy}
+\input{roadmaps/style}
+% Position of the completed prerequisite in the printed paper. No visible material is added.
+\newwrite\readpos\immediate\openout\readpos=\jobname.readpos
+\newcommand{\readmark}[1]{\par\pdfsavepos\write\readpos{#1 \thepage\space\the\pdflastypos}}
+
+% Appendix letters and equation counters remain those of the class.
+\makeatletter
+\let\paper@ordinaryprefix\@seccntformat
+\newcommand{\appendixtype}{\def\@seccntformat##1{\ifcsname paper@heading@##1\endcsname
+  \csname paper@heading@##1\endcsname\else\paper@ordinaryprefix{##1}\fi}}
+\def\paper@heading@section{\appendixname\space\thesection\space---\space}
+\newcommand{\paperappendix}[1]{%
+  \let\paper@contentsline\addcontentsline
+  \def\addcontentsline##1##2##3{\paper@contentsline{##1}{##2}{\appendixname\space\thesection\space---\space #1}}%
+  \section[#1]{\raggedright #1}\let\addcontentsline\paper@contentsline}
+\makeatother
+\newcommand{\proofmodule}[2]{\section*{#1}\label{#2}\addcontentsline{toc}{section}{#1}}
+\newcounter{support}[section]
+\renewcommand{\thesupport}{\thesection.S\arabic{support}}
+\providecommand{\theHsupport}{}
+\renewcommand{\theHsupport}{\theHsection.support.\arabic{support}}
+\newcommand{\supportresult}[4]{\par\smallskip\refstepcounter{support}\label{#2}\noindent\textbf{#1~\thesupport}\ \textnormal{(#3)}\textbf{.}\enspace{\itshape #4}}
+
+
+\newcommand{\plate}[3][1]{\begin{figure}[tb]\recordfloat{fig:#2}\centering
+\includegraphics[width=#1\linewidth]{figures/#2.pdf}
+\caption{#3}\label{fig:#2}\end{figure}}
+% Single addresses and range endpoints are separate named destinations.
+\DeclareRobustCommand{\appFull}[1]{Appendix~\ref{app:#1}}
+\DeclareRobustCommand{\appShort}[1]{App.~\ref{app:#1}}
+\DeclareRobustCommand{\appsFull}[2]{Appendices~\ref{app:#1}--\ref{app:#2}}
+\DeclareRobustCommand{\appsShort}[2]{Apps.~\ref{app:#1}--\ref{app:#2}}
+\newcommand{\dd}{\mathrm d}\newcommand{\R}{\mathbb R}\newcommand{\ii}{\mathrm i}
+\newcommand{\F}[1]{\mathsf F_{#1}}\newcommand{\LL}{\mathcal L}
+\newcommand{\T}{^{\mathsf T}}\newcommand{\grad}{\nabla}
+\DeclareMathOperator{\Div}{div}\DeclareMathOperator{\curl}{curl}\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Sym}{Sym}\DeclareMathOperator{\rank}{rank}\DeclareMathOperator{\diag}{diag}
+\newcommand{\route}[1]{\hyperref[app:#1]{Appendix~\ref*{app:#1}}}
+\newcommand{\linehead}[1]{\par\smallskip\noindent\emph{#1.}\enspace}
+\newcommand{\sub}[1]{\linehead{#1}}
+\newcommand{\go}[2]{\begin{figure}[tb]\recordfloat{fig:#1}\centering\input{roadmaps/#1}\caption{#2}\label{fig:#1}\end{figure}}
+\newcommand{\smallmap}[2]{\begin{appendixroadmap}{#1}
+\roadpanel{\roadplate{#1}{\ifstrequal{#1}{L}{Verification and reproducibility}{Geometric and algebraic} roadmap for Appendix #1}\par\vspace{6pt}\noindent #2}
+\end{appendixroadmap}}
+\newcommand{\sref}[1]{\S\ref{s:#1}}
+\pdfstringdefDisableCommands{\def\ii{i}\def\CC{C}\def\F#1{F#1}\def\enspace{ }}
+\newcommand{\localtag}[1]{\tag{\thesection.#1}}
+\hypersetup{bookmarksdepth=3,hypertexnames=false}
+
+\newcommand{\shared}[2]{\phantomsection\label{#1}\par\medskip\noindent\textbf{#2.}\enspace}
+\newcommand{\viewmap}[2]{\par\noindent\hyperlink{road:#1}{\textcolor{teal}{#2}}}
+
+\newcommand{\lowplate}[3][1]{\begin{figure}[b]\recordfloat{fig:#2}\centering
+\includegraphics[width=#1\linewidth]{figures/#2.pdf}
+\caption{#3}\label{fig:#2}\end{figure}}
+
+% Leave a real gap after two-digit subsection numbers in the contents.
+\makeatletter
+\renewcommand*\l@subsection{\@dottedtocline{2}{1.5em}{3.36em}}
+\makeatother
+
+\input{sections/atlas_rows}
+% Computational data have section-local addresses. The placement tables
+% and program index keep their global numbers.
+\newcounter{proofdata}[section]
+\renewcommand{\theproofdata}{\thesection.\arabic{proofdata}}
+\providecommand{\theHproofdata}{}
+\renewcommand{\theHproofdata}{\theHsection.data.\arabic{proofdata}}
+\makeatletter
+\newenvironment{dataresult}[2]{%
+  \begin{table}[tb]\recordfloat{tab:#1}\centering
+  \refstepcounter{proofdata}\label{tab:#1}\def\datalegend{#2}%
+  \setlength{\abovedisplayskip}{1pt}\setlength{\abovedisplayshortskip}{1pt}%
+  \setlength{\belowdisplayskip}{1pt}\setlength{\belowdisplayshortskip}{1pt}%
+}{\par\@makecaption{Table \theproofdata}{\datalegend}\end{table}}
+\makeatother
+
+% Keep whole parts together on the four contents pages. On the page
+% for Parts II--IV, reduce only the space before section titles.
+\usepackage{etoolbox}
+\makeatletter
+\newcommand{\compactcontentspage}{%
+  \newpage\let\regularsectionentry\l@section
+  \patchcmd{\l@section}{1.0em}{.78em}{}{\PackageWarning{contents}{Section spacing unchanged}}}
+\newcommand{\ordinarycontentspage}{\newpage\let\l@section\regularsectionentry}
+\makeatother

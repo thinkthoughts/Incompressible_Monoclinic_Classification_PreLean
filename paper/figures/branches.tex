@@ -1,0 +1,16 @@
+\begin{tikzpicture}[font=\small,>=Stealth,text=navy]
+\node[font=\bfseries] at(2,4.38){By lifted mark};
+\node[font=\bfseries] at(8,4.38){Same branches};
+\node[font=\bfseries] at(13.6,4.38){By complete curve};
+\foreach \y/\j in {3.34/1,2.08/2,.82/3}{
+\node[draw=teal,rounded corners=2pt,fill=wash,minimum width=2.4cm,minimum height=.9cm]at(2,\y){$p_\j$};}
+\foreach \y/\j in {3.02/1,1.1/2}{
+\node[draw=teal,ellipse,minimum height=1.47cm,minimum width=3cm,fill=wash]at(13.6,\y){$C_\j$};}
+\foreach \a/\b/\j/\cc/\st in {3.52/3.36/1/clay/solid,3.16/1.42/2/teal/dashed,2.26/3.02/3/teal/dashed,1.9/1.1/4/clay/solid,1/2.68/5/clay/solid,.64/.77/6/teal/dashed}{
+\draw[thick,\cc,\st] (3.23,\a)--(12.21,\b);
+\foreach \x/\y in {3.23/\a,12.21/\b}\fill[\cc](\x,\y)circle(1.6pt);}
+\node at(8,.12){\textcolor{clay}{Negative rate, solid}\qquad \textcolor{teal}{Positive rate, dashed}};
+\node at(2,-.69){$\displaystyle\sum_{i\text{ at }p}\frac{E_{C(i)}}{\lambda_i}<0$};
+\node at(8,-.69){One coefficient $E_C$ per active curve};
+\node at(13.63,-.69){$\displaystyle E_C\frac{\deg_C y}{2}>0$};
+\end{tikzpicture}

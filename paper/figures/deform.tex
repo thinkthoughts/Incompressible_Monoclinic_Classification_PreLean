@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,draw=navy,text=navy]
+\draw[navy!28] (7.6,.05)--(7.6,3.9);
+\node[anchor=west,font=\bfseries\small] at (0,3.72){Rescale before taking the limit};
+\node[anchor=west,font=\bfseries\small] at (7.9,3.72){Over the stationary plane};
+
+\draw[->,navy!65](.43,2.53)--(6.4,2.53)node[right,inner sep=2pt]{$b/\epsilon$};
+\draw[->,navy!65](3.42,.77)--(3.42,3.29)node[left,inner sep=2pt]{$x/\epsilon^2$};
+\foreach \k in {.46,1}{
+\draw[teal!75,domain=-1.75:1.75,samples=70]plot({3.42+1.49*\x},{2.53-.38*\x*\x/(1-.063*\k*\x*\x)^2});}
+\draw[clay,dashed,domain=-1.75:1.75,samples=80,thick]plot({3.42+1.49*\x},{2.53-.38*\x*\x});
+\draw[clay,dashed,thick] (1.23,.33)--(2.05,.33);
+\node[clay,anchor=west] at(2.08,.33){$x_{\rm lead}=-16b_{\rm lead}^2$};
+
+\begin{scope}[xshift=7.9cm]
+
+\draw[draw=teal!60,fill=wash](.62,1.25)--(4.68,.66)--(6.78,1.67)--(2.73,2.26)--cycle;
+\draw[thick,->](3.58,1.45)--(3.58,3.11)node[right]{$b$};
+\node at(2.22,1.41){$y,w$};
+\node at(3.64,.31){base field $\mathbb C(y,w)$};
+
+\end{scope}
+\end{tikzpicture}

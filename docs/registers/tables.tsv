@@ -1,0 +1,51 @@
+key	number	page	file	line	caption
+tab:reading-route	1	9	sections/01_opening.tex	68	Reading routes. The results can be read through Part~\ref {part:classification-overview}. For the two proofs follow Section~\ref {sec:routes}
+tab:notation	2	17	sections/02_foundations.tex	58	Corresponding measurements under incompressibility. An axis $m_i$ has unit length. The carried element $FM_i$ has length $\lambda _i$
+tab:readings	3	20	sections/02_foundations.tex	122	The eight constitutive readings. The last entry at the current point still records the angle drawn on the undeformed body
+tab:axes	4	23	sections/02_foundations.tex	202	Rates in the current configuration. Unlisted derivatives vanish. Replace each coordinate and basis symbol by its upper-case counterpart for the material formulas
+tab:channels	5	26	sections/02_foundations.tex	295	One law for each argument. To form the elastic stress for $W$, multiply each $T_j$ by the corresponding partial derivative $W_j$ and sum. The symmetric product here is the full sum of two dyads
+tab:fortyfour	6	31	sections/02a_fortyfour.tex	16	Use $d^m/m!$ for each indicated degree $m$. For instance the corner $Z_0+H+K$ gives the square and cube of $y_1+y_4-y_6+y_8$ divided by two and six. No additional isotropic tests are required
+tab:families	7	35	sections/02b_classification.tex	16	The six local isotropic placements \cite {iso}. The right column maps reference to current coordinates. Fix the constants, including their signs, before choosing a layout
+tab:fixed	8	38	sections/02b_classification.tex	63	Nonrigid placements and their reference layouts. In \eqref {Pcase} and \eqref {Rcase} the two angles may depend on distance and radius respectively. Both angles in \eqref {Qcase} are fixed. Retain genuine reference obliquity. At double stretch the axis may be offset. For $\F 5$ with $K=0$ and $M^2=1$ use $\F 0$. For pressures see \S \ref {atlaspressure}. Rigid members enter Table~\ref {tab:atlas}
+tab:rigid	9	48	sections/02b_classification.tex	240	Rigid placements. Use \eqref {Pcase}, \eqref {Rcase}, and \eqref {Qcase}, respectively, for both lines. Uniform pairs are included in P. Section~\ref {sec:restore} restores the two inclinations from the frame theorem
+tab:atlas	10	50	sections/02b_classification.tex	263	Complete local atlas after restoration of the reference angle. In \eqref {Pcase} and \eqref {Rcase} the two angles may depend on distance and radius respectively. Both angles in \eqref {Qcase} are fixed. Retain genuine reference obliquity. At double stretch the axis may be offset. For $\F 5$ with $K=0$ and $M^2=1$ use $\F 0$. For rigid necessity see Parts~\ref {part:III}--\ref {part:VI}. For the converse see \S \ref {atlaspressure} and \S \ref {sec:restore}
+tab:fibre	21.1	63	sections/04_families.tex	217	Resultant degrees at $\rho_\psi=1/2$. Each coefficient gcd is a unit.
+tab:normal-key	11	81	sections/05_frame.tex	272	Measurements used to divide the proof. A purely normal pair of trace-free forces leaves the tangential part of the trace force to be determined
+tab:rigid-routes	12	84	sections/05_frame.tex	325	What each argument must establish. The first row becomes available after straightness has been proved. Section~\ref {sec:restore} assembles the cases and restores the opening
+tab:weightintro	36.1	123	sections/07_algebra.tex	351	Weights assigned to the local coordinates at the nilpotent lift.
+tab:calcD890	D.1	162	appendices/D.tex	889	Degrees and common factors of the primitive polynomials, for each sign.
+tab:calcD907	D.2	162	appendices/D.tex	908	Integer determinants at the remaining rational parameters.
+tab:calcH204	H.1	195	appendices/H.tex	203	Size and rank of the rational row space by weight.
+tab:calcH231	H.2	196	appendices/H.tex	232	The two candidate marks with spin still free.
+tab:calcH759	H.3	208	appendices/H.tex	762	Dimensions by order of the truncated quotient in the special fibre.
+tab:calcH794	H.4	209	appendices/H.tex	799	Horizontal readings at stationary marks. Stars denote free entries.
+tab:calcH835	H.5	211	appendices/H.tex	842	Remaining normal readings outside the first row.
+tab:calcI46	I.1	214	appendices/I.tex	45	Normal coefficients and higher entries at the two candidate marks.
+tab:calcI116	I.2	215	appendices/I.tex	117	Characteristic polynomials in the two spin regimes.
+tab:calcI223	I.3	218	appendices/I.tex	226	Signed stationary readings before the next reduction.
+tab:calcI535	I.4	227	appendices/I.tex	540	Characteristic polynomials for the horizontal motion.
+tab:calcI644	I.5	230	appendices/I.tex	651	Residual tests in the chosen nullspace basis.
+tab:calcI667	I.6	231	appendices/I.tex	676	Leading-column and quadratic tests by rate.
+tab:calcI795	I.7	234	appendices/I.tex	806	Coefficients from the first horizontal row.
+tab:calcI873	I.8	236	appendices/I.tex	886	Dimensions before and after the linear test and orders surviving the quadratic test.
+tab:calcI944	I.9	238	appendices/I.tex	959	Retained entries, ranks, and products at successive orders.
+tab:calcI1037	I.10	240	appendices/I.tex	1054	Initial data and consequences by chart.
+tab:calcI1051	I.11	240	appendices/I.tex	1070	Surviving model parameters by case number.
+tab:calcI1272	I.12	246	appendices/I.tex	1293	Slots fixing the basis in each generalized eigenspace.
+tab:calcI1588	I.13	254	appendices/I.tex	1611	Independent initial forms by lowest degree.
+tab:calcI1945	I.14	263	appendices/I.tex	1970	Upper bounds for the multiplicity of each rate.
+tab:calcI2061	I.15	267	appendices/I.tex	2088	Reference weights of the five coordinates in each chart.
+tab:calcJ112	J.1	275	appendices/J.tex	111	Deviation and base slots and residual ranks by weight.
+tab:stationaryP	J.2	277	appendices/J.tex	185	The two stationary triples at $P=1$.
+tab:calcJ383	J.3	282	appendices/J.tex	385	Factorization data over the rationals on the indicated slice.
+tab:calcJ459	J.4	284	appendices/J.tex	463	Weights of the readings before the pressure cut.
+tab:calcJ984	J.5	297	appendices/J.tex	990	Weights in the positive grading at the vertex.
+tab:calcJ1210	J.6	302	appendices/J.tex	1218	Degrees and coefficient gcds over the stated polynomial ring.
+tab:calcJ1500	J.7	308	appendices/J.tex	1510	Free readings in the graded columns.
+tab:calcJ1879	J.8	316	appendices/J.tex	1891	Weights of the homogeneous coordinates in the second cone.
+tab:calcJ1949	J.9	318	appendices/J.tex	1963	Degrees for the pole calculation with fixed parameters.
+tab:limitP	J.10	320	appendices/J.tex	2024	The possible residues at a finite limit on the pressure chart.
+tab:nilweights	K.1	322	appendices/K.tex	35	Weights assigned to the local coordinates at zero spin.
+tab:calcK145	K.2	326	appendices/K.tex	146	Integer certificates for the two rational row-space inclusions.
+tab:calcL14	L.1	334	appendices/L.tex	13	Equation counts and contributions to the rows of degree five.
+tab:drivers	13	336	appendices/L.tex	38	Directories under \texttt {verification/}. Their letters are independent of the appendix letters

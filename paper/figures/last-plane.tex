@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,text=navy,draw=navy]
+\draw[navy!25] (7.58,.1)--(7.58,3.99);
+\node[anchor=west,font=\bfseries] at (0,3.81){Moving cylinder at fixed base};
+\node[anchor=west,font=\bfseries] at (7.89,3.81){A slot on the stationary traces};
+\draw[->,navy!55](.56,1.77)--(6.48,1.77)node[right]{$b$};
+\draw[teal,thick,->](.98,1.77)--(2.12,1.77);
+\draw[teal,thick,->](4.67,1.77)--(5.81,1.77);
+\fill[clay](3.38,1.77)circle(2.5pt)node[below]{$0$};
+\node at (3.46,2.94){$b'=2b^2$};
+\node at (3.45,.54){$(1/b)'=-2\quad(b\ne0)$};
+\begin{scope}[xshift=7.9cm]
+\draw[->,navy!55](.58,1.82)--(6.56,1.82)node[right]{$b$};
+\draw[->,navy!55](3.4,.36)--(3.4,3.02)node[above]{$u$};
+\draw[clay,dashed,very thick](.88,1.82)--(6.05,1.82);
+\draw[teal,very thick,domain=-2.4:2.4,samples=51]plot({3.4+\x},{1.82+.097*\x*\x*\x});
+\node at(1.59,2.73){$\mathcal C:\ u=8b^3$};
+\node at(5.14,.84){$\mathcal D:\ u=0$};
+\fill[navy](3.4,1.82)circle(2pt);
+\end{scope}
+\end{tikzpicture}

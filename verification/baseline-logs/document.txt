@@ -1,0 +1,27 @@
+python scripts/build.py
+Pass 1
+Pass 2
+Pass 3
+python scripts/inspect_pdf.py
+Matched compiler log. No missing references, duplicate destinations, overfull boxes or missing glyphs.
+240 pages, 409 outline entries, 1011 resolved internal links and 23 numbered figures.
+2 contents pages. Each appendix must have an entry, a live link, an opening statement and a roadmap on its next page.
+A  opening 43  roadmap 44
+B  opening 55  roadmap 56
+C  opening 64  roadmap 65
+D  opening 76  roadmap 77
+E  opening 80  roadmap 81
+F  opening 83  roadmap 84
+G  opening 94  roadmap 95
+H  opening 109  roadmap 110
+I  opening 117  roadmap 118
+J  opening 126  roadmap 127
+K  opening 138  roadmap 139
+L  opening 150  roadmap 151
+M  opening 162  roadmap 163
+N  opening 177  roadmap 178
+O  opening 195  roadmap 196
+P  opening 213  roadmap 214
+Q  opening 226  roadmap 227
+R  opening 237  roadmap 238
+Paper navigation and margin checks passed. These checks do not establish any mathematical implication.

@@ -1,0 +1,365 @@
+\addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
+\clearpage\part{Rigid placements: The Euclidean geometry problem}\label{part:III}
+\crumb{The Euclidean problem}
+In the bend we could measure a stretch and use it to find a cylinder. In the affine example a simple stretch selected an axis. Now every stretch is one. Lay the body back on its reference configuration. Two ink lines still pass through each particle. Draw a small ball around the particle. Can we tell, just by following the lines through this ball, whether every law will admit a pressure?
+
+\section{Reduction of rigid equilibrium to three Euclidean equations}\label{sec:rigid-reduction}
+\subsection{Removing the motion}
+Write $x=\Xi(X)=Q_m X+b$ as in Section~\ref{sec:rigidmaps}, with $Q_m$ a fixed proper orthogonal matrix. The subscript distinguishes the rotation from the polar layout $\mathrm Q$. Each carried vector is $Q_m$ times its reference representative. The readings are unchanged and the stress at $x$ is $Q_mT(X)Q_m\T$, where $T$ is the elastic stress at identity. The chain rule gives
+\[
+ \Div_x(Q_mTQ_m\T)=Q_m\,\Div_X T,\qquad
+ \nabla_x(p\circ\Xi^{-1})=Q_m\,\nabla_Xp .
+\]
+Thus we may take $\Xi(X)=X$. We have a single Euclidean space, with the same gradient, divergence, and curl in both descriptions. There is no assumption of zero elastic stress at identity.
+
+\subsection{Three experiments at fixed opening}
+Choose smooth unit arrows $N_1,N_2$ on the two labelled lines. Put $q=N_1\cdot N_2$, $0<q^2<1$. Fix their signs and suppose first that $q$ is constant. At identity $B=C=I$. The readings of Section~\ref{sec:channels} have values
+\[
+ I_1=I_2=3,\qquad I_4=I_5=I_6=I_7=1,\qquad I_8=I_9=q^2 .
+\]
+It matters when we insert these numbers. For example $I_4=N_1\cdot C N_1$ has value one but a variation of $C$ in the direction of the first mark changes it. Differentiate the energy \emph{first}. Evaluating the stresses of Table~\ref{tab:channels} now gives, with $S(a,b)=a\otimes b+b\otimes a$,
+\[
+ T_4=2N_1\otimes N_1,\quad T_6=2N_2\otimes N_2,\quad T_8=qS(N_1,N_2),
+ \qquad T_5=2T_4,\quad T_7=2T_6,\quad T_9=0 .
+\]
+The two isotropic stresses are scalar matrices. Notice the difference between $I_8$ and $I_9$. They read alike in this experiment, but only the former changes when we vary the strain.
+
+Write $D(w)=w\otimes w$ for the dyadic square of an arrow. Try the following laws, using the prescribed number $q$ as a constant coefficient in the last one,
+\[
+ W^{(1)}=I_4/2,\qquad W^{(2)}=I_6/2,\qquad
+ W^{(+)}=(I_4+I_6)/2+I_8/q .
+\]
+Their stresses are $D(N_1),D(N_2),D(N_1+N_2)$, in order. Figure~\ref{fig:dyads} keeps the particle and its two arrows fixed through all three experiments.
+\readmark{fig:dyads}\begin{figure}[tb]\recordfloat{fig:dyads}\centering\input{figures/dyads}
+\caption{Three dyads at one particle. The heavy arrow selects the dyad. At the illustrated opening of $60^\circ$ the parallelogram diagonal has length $\sqrt3$. Its dyad has trace three. Whether each divergence is a gradient depends on neighbouring particles.}\label{fig:dyads}\end{figure}
+
+Equilibrium for these laws asks for three separate pressure potentials,
+\begin{equation}\label{identity}
+ \boxed{\begin{aligned}
+ \Div D(N_1)&=\nabla p_1,\\
+ \Div D(N_2)&=\nabla p_2,\\
+ \Div D(N_1+N_2)&=\nabla p_+ .
+ \end{aligned}}
+\end{equation}
+Keep the entire diagonal, of squared length $2+2q$. Subtracting the first two equations from the third gives the potential $p_+-p_1-p_2$ for the divergence of $S(N_1,N_2)$.
+
+Conversely, all eight partial derivatives of any one law, evaluated at the fixed readings, are constant on the ball. Its elastic stress is a constant linear combination of the three dyads and $I$. The identity contributes zero divergence. Take the same combination of the three pressures. This proves sufficiency. Reversing one arrow changes the diagonal, but only reverses the sign of the isolated mixed term.
+
+By the local potential test of Section~\ref{sec:universal}, equations \eqref{identity} are equivalent on our ball to
+\begin{equation}\label{raw}
+ \boxed{\begin{aligned}
+ \curl\Div(N_1\otimes N_1)&=0,\\
+ \curl\Div(N_2\otimes N_2)&=0,\\
+ \curl\Div\big((N_1+N_2)\otimes(N_1+N_2)\big)&=0.
+ \end{aligned}}
+\end{equation}
+\begin{quote}\color{navy}\noindent\textbf{The Euclidean question.}
+\emph{Which two nonparallel unit vector fields, at a prescribed constant mutual angle, have the property that the divergence of the dyad of each, and of the dyad of their sum, is curl-free?}
+\end{quote}
+The geometric question makes sense even for a right angle. The constitutive equivalence just proved uses genuine obliquity.
+
+\subsection{An orthonormal pair in the same plane}
+Let $P$ be the marked plane. Resolve the second arrow along and across the first as in Section~\ref{sec:gram}. With $s_q=\sqrt{1-q^2}$ put
+\[
+ u=N_1,\qquad v=(N_2-qu)/s_q,\qquad n=u\times v,\qquad
+ U=D(u),\quad V=D(v),\quad D_0=S(u,v).
+\]
+Here $D_0$ denotes a mixed dyad. For example $D(N_2)=q^2U+s_q^2V+qs_qD_0$ and $S(N_1,N_2)=2qU+s_qD_0$. At constant opening we can solve these two equations successively for $D_0$ and $V$ with constant coefficients. Thus \eqref{raw} becomes
+\[
+        \LL(U)=\LL(V)=\LL(D_0)=0,\qquad \LL(T)=\curl\Div T.
+\]
+Equivalently $D(u\cos\alpha+v\sin\alpha)$ passes the test for every \emph{constant} $\alpha$. Expand its square in $U,V,D_0$ for one direction of this assertion. For the other use $0,\pi/2,\pi/4$. A spatially varying turn introduces derivatives of the coefficients. It changes the problem.
+
+\subsection{What survives a varying opening}
+Now let $q$ vary. The coefficient $1/q$ in $W^{(+)}$ was fixed throughout the specimen. We cannot choose it anew at each particle. Yet the fixed law $W(y)=y_9y_4$ gives the stress $q^2T_4$ at identity. We give the short specialization of Proposition~\ref{common} directly from Part~\ref{part:I} so that the Euclidean problem can be read independently of the family calculations.
+
+\begin{lemma}[Rigid frame reduction]\label{rigid-gram-reduction}
+At identity, for smooth labelled lines with $0<q^2<1$ on a ball, universal equilibrium is equivalent to the three frame equations above together with
+\[
+ \nabla q\parallel n,\qquad
+ \Div U,\ \Div V,\ \Div D_0\parallel n\quad\text{wherever }\nabla q\ne0 .
+\]
+The gradient condition holds everywhere, with zero allowed.
+\end{lemma}
+\begin{proof}
+Since $I_9=q^2$, Lemma~\ref{fivegrad} gives the gradient condition. At a point with $\nabla q\ne0$ the reading $I_9$ is regular. Lemma~\ref{normalforces} makes $\Div T_4,\Div T_6,\Div T_8$ normal there. The three linear tests give their vanishing curls everywhere. In the basis $(U,V,D_0)$ the columns of these stresses are
+\[
+ \begin{pmatrix}2&2q^2&2q^2\\0&2s_q^2&0\\0&2qs_q&qs_q\end{pmatrix},
+ \qquad \det=4qs_q^3\ne0 .
+\]
+Hence each frame dyad is a sum of terms $b(q)T_j$ with $b$ smooth on the range in question. Since $T_j n=0$, the product rule gives
+\[
+ \Div(bT_j)=b\Div T_j,\qquad
+ \curl(b\Div T_j)=\nabla b\times\Div T_j+b\,\LL(T_j).
+\]
+At a regular point the two vectors in the cross product are normal. At a critical point $\nabla b=0$. Thus each frame force has zero curl everywhere and is normal wherever the opening varies to first order.
+
+Conversely, expand an arbitrary elastic stress at identity in $I,U,V,D_0$. Its coefficients depend smoothly on $q$ alone. The scalar matrix contributes a gradient. Apply the same product rule to the three remaining terms, which annihilate $n$. Their divergences have zero curl and the sum admits a pressure on the ball.
+\end{proof}
+We shall now classify the frames without carrying $q$ through the argument. Section~\ref{sec:restore} returns to the extra conditions of the lemma.
+
+\section{Geometry of two vector fields}\label{sec:two-fields}\crumb{Geometry of two vector fields}
+\subsection{Spreading and bending}
+Start at a point and follow one smooth unit field $w$ at unit speed. Its tangent is $w$ and its curvature vector is $\nabla_w w$. The product rule resolves the dyadic divergence in precisely these directions,
+\[
+ \Div D(w)=(\Div w)w+\nabla_w w
+          =(\Div w)w+(\curl w)\times w .
+\]
+The second equality follows from $\nabla(|w|^2/2)=\nabla_w w+w\times\curl w$. The first term measures spreading along the field. The remaining vector is perpendicular to $w$ since $|w|=1$. Resolving the curl itself gives
+\[
+ \curl w=(w\cdot\curl w)w+w\times\nabla_w w .
+\]
+The scalar $w\cdot\curl w$ is the \emph{twist of the direction} $w$. The transverse part of the curl measures bending of its paths.
+
+We keep the word \emph{force} for a tensor divergence and \emph{pressure} for its potential. Both now have a geometric meaning. To give a dyad the units of a physical stress one would have to supply a stress scale.
+
+\subsection{Three pressures on a circular sector}
+Take $r>0$ and choose one branch of $\theta$ in a cylindrical sector. The radial arrows spread without bending. The circumferential arrows bend without spreading. Indeed $\Div e_r=1/r$, $\Div e_\theta=0$, $\nabla_{e_r}e_r=0$, and $\nabla_{e_\theta}e_\theta=-e_r/r$. Thus
+\[
+ \Div D(e_r)=e_r/r,\qquad \Div D(e_\theta)=-e_r/r,\qquad
+ \Div S(e_r,e_\theta)=2e_\theta/r .
+\]
+In the mixed calculation one copy of $e_\theta/r$ comes from $\nabla_{e_\theta}e_r$, the other from $(\Div e_r)e_\theta$. Figure~\ref{fig:polar} shows the three gradients. Measure $r$ in units of a fixed radius so that $\log r$ denotes a logarithm of a ratio.
+\readmark{fig:polar}\begin{figure}[tb]\recordfloat{fig:polar}\centering\input{figures/polar}
+\caption{Forces on a polar grid at fixed height. The fine curves are pressure levels. The arrows are centred at radii $0.90$ and $1.49$, with length $0.23$ times the force magnitude. The cut on the right permits a single angular potential. All three curls vanish locally.}\label{fig:polar}\end{figure}
+
+Cut a short arc from a circle. Equal unit tensions at its ends have a resultant pointing inwards. Per unit arc length it tends to $1/r$. A pressure $-\log r$ supplies exactly the required gradient. Asking the force itself to vanish would discard this example. On the other hand the force $2e_\theta/r$ does work $4\pi$ round a full circle. Its potential $2\theta$ explains why we work locally.
+
+\par\lead{Returning to the diagonal.} Expand the dyad of a constant inclination $\beta$ to the radius. Its pressure is
+\[
+ p_\beta=\cos(2\beta)\log r+\sin(2\beta)\theta .
+\]
+Take $N_1=e_r$, $N_2=\cos(2\alpha)e_r+\sin(2\alpha)e_\theta$. Their sum is $2\cos\alpha$ times the unit arrow at inclination $\alpha$. Thus $p_+=4\cos^2\alpha\,p_\alpha$. At the opening of Figure~\ref{fig:dyads} this gives the factor three in Figure~\ref{fig:raw}.
+\readmark{fig:raw}\begin{figure}[tb]\recordfloat{fig:raw}\centering\input{figures/raw}
+\caption{The original three experiments for $2\alpha=\pi/3$. The pressures below the fields have the indicated arrows as gradients. At both sampling radii, $0.90$ and $1.49$, the same force ruler as in Figure~\ref{fig:polar} applies. The diagonal produces three times the force of its unit direction.}\label{fig:raw}\end{figure}
+
+\subsection{The plane and its marking}
+Keep the normal vertical and put
+\[
+ u=(\cos f,\sin f,0),\qquad v=(-\sin f,\cos f,0).
+\]
+First take $f=f(z)$. Every frame tensor depends only on height and has zero third column. Its divergence vanishes. Yet $u\cdot\curl u=v\cdot\curl v=-f'(z)$, while $n\cdot\curl n=0$. The two directors can twist even when their plane never tilts.
+
+Now take $f=\theta+\alpha$ at every height, with $\alpha$ constant. We recover the polar experiment. The normal has not moved, yet nonzero pressure gradients have appeared. Figure~\ref{fig:plane-marks} separates the choice of plane from the marking within it.
+\readmark{fig:plane-marks}\begin{figure}[tb]\recordfloat{fig:plane-marks}\centering\input{figures/plane-marks}
+\caption{At left, resolve the oblique pair in its Gram axes. The other panels show $u$ in teal and $v$ in navy. In the middle each layer allows a new angle. At right, looking down the same normal, the angle to each radius is fixed. Both frames pass the three tests.}\label{fig:plane-marks}\end{figure}
+
+\section{Geometry of the plane field and its normal}\label{sec:normal-plane}\crumb{Twist, shear, and two curvatures}
+\subsection{A circuit in the plane field}
+A small flat patch through one point is easy to draw. Can we extend it in two independent directions and keep it tangent to the assigned planes? Starting at the point, follow $u$, then $v$, then $-u$, then $-v$, for times $a,b,a,b$. Use the field at each new position. In the convention $[u,v]=\nabla_u v-\nabla_v u$, the leading displacement is $ab[u,v]$. Its normal part is determined by
+\[
+ \tau=n\cdot\curl n
+ =\langle\nabla_u n,v\rangle-\langle\nabla_v n,u\rangle
+ =-n\cdot[u,v].
+\]
+Differentiate $n\cdot v=n\cdot u=0$ for the last equality. Thus the signed normal gap divided by $ab$ tends to $-\tau$. A tangential gap alone need not prevent a surface. Even on a plane two turning fields need not commute.
+
+Look first at the circuit in Figure~\ref{fig:twist_circuit}. At right the allowable steps are generated by $\partial_x$ and $\partial_y+cx\,\partial_z$. Starting at the origin, advance by $a$ in $x$ and $b$ in $y$. The second step gains height $cab$. Return in $x$ at that height. The return in $y$ is now at $x=0$ and costs no height.
+\readmark{fig:twist_circuit}\begin{figure}[tb]\recordfloat{fig:twist_circuit}\centering\input{figures/twist_circuit}
+\caption{A circuit with projected sides $a,b$ in the grey $xy$ grid. The right-hand sides are coordinate steps, with the prescribed vertical change. The exact gap $cab$ agrees at the origin with $-\tau ab$. We are testing the planes alone.}\label{fig:twist_circuit}\end{figure}
+
+The upward normal at right is $(0,-cx,1)/\sqrt{1+c^2x^2}$ and $\tau=-c/(1+c^2x^2)$. Try to draw a graph $z=z(x,y)$ with these tangent planes. We would need $z_x=0$ and $z_y=cx$. Their mixed derivatives disagree for $c\ne0$. Figure~\ref{fig:planegrid} compares such planes with an actual stack of graphs.
+\readmark{fig:planegrid}\plate{planegrid}{At left, changing the label translates a parabolic graph. At right the individual patches at $z=0$ follow $\dd z=x\,\dd y$. The normal arrows exist in both drawings. Only the left planes fit together into surfaces. Neither drawing prescribes a solution of the force equations.}
+
+By Frobenius' theorem \cite[Ch.~19]{Lee13}, the planes are tangent to a local family of surfaces precisely when $\tau=0$ throughout a neighbourhood. Each connected local surface is a \emph{leaf}. One zero of $\tau$ is insufficient. Turning both marks within their plane leaves the twist of $n$ unchanged.
+
+\subsection{Three measurements before assuming a surface}
+Step a small distance $\epsilon$ along a unit arrow $w\in P$. Compare normals by parallel translation. The first-order change is $\epsilon L_0w$, with $L_0w=\nabla_w n$. Since $n$ has unit length, $L_0$ maps $P$ to itself and $n\cdot\nabla_n n=0$, so $\tr L_0=\Div n$. Let $I_P$ be the identity on the plane and $J_0w=n\times w$ the positive quarter turn. Then
+\[
+ L_0=\tfrac12(\Div n) I_P+\mathcal S_0+\tfrac12\tau J_0,\qquad
+ \mathcal S_0=\tfrac12(L_0+L_0^\top)-\tfrac12(\Div n)I_P .
+\]
+Take the transpose in the plane. The skew part records twist. The symmetric part gives expansion per direction and the trace-free \emph{shear} $\mathcal S_0$ with its opposite eigenvalues. Figure~\ref{fig:normal_measurements} applies all three maps to the same steps.
+\readmark{fig:normal_measurements}\begin{figure}[tb]\recordfloat{fig:normal_measurements}\centering\input{figures/normal_measurements}
+\caption{Look down $n$ at nine displacements. Each arrow is the change in the normal for the indicated map, with the same positive amplitude $a$. Expansion follows the displacement, shear reverses one principal contribution, and the skew part turns the displacement through a right angle.}\label{fig:normal_measurements}\end{figure}
+
+Try the measurement on two actual fields. Divide each of
+\[
+              (-ky,kx,1),\qquad(ax-ky,kx-ay,1)
+\]
+by its length. At the origin the normalization makes no first-order change to the horizontal components. The two matrices of $L_0$ are
+\[
+             \begin{pmatrix}0&-k\\k&0\end{pmatrix}
+       \quad\hbox{and}\quad
+             \begin{pmatrix}a&-k\\k&-a\end{pmatrix}.
+\]
+Both have twist $2k$ at the origin. A step along $x$ and a step along $y$ give longitudinal changes of opposite signs in the second experiment. In the first they give none. Read the central row and column of Figure~\ref{fig:swirl} in that order.
+\readmark{fig:swirl}\begin{figure}[tb]\recordfloat{fig:swirl}\centering\input{figures/swirl}
+\caption{Horizontal components of the two unit normals on the same square in $z=0$. The derivative is measured at the central dot. The shear eigenvalues there are $0,0$ at left and $0.7,-0.7$ at right. These examples illustrate first derivatives only.}\label{fig:swirl}\end{figure}
+
+\subsection{Curvature within a leaf}
+Suppose now that we have leaves. Then $L_0$ is symmetric. Write $Sw=-\nabla_w n$ for the shape operator on a leaf and $\mathrm{II}(w,t)=Sw\cdot t$ for its second fundamental form. Here $S$ takes one vector argument. Along a unit-speed curve with tangent $w$, differentiate $n\cdot w=0$. The signed normal component of its acceleration is $\mathrm{II}(w,w)$. The extrema over unit tangents are the signed principal curvatures $\kappa_1,\kappa_2$. Put
+\[
+ H=\tfrac12(\kappa_1+\kappa_2),\quad
+ d=\tfrac12(\kappa_1-\kappa_2),\qquad
+ \Gamma=\kappa_1\kappa_2=H^2-d^2 .
+\]
+Read Figure~\ref{fig:curvature} again along two principal directions. The mean curvature $H$ is $-\Div n/2$. An umbilic has $d=0$, so the shear vanishes there. On a developable patch $\Gamma=0$ throughout. A circular cylinder is developable but has shear, since just one of its principal curvatures is zero.
+
+\subsection{Curvature across the leaves}
+Start again at the same particle and this time follow $n$. Its trajectory has curvature vector $a_n=\nabla_n n$, defined even when there are no leaves. We call the normal \emph{geodesic} when $a_n=0$. Each trajectory is then straight. The direction can differ from one trajectory to the next. In particular $\nabla_{e_r}e_r=0$ but $\nabla_{e_\theta}e_r=e_\theta/r$.
+
+Can we determine $a_n$ by examining a single leaf? Keep one sphere fixed and vary how the neighbouring spheres are placed. Write their centres and radii as $c(t),R(t)$ and take the outward unit normal,
+\[
+       x=c(t)+R(t)n,\qquad |n|=1,\qquad R'+c'\cdot n>0 .
+\]
+Dot the differential with $n$ to obtain $n\cdot\dd x=(R'+c'\cdot n)\,\dd t$. Along the normal path this gives the rate of change of $t$ per unit length. Projecting the same differential onto $P$ now gives
+\[
+            \nabla_n n=-\frac{c'-(c'\cdot n)n}{R(R'+c'\cdot n)} .
+\]
+Only the transverse motion of the centre enters the numerator. In Figure~\ref{fig:normal} the shared sphere has the same intrinsic and extrinsic geometry in both stacks. Yet the normal trajectories through its top $X$ differ. Their curvatures are $0.62/2.7$ at left and zero at right.
+\readmark{fig:normal}\begin{figure}[tb]\recordfloat{fig:normal}\centering\input{figures/normal}
+\caption{Meridian sections with $t=R$ and $c(2.7)=0$. Both stacks contain the dark arc $R=2.7$. The rust curves follow the normal field through the stack. At $X$ both normals point upwards, but the left path turns towards decreasing $x$. The centres are marked below. These are geometric trials.}\label{fig:normal}\end{figure}
+
+\section{Trace-free dyads and force components}\label{forceparts}\crumb{What the forces measure}
+\subsection{A sum and two differences}
+Return to the three frame tests. What have they told us about the normal? Instead of the separate diagonal dyads take their sum and difference, and keep the mixed dyad,
+\[
+ f_{\rm tr}=\Div(U+V),\qquad f_-=\Div(U-V),\qquad f_\times=\Div D_0 .
+\]
+Since $U+V=I-n\otimes n$, the first force already contains two of our measurements,
+\[
+                 f_{\rm tr}=-(\Div n)n-a_n .
+\]
+Thus the tangential part of this force is exactly the negative bend of the normal trajectory. To prove straightness we have to show that this part vanishes. Knowing that the force is a gradient does not say this by itself.
+
+The tensors $U-V$ and $D_0$ have trace zero. Turn the pair through $45^\circ$ to $u'=(u+v)/\sqrt2$, $v'=(-u+v)/\sqrt2$. Then $D(u')-D(v')=D_0$. So both tests compare perpendicular directions, one on the marks and one on their bisectors.
+
+\subsection{Two perpendicular projections}
+For each of the two differences write $f=t+hn$, with $t$ in $P$. To see the relation between the projections put $a=\nabla_u u\cdot v$ and $b=\nabla_v u\cdot v$. Differentiating the inner products gives $\Div u=b-a_n\cdot u$ and $\Div v=-a-a_n\cdot v$. Thus
+\[
+ t_-=(2b-a_n\cdot u)u+(2a+a_n\cdot v)v,\qquad
+ t_\times=-(2a+a_n\cdot v)u+(2b-a_n\cdot u)v .
+\]
+In particular $t_\times=n\times t_-$. These projections have equal lengths and are perpendicular whenever nonzero. If one vanishes both do. Look down the normal in the middle panel of Figure~\ref{fig:force-shadows}. Then turn the drawing on its side. The heights need not agree.
+\readmark{fig:force-shadows}\begin{figure}[tb]\recordfloat{fig:force-shadows}\centering\input{figures/force-shadows}
+\caption{The trace in a section containing $a_n$ and $n$. The middle panel shows the two trace-free projections in their common plane. At right, swing their two vertical sections apart about $n$ to read the signed heights $h_-,h_\times$ separately. Horizontal lengths agree. These are component diagrams at a point.}\label{fig:force-shadows}\end{figure}
+
+Write $L_{ij}=e_i\cdot L_0 e_j$ with $(e_1,e_2)=(u,v)$. Only the derivatives of the directions contribute to the normal components. Differentiating their orthogonality to $n$ gives
+\[
+ h_-=L_{22}-L_{11},\qquad h_\times=-(L_{12}+L_{21}),\qquad
+ \mathcal S_0=-\tfrac12\begin{pmatrix}h_-&h_\times\\h_\times&-h_-\end{pmatrix}.
+\]
+Thus the two heights recover the full shear, including its orientation. Neither measures the skew part.
+
+\subsection{Two complex numbers and a pressure plane}
+The quarter turn lets us keep the two real equations together. Put $\ii^2=-1$, $m=u+\ii v$, and extend the Euclidean dot product bilinearly. The real and imaginary parts of $m\otimes m$ are the two trace-free tensors. Since $m\cdot m=0$, differentiation gives $m\cdot\Div(m\otimes m)=0$. The perpendicular space over $\mathbb C$ is spanned by $m,n$. This defines $J,K$ by
+\[
+               \Div(m\otimes m)=Jm+Kn .
+\]
+Reading the real and imaginary parts gives
+\[
+ J=t_-\cdot u-\ii\,t_-\cdot v,\qquad K=h_-+\ii h_\times .
+\]
+Thus $|J|$ is the common projected length, and $|K|$ is twice the operator norm of the shear. On a leaf $|K|=|\kappa_1-\kappa_2|$. This $K$ has no connection with the logarithmic coefficient of Family 5.
+
+Turn the oriented pair by a constant angle $\alpha$, taking $u$ towards $v$. Then $m$ becomes $e^{-\ii\alpha}m$, so $J$ becomes $e^{-\ii\alpha}J$ and $K$ becomes $e^{-2\ii\alpha}K$. Their phases depend on the axes. Their vanishing is independent of this constant choice.
+
+Let $p_u,p_v,p_{uv}$ be potentials for $\Div U,\Div V,\Div D_0$ respectively. The complex force has potential $h=p_u-p_v+\ii p_{uv}$. On a leaf the two projected gradients $t_-,t_\times$ are perpendicular and equal in length. Where $J\ne0$ the two real pressures thus give local conformal coordinates. If $J$ vanishes throughout a connected leaf patch, both are constant there.
+
+\subsection{Connection coefficients}
+We can now record the measurements in the notation used for the proofs. Define three one-forms by
+\[
+ \nabla u=\alpha v+\beta n,\quad
+ \nabla v=-\alpha u+\gamma n,\quad \nabla n=-\beta u-\gamma v .
+\]
+For instance $\beta(w)=\nabla_wu\cdot n$. Write their successive components on $u,v,n$ as $(A,B,C)$, $(D,E,F)$, and $(G,H,I)$. Here $D$ is a scalar, $F$ a component, and $I$ a number. In these triples $H$ has ceased to denote mean curvature. For example $\Div U=(B+F)u+Av+Dn$. The formulas above become
+\begin{align*}
+ \tau&=E-G,& a_n&=-F u-I v,\\
+ J&=2B+F+\ii(-2A+I),& K&=D-H+\ii(E+G).
+\end{align*}
+At zero twist $E=G$ and the leaf shape matrix is $\left(\begin{smallmatrix}D&E\\E&H\end{smallmatrix}\right)$. With twist we still have all the measurements in Table~\ref{tab:normal-key} except the last row.
+\readmark{tab:normal-key}\begin{table}[tb]\recordfloat{tab:normal-key}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}l L L@{}}\toprule
+\textbf{Reading}&\textbf{Experiment}&\textbf{Consequence}\\\midrule
+$\tau$&Walk round a small circuit.&Zero throughout a patch gives leaves.\\
+$K$&Compare normal changes along two directions and their bisectors.&Zero means no shear.\\
+$J$&Project both trace-free forces onto the marked plane.&Zero means both are normal, possibly zero.\\
+$a_n$&Follow the normal itself.&Zero throughout a patch gives straight normal paths.\\
+$\kappa_1,\kappa_2,\Gamma$&Take principal sections of a leaf.&The mean is the half-sum and $\Gamma$ the product.\\
+\bottomrule\end{tabularx}
+\caption{Measurements used to divide the proof. A purely normal pair of trace-free forces leaves the tangential part of the trace force to be determined.}\label{tab:normal-key}\end{table}
+
+\par\lead{A check on the two readings.} Stand at radius $r>0$ and keep the same cylindrical axes for two experiments.
+First mark the horizontal plane with $u=e_r$, $v=e_\theta$. The only nonzero coefficient is $B=1/r$. The two differences give $J=2/r$ and $K=0$. We can see the length $2/r$ twice in Figure~\ref{fig:polar}, once by subtracting the first two arrows and once by reading the third.
+
+Now mark the cylinder through the same point with $u=e_\theta$, $v=e_z$. Here $n=e_r$. The circumferential path still turns at rate $1/r$, but the turn now points along $-n$. Only $D=-1/r$ remains, so $J=0$ and $K=-1/r$. The direction of the turn relative to the marked plane decides which reading detects it.
+
+\section{The Euclidean frame theorem and roadmap}\label{frame}\crumb{The frame theorem and its proof}
+We have reached a question about a moving orthonormal frame. Its answer, stated here for review, leaves the opening of the original lines to be restored by Lemma~\ref{rigid-gram-reduction}. Compare the two frames with a fixed normal in Figure~\ref{fig:textures}. Only one turns with azimuth.
+
+\begin{theorem}[Euclidean frame theorem]\label{rigid}
+Let $u,v,n=u\times v$ be a smooth oriented orthonormal frame on a Euclidean open set. Suppose
+\[
+ \LL(u\otimes u)=\LL(v\otimes v)=\LL(S(u,v))=0 .
+\]
+Then $\tau=0$ and $\nabla_n n=0$. The planes fit into surfaces and the normal trajectories are straight. Locally, up to fixed Euclidean axes and orientation choices, the frame has one of the following forms. In each row $v=n\times u$.
+\begin{align*}
+ \mathrm P\quad& n=e_z,& u&=\cos f(z)e_x+\sin f(z)e_y,\\
+ \mathrm Q\quad& n=e_z,& u&=\cos\alpha\,e_r+\sin\alpha\,e_\theta,\\
+ \mathrm R\quad& n=e_r,& u&=\cos f(r)e_\theta+\sin f(r)e_z .
+\end{align*}
+The function $f$ is arbitrary smooth and $\alpha$ is constant. Either sign of the indicated normal is permitted, with the corresponding choice of $v$. All the displayed frames work.
+\end{theorem}
+\readmark{fig:textures}\plate{textures}{The strokes show the orthonormal pair associated to the marks. P allows a new angle at each signed distance. In Q the inclinations from the local radius are fixed at every height. R permits a fresh angle on each coaxial cylinder. In R the shells have been separated for visibility. These local drawings prescribe directions only.}
+
+\subsection{Checking the three answers}
+These are the Gram axes. In the rigid drawings of Figure~\ref{fig:rigid_atlas} the second arrow was the material line $q u+s_q v$. In P the height calculation gives zero for all three frame forces. In Q use the polar potentials for $u,v$ and their sum and subtract the first two potentials from the third. This recovers the mixed force with its correct factor.
+
+In R take any symmetric tensor supported in the shell with coefficients depending on $r$ alone in the cylindrical frame. Its divergence is $-T_{\theta\theta}e_r/r$. There is no derivative of the pitch since there is no traction across shells. All three frame forces thus integrate in $r$. For $T=U$ in particular,
+\[
+             p(r_2)-p(r_1)=-\int_{r_1}^{r_2}\cos^2 f(r)\,\frac{\dd r}{r}.
+\]
+An axial line contributes nothing. A circumferential line gives the negative logarithm of the radius ratio. This proves the frame converse on regular charts. At smooth Cartesian extensions the curls pass by continuity, and a local potential exists on a ball.
+
+To distinguish the three drawings follow a short circular arc at fixed height and radius. In R the normal turns. In P and Q it stays fixed. Compare $u$ with an arrow translated parallel to itself. In P the angle stays fixed. In Q it changes at rate $1/r$ per unit arc length, even if neither line points along the radius.
+
+\subsection{The first division is geometric}
+Figure~\ref{fig:decisions} starts with the circuit, before any attempt to compute a surface curvature. Read each alternative on an open patch. A zero at the edge of a patch is handled separately when we assemble the proof.
+\readmark{fig:decisions}\begin{figure}[tb]\recordfloat{fig:decisions}\centering\input{figures/decisions}
+\caption{The geometric cases of the rigid proof. Twist decides whether the planes fit into surfaces. In Case~1 with nonzero shear, the tangential projections of the two trace-free forces have equal lengths. Both vanish or both are nonzero. In Case~2 zero shear and nonzero shear are separate alternatives. Only Case~2.2 requires the dimension bound and transport of Part~\ref{part:V}.}\label{fig:decisions}\end{figure}
+
+\par\lead{Case 1.} Suppose first that there are leaves. If we also knew the normals were straight, we could reach the neighbouring leaves by following the normals of a single one for a common distance. Appendix~\ref{app:A} works out this conditional classification. We must earn the extra hypothesis. With zero shear the leaves are umbilic. With shear the pressure pair either stays constant along the leaves or supplies a local grid. The two possibilities require very different uses of the surface equations.
+
+\par\lead{Case 2.} A twisting plane field supplies no leaf for a grid. Where shear vanishes on a patch, the normal is forced into screw geometry, which the pressures exclude. Where shear is nonzero, we seek motions preserving the pattern. Table~\ref{tab:rigid-routes} gives the two tests.
+\readmark{tab:rigid-routes}\begin{table}[tb]\recordfloat{tab:rigid-routes}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}l p{.244\linewidth} L l@{}}\toprule
+\textbf{Case}&\textbf{Geometry available}&\textbf{Step in the proof}&\textbf{Details}\\\midrule
+1&Leaves, with straight normals assumed&Compare parallel surfaces and classify their markings conditionally.&\appShort{A}\\
+1.1&Umbilic leaves&Exclude spheres and turning planes. Obtain a constant normal.&\appShort{B}\\
+1.2&Shear, both projections zero&Use both constant pressures on a leaf to prove straightness.&\appShort{C}\\
+1.3&Shear, both projections nonzero&Test compatibility of the pressure grid under normal motion. Exclude the patch.&\appShort{D}\\
+2.1&Twist without shear&Derive the screw geometry and show the two remaining pressures cannot hold.&\appShort{E}\\
+2.2&Twist with shear&\appShort{G} excludes two independent motions. Part~\ref{part:V} must produce them.&\appsShort{F}{K}\\
+\bottomrule\end{tabularx}
+\caption{What each argument must establish. The first row becomes available after straightness has been proved. Section~\ref{sec:restore} assembles the cases and restores the opening.}\label{tab:rigid-routes}\end{table}
+
+On the zero-twist side the desired identity is $a_n=0$. Prove it on the regular open pieces, then use continuity to reach their boundaries. It is the identity that extends in this step. Appendix~\ref{app:A} can then classify a whole neighbourhood, including its exceptional points.
+
+\subsection{Two spaces in Case 2.2}\label{sec:two-spaces}
+\par\lead{In the body.} Imagine sliding a transparent copy of the drawing over itself, allowing a uniform change of scale. An infinitesimal similarity has velocity
+\[
+                 Y(x)=b+\Omega x+\sigma x,\qquad \Omega^\top=-\Omega ,
+\]
+where $b,\Omega,\sigma$ are constant. The three terms are a translation, a rotation, and a dilation. The motions sought here preserve the normal direction after transport. The pair may turn relative to its transported image, but for each motion the additional angular rate must be the same throughout the patch. This is a symmetry test on a drawing in Euclidean space. The placement of the body remains the identity.
+
+Proposition~\ref{pair} in Part~\ref{part:IV} supplies the geometric obstruction. Under the three pressure conditions with twist and shear both nonzero, two such motions cannot have independent velocities at one point. Why should there be two?
+
+\par\lead{In the space of measurements.} At each point list how the frame turns and certain derivatives of those turns. One point in this new space is a list of numbers. A path in the body gives a path of lists. There are two further ways to change the list. Enlarge every length by the same factor, or turn the pair through a common angle throughout the specimen. We call the latter angle the phase. Together the three walks, scale, and phase give five columns of rates.
+
+\par\lead{A scale change that we can see.} Return for a moment to the polar pair $e_r,e_\theta$. Its normal is constant. This example illustrates the change of units alone and belongs to Case~1. Walk outwards on a ray from $r$ to $\lambda r$, where $\lambda>1$. The recorded rate $B$ falls from $1/r$ to $1/(\lambda r)$. This is exactly the rate that we would measure on a copy enlarged by $\lambda$, at the image of the starting point. By contrast, walk around a circle. The frame turns in the room, yet the rate in the frame stays fixed without any change of scale.
+
+The drawing explains both agreements. A dilation about the origin carries the first pair of arrows to the directions at the new radius. A rotation about the axis does the same along the circle. In Case 2.2 we have no such drawing. We must reason in reverse, starting with agreements between measurements and recovering motions of the drawing. The single reading $B$ would hardly suffice. Part~\ref{part:V} explains how to choose the list.
+
+\par\lead{Which lists should count?} Take one hypothetical frame with all scales and common turns. Impose every polynomial relation its records satisfy and allow complex entries. This gives the \emph{actual augmented closure}. Its dimension counts independent readings. In Part~\ref{part:V} we identify records differing only by scale and constant phase. An orbit is \emph{stationary} when the velocities of all three walks project to zero under this identification. In other words, each walk changes the list to first order only by scale and phase. A representative may still move along the orbit. Such an algebraic record need never describe a real particle.
+
+\readmark{road:paths}\localguide{paths}{Case 2.2: From a frame to measurements and back}
+\par\lead{The return to space.} In the guide, start at the upper left. Read down the right column and return up the left. Appendix~\ref{app:F} first recovers all derivatives of the list. Appendices~\ref{app:H}--\ref{app:K} bound the complex dimension of the closure by three. Suppose four real variations were independent. We could select four readings whose rates on those variations give an invertible matrix. Those readings would fill an open set of real four-space, yet satisfy a nonzero polynomial relation, as explained after Theorem~\ref{dimension}. Thus among the five columns there are at least two independent real relations.
+
+Imagine continuing one relation from a particle to its neighbour, first by a short direct path and then by a detour. Do we arrive with the same relation? And if we start with two independent relations, could their spatial parts be dependent? This is the second use of Appendix~\ref{app:F}. On the kernel of the five columns the frame equations give local agreement.
+
+Here we need both hypotheses of Case~2.2. Suppose a nonzero combination of the two relations cancels their spatial parts. Only scale and phase remain. A common turn preserves twist, while a dilation divides it by the dilation factor. Keeping the nonzero twist fixed thus forces zero dilation rate. A turn through $\alpha$ multiplies $K$ by $e^{-2\ii\alpha}$. Keeping the nonzero shear fixed forces zero phase rate as well. This contradicts independence.
+
+Thus the velocities are independent in the body itself. Appendix~\ref{app:G} now gives the contradiction. Part~\ref{part:IV} presents the obstruction first to explain the target for Part~\ref{part:V}.
+
+\par\lead{The comparison with Ericksen's problem.} At fixed distinct principal stretches the principal frame accommodates two Euclidean metrics. At identity they coincide. Here we have three dyadic force tests, including the mixed test. In the isotropic cone argument of \cite{iso}, three walks and scale give four variations. A common turn gives us a fifth. In both problems we count independent changes of a record and return to space with a symmetry. Figure~\ref{fig:proof-architectures} compares the spaces where we make the count.

@@ -1,0 +1,34 @@
+. python -Bu lines.py
+RUN E check_geometry
+PASS. Trace, quotient bracket, complex pairings, discriminants, cylinder equations and half-turn test.
+PASS E check_geometry
+RUN E2 frames
+Direct divergence of the rotating complex stress and both conserved trace readings on the sphere.
+PASS E2 frames
+RUN E2 cylinder
+Angular residual degrees (8,4,4). Exact specialized resultant gcd (k-2)(k+2)^2.
+Remaining factors at +2,-2 have no invariant curve; x=0 is constant.
+Both zero-axial-frequency cases checked including the zero angular character.
+Radial trace primitives; discriminant is a cubic in squared radius after clearing r^4.
+PASS E2 cylinder
+RUN E3 geometry
+Real traction immersion determinant, three spherical force rows, cylindrical axial fluxes, and implicit surface metric checked.
+PASS E3 geometry
+RUN E3 pole_stress
+All three Cartesian divergence components and the regular s^2 equations agree identically.
+PASS E3 pole_stress
+RUN E3 pole_elimination
+Trace, axial flux and modulus coefficients regenerated from the regular pole ODE.
+Zero imaginary tilt: remaining radial coefficient 3(128 J^2+1)/128.
+Nonzero imaginary tilt: monic gcd B^2(B-1/8)^2(B+1/8)^2; both exceptional Groebner bases are [1].
+PASS E3 pole_elimination
+RUN E4 check
+1009 exponential (3, 10) 3
+1009 exponential (15, 15) 13
+1009 exponential (45, 21) 21
+1019 cayley (3, 10) 3
+1019 cayley (15, 15) 13
+1019 cayley (45, 21) 21
+PASS E4 check
+Symmetry tests passed.
+Exit 0 seconds 6.9

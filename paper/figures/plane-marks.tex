@@ -1,0 +1,36 @@
+% Top row is an orthogonal decomposition, followed by two actual solutions.
+\begin{tikzpicture}[font=\small,text=navy,>=Stealth]
+\foreach \k/\tit in {0/{From lines to axes},1/{Turn with height},2/{Turn with azimuth}}{
+\begin{scope}[xshift={5.2cm*\k}]
+\node[text=navy,font=\small\bfseries] at (0,2.10) {\tit};
+\ifcase\k
+\fill[wash] (-1.75,-1.24)rectangle(1.75,1.7);
+\coordinate (O) at(-.87,-.72);
+\draw[->,firstline,very thick] (O)--++(1.94,0) node[below left]{$N_1=u$};
+\draw[->,navy,thick] (O)--++(0,1.94) node[above]{$v$};
+\draw[navy!55,dashed] ($(O)+(0,1.6801)$)--($(O)+(.97,1.6801)$)--($(O)+(.97,0)$);
+\draw[->,secondline,very thick] (O)--++(60:1.94)node[above right,inner sep=1pt]{$N_2$};
+\draw[navy] (O)++(.18,0)--++(0,.18)--++(-.18,0);
+\draw[fill=white,navy] (O)circle(3.4pt);\fill[navy] (O)circle(1.05pt);
+\node[left] at ($(O)+(-.04,0)$){$n$};
+\or
+\begin{scope}[x={(.94cm,-.11cm)},y={(.35cm,.43cm)},z={(0cm,1cm)}]
+\foreach \h/\t in {-1/4,0/35,1/70}{
+\filldraw[fill=wash,draw=navy!30] (-1.55,-.68,\h)--(1.55,-.68,\h)--(1.55,.68,\h)--(-1.55,.68,\h)--cycle;
+\foreach \j in {-.9,.03,.95}{
+\draw[->,firstline,thick] (\j,-.18,\h)--++({.54*cos(\t)},{.54*sin(\t)},0);
+\draw[->,navy,thick] (\j,-.18,\h)--++({-.54*sin(\t)},{.54*cos(\t)},0);}}
+\draw[->,navy](-1.9,0,-1)--(-1.9,0,1.23)node[above]{$z$};
+\end{scope}
+\else
+\fill[wash,even odd rule] (0,0)circle(1.68) (0,0)circle(.35);
+\foreach \r in {.63,1.22}{
+\draw[navy!35](0,0)circle(\r);
+\foreach \t in {0,45,...,315}{
+\draw[->,firstline,thick](\t:\r)--++({\t+18}:.46);
+\draw[->,navy,thick](\t:\r)--++({\t+108}:.46);}}
+\fill[navy] (0,0) circle(1.45pt);
+\fi
+\node[teal] at (0,-2.02) {\ifcase\k $n$ towards the reader\or $f=f(z)$\else $f=\theta+\alpha$\fi};
+\end{scope}}
+\end{tikzpicture}

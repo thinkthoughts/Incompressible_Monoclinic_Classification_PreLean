@@ -1,0 +1,16 @@
+\begin{tikzpicture}[font=\small,>=Stealth,text=navy]
+\foreach \i/\desc in {0/{Plane},1/{Cylinder},2/{Sphere}}{
+\begin{scope}[xshift={\i*5.1cm}]
+\node[font=\small\bfseries] at (0,1.17){\desc};
+\foreach \j in {1,2}{
+\begin{scope}[shift={({1.98*\j-2.97},0)}]
+\ifnum\i<\j
+\draw[navy,thick](-.83,.23)--(.83,.23);
+\foreach \r in {-.59,0,.59}{\draw[->,water,thick](\r,.23)--++(0,.56);}
+\else
+\draw[navy,thick] (-.80,.05) arc[start angle=116,end angle=64,radius=1.825];
+\foreach \r in {71,90,109}{\draw[->,water,thick]({1.825*cos(\r)},{1.825*sin(\r)-1.59})--++(\r:.56);}
+\fi
+\end{scope}}
+\node at (0,-.34){\ifcase\i Both directions flat\or One direction flat\or Both directions bend\fi};
+\end{scope}}\end{tikzpicture}

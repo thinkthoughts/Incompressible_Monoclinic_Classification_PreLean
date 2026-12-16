@@ -1,0 +1,422 @@
+\addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
+\clearpage\part{Rigid placements: Algebraic rigidity}\label{part:V}
+Return to a single particle in Case~2.2. Suppose the normal twists, the shear is nonzero, and all three forces have local pressures. What can we predict about the pattern a short walk away? The more we can predict from measurements at this particle, the fewer independent ways the pattern can change. We shall record 23 numbers and compare five ways of changing them. Two independent relations among these changes, suitably transported, would give precisely the two similarities excluded by Proposition~\ref{pair}.
+
+To find the relations we leave the body for a time. We put the records in an algebraic set and identify records differing by scale and a common turn of the marks. We look for points at which the resulting motion stops, follow curves connecting such points, and measure how much room there is for other records to approach them. There are two quite different measurements to make at the end. The last four sections of this part follow these four steps in \appsFull{H}{K}.
+\section{Case 2.2: Frame measurements and transport}\label{sec:records}\crumb{Case 2.2 / Measurement and transport}
+Start with a smooth oriented orthonormal frame $u,v,n=u\times v$ on a real Euclidean open patch. Assume the three force conditions in Theorem~\ref{rigid} and $\tau K\ne0$ throughout. We assume only these frame hypotheses. The existence of the motions is what we want to deduce.
+\subsection{Frame measurements}
+How much should we measure at one particle? Put $(e_1,e_2,e_3)=(u,v,n)$. At one particle record how the frame begins to turn when we walk first along $e_1$, then, starting again at the particle, along $e_2$ and $e_3$. Differentiating the six inner products shows that the derivative in each direction is skew. Consequently three vectors $X_i$ in frame components suffice,
+\[
+                    \nabla_{e_i} e_j=X_i\times e_j .
+\]
+Their rows form a matrix $\mathsf X$ with entries $x_0,\ldots,x_8$ in row order. In the technical calculations $X$ is its local alias. The reference particle of Part~\ref{part:I} no longer occurs. The first two walks contain the twist, $-x_0-x_4$. Their difference after taking a small circuit reads the bracket
+\[
+              [e_i,e_j]=c_{ij}^k e_k,\qquad
+           (c_{ij}^k)_k=X_i\times e_j-X_j\times e_i.
+\]
+For instance, if $f_j$ are the three components of one of the forces, work around a small circuit must satisfy $e_i f_j-e_j f_i=c_{ij}^k f_k$. The correction on the right accounts for the failure of the two steps to commute.
+
+Why keep more than the nine entries? Knowing them at a point tells us the bracket there, but it leaves a choice of how the bracket will change at a neighbor. Arrange the 27 first derivatives of $\mathsf X$ in three rows of nine. The three Euclidean curvature equations, each with three components, and nine pressure equations have rank eighteen on these entries. Keep the nine remaining readings in a list $q'$. Commuting on $\mathsf X$ gives rank 21 on the 27 derivatives of this list, leaving six. Commuting on $q'$ determines the derivatives of five of the six in terms of the readings already made and the sixth reading. A remaining equation recovers that sixth reading wherever $\tau\ne0$ (\sref{F4}). We therefore store only five in $r'$. With zero-based indices the resulting state is $S=(\mathsf X,q',r')$, where
+\begin{align*}
+ q'&=(v x_5,n x_1,n x_2,n x_3,n x_4,n x_5,n x_6,n x_7,n x_8),\\
+ r'&=(n q'_0,n q'_3,n q'_4,n q'_6,n q'_7).
+\end{align*}
+
+A vector preceding a scalar acts by differentiation. The primes distinguish the two blocks from the reference angle and the cylindrical radius. In the appendices we drop the primes. The equation for $nq'_8$ is linear with coefficient $\tau$. Thus wherever the normal twists all three derivatives of the 23 entries are functions of the entries. Write them $F_i(S)$. They are rational with only powers of $\tau$ in the denominators. This is the sense in which we call the system \emph{closed}. Further equations still restrict which values a frame may assume.
+
+
+\par\lead{Why this particular list?} Try to predict the value of $x_8$ one short step along $n$. To first order one needs $q'_8$. Try the same prediction for $q'_8$. The five entries of $r'$ conspicuously omit the derivative just requested. This omission is deliberate. Commutation compares two predictions of the change around a small circuit. The normal part of the closing step is proportional to twist. Precisely this step supplies the missing equation. In this part $t=x_0+x_4=-\tau$ is a frame measurement. The leaf label used in Case~1 has disappeared. We denote the polynomial numerator by $B_*$, to distinguish it from strain. In Appendix~\ref{app:H} the star is dropped. We have
+\[
+                  w=nq'_8,\qquad t w=B_*(S).
+\]
+Although recoverable in the body, $w$ will require special attention when $t$ goes to zero in a space of measurements.
+
+Here is a second way to think of closure. Walk in the direction $u$ for distance $h$ and predict the entire next list as $S+h F_1(S)$ to first order. A second step uses that new list. Reversing the steps compares derivatives of $F_i$ with the bracket read from the original list. Most assignments of 23 numbers will fail this comparison. For a frame already in hand the comparison is mandatory. Its successive consequences hold wherever that frame can be measured.
+
+
+\subsection{Two additional columns}
+Imagine a second specimen obtained by enlarging all lengths by a constant factor. Comparing corresponding marks, the infinitesimal rotations per unit distance are divided by that factor, their first derivatives by its square, and the next derivatives by its cube. Let $a$ be the reciprocal enlargement. The infinitesimal generator $E$ of the change in $\log a$ has components $(\mathsf X,2q',3r')$.
+
+Now rotate the pair by one angle at \emph{every} particle. This produces another admissible pair by the polarization argument of Part~\ref{part:III}. Put $H b=e_3\times b$, $R_\theta=\exp(\theta H)$. The first block changes by $\mathsf X\mapsto R_\theta^\top \mathsf X R_\theta$. One factor rotates the direction of differentiation and the other the components of the measured vector. Denote the infinitesimal phase action on all three blocks by $P$. This letter will be used locally for a pressure function later, after we have removed the phase action. In particular $P\mathsf X=\mathsf X H-H\mathsf X$. Figure~\ref{fig:state} distinguishes a change of scale from a turn of the pair.
+\readmark{fig:state}\begin{figure}[tb]\recordfloat{fig:state}\centering\input{figures/state}
+\caption{The record at a particle. The middle panel counts the readings left by the successive equations in \appFull{F}. The powers of $a$ are scale factors. The single angle on the right is common to the entire patch.}\label{fig:state}\end{figure}
+
+The expressions $ES$ and $PS$ mean derivatives at the identity of the two actions on the entire record. One scalar angle is used throughout the body. Letting the angle depend on the particle would change the measured derivatives. The five variations on the resulting family of actual frames are the columns of
+\begin{equation}\label{matrix}
+       \mathcal M_S=[\,F_1(S)\quad F_2(S)\quad F_3(S)\quad ES\quad PS\,].
+\end{equation}
+
+Each column has 23 entries. Read a row, for example the row of $x_8$. A simultaneous step, scale change, and phase change that leaves this one reading fixed need only satisfy one scalar equation. A relation among columns must leave \emph{every} row fixed, including the five rows of the last block. We shall need two such relations at a particle. The difficulty is to turn each into a consistent instruction for walks to other particles.
+
+\begin{theorem}[From a dimension bound to motion]\label{motion}
+Let a smooth oriented orthonormal frame satisfy the three force conditions of Theorem~\ref{rigid} on a real Euclidean patch with $\tau K\ne0$. Suppose $\mathcal M_S$ has rank at most three throughout. On a common smaller patch there are two infinitesimal similarities satisfying \eqref{eq:carry}, each with a constant phase rate, whose spatial values are independent at a point.
+\end{theorem}
+
+\subsection{Transporting the two relations}
+Assume the rank bound of Theorem~\ref{motion}. Linear algebra gives at least two relations at each point. Choose a point of maximal rank and restrict to a ball on which a maximal minor stays nonzero. The rank is constant there, so the kernels form a smooth family of vector spaces. Why can we take a relation at one particle and use it at another? For any scalar function $f$ of the state, $F_i f$ means the derivative along the $i$th column. The bracket rules are
+\[
+ [F_i,F_j]=c_{ij}^k F_k,\qquad [E,F_i]=F_i,\qquad
+ [P,F_i]=H_{ki}F_k .
+\]
+These identities hold along the actual augmented family, by commutation on the frame and by the two constant changes just described (\sref{rotation}). They need only hold there. An arbitrary point of $\mathbb C^{23}$ need not pass the commutation test. Transport the coefficients $(y^1,y^2,y^3,\gamma,\eta)$ of a relation by
+\[
+ e_i y^k=\gamma\delta_i^k+\eta H_{ki}+c_{ai}^k y^a,\qquad
+ e_i\gamma=e_i\eta=0 .
+\]
+For $M=y^aF_a+\gamma E+\eta P$ the bracket rules imply $e_i(M f)=M(F_i f)$ on functions of the readings. Thus the zero relation stays zero. When the two walks are interchanged, the curvature of the transport has entries $\pm M c_{ij}^k$, with the sign fixed by the order of comparison. These vanish for a relation, since the brackets are functions of the record. We have proved flatness on the kernel (\sref{kernel}). A relation at the mark therefore extends to a local parallel section. In physical terms $Y=y^a e_a$ obeys
+\[
+ [Y,e_i]=-\gamma e_i-\eta H_{ki}e_k,\qquad
+                   \mathcal L_Y g_{\rm Eucl}=2\gamma g_{\rm Eucl}.
+\]
+Here the Lie derivative means the infinitesimal change of lengths and angles under the flow. The subscript distinguishes it from the earlier curl-divergence operator $\LL(T)$. Differentiating the last identity in Cartesian coordinates and taking cyclic differences gives zero second derivatives of $Y$. Hence $Y=b+(\gamma I+\Omega)x$ with $\Omega$ constant skew. This is an infinitesimal similarity. At $\gamma=0$ it is a Killing field, generating rigid motions. Since $H e_1=e_2$ in frame components, the bracket identity gives \eqref{eq:carry} with $\chi=-\eta$. A nonzero dilation rate is allowed.
+
+When $y=0$, the upper block trace in the relation gives $\gamma\tau=0$. Nonzero shear gives $P\mathsf X\ne0$ and therefore $\eta=0$. Independent relations have independent spatial values. In particular two relations produce two similarities preserving the normal direction, even though the marks may rotate under them.
+Figure~\ref{fig:transport} separates the two points in this argument. In transporting the coefficients we correct for the commutator of the two walks, just as in the circuit of Part~\ref{part:III}. After closing that gap the curvature vanishes on a relation, so the two paths agree locally. The resulting velocity now lives in the body.
+
+\readmark{fig:transport}\begin{figure}[tb]\recordfloat{fig:transport}\centering\input{figures/transport}\caption{On the left, two paths and the bracket correction are schematic. We compare coefficients in the kernel at the same endpoint. On the right, the plan view gives an example of a spatial velocity with axial rotation and positive dilation. The projection to $Y$ retains independence.}\label{fig:transport}\end{figure}
+\par\lead{The comparison with the isotropic proof.} In the constant-distinct-stretch problem the strain supplies three lines. A dependence among three walks and scaling gives a common motion. Here the marked plane contributes a fifth column through constant rotation. The same dimension bound of three supplies \emph{two} motions. Also, we can keep all the derivative entries during transport. No classification of arbitrary maps of rank one into the sphere is needed. The remaining issue is to prove the bound without assuming a motion.
+
+\par\lead{Which direction does the argument run?} Suppose the two relations have been transported. Proposition~\ref{pair} has already ruled out the resulting pair of motions. In this order of reading, the Euclidean calculation tells us how much algebra we need. For deduction the order reverses. We form the family of measurements obtained from all particles of one patch with both scale and phase allowed to vary. Call these the \emph{augmented records}. We will enclose them in a complex algebraic set, the closure defined in the next section. Figure~\ref{fig:rank-chain} follows the estimate back to the very same patch.
+\readmark{fig:rank-chain}\begin{figure}[tb]\recordfloat{fig:rank-chain}\centering\input{figures/rank-chain}\caption{Implications for one hypothetical twisting frame with shear. The upper row goes from measurements to their complex dimension bound and back to real rank. The lower row returns to the coefficients of a relation and ultimately to Euclidean space.}\label{fig:rank-chain}\end{figure}
+There are two uses of Appendix~\ref{app:F}. The rational reconstruction is available before any estimate on dimension. Its transport argument is called upon again only after the estimate is in hand. This separation prevents an assumption of symmetry from entering the construction of the algebraic set.
+
+
+
+\section{Algebraic closure and its projectivization}\label{sec:projective}\crumb{The actual augmented records}
+A zero set of polynomial equations over $\mathbb C$ is called an algebraic set \cite{CoxLittleOShea}. The Zariski closure of a collection of readings is the common zero set of every polynomial vanishing on them. An irreducible component is a maximal piece that cannot be expressed as a union of two proper closed algebraic subsets. We use dimension over $\mathbb C$. A useful interpretation on an irreducible piece is the largest number of independent rational measurements, where independence means the absence of a nontrivial polynomial relation.
+
+Take the three spatial coordinates of a particle, the reciprocal enlargement $a>0$, and the common angle $\theta$. Let $\mathcal S$ be the image of this five-parameter real family in the 23 readings, and $\mathcal V$ its complex Zariski closure. Different parameter choices can give the same record. The columns of \eqref{matrix} measure this parametrization at the original scale and angle.
+
+
+\begin{theorem}[Dimension of the actual augmented records]\label{dimension}
+Take the complex Zariski closure of the states $S$ of one hypothetical smooth frame on a patch with $\tau K\ne0$, including their length scalings and constant plane rotations. Every irreducible component has complex dimension at most three.
+\end{theorem}
+
+The qualification about the actual records is important. If a polynomial vanishes on all of them, differentiating along a walk gives another vanishing identity wherever the derivative is defined. Clearing the twist denominator makes it a polynomial identity on the closure. On the ordinary chart away from the other components this gives tangency to the selected component. We can therefore move along curves on the algebraic set. A zero of a finite list of equations at one isolated jet would not by itself give us these curves.
+
+Here is how the theorem gives the needed rank. If four coordinate outputs had independent differentials in the real augmented family, they would cover an open set of $\mathbb R^4$. No nonzero complex polynomial can vanish on that open set. But on each complex component of dimension at most three those four outputs satisfy some nonzero polynomial. Multiply the finitely many relations to obtain a contradiction. We have used smoothness of the physical frame and an algebraic dimension estimate on its readings.
+
+\subsection{A picture of the change of question}
+Take three measurements $(u,v,w)=(s,t,st)$ from a small open rectangle. Their complex closure is $w=uv$. Indeed divide any vanishing polynomial by $w-uv$ and its remainder vanishes on the rectangle. This gives a whole surface, including points that no real experiment supplied. A table of finitely many points could satisfy extra polynomial equations. Our rectangle is replaced by the smooth augmented family, with all its spatial and group variations.
+\readmark{fig:closure}\begin{figure}[tb]\recordfloat{fig:closure}\centering\input{figures/closure}
+\caption{A small observed rectangle on the graph $w=uv$ and a larger part of its real locus. The complex closure is specified by the equation. The drawing is a real section only.}\label{fig:closure}\end{figure}
+
+Here the complexification is in the measurements. To see what happens to shear, put
+\[
+ K_\pm=-x_1-x_3\ \pm\ \ii(x_0-x_4).
+\]
+On real records $K_+=K$ and $K_-=\bar K$. On complex records these are two different polynomials. Conjugating the value of one would be a different operation. Every component meets the ordinary chart $tK_+\ne0$ in a dense open set. Otherwise we could omit that component from the closure without losing any actual records.
+
+
+\par\lead{Following one component.} Select one irreducible component $V$ and put $d=\dim_\mathbb C V$. The two actions preserve it. Indeed a Laurent polynomial in scale and complex phase vanishing for positive real scales and unit phases vanishes identically, by considering one variable at a time. Thus the real actions are Zariski dense in the complex torus of the two actions, which preserves the closure. This connected torus cannot permute the finitely many components nontrivially. The same $V$ will occur throughout the argument. Put $V^\circ=V\cap\{tK_+\ne0\}$. We use the inclusions
+\[
+  \mathcal S\ \subset\ \mathcal V\ \subset\ \mathbb C^{23},
+  \qquad V^\circ\ \subset\ V\ \subset\ \mathcal V .
+\]
+A polynomial relation valid on the specimen is available on $V$. A division made in using the relation may be available only on $V^\circ$. There are thus two questions about a limiting record. Does it satisfy the relation? Does it still determine the velocity we computed with the division? The first is automatic for a polynomial. The second is the source of an entire boundary calculation.
+
+There is no need to continue the specimen into complex space. Even the word \emph{closure} is being used algebraically. For example, the complex points with $u=\ii$ on our elementary graph need never be limits of real measurements in the ordinary distance topology. They are indispensable if one wishes to use the geometry of an entire algebraic curve.
+
+\subsection{A positive cone from two actions}
+A cone is a family preserved by a scaling action. If coordinates change by $y_j\mapsto a^{d_j}y_j$ with positive integer weights $d_j$, identifying each nonzero orbit to one point gives weighted projective space. Closed projective subsets over $\mathbb C$ are compact in the usual topology. This is the source of compactness in the proof.
+First we must find an action with positive weights. The two original actions play different roles here.
+
+Write $Z=-\ii P$ for the complexified phase generator. Recall the shear reading
+\[
+ K_+=-x_1-x_3+\ii(x_0-x_4).
+\]
+Its weights under $E$ and $Z$ are $1$ and $-2$. On $K_+\ne0$ fix $K_+=2\ii$ by complex scaling. We call this choice a \emph{mark}. It fixes one parameter. The residual generator $R=2E+Z$ preserves the mark. In an eigenbasis for its action the eight remaining first weights are
+\[
+                     1,\ 1,\ 2,\ 2,\ 2,\ 3,\ 3,\ 4 .
+\]
+The higher readings can likewise be included in a linear representation with strictly positive remaining weights (\sref{G3}). The two horizontal motions and the normal motion have degrees $1,3,2$ respectively. Their differing rates are what allow the compact orbit space to constrain the motions.
+
+Figure~\ref{fig:cone} shows how a curved orbit can give a single point. Write $A,B$ for illustrative coordinates of weights one and three and keep the twist reading $t$ of weight two. Taking $A=1$ leaves the two ratios $t/A^2,B/A^3$ in this projection. Additional coordinates have their own ratios.
+\readmark{fig:cone}\plate{cone}{An exact real section of the ambient weighted action. The three readings vary along a curved orbit. The section $A=1$ picks one representative. The projected points on the right stand for different pairs of ratios. No orbit drawn here is asserted to lie in $V$.}
+
+For a concrete first reading take $A=x_2/\ii+x_5$ and retain $t=x_0+x_4$. Under $P$ the pair $(x_2,x_5)$ has derivative $(x_5,-x_2)$. Hence $ZA=-A$ and $Zt=0$. The residual action has weights one and two on $A,t$. At $A\ne0$ an observer using $A$ as the unit therefore records $t/A^2$. In Figure~\ref{fig:weights} follow the teal path to the vertical line $A=1$. Every point on the path gives the same answer. One ratio plainly cannot recover the whole state. The other weight coordinates must be divided by the corresponding powers of $A$ as well.
+\readmark{fig:weights}\plate{weights}{The residual action on two projected coordinates of the marked shear slice. The paths $t=cA^2$ are exact real sections of the ambient action. The two signs of a square root arise if we use $t=1$ instead. Dots distinguish projected orbits. Membership of those paths in the selected component is not asserted.}
+At $A=0$ we use a different nonzero coordinate. If it has weight two, taking it to one requires a square root. This explains the small finite ambiguities one encounters when comparing charts. Where can the procedure fail altogether? At the vertex, where every remaining coordinate is zero. In our marked chart the first block there is $(1,-\ii,0)^\top(1,-\ii,0)/2$ and the higher readings vanish. The twist is zero there. We remove this marked vertex alone. Other points with $t=0$ remain and will be crucial.
+
+
+\par\lead{The analogy.} The idea of taking a positive scaling quotient comes from Appendix J of \cite{iso}. The shear normalization, the second action, and the boundary pole all belong to the present frame problem. The presence of the pole is why simply setting $\tau=0$ in the rational state would not give a proof.
+
+\par\lead{Which set needs a dimension bound?} Imagine a polynomial identity that holds at every particle of a particular specimen. If it continues to hold after the allowed changes of scale and phase, it holds on our entire augmented closure. There is no reason yet to impose it on every formal solution of the compatibility equations. This distinction separates the outer columns in Figure~\ref{fig:proof-architectures} from the middle one.
+
+\readmark{fig:proof-architectures}\begin{figure}[tb]\recordfloat{fig:proof-architectures}\centering
+\input{figures/proof-architectures}
+\caption{Three dimension arguments. Follow each column downwards. \textcolor{blue!48!teal}{Blue} outlines closures of actual data and \textcolor{teal}{teal} the full cone. \textcolor{violet!55!teal}{Violet} marks geometric steps and \textcolor{amber}{brown} the local algebra and fibre arguments. Each bound belongs to the indicated space before any auxiliary projective construction, with Bai's scale already removed. The bottom row also requires the respective passage back to real space.}\label{fig:proof-architectures}\end{figure}
+
+In the fixed-spectrum problem the two proofs start with nine frame entries, six first derivatives, and two higher readings. Bai \cite[\S\S2--3 and 8]{Bai} removes one scale on a chart with three nonzero principal twists and recovers five more entries there. His eleven coordinates describe the normalized state of a hypothetical solution. Project to two twist ratios. One needs finite generic fibres over a surface and fibres of dimension at most one over a curve. A fibre here consists of states with \emph{the same ratios}. It must be distinguished from the particles with \emph{the same normalized state} that give common similarities on a constant-rank patch.
+
+In \cite[\S2.1.4 and Appendices G--J]{iso} the cone retains all seventeen coordinates at a fixed positive simple spectrum of product one. A large invariant component would have to meet a particular cylinder family. The local question is whether such a component can attach there as the cylinder varies. Here we again exploit projective geometry, but follow the component selected from an actual frame. We must recover regular motion in the presence of the twist denominator, then follow curves between stationary states. The marked shear and the second group action change both the boundary problem and the number of relations required.
+
+
+\subsection{Positivity of the scale bundle}
+Why does positivity matter here? For an ordinary cone, take a point on the space of lines through its vertex. The line itself gives a one-dimensional vector space over that point. Changing the point changes the line. This is the tautological line bundle. Its dual is the scale bundle, so that a linear function of the coordinates gives a section of that dual bundle. In the weighted version a homogeneous polynomial of weight $d$ gives a section of the $d$th power. A finite choice of a root is enough in a coordinate chart. A common positive power gives an ordinary positive bundle.
+
+On a complete smooth curve a nonzero holomorphic section of positive degree has zeros, counted with multiplicity. A line bundle of negative degree has no nonzero holomorphic section. In higher dimension the top power of the positive curvature class has positive integral on a compact projective family. We shall use this fact on regular finite charts of a smallest invariant family. The compact space belongs to the measurements. The specimen can be an arbitrarily small ball.
+
+\par\lead{What must hold before compactness helps?} Think of two overlapping charts, each with a different choice of unit. The readings of weight one in them differ by a nonvanishing multiplier. To differentiate a quantity with that transformation rule one must differentiate the multiplier too. A connection specifies that correction. Its curvature measures the failure of the corrected derivatives to agree round a little circuit. If the lifted directions project isomorphically onto a foliation, they specify just such a correction along its leaves. Closure under brackets makes that partial connection flat. We shall see why the curvature then has too few independent directions for a positive top power. A pole of even one of the three motions there would spoil this construction. This brings us back to the reading left out of the last block.
+
+
+
+
+\subsection{Branches and normalization}
+How can we recognize a branch upstairs? A slice fixes representatives transverse to changes of units and constant angle. Even setting $x=1$ for a coordinate of weight two can leave a sign. A finite choice does not change dimension. More seriously, one displayed point may represent several limiting branches. Normalization keeps the functions integral over the coordinate ring in its field of fractions. This gives a finite birational map. Dimension is preserved, although the normalized space can still be singular. It separates the two approaches to the node of $y^2=x^2(1+x)$ by adjoining $t=y/x$. The equation $t^2=1+x$ gives $t=1,-1$ at the origin. A calculation using a velocity at one of these points says nothing about the velocity at the other.
+
+
+For $y^2=x^3$ the same quotient $t=y/x$ gives $x=t^2$, $y=t^3$. There is a single branch but the function $x$ vanishes twice on it. Thus counting distinct branches can miss the required multiplicity. A motion decreasing $t$ exponentially towards zero contracts both coordinates at positive rates. The weights retain their relation. Compare with the two graphs $y=\pm x^2$, which have the same tangent at their meeting point.
+\readmark{fig:weighted_contact}\begin{figure}[tb]\recordfloat{fig:weighted_contact}\centering\input{figures/weighted_contact}
+\caption{A common tangent can hide two branches. A cusp can hide a double zero on one branch. Weighted rescaling keeps the first nonzero orders visible.}\label{fig:weighted_contact}\end{figure}
+
+A field is stationary on a slice when it has zero projected velocity. Before slicing its velocity can still be a combination of the two group directions. To force an incidence, follow a trajectory of a regular field on the component, then include its limiting points by closedness. For a specified lift the limiting values of all the added functions must agree. This last condition matters for the normal derivative.
+
+\par\lead{How many dimensions are left?} Suppose, for a contradiction, that the chosen $V$ has $d\ge4$. Carry a component of its marked slice through the quotient. On the ordinary open set the scaling used to mark the shear is free, and the residual action off the vertex has only finite stabilizers. We therefore have
+\[
+ \underbrace{d}_{\text{augmented}}\quad\longrightarrow\quad
+ \underbrace{d-1}_{K_+=2\ii}\quad\longrightarrow\quad
+ \underbrace{n_{\rm sl}=d-2\ge2}_{\text{space of orbits}} .
+\]
+Finite chart choices and normalization cost no further dimensions. The local calculations call the last dimension $n$. Here $n_{\rm sl}$ keeps it distinct from the unit normal. The guide below follows this one component. Compare it with Figure~\ref{fig:rank-chain}, which explains why the estimate suffices.
+\readmark{road:dimension_path}\localguide{dimension_path}{Case 2.2: The dimension argument on one component}
+
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
+\section{Stationary orbits and boundary incidence}\label{sec:stationary}\crumb{Stationary orbits / Boundary incidence}
+The compact orbit space is ready. Can we move on it? The rule for normal motion contains the quotient $w=B_*/t$, precisely the reading omitted at the beginning of \S\ref{sec:records}. Before invoking compactness, \appFull{H} must restore that motion even where the quotient appears to fail.
+
+
+
+An ordinary point with $t\ne0$ permits division by twist. It can still be complex and need never be a physical frame. Conversely, a boundary value with $t=0$ is a datum for the algebraic problem. We have no reason to interpret it as a patch of the zero-twist problem in Part~\ref{part:IV}.
+
+\subsection{A pole before a stationary orbit}
+The formula for $n q'_8$ came from division by twist. A point of the complex closure can have zero twist even though every real record used to construct it came from a twisting neighborhood. We must determine what the quotient does there. A \emph{normalization} replaces the coordinate ring by the functions in its field of fractions that satisfy monic polynomial equations over the ring. Here the map back to the original variety is finite. It separates branches when necessary and preserves dimension. Along an irreducible hypersurface upstairs, zeros and poles of rational functions have integer orders.
+
+
+
+
+\par\lead{Why retain an extra coordinate?} Write $N=F_3$ for the unscaled normal derivative on the record. Reconstruction gives $N=N_0+wV_*$ with polynomial terms, $N_0q_8=0$, and $V_*q_8=1$. The naive equation $tw=B_*$ permits an entire vertical line over $t=B_*=0$. For example, $tw=t(1+t)$ permits arbitrary $w$ at $t=0$, whereas the closure of the graph from $t\ne0$ picks only $w=1$ there. Figure~\ref{fig:graphlift} shows the difference. Take the graph closure over $V^\circ$. To decide if that graph is finite on the marked chart, first ask whether $w$ is regular on the normalization of our component in the marked chart. A normal affine ring is the intersection of its rings at the prime divisors inside the fraction field. Consequently any failure can be detected by a negative order along a divisor.
+
+Along such a divisor $w^{-1}N=w^{-1}N_0+V_*$ leaves only the last term on the recorded coordinates. Follow it using $q_8$ as a parameter. In the null family of \sref{J3} the projected horizontal velocity in $a=x_2/\ii+x_5$ is $a^2-Z_0/2$ with $Z_0=-4(q_1+x_8)$ fixed. Here $Z_0$ is the local scalar called $Z$ in that calculation. Figure~\ref{fig:poleflow} separates translation in a reading from horizontal evolution. A polynomial restriction along the former must survive every translation. Along the latter, when $Z_0\ne0$, the two zeros of the speed provide two tests of the same possible departure.
+\readmark{fig:poleflow}\plate{poleflow}{Fields on the candidate polar image in the marked chart. Each line at left represents translation in $q_8$. At right the speed is plotted on the real section $Z_0=2$. Arrows on the axis give its sign. This is a necessary comparison on a hypothetical pole.}
+The picture alone does not treat the double root at $Z_0=0$, a stationary image, or the intersection of comparison families. The relative equations of \sref{J6}--\sref{J12} test the first order transverse to the comparisons, including those loci. The conclusion is regularity of $w$ on the normalization. Now adjoining $w$ gives a finite graph. On an affine chart its coordinate ring sits between the old ring and its finite normalization. The normalization is unchanged. Several points upstairs can still give one displayed array. In particular knowing $w$ at that array need not tell us its normal derivative. The extension of the motions in Appendix~\ref{app:H} is needed before using stationarity.
+
+
+\subsection{Stationarity modulo the group}
+What can still change at a stationary mark? On the normalized marked cone we can now use the three regular velocities. To keep the shear fixed, subtract from each velocity $F_i$ the multiple $(F_iK_+/K_+)E$ and call the result $Y_i$. In the complex basis $m=u+\ii v$, $\bar m=u-\ii v$, $\ii n$ their degrees under $R$ are $1,3,2$. Take a minimal nonempty closed invariant projective family. Its punctured lift is smooth by invariance of the singular locus and minimality. The ranks of the span of the $Y_i$ and of its enlargement by $R$ are constant, since a rank drop would also give a smaller invariant set.
+
+If the span has positive rank but misses $R$, it projects isomorphically to a foliation. The flat partial connection of \sref{G6} then forces every curvature term to contain a holomorphic factor annihilating the leaf directions. There are too few independent such factors for the top power. Its integral would vanish, contradicting positivity. Thus the span contains $R$. Rank one now projects to zero, as does rank zero. In rank three the coefficients expressing $R$ in the independent fields have negative weights and must vanish on a positive-dimensional minimal family.
+
+\par\lead{Where the force test enters.} Rank two leaves a line of relations. Use the complex pressure row $f=(\Div(m\otimes m))^\flat$ on the three directions. Its components have weights $d_i-2$ for degrees $d_i=1,3,2$. The work equations give closedness with the corrected brackets. Evaluated on a local generator of the relation, $f$ has invariant zero set. If it never vanished, normalizing the generator to have value one would kill its negative-weight component and give $0=-1$ in the bracket pairing of \sref{G7}. Thus $f$ kills the relation. It defines a closed one-form $\eta$ on the span. Now $\eta(R)$ has weight $-2$ and vanishes. The leafwise Cartan identity gives $\mathcal L_R\eta=0$, whereas homogeneity gives $\mathcal L_R\eta=-2\eta$ and $\eta(Y_N)=\ii K_+\ne0$ for the direction $\ii n$. This disposes of the last moving case (\sref{G8}).
+
+The smallest family is therefore one projective point. In the original variables a step at this point changes the record only by scale and constant phase. This is \emph{stationarity modulo the group}. At ordinary twist the only possibility is a rank-one matrix $bb^\top$ with $b\cdot b=0$ in the complex bilinear pairing. The bracket has a central line, giving the three-dimensional Heisenberg algebra. One local cut suffices to show that this orbit cannot be on our large component. Appendix~\ref{app:H} then lists the possible stationary values at zero twist.
+
+
+\subsection{One ordinary orbit in two coordinate systems}
+It is worth looking at this exception with all the numbers in place. Let $b=(1,0,\ii)^\top$. With the bilinear dot product, $b^\top b=1+\ii^2=0$. All three record velocities vanish at this ordinary representative, and both higher blocks are zero. The matrix $X_0=bb^\top$ takes every vector to the same line and takes the line itself to zero. Its square vanishes even though its rank is one. In the frame bracket formula, $[u_*,v_*]$ is proportional to $\det(b,u_*,v_*)b$ for constant component vectors $u_*,v_*$. The output therefore commutes with every other vector. This is the central line of Figure~\ref{fig:heisenberg}. Such a nonzero null vector cannot occur in a real Euclidean frame.
+\readmark{fig:heisenberg}\begin{figure}[tb]\recordfloat{fig:heisenberg}\centering\input{figures/heisenberg}\caption{One complex orbit. The real and imaginary parts of $b$ are drawn separately. The bracket of two component vectors lies on the central line $\mathbb C b$. The phase curve in the middle is a real section of a complex change of representative.}\label{fig:heisenberg}\end{figure}
+Why should the equations select this matrix? In the ordinary chart put $t=1$, $K_+=2\ii$. Write $X$ in the form
+\[
+  \begin{pmatrix}
+  (1+d)/2&\ii(d-2-e)/2&\ii p\\
+  \ii(d-2+e)/2&(1-d)/2&l\\
+  \ii g&h&s
+  \end{pmatrix}.
+\]
+At stationarity the three unknown changes in $X$ have to be combinations of the two group velocities. Substitute this into the force equations and then commute the resulting velocities. The small quotient calculation of \sref{G9} gives $d=5/4$, $s=-1$, $e=0$, $g=p=3l$, $h=l$, and $l^2=1/8$. A half turn of the marked pair changes the sign of $l$. The two plotted values in Figure~\ref{fig:ordinary-cut} refer to this normalization. At $X_0$ instead, $t=1$ and $K_+=\ii$. We changed representative of the same orbit in order to simplify the local calculation.
+
+We can make the change explicitly. In $b(\eta)=(\cosh\eta,-\ii\sinh\eta,\ii)^\top$ the bilinear square remains zero, $t=1$, and $K_+=\ii e^{2\eta}$. At $\eta=\log\sqrt2$ the vector is $(3/\sqrt8,-\ii/\sqrt8,\ii)^\top$. Its product with its transpose has $l=1/\sqrt8$. The half turn negates the first two components and gives the other sign. In the matrix display $d$ is a local entry parameter. We continue to use $d$ for dimension outside that calculation.
+
+For that calculation the transverse equations $x_0=1$, $x_1=0$ remove two group directions. Indeed the two columns $E,P$ restricted to those rows have determinant $-1$ at $X_0$. On this slice set $\ell=x_2-\ii+x_3$. The question is whether the additional cut $\ell=0$ isolates the mark. A large tangent space at the mark would not answer it.
+\readmark{fig:ordinary-cut}\begin{figure}[tb]\recordfloat{fig:ordinary-cut}\centering\input{figures/ordinary-cut}\caption{The two values of $l$ belong to one complex orbit. The middle drawing is a schematic cut at $X_0$ after removing the two orbit directions. At right the bars give the exact successive dimensions after the cut in the special fibre of Table~\ref{tab:calcH759}.}\label{fig:ordinary-cut}\end{figure}
+Fourteen independent rows recover the higher coordinates as series in seven first-block deviations. The differential equations still apply to that graph. Differentiate those equations before imposing the cut. Differentiating the cut itself would require the motions to stay inside a hyperplane we chose for convenience. In the cut calculation the successive dimensions through order six at the prime $(1009,\ii-469)$ are
+\[
+                     1,\ 6,\ 14,\ 15,\ 11,\ 1,\ 0.
+\]
+They sum to 48. The final zero means that the sixth and seventh powers of the local maximal ideal agree in the special fibre. Nakayama's lemma kills the sixth power. How does this constrain the characteristic-zero problem? In the local ring over the localized Gaussian integers, cutting by the uniformizer gives dimension zero. The principal ideal theorem leaves dimension at most one before that cut. The marked section already gives a prime strictly below the closed point. A positive-dimensional germ at the section in characteristic zero would insert a further prime in this chain (\sref{H4}). Thus the characteristic-zero cut germ has dimension zero. Undo the auxiliary cut, then the two group conditions, to obtain $d\le0+1+2=3$.
+
+The ordinary orbit is incompatible with the dimension of our chosen component. We have established a stationary lift above $t=0$ on this same component. Which such lifts can carry an incoming family of dimension $n_{\rm sl}\ge2$?
+
+\section{Stationary configurations and connecting curves}\label{sec:connections}\crumb{Boundary configurations / Connecting curves}
+Keep the point on the normalization as well as the numbers it records. The first test in \appFull{I} uses stationarity to restrict these numbers. The next asks which further points have to lie on the component. The distinction is already visible in Figure~\ref{fig:contact}.
+\subsection{A point of contact and a dimension through it}
+A point shared with a known family is called a contact. Why is listing the contacts insufficient? In Figure~\ref{fig:contact} the marked point and even the curve through it can agree while the dimensions of the two incoming sets differ. Consequently a calculation made on the comparison family must be supplemented by a test of the first possible departure from it.
+\readmark{fig:contact}\begin{figure}[tb]\recordfloat{fig:contact}\centering\input{figures/contact}
+\caption{Local models. A marked point and a base curve occur in both drawings. In the surface germ on the right there is also a transverse direction. An equation on the base need not hold in that direction.}\label{fig:contact}\end{figure}
+
+The marked shear was fixed by scaling. Its opposite complex polarization need no longer be its conjugate. Appendix~\ref{app:I} forces that second polarization to vanish. All surviving matrices then kill the same null direction on both sides. The resulting list has a family $C_0$ with three possible spins, the mark $B$, the isolated marks $D_0,D_{-2}$, and the family $A_0$. 
+
+\subsection{Reading the stationary configurations}
+There is a short way to recognize the surviving matrices. Let $\ell_0=(1,-\ii,0)^\top$, $n_0=(0,0,1)^\top$ and write
+\[
+ X=\tfrac12\ell_0\ell_0^\top+\tfrac{\ii a}2\ell_0 n_0^\top+
+ \tfrac{\ii g}2 n_0\ell_0^\top+s n_0 n_0^\top .
+\]
+Both $X\ell_0$ and $X^\top\ell_0$ vanish. Here $s$ records spin. On passing from Table~\ref{tab:calcH794} to the signed chart of Appendix~\ref{app:I}, use $y=q_8/\ii$ in place of $\ii q_8$. This changes the sign of the tabulated $y$. The appended coordinate $w$ remains $Nq_8$ in the original convention. In the row $A_0$ use the remaining scale to set $s=1$. Denote the value of $y$ there by $Y$.
+
+Try reconstructing a mark from the five columns in Figure~\ref{fig:gallery}. They distinguish the two isolated points at once. They fail to distinguish the zero-spin member of $C_0$ from $B$. Even $X$ agrees for that pair. In the chart $C=1$ of Appendix~\ref{app:H} read also $(b_+,a_+)$. They give $(0,2)$ for $C_0(0)$ and $(1,4)$ for $B$. Returning to the signed chart changes the sign convention for $y$, which vanishes at both marks, and leaves this distinction intact. One further distinction will matter. Arriving at $B$ with an entire specified family already on the component gives us information beyond knowing its coordinates.
+\readmark{fig:gallery}\begin{figure}[tb]\recordfloat{fig:gallery}\centering\input{figures/gallery}\caption{Five signed entries project two different records to one row of numbers. The extra pair from \appFull{H} distinguishes them. Only the three indicated spins survive the first test. Crosses denote exclusions on the hypothetical large component. The arrow represents a forced incidence. It does not specify a single orbit between the records.}\label{fig:gallery}\end{figure}
+
+Appendix~\ref{app:I} excludes the two negative spins. Spin zero forces $B$ with extra incidence information which in turn forces both $D$ contacts. An arbitrary arrival at $B$ has a weaker conclusion. Either it leads to the equilibrium family or it forces both $D$ contacts. Each isolated $D$ contact permits sliced dimension at most one. An initial mark may also be on the equilibrium family already. Figure~\ref{fig:transfer} distinguishes these implications.
+\readmark{fig:transfer}\begin{figure}[tb]\recordfloat{fig:transfer}\centering\input{roadmaps/incidence}
+\caption{Implications from \appFull{I} on one component of sliced dimension $n_{\rm sl}\ge2$. Read each column as an implication. The lower alternatives require the branches above the recorded points.}\label{fig:transfer}\end{figure}
+
+\subsection{Following a curve out of a stationary point}
+How can a point where the velocity vanishes force a whole curve? Think of $\dot u=-u$. The solution started at zero stays there, but an invariant curve approaching the origin from nonzero $u$ carries information right up to the origin. Here a first nonzero term of the incoming component selects a possible rate. The higher coefficient equations can force a whole series in that direction. A polynomial vanishing on the component then vanishes formally on that series. To conclude that it vanishes on a larger set we have to determine the algebraic closure of the series.
+
+For instance, consider the negative direction at spin zero in \sref{L18}. On the comparison family use coordinates $a,d,r$ and take ratios $\alpha=a/d$, $R=r/d^2$ where $d\ne0$. Here $d$ is a coordinate and $R$ a ratio. Dividing the horizontal field by $d$ gives
+\[
+ \dot\alpha=2(\alpha-1)(R-\alpha-1),\qquad
+ \dot R=2R(1-2\alpha+2R).
+\]
+The solid and broken lines of Figure~\ref{fig:ratios} are the sets on which one or other velocity vanishes. The distinguished point is $(1,1/2)$. The forced branch leaves the line $\alpha=1$. Its tangent can be checked by linearizing there. The derivative matrix has rows $(-3,0)$ and $(-2,2)$, so the negative direction has slope $2/5$.
+\readmark{fig:ratios}\plate{ratios}{Solid and dashed lines on the left are the two zero-velocity sets of \eqref{e:J4}. The gold tangent of slope $2/5$ comes from linearization. Dark arcs are numerical forward paths from the dots. On the different section $c=a=1$, $r=0$ the three positions are exact. The left chart misses $d=0$.}
+The branch is a formal object. Why does it supply more than a path? On a quadratic cover put $v=(\alpha-1)/\sqrt R$, $X=1/\sqrt R$, with both letters local to this calculation. The equations give $\dot v=-3v$, $\dot X=X+2v-2/X$. The forced series leaves $\alpha=1$, so $v$ varies. If the image lay on an algebraic curve, $X$ would be algebraic over $\mathbb C(v)$. By \eqref{e:J5} the sum of the conjugates of $X^2$ would be a polynomial. At zero each branch contributes constant term $2$, including the possible fractional pole. At infinity each contributes $0$ or $-2$. The constant term of the same polynomial cannot have both signs. Thus the ratio image is Zariski dense. Restoring the two actions makes an entire comparison family available on the component. The positive direction in the analysis at zero spin initially gives only a smaller family. This is why the return calculation of \sref{M13} is needed. Once the further incidence is established the two isolated marks can be tested separately. The exclusion is a bound on dimension at either mark and makes no assertion that the marks fail the ambient equations.
+
+\subsection{Equilibrium curves and their stationary lifts}
+The remaining marks $A_0(Y)$ vary with a parameter $Y$. Several branches of an equilibrium curve may meet at the same mark. Counting the branches with their local multiplicities, Appendix~\ref{app:I} forces either the value zero or a special lift of the value $-2$. At that lift the projected negative normal motion is contracting with positive weights. Its scaling limit gives another cone, now local to this one contact.
+
+\par\lead{A curve and the points where it stops.} Distinguish horizontal equilibrium from stationarity for all three motions. On the lifted locus of horizontal equilibria with marked shear and $s=1$, write $M$ for the projected normal motion of \sref{M18}. It has
+\[
+                  My=w+2y^2 .
+\]
+Thus a stationary record has $w=-2Y^2$. This parabola is a condition on two displayed readings. A curve of horizontal equilibria upstairs may move in $y$ and need not project onto the parabola. The straight line $w=6y+4$ appearing later in \sref{Q7} is a useful illustration. It gives $My=2(y+1)(y+2)$. The crossings of the parabola at $-1,-2$ select candidates for a stop on that conditional line. Neither intersection alone proves a stationary lift.
+\readmark{fig:record}\lowplate{record}{The real section of $w=-2y^2$ and the conditional comparison $w=6y+4$ meet at $y=-1,-2$. Intersection alone selects no lift. At right the model $y-Y=u^2$ doubles the rate read downstairs. One must retain the parameter $u$ on each branch.}
+Write $u$ for a uniformizing parameter on one branch, so every nonzero regular function on it is a power of $u$ times a unit. Suppose $Mu=b u+\cdots$ and $y-Y=c u^m+\cdots$, $c\ne0$. Then $M(y-Y)$ has coefficient $mbc$ in degree $m$. A slope read in the recorded coordinate can therefore conceal both the intrinsic rate and the order of the projection. There may be several branches, with different $m$, at the very same lift.
+
+\subsection{Two counts of the same branches}
+Why are $0$ and $-2$ singled out? Away from them the transverse equations require a branch with a negative real part of the rate relative to $Y$. At $-2$ the weight argument allows a further possibility, a lift at which the negative projected normal motion has strictly positive rational cotangent weights. We call this the positive lift. Suppose for a moment that neither it nor a full zero lift occurs. Every mark then has a negative branch. In the normalization of \sref{N11} write $\lambda_i$ for the nonzero rational rate of a branch of $M/Y$ at a mark with $Y\ne0$.
+
+Here is the essential sign calculation. Compactify the normalization of a curve carrying a negative branch. Each point of the complete normalized curve is called a \emph{place}. It has its own local parameter, even when its image coincides with that of another place. On the curve form the differential
+\[
+       \eta=\frac{y\,\dd y}{w+2y^2}.
+\]
+Where $M=m(u)\partial_u$ we can cancel $\dd y/\dd u$ to get $y\,\dd u/m(u)$. The residue at a simple zero of the field is $1/\lambda_i$. The growth test at a pole of $y$ of order $e$ gives residue $-e/2$. Thus on this whole curve $C$,
+\[
+               \sum_{i\ {\rm affine\ on}\ C}1/\lambda_i=\deg_C(y)/2>0.
+\]
+Now stand at a single mark and include all branches meeting it. The normal cone records their transverse multiplicities. With the positive coefficients $E_i$ computed from its top-dimensional pieces, the local calculation \eqref{e:M11} gives $\sum_i E_i/\lambda_i<0$.
+
+At first sight these are different sums. The comparison of weight series in \sref{N16}--\sref{N17} is what makes them comparable. Call a curve active when it has at least one negative end. On each active curve a common positive coefficient $E_C$ agrees with the coefficients at the negative ends and is no larger at the positive ends. Drop the positive contributions of curves without a negative end and make this replacement. Each local sum stays negative. Adding instead curve by curve gives $\sum_C E_C\deg_C(y)/2>0$. Hence one of the two specified lifts is necessary. The proof would be lost if we counted each crossing of the drawn parabola once.
+
+
+
+For a small model of the local calculation give $x,z$ weights $-1,2$ on a plane. The ideal $(x^a z^b)$ has weight $\omega=2b-a>0$. At a general point of the $x$-axis its length is $b$, and on the $z$-axis the length is $a$. The local sum is $-b/\omega+a/(2\omega)=-1/2$. Figure~\ref{fig:branches} shows why the general argument must identify the individual branches before regrouping them.
+\readmark{fig:branches}\begin{figure}[tb]\recordfloat{fig:branches}\centering\input{figures/branches}\caption{Schematic accounting in \appFull{I}. Each edge denotes one branch with the same weight in both totals after replacement. Several places can lie over one mark. The incidence pattern and counts are illustrative.}\label{fig:branches}\end{figure}
+An oversized component must therefore contain either a positive lift at $A_0(-2)$ or a full lift at $A_0(0)$. The two tests that follow concern the arriving component at that lift. A point in the drawing of the parabola could never supply this information.
+
+\section{Dimension at the contracting contact}\label{sec:contracting}\crumb{Contracting contact / Two dimension bounds}
+Suppose the first alternative occurs. The negative projected normal motion contracts towards its fixed point. Here \appFull{J} obtains a positive grading of a finitely generated domain whose completion is the normalized local slice. This gives a cone carrying the full local information. We shall also need a second construction which remembers a whole curve. What does each keep?
+\subsection{Two cones with different base sets}
+In the model of Figure~\ref{fig:two_cones} take $v=(y+y^2)u+u^2$ and the curve $u=v=0$. First set $(u,v)=\epsilon(U,V)$ and keep $y$ fixed. After division by $\epsilon$ the leading equation is $V=(y+y^2)U$. The normal cone \emph{along} the curve retains its points in degree zero \cite{Fulton}. For the curve ideal $\mathfrak a$ its degree-$j$ functions come from $\mathfrak a^j/\mathfrak a^{j+1}$.
+
+Now put $(y,u,v)=(\epsilon Y,\epsilon^2 U,\epsilon^3 V)$. Divide by $\epsilon^3$. The equation becomes $V=YU+\epsilon(Y^2U+U^2)$. The limiting equation $V=YU$ has lost the term $y^2U$ that was present along the curve. This example illustrates the difference in orders. The existence of the actual grading at the contracting lift requires the separate proof in \appFull{J}.
+\readmark{fig:two_cones}\plate{two_cones}{Exact real views of one model and two leading equations. The middle construction retains each base point. On the right the base coordinate scales too. The highlighted ruling in the middle is over a fixed value of $y$.}
+
+
+
+\subsection{At the contracting lift}
+Use the positive lift at $(-2,-8)$. The normalized completed slice here is the completion of a positively graded domain. Its grading gives a cone of dimension $n_{\rm sl}$. A direction of this cone can be followed by scaling each homogeneous part of every recorded function at its own rate. The first question is whether the return along one known line accounts for the entire cone. If it did, its contribution would have to account for the whole weighted degree. The low weight of the pressure and the return calculation in \sref{P9} prevent this. A curve of horizontal equilibria is forced.
+
+Which object should we expand about? Along that curve retain the base coordinate $y$ itself. Give order one to functions vanishing on the curve and look at their first nonvanishing homogeneous relations. This preserves the information available at a general value of $y$. In the normal transport calculation, if a leading pressure survives in the indicated chart, its equations select by \sref{Q7} the straight comparison of Figure~\ref{fig:record}. When the leading pressures vanish there is another calculation, \sref{Q11}. Together these give the first bound $n_{\rm sl}\le4$ (\sref{Q14}).
+
+For the next estimate return to the cone of the positive lift. Even $y+2$ now has positive order. Here $P$ denotes a pressure reading. Take the weight-one part of the signed pressure combination $2x_5-x_7+2x_2-x_6$ in the convention of \sref{R3} as $P$. This is a homogeneous function on the cone. Its zero set is called the pressure divisor. Figure~\ref{fig:pressurecut} shows where the two operations differ.
+\readmark{fig:pressurecut}\plate{pressurecut}{Schematic incidence spaces at the contracting lift. Left, retain the points of the lifted equilibrium curve while taking transverse order. Right, take the zero set of $P$ on the entire positive cone. The edges drawn for that divisor do not specify its components.}
+A nonzero homogeneous function of positive weight vanishes at the vertex. In a domain its zero set has codimension one. To use that fact we must know both that $P$ is nonzero as a function and that \emph{every} piece of its zero set has dimension at most two. The first follows from the pressure mode. For the second, \eqref{e:O11} places the selected homogeneous readings on a four-parameter graph, with further restrictions coming from the motions. There is no assumption of finiteness for the projection to those few readings. The return to the full record in \sref{R19} controls the remaining fibers. Thus every divisor component has dimension $n_{\rm sl}-1\le2$, giving $n_{\rm sl}\le3$. No new group parameter was removed. Equality requires a whole surface of lines with a common end.
+
+\subsection{Equality in the pressure estimate}
+Suppose $n_{\rm sl}=3$. Use the other end $B$ of the lines. Three signed slots, numbered from zero, there have the particularly informative form
+\[
+         (S_8,S_{17},S_{23})=(s,Ys^2,ws^3).
+\]
+Here $(Y,w)$ varies on the compulsory equilibrium curve and $s$ approaches zero. Thus even the apparent tangent can hide the distinction between two of the lines. Keep their weighted directions. These sweep out a curve $\Gamma$ in a projective surface, as in Figure~\ref{fig:returnfan}. The directions have codimension one. After normalization at a general branch one can measure order by powers of a single transverse parameter.
+\readmark{fig:returnfan}\plate{returnfan}{Left, exact signed slots over the conditional line $w=6Y+4$ for several values of $Y$. All paths have the same tangent at $B$. Right, the ratios retain their distinct values. The example illustrates how a curve of directions can occur. It does not identify the actual curve $\Gamma$ with that line.}
+One cannot choose the first nonzero departure separately for the two motions. It belongs to the same branch, hence the order found with one motion must be respected by the other. This becomes a useful constraint even when the two projected velocities are proportional. The last comparison in \sref{S18} is quite small. With $c\ne0$ in that local chart the first two polynomial conditions leave the factor $1002c+55$ after removal of powers of $c$. The third condition fails at its root. The work leading to these three conditions is precisely what justifies using the same order. This disposes of the surface of returns.
+
+\subsection{One tangent direction on a curve}
+Suppose instead that $n_{\rm sl}=2$. The positive cone is a surface. Quotienting by its scaling leaves a curve. On the surface denote the grading field by $D$ and the two relevant homogeneous velocities by $U,W$ as in \sref{T3}. Here $WP=0$. Subtract just enough grading velocity from $U$ to keep the pressure fixed,
+\[
+             L=U-\frac{UP}{P}D,\qquad LP=0.
+\]
+This is a calculation in the function field, where $P$ can be inverted. The stationary equations ensure that $L$ is not identically zero. The tangent direction at fixed $P$ is one dimensional, so $W=fL$, including the possibility $f=0$. Write $X=P^{-1}L$ on weight-zero functions and $r=f/P^2$. In this paragraph $X$ is a derivative and $r$ a scalar ratio.
+\readmark{fig:proportional}\plate{proportional}{Left, one generic tangent direction in the section $P=1$, with $W_*=P^{-3}W$ on weight-zero functions. Right, the elementary model $f=c\xi^2$ with sample ratios $c$. The constants and shapes in the model are illustrative.}
+Here the bracket equations help twice. They give $Xr=\sigma r$, and three combinations $G,Q,H$ of the other readings satisfy the very same equation by \eqref{e:P14}. In the normalized chart $\sigma=3+12a-6T$ with $T$ the indicated weight-two twist combination. If any one of the four functions is nonzero, choose it as $s$. Differentiating any ratio to $s$ gives zero. The constants of a nonzero derivative on this complex curve are just the scalars. Thus only a single function has to be followed. A nonconstant one has a zero on the complete curve. One must still show that no pole of a remaining coordinate hides the resulting contact. This is the purpose of \sref{T7}--\sref{T8}. At a zero of $s$ the order comparison first makes all ten chart readings regular. The derivation then kills their residues. Only the tabulated stationary values can remain, and the full record test in \sref{T8} excludes the contact. For the identically zero tuple use the equations at zero in \sref{T6}. For a nonzero constant scale the common rate vanishes, giving $T=2a+1/2$. A pole test and the remaining ratio equations finish this case in \sref{T9}--\sref{T10}. No pressure divisor was divided away in the preceding dimension estimate.
+
+Thus neither a projective surface of directions nor a projective curve can occur in the dimensions left by the two estimates. The contracting lift cannot support $n_{\rm sl}\ge2$. Our chosen component must now have the other lift forced in \S\ref{sec:connections}.
+
+\section{Dimension at the nilpotent contact}\label{sec:nilpotent}\crumb{Nilpotent contact / A weighted deformation}
+\subsection{At zero the grading must be built}
+The alternative is a full lift at $A_0(0)$. At this point the linear parts of the motions are nilpotent. The previous contraction is unavailable. Instead of measuring everything at the same magnification, assign an order to each local deviation. In the notation of \sref{U3}, $b$ is the deviation of signed slot 2, $x$ is the difference of deviations of slots 1 and 3, and $h$ is the deviation of slot 9. Use the weights in Table~\ref{tab:weightintro}.
+\readmark{tab:weightintro}\begin{dataresult}{weightintro}{Weights assigned to the local coordinates at the nilpotent lift.}
+\[
+\begin{array}{c|rrrrrrrrrrr}
+ &b&x&h&y&u&p&L&d&w&j&r\\ \hline
+ \nu&1&2&2&2&3&3&4&4&2&5&5 .
+\end{array}
+\]
+\end{dataresult}
+For a coordinate of weight $\nu$ retain its value divided by $\epsilon^\nu$ as $\epsilon$ tends to zero. The algebraic deformation of \sref{U13} performs this operation without choosing a path. For example, a quadratic separation in $x$ when $b$ is small becomes visible by dividing $x$ by $\epsilon^2$ and $b$ by $\epsilon$. For nonzero $\epsilon$ this is just a change of units. At zero the extended Rees algebra gives the graded ring of this filtration. Why does every component of the special fibre still have dimension $n_{\rm sl}$? Its generic prime has height one by principality in the domain and lies above the closed point of the local base. The dimension formula in \sref{U13} gives the assertion for each component. Flatness alone would leave this step to prove. Its components must allow the leading motions. A comparison with a candidate shape asks in addition whether a twisting component can \emph{leave} that shape at a higher order.
+
+The two integer inclusions and the chart calculation in \sref{U10} leave three leading possibilities. Write $Q=r-3uw$. In every row $p=d=j=Q=0$ and this list places no condition on $y,w$.
+\[
+\begin{array}{c|l}
+\mathcal A& b=h=u=0,\quad L=-x^2/2\\
+\mathcal C&x=-16b^2,\quad h=-2b^2,\quad u=8b^3,\quad L=-32b^4\\
+\mathcal T&x=u=L=0 .
+\end{array}
+\]
+Figure~\ref{fig:leading} projects onto two of the readings. The vertical line represents $\mathcal A$ and the parabola $\mathcal C$. The horizontal line conceals the free entry $h$ of $\mathcal T$. To compare with the full equations put $k=(1-m^4)^{-1}$. On the exact $\mathcal C$ comparison,
+\[
+               b=m(1-m^2)k/2,\qquad x=-4m^2 k.
+\]
+Thus $x/b^2=-16(1+m^2)/(1-m^2)$ where $b\ne0$ and $m^4\ne1$. The ratio tends to $-16$ as $m$ tends to zero. For $\mathcal A$ one has $b=0$, $x=-2m^2 k$. These are complex comparison families in the ambient graph.
+\readmark{fig:leading}\plate{leading}{Real sections in rescaled coordinates. The horizontal projection of $\mathcal T$ hides $h$. At right the finite curves use $m=\epsilon M$, with $b,x$ divided by $\epsilon,\epsilon^2$, respectively. The limiting parabola is tangent to $x=0$. These are comparisons in measurement space.}
+\par In the first two families the projected horizontal motions vanish. Write $\mathcal D$ for the stationary part $h=-2b^2$ of the third. This local letter has no connection with $D_0,D_{-2}$. Away from the common center, subtract the exact comparison from the varying record and keep the first possible nonzero difference. On $\mathcal A$ a row span rules out the zero rate of such a difference. On $\mathcal C$ the corresponding derivative has determinant $3317760$. On $\mathcal D$ a departure would need a rate $-6$, although only nonnegative rates are available. In \sref{U14} these tests are made with $y,w$ free. The conclusion concerns attachment to those families.
+
+\subsection{Invariant lines of the remaining comparison}
+What can move on this last comparison? In $\mathcal T$ put $z=h+3b^2$. In its affine coordinates the surviving projected horizontal motion has
+\[
+                 \dot b=2(b^2-z),\qquad
+                 \dot z=\dot y=\dot w=0.
+\]
+Figure~\ref{fig:riclines} shows a real section of this particular equation. Follow one horizontal arrow at $z=1$. Repeated motion supplies infinitely many values on the line. A one-variable polynomial that vanishes at all of them vanishes on the entire complex line, including its stationary points. For any nonzero complex $z$ such a point satisfies $b^2=z$ and $b\ne0$. This is the forbidden attachment to $\mathcal D$. If the starting point was stationary the same test applies at once.
+\readmark{fig:riclines}\plate{riclines}{Left, the exact velocity signs at $z=1,0$ and the stationary parabola. Right, the remaining space with coordinates $(b,y,w)$ and $h=-3b^2$. The upright lines stand for full affine lines with base $(y,w)$ fixed. Their number in the drawing is illustrative.}
+At $z=0$ the only stationary value of $b$ is zero. A component is now either in the plane $b=0$ or contains the whole $b$-line over each point of a dense set in its base. In the latter case it is a cylinder in measurement space. This use of the word cylinder has nothing to do with the shape of any material leaf.
+
+\subsection{The whole-line test}
+Why do we need the whole line? The seven entries $(x,u,p,L,d,j,r)$ vanish on the remaining comparison. To detect a first departure divide the seven entries by the smallest common order in $\epsilon$ over \emph{all} divisors above zero, allowing a root of $\epsilon$. This choice makes the quotient integral and gives a nonzero residue column $W$ on at least one divisor. Choosing an order separately on each line could create poles in the coefficients. Suppose a divisor attaining the minimum lies above a cylinder. Freeze its base by using the function field of the base. We have seven algebraic functions on a finite cover of the $b$-line, integral at finite $b$.
+
+At infinity set $W_i=b^{m_i}v_i$ with $m=(2,3,3,4,4,5,5)$. The reduced equation for $v$ has the form $2b v'=V(y/b^2,w/b^2)v$. At a point over infinity a leading power $b^\mu$ has rational exponent, with $2\mu$ an eigenvalue of $V(0,0)$. The polynomial in \sref{U17} has rational roots $-8,-12,-16$ and two irrational roots. Thus $\mu\le-4$. The first three entries of $W$ tend to zero at every such point.
+\readmark{fig:infty}\plate{infty}{One complete normalized curve over the projective $b$-line. The arrows in each sample fibre illustrate the need to test every place. Integrality removes finite poles of $W_x,W_u,W_p$. The order estimate makes them vanish over infinity. Neither degree nor genus is specified.}
+The finite and infinite tests in Figure~\ref{fig:infty} fit together. A function regular on the whole complete curve is constant. A zero at infinity makes it zero everywhere. The remaining equations in \sref{U16} then kill the other four entries, contradicting the choice of the divisor. This only excludes a cylinder as the place at which that minimum is attained. It does not require all other components to be absent.
+
+\subsection{The stationary-plane test}
+What if the minimum is supported on the stationary plane? If the sliced dimension is still at least two, a component supporting the minimum must fill the plane, by purity of dimension. Indeed a proper closed subset of this plane would have dimension at most one. Work at its generic point over $\mathbb C(y,w)$, keeping both readings independent. A difficulty that was invisible in the projection of Figure~\ref{fig:leading} now becomes decisive. In the formal $(b,x)$ plane the three stationary comparisons project to
+\[
+               b=0,\qquad x=\chi(b,\epsilon),\qquad x=0,
+               \qquad\chi(b,0)=-16b^2 .
+\]
+Here $\chi$ can be read directly from the earlier parametrization. On the rescaled graph $\epsilon b=m/(2(1+m^2))$. The square root of $1-16\epsilon^2 b^2$ with constant term one equals $(1-m^2)/(1+m^2)$. Consequently
+\[
+                    \chi(b,\epsilon)=\frac{-16b^2}{\sqrt{1-16\epsilon^2 b^2}} .
+\]
+The traces $x=\chi$ and $x=0$ have a common tangent. Testing just their tangent lines loses an equation.
+
+Write $a'=(h,u,p,L,d,j,r)$. The three sets of seven other readings fit on one graph $a'=P(b,x,\epsilon,y,w)$. To see the idea, extend the values on the two coordinate axes by adding their individual expressions and subtracting their common value. On $x=\chi$ the remaining discrepancy is divisible by $b\chi$. A correction divisible by $bx$ can therefore remove it without changing either axis. The union is cut out by the seven differences and one more function,
+\[
+                          f_*=b\,x\,(x-\chi).
+\]
+\readmark{fig:interpolate}\plate{interpolate}{The exact trace at finite scale and the limiting trace share the tangent of $x=0$. The seven differences from the interpolant and $f_*$ describe all three stationary families. The last panel records the incompatible orders at a departure.}
+What does the tangent picture omit? Let $I$ be the ideal generated by the seven differences and $f_*$. All eight chosen velocities vanish on the exact comparisons, so they belong to $I$. Express them in those generators before evaluating at the origin. The first seven have derivative determinant $32/3$ in the seven differences. On the interpolant at $\epsilon=0$ they vanish identically. The opposite horizontal velocity of $x$ there is $-3bx(x+16b^2)$. Dividing by the remaining generator before evaluation gives the last coefficient $-3$. The coefficient matrix is therefore invertible. This proves generation of the exact ideal (\sref{U19}), even though the displayed polynomial for the opposite field was computed at zero.
+
+Pull $I$ into the selected valuation ring. Its order $\nu$ is positive because all its generators vanish on the plane, and finite because it contains the nonzero scaled twist. The derivative estimate in \sref{U19} gives order strictly greater than $\nu$ for every one of the eight velocities. They cannot generate an ideal of order $\nu$. This rules out the plane as the remaining support of the minimum.
+
+\par\lead{Where were the two dimensions spent?}
+Read the argument backwards from the last plane. A valuation was chosen on a deformation of a slice. Passing to a root of the parameter and normalizing could separate branches. Neither step imposed another equation on the original component. Likewise the two readings left free along the plane were parameters in a comparison, not two new group directions. In particular one cannot bound the desired dimension by counting the entries in the last drawing.
+
+The only two directions removed from the original measurement problem were change of length unit and constant rotation. At a real mark the first changes the nonzero twist. The second fixes twist and turns the nonzero complex shear. They are therefore independent. This also identifies the real motions we have to recover. A formal relation obtained after deleting those two columns would answer a different question. Choose a regular real ball only after returning to the five columns. In this order neither the choice of the complex chart nor the passage to a special point has restricted which physical neighbourhoods can be tested.
+
+\par\lead{Back to the specimen.} We began with $d\ge4$, hence $n_{\rm sl}=d-2\ge2$. The ordinary cut already contradicts this size. On the boundary every forced alternative gives $n_{\rm sl}\le1$. Restoring the two group directions proves $d\le3$ for every component, as asserted in Theorem~\ref{dimension}.
+
+Return to the four-output test in \S\ref{sec:projective}. The five real columns have rank at most three. On a common regular ball \appFull{F} transports two independent relations. Their spatial velocities are independent at a point and their phase rates are constant. These are precisely the motions excluded by Proposition~\ref{pair} and \appFull{G}. There is no open patch of Case~2.2. The assembly that follows takes care of the other cases, the transitions between them, and the original material directions.

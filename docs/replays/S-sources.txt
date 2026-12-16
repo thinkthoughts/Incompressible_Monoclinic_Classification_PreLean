@@ -1,0 +1,3 @@
+S python -Bu rebuild.py ../M
+Recomputed the scaling columns, frame fields and slice correction.
+Exit 0 seconds 20.92

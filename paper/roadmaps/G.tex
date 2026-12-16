@@ -1,0 +1,32 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries Two similarities on one real neighborhood}\\[-.5pt]Generate their Lie algebra; retain the phase law.};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (-5.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r1c0) at ([yshift=-13pt]floor0.south -| c10) {{\bfseries Translation ideal, $\dim \ge 2$}\\[-.5pt]The normal depends on at most one coordinate.};
+\coordinate (c11) at (0.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r1c1) at ([yshift=-13pt]floor0.south -| c11) {{\bfseries Translation ideal, $\dim =1$}\\[-.5pt]A distinguished axis.};
+\coordinate (c12) at (5.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r1c2) at ([yshift=-13pt]floor0.south -| c12) {{\bfseries Translation ideal, $\dim =0$}\\[-.5pt]A common center.};
+\node[fit=(r1c0)(r1c1)(r1c2),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\draw[road arrow] (r1c1.north |- r0c0.south) -- (r1c1.north);
+\draw[road arrow] (r1c2.north |- r0c0.south) -- (r1c2.north);
+\coordinate (c20) at (-5.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r2c0) at ([yshift=-13pt]floor1.south -| c20) {{\bfseries Two translations}\\[-.5pt]Test the normal and pressure.};
+\coordinate (c21) at (0.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r2c1) at ([yshift=-13pt]floor1.south -| c21) {{\bfseries Rotation and/or dilation}\\[-.5pt]Cylindrical and scale tests.};
+\coordinate (c22) at (5.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r2c2) at ([yshift=-13pt]floor1.south -| c22) {{\bfseries Rotation algebra or\\[-.5pt]rotation $+$ dilation}\\[-.5pt]Radial or spherical reduction.};
+\node[fit=(r2c0)(r2c1)(r2c2),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r1c0.south) -- (r2c0.north);
+\draw[road arrow] (r1c1.south) -- (r2c1.north);
+\draw[road arrow] (r1c2.south) -- (r2c2.north);
+\coordinate (c30) at (0.000,0);
+\node[road return,anchor=north,text width=14.550cm] (r3c0) at ([yshift=-13pt]floor2.south -| c30) {{\bfseries All cases excluded}\\[-.5pt]No pair satisfying the geometric and pressure requirements.};
+\node[fit=(r3c0),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r2c0.south) -- (r2c0.south |- r3c0.north);
+\draw[road arrow] (r2c1.south) -- (r2c1.south |- r3c0.north);
+\draw[road arrow] (r2c2.south) -- (r2c2.south |- r3c0.north);
+\end{tikzpicture}

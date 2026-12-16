@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,draw=navy,text=navy]
+\draw[navy!28] (7.6,.05)--(7.6,3.9);
+\node[anchor=west,font=\bfseries\small] at (0,3.72){The lifted curve and its ideal};
+\node[anchor=west,font=\bfseries\small] at (7.9,3.72){A section of the positive cone};
+
+\draw[teal,thick](.57,1.25)to[bend left=22](6.83,1.25);
+\foreach \x/\y in {1.3/1.5,2.5/1.78,3.7/1.86,4.9/1.78,6.1/1.5}
+\draw[clay,->](\x,\y)--++(0,.83);
+\node at(3.69,3.1){$I^k/I^{k+1}$};
+\node at(3.69,.6){$y$ retained on the base};
+
+\begin{scope}[xshift=7.9cm]
+
+\draw[draw=teal,fill=wash](.8,.91)--(5.3,.91)--(6.4,2.78)--(1.9,2.78)--cycle;
+\draw[thick,clay,dashed](1.18,1.56)to[bend left=17](5.98,2.07);
+\node[clay,fill=wash,inner sep=1pt] at(3.55,2.22){$P=0$};
+\node at(3.55,.39){$t=k=0$ on the divisor $P=0$};
+
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,135 @@
+\clearpage
+\paperappendix{Case 1 --- Zero twist: Classification with straight normals}\label{app:A}\crumb{Appendix A / Case 1 / Straight normals}
+\smallmap{A}{Follow two principal lengths on a normal offset. Area change as a function of offset determines both curvatures. The remaining equations decide which marks can be carried by the offsets.}
+Carry a rectangle a short distance along the normals. The two sides need not lengthen equally. The trace pressure tells us how their area changes.
+
+\proofentry{The question left by straightness is how a marked pair on one surface determines the pair on an offset.}{Zero twist, straight normals, and the three pressure tests.}{The markings are P, Q, and R of Theorem~\ref{rigid}.}{Knowing the leaves alone does not determine the material.}{$w$ records the doubled physical angle.}
+
+\dependencies{The independent phase and sphere tests below, followed by Gauss and Codazzi. Straightness is an input here.}
+\begingroup
+\providecommand{\tens}{\vct}
+\subsection{No constant-angle monoclinic frame tangent to round spheres}\label{sphere}
+
+\par\lead{An independent calculation in the plane.}
+The next lemma has no hypothesis about normal trajectories. Its polynomial variable will come from the doubled angle of the marking. Part~\ref{part:II} needs only the degree-one case on each transverse plane. We will use the same test here with the metric factor of a sphere.
+
+\begin{lemma}[Unimodular polyanalytic functions]\label{poly}
+Let $W$ be a smooth complex function on a connected planar open set, locally polynomial of degree at most $N$ in $\bar z$ with holomorphic coefficients. Suppose $|W|=1$. Locally there are a nonzero polynomial $p$ of degree at most $N$, nonvanishing on the patch, and a constant $\lambda$ of modulus one such that
+\[
+ W(z,\bar z)=\lambda\frac{\overline{p(z)}}{p(z)}.
+\]
+\end{lemma}
+\begin{proof}
+Shrink to a disk and write $F(z,w)=\sum_{j=0}^N a_j(z)w^j$, holomorphic on a product of conjugate disks. For a function or polynomial $h$ let $h^*(w)=\overline{h(\bar w)}$. The identity $|W|=1$ complexifies to
+\[
+ F(z,w)F^*(w,z)=1.
+\]
+This follows directly by uniqueness of the convergent real-analytic power series on $w=\bar z$. Choose $N+1$ distinct values $w_k$ in the second disk. For each, $F(z,w_k)=1/F^*(w_k,z)$ is rational in $z$, because the denominator is polynomial of degree at most $N$ in $z$. Vandermonde inversion implies that every $a_j(z)$ is rational.
+
+Choose a common polynomial denominator and reduce to $F=P(z,w)/Q(z)$, where $P,Q$ are polynomials and no nonconstant polynomial in $z$ divides both $P$ and $Q$. Then
+\[
+ P(z,w)P^*(w,z)=Q(z)Q^*(w).
+\]
+Unique factorization in $\mathbb C[z,w]$ shows every irreducible factor of $P$ depends on only one variable. A factor depending on $z$ would divide $Q(z)$, contradicting reducedness. Hence $P$ depends only on $w$. The identity now implies $P(w)=\lambda Q^*(w)$ with $|\lambda|=1$. Taking $p=Q$, and observing that $\deg_w P\leq N$, proves the claim. Common zeros can be removed in the reduction, so $p$ is nonvanishing on the local patch.
+\end{proof}
+
+\begin{theorem}[Spherical normal exclusion]\label{sphereTest}
+There is no smooth Euclidean orthonormal frame $u,v,n$ on an open three-dimensional set avoiding the origin, with $n=e_r$ and $u,v$ tangent to the concentric spheres, such that all three required stress divergences are local gradients.
+\end{theorem}
+\begin{proof}
+The two real tracefree stresses are combined as
+\[
+ T=(u+iv)\otimes(u+iv).
+\]
+On a fixed spherical leaf, the normal component of its ambient divergence is zero: it is the contraction of $T$ with the second fundamental form, which is proportional to the metric, while $T$ is tracefree. The tangential component is its intrinsic surface divergence. Consequently exactness of the ambient divergence implies closedness of the intrinsic divergence one-form on every leaf.
+
+In a conformal surface coordinate $z=x+iy$, put
+\[
+ g=e^{2\sigma}(dx^2+dy^2),\qquad
+ e_1=e^{-\sigma}\partial_x,\quad e_2=e^{-\sigma}\partial_y.
+\]
+Write $T=W(e_1+ie_2)^2$ with $|W|=1$ and $D=\partial_x+i\partial_y$. Direct covariant differentiation gives
+\[
+ (\divg_g T)^\flat=(DW+2W D\sigma)(dx+i\,dy).
+\]
+Its closedness is exactly
+\[
+ W_{\bar z\bar z}+2\sigma_{\bar z}W_{\bar z}
+       +2\sigma_{\bar z\bar z}W=0.
+\]
+For a sphere of radius $R$ in stereographic coordinates,
+\[
+ e^{2\sigma}=\frac{4R^2}{(1+z\bar z)^2}.
+\]
+Writing $t=1+z\bar z$ transforms the equation into
+\[
+ W_{\bar z\bar z}-\frac{2z}{t}W_{\bar z}
+       +\frac{2z^2}{t^2}W=0,
+ \qquad\text{or equivalently}\qquad
+ \partial_{\bar z}^2(W/t)=0.
+\]
+Therefore locally
+\[
+ W=(1+z\bar z)\bigl(a(z)+b(z)\bar z\bigr)
+\]
+with $a,b$ holomorphic. This is polyanalytic of degree at most two. The lemma implies
+\[
+ (1+z\bar z)\bigl(a(z)+b(z)\bar z\bigr)
+      =\lambda\frac{p^*(\bar z)}{p(z)},\qquad \deg p\leq2.
+\]
+Complexify and, for each fixed local $z\ne0$, regard the equality as a polynomial identity in $w=\bar z$. It then holds for every complex $w$, so evaluation at $w=-1/z$ yields $p^*(-1/z)=0$. As $z$ ranges over an open set this contradicts that $p$ is a nonzero polynomial. Thus even the two tracefree stress tests cannot be satisfied.
+\end{proof}
+
+\paragraph{A near-example.}
+The standard spherical frame $u=e_\theta$, $v=e_\varphi$, $n=e_r$ illustrates the extra strength of the mixed stress. The two projector divergences have local potentials
+\[
+ -\log r+\log\sin\theta,\qquad
+ -\log r-\log\sin\theta,
+\]
+but the mixed-stress divergence one-form is $2\cos\theta\,d\varphi$, which is not closed on an open patch. The theorem shows that no position-dependent rotation of the tangent frame can repair this defect.
+
+\subsection{What the parallel leaves tell us}\label{offsets}
+Now bring back the straight normals. Signed distance gives the spacing of the leaves. The additional assertion to earn is that their area change is constant along each leaf. Together these are the local conditions suggested by isoparametric level sets \cite{Wang87}. We derive what we need from the force equation here.
+
+Unit length, geodesicity, and zero normal field twist now give
+\(\dd\form{\nu}=0\). Locally
+\(\vct{n}=\nabla t\), \(|\nabla t|=1\), so the current material surfaces
+are parallel distance surfaces. Conservative normal force makes \(\Div\vct{n}\)
+constant on each leaf. Riccati evolution then makes the sum of squares
+of the two principal curvatures constant on each leaf. Their sum and
+product are constant; hence both curvatures are constant.
+
+With the sign convention $-\nabla n$ and offset $h$, a principal side of length $\ell_i$ has new length $(1-h\kappa_i)\ell_i$. The new curvature is $\kappa_i/(1-h\kappa_i)$. This proves the power-sum assertion directly by differentiation at $h=0$.
+
+On an umbilic leaf the spherical possibility is excluded by the spherical test in \S\ref{sphere}. Otherwise choose smooth principal unit fields locally. The two Codazzi equations set both tangential connection coefficients to zero because the eigenvalues are distinct constants. Gauss therefore gives $\kappa_1\kappa_2=0$. The zero-curvature principal field is parallel even in space, since its mixed and diagonal second-form entries vanish. The other principal trajectories have constant nonzero curvature and lie in planes perpendicular to this fixed direction. They are circles with a common axis. The parallel offsets preserve that axis. Equal curvatures at one leaf remain equal on its parallel neighborhood by the offset formula.
+
+\subsection{The cylinder and the plane}
+For a cylindrical normal, set
+\(\vct{m}_0=\vct{e}_\theta+i\vct{e}_z\) and define the scalar
+differential operator
+\(\mathcal L=r^{-1}\partial_\theta+i\partial_z\).
+For a complex scalar \(w\), put \(\mathcal G=\mathcal Lw\). Then
+\[
+ (\Div[w\vct{m}_0^{\otimes2}])^\flat
+       =-w\dd r/r+r\mathcal G\dd\theta+i\mathcal G\dd z .
+\]
+The two mixed closedness equations imply \(2\mathcal G=0\), then
+\(w_\theta=w_z=0\). Unit-modulus \(w\) therefore gives exactly R.
+
+Indeed $\partial_r(r\mathcal G)=-w_\theta/r$ and $i\partial_r\mathcal G=-w_z/r$. Substitution in $\mathcal G=w_\theta/r+iw_z$ gives the stated cancellation. Conversely a unit function of $r$ alone gives a closed radial work.
+
+Take the third Cartesian axis along a constant normal. With $\tens t=w(\vct e_x+i\vct e_y)^{\otimes2}$, direct differentiation gives
+\[
+ (\partial_x+i\partial_y)^2w=0,\qquad
+ \partial_z(\partial_x+i\partial_y)w=0,\qquad |w|=1 .
+\]
+
+\phantomsection\label{planemark}Put $z=x+iy$ and write $s$ for the third coordinate. The first equation gives $w=A(z)\bar z+B(z)$ on each plane with holomorphic coefficients. Lemma~\ref{poly} with degree one makes $w$ constant there or gives
+\[
+ w=\lambda\frac{\bar z-\bar a}{z-a},\qquad |\lambda|=1.
+\]
+The second equation above fixes $A$ across the whole box. If $A=0$, the constant may depend smoothly on $s$. Otherwise the pole and residue of $A=\lambda/(z-a)$ fix $a,\lambda$ across the layers. These are precisely P and Q. No cut along a single zero of a phase gradient was used.
+\endgroup
+
+
+\deliver{Under straightness the three possible markings are P, Q, and R. We next remove that hypothesis.}

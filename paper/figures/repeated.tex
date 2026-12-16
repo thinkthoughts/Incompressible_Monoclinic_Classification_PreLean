@@ -1,0 +1,30 @@
+% Two plan views on each side, shared planar scale. Heights are labels.
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,text=navy,
+ first/.style={draw=water,line width=1.28pt,-{Stealth[length=2.3mm]}},
+ second/.style={draw=clay,line width=1.28pt,-{Stealth[length=2.3mm]}}]
+\node[font=\bfseries] at (0,3.01) {A translation that preserves strain turns the marks};
+\node[font=\small\bfseries] at (-4.12,2.45) {Reference layers};
+\node[font=\small\bfseries] at (3.78,2.45) {Current layers};
+\node[font=\small] at (0,2.45) {$\lambda=1.2$};
+\foreach \xc/\yc/\factor/\angle/\lab in {-4.12/1.17/1/30/{Z=h},-4.12/-1.15/1/0/{Z=0},3.78/1.17/1.2/30/{z=\lambda^{-2}h},3.78/-1.15/1.2/0/{z=0}}{
+ \begin{scope}[shift={(\xc,\yc)},scale=\factor]
+   \draw[draw=teal!65,fill=water!6,line width=.6pt] (-.815,-.815) rectangle (.815,.815);
+   \draw[gray!55,thin] (-.815,0)--(.815,0) (0,-.815)--(0,.815);
+   \draw[navy!65,thin] (\angle:.32) arc[start angle=\angle,end angle={\angle+50},radius=.32];
+   \draw[first] (0,0)--(\angle:.72);
+   \draw[second] (0,0)--({\angle+50}:.72);
+   \fill[navy] (0,0) circle (1.15pt);
+ \end{scope}
+ \node[anchor=west] at (\xc+1.04,\yc) {$\lab$};
+}
+\foreach \y in {-1.15,1.17}{\draw[-Stealth,navy!70,line width=.65pt] (-1.65,\y)--(2.27,\y);}
+\node[align=center] at (.28,0) {same $50^\circ$ opening\\both lengths multiplied by $\lambda$};
+\draw[-Stealth,teal,line width=.7pt] (-5.54,-1.15)--(-5.54,1.17);
+\node[rotate=90] at (-5.9,0) {turn by $30^\circ$};
+\node[anchor=east,font=\footnotesize] at (-4.79,-2.35) {};
+\draw[first] (-5.65,-2.58)--(-4.94,-2.58);
+\node[anchor=west] at (-4.88,-2.58) {first mark};
+\draw[second] (-2.46,-2.58)--(-1.75,-2.58);
+\node[anchor=west] at (-1.69,-2.58) {second mark};
+\node at (3.72,-2.58) {$x=\lambda X,\ y=\lambda Y,\ z=\lambda^{-2}Z$};
+\end{tikzpicture}

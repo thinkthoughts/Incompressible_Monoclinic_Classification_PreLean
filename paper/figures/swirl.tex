@@ -1,0 +1,18 @@
+% True plan view. One physical unit and the same projection scale on both axes.
+\begin{tikzpicture}[font=\small,text=navy,>=Stealth]
+\foreach \j/\a/\cap in {0/0/{Rotation alone},1/.7/{Rotation with shear}}{
+\begin{scope}[xshift={7.6cm*\j}]
+\node[font=\small\bfseries] at(0,2.42){\cap};
+\draw[navy!54,->](-1.82,0)--(1.94,0)node[right]{$x$};
+\draw[navy!54,->](0,-1.78)--(0,1.91)node[right,inner sep=2pt]{$y$};
+\foreach \x in {-1,-.5,0,.5,1}{\foreach \y in {-1,-.5,0,.5,1}{
+\pgfmathsetmacro{\dx}{\a*\x-\y}
+\pgfmathsetmacro{\dy}{\x-\a*\y}
+\pgfmathsetmacro{\l}{.55/sqrt(1+\dx*\dx+\dy*\dy)}
+\fill[navy] (1.38*\x,1.38*\y) circle(.85pt);
+\pgfmathtruncatemacro{\dist}{round(4*(\x*\x+\y*\y))}
+\ifnum\dist>0\draw[water,thick,->] (1.38*\x,1.38*\y)--++({\l*\dx},{\l*\dy});\fi}}
+\fill[clay] (0,0)circle(1.8pt);
+\node at (0,-2.19){$k=1,\quad a=\a,\quad \tau(0)=2$};
+\end{scope}}
+\end{tikzpicture}

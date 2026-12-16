@@ -1,0 +1,73 @@
+\clearpage\part{Assembly of the nonrigid and rigid classifications}\label{part:VI}
+\crumb{Classification and converse}
+Return to the two branches of Figure~\ref{fig:overview}. In the nonrigid branch we began with the strain, found the admissible markings, and constructed a pressure for every law in Part~\ref{part:II}. In the rigid branch we removed the motion and marked a plane by an orthonormal pair. Parts~\ref{part:IV} and~\ref{part:V} have supplied the geometric exclusions and the dimension bound for that pair. We now have to put the local cases together and recover the opening between the original material lines. Only then can we read both branches in the same table.
+
+\section{Returning to the physical body}\label{sec:restore}\crumb{Classification and converse}
+\subsection{Completion of the Euclidean frame theorem}\label{sec:frame-completion}
+Follow the normal through a particle. A zero value of twist or shear at that particle alone tells us nothing about the extent of its zero set. The cases in Figure~\ref{fig:decisions} were studied on open sets. Which conclusions can we carry to their boundaries?
+
+\begin{proof}[Proof of Theorem~\ref{rigid}]
+Suppose $\tau\ne0$ at a particle. By continuity the twist is nonzero on a neighborhood. Appendix~\ref{app:E} excludes an open subpatch on which the shear $K$ vanishes identically. Hence $K\ne0$ somewhere in this neighborhood. Shrink to a connected open patch on which $\tau K\ne0$ throughout.
+
+On this patch we can follow the arrows of Figure~\ref{fig:rank-chain}. Theorem~\ref{dimension} bounds the complex dimension of each component of the actual augmented closure by three. If four real outputs had independent differentials, their values would fill an open set in $\mathbb R^4$. Yet those outputs satisfy a nonzero polynomial relation on the closure, by the four-output argument of Section~\ref{sec:projective}. Thus the five columns of $\mathcal M_S$ have real rank at most three.
+
+Choose a point of maximal rank and restrict to a ball on which that rank is constant. The kernel has dimension at least two. To compare two relations at different particles we need the transport step of Appendix~\ref{app:F}. On a common smaller patch Theorem~\ref{motion} supplies two infinitesimal similarities satisfying \eqref{eq:carry}, each with a constant phase rate and with spatial velocities independent at a point. Proposition~\ref{pair}, proved in Appendix~\ref{app:G}, excludes precisely this pair. Thus $\tau=0$ everywhere.
+
+Proposition~\ref{zero} now gives $a_n=\nabla_n n=0$. Recall how the argument reaches a boundary particle. On the interior of $\{K=0\}$, Appendix~\ref{app:B} gives straight normals. On the open set $\{K\ne0\}$, any point with $J\ne0$ would have a neighborhood excluded by Appendix~\ref{app:D}. Hence $J$ vanishes throughout that open set, and Appendix~\ref{app:C} gives straight normals there too. The union of these two open sets is dense. The continuous vector field $a_n$ therefore vanishes at the remaining particles as well.
+
+We can now start on one leaf and follow its normals for a common signed distance to a neighboring leaf. This is where straightness enters. We have obtained both $\tau=0$ and $\nabla_n n=0$ on a full neighborhood of each particle. We need no extension of the case labels or the coordinates used to prove these identities. Appendix~\ref{app:A} applies on the neighborhood itself. Its parallel surfaces and their markings give exactly the frames $\mathrm P$, $\mathrm Q$, and $\mathrm R$, with the orientation choices in Theorem~\ref{rigid}. Conversely, the pressures in Section~\ref{frame} verify the three frame equations for each of these forms.
+\end{proof}
+
+\subsection{Restoration of the material angle}\label{sec:opening-restored}
+Compare Figure~\ref{fig:textures} with Figure~\ref{fig:rigid_atlas}. In the first drawing the second arrow is the Gram axis $v$. In the second it is the material arrow $N_2$. Choose local signs for the two lines. At identity the change of arrows is
+\[
+ N_1=u,\qquad N_2=q u+s_qv,\qquad
+ q=N_1\cdot N_2,\qquad s_q=\sqrt{1-q^2},\qquad 0<q^2<1 .
+\]
+The frame theorem has fixed the plane and the first marking. How freely may we choose $q$? By Lemma~\ref{rigid-gram-reduction}, the rigid specialization of Proposition~\ref{common}, $\nabla q$ must be parallel to $n$ everywhere. Wherever $\nabla q\ne0$, all three frame forces must also be normal. Together with the frame equations these conditions suffice.
+
+\par\lead{Parallel planes and coaxial cylinders.}
+In $\mathrm P$ the normal is fixed, so $q$ depends only on the signed distance $z$. In $\mathrm R$ the normal is radial, so $q$ depends only on the radius $r$. Section~\ref{frame} gives zero frame forces in $\mathrm P$ and radial forces in $\mathrm R$. Thus every smooth oblique opening of the indicated variable works. In the displayed orientations of Theorem~\ref{rigid} we may take
+\[
+              \beta_1=f,\qquad \beta_2=f+\arccos q .
+\]
+Reversing $n$ reverses the sense in which the angle from $u$ to $v$ is measured. With this local convention we obtain exactly the two independent inclination profiles of Section~\ref{sec:layouts}, subject to genuine obliquity. Prescribing the opening fixes their difference locally.
+
+\par\lead{Polar markings.}
+In $\mathrm Q$ the first inclination from the radius is constant. At any particle with $\nabla q\ne0$, both trace-free tangential forces would have to vanish. Yet Section~\ref{forceparts} gives $|J|=2/r$ for every fixed inclination. Hence $q$ is constant on a connected patch. The second inclination is therefore constant too. Conversely a constant opening satisfies both extra conditions.
+
+\par\lead{A single law on three layouts.} We can see the restriction directly. Take $u=e_r$, $v=e_\theta$, and try an opening $q=q(z)$ in this polar frame. The first condition on $\nabla q$ holds. Apply the single law $W(y)=y_9y_4$ of Section~\ref{sec:response} throughout the specimen. Its value at the readings is $I_9 I_4$. At identity its elastic stress is $q^2 T_4=2q^2 e_r\otimes e_r$, so on $r>0$
+\[
+ \Div T_W=\frac{2q^2}{r}e_r,\qquad
+ \curl\Div T_W=\frac{4q q'}{r}e_\theta .
+\]
+At a height where $q'\ne0$ this curl is nonzero, since $q\ne0$. The two arrows still span the horizontal plane, and the Gram frame has stayed exactly the same.
+
+Try the same law and the same opening $q(z)$ with $u=e_x$, $v=e_y$ in $\mathrm P$. The force is now zero. The factor $q^2$ varies across the planes, but the direction $e_x$ neither spreads nor bends. On a shell in $\mathrm R$ take $u=e_\theta$, $v=e_z$, and $q=q(r)$. The circumferential arrow bends toward the axis. Its force and one balancing pressure are
+\[
+ \Div T_W=-\frac{2q(r)^2}{r}e_r,\qquad
+ p_W(r)=-2\int_{r_*}^{r}q(\rho)^2\,\frac{\dd\rho}{\rho}.
+\]
+In all three trials the opening gradient is normal. The difference lies in the force that the law weights by $q^2$. Only the polar trial has a tangential component.
+
+\par\lead{Restoring the motion.} Carry the arrows and basis vectors by $Q_m$ and each origin to its image under $x=Q_m X+b$. The covariance in Section~\ref{sec:rigid-reduction} carries each pressure along with the drawing. This gives the rigid rows of Table~\ref{tab:rigid} for the original material lines.
+
+\subsection{Completion of the material atlas}\label{sec:material-completion}
+We can now return to the original experiment. The placement and the two labelled lines are prescribed once. Read a row of Table~\ref{tab:atlas} first from the placement to the reference lines, then from the lines to their images. The question of necessity is whether we have missed a row. For the converse, fix any drawing allowed by that row and change the law. Can we still balance the force?
+
+\begin{proof}[Proof of Theorem~\ref{atlas}]
+First use energies independent of the material directions. The isotropic classification in Section~\ref{sec:maps} restricts the placement to the six families. Resolve their overlaps using the actual constants of the given map. For a nonrigid placement Theorem~\ref{nonrigid} gives precisely the admissible nonrigid rows of Table~\ref{tab:atlas}. For a rigid placement undo the motion, apply Lemma~\ref{rigid-gram-reduction} and Theorem~\ref{rigid}, and restore the opening as in Section~\ref{sec:opening-restored}. This gives precisely the rigid rows.
+
+Conversely, take any row and any smooth law of Part~\ref{part:I}. For a nonrigid placement Section~\ref{atlaspressure} constructs the pressure. For a rigid placement the frame pressures and the sufficiency in Lemma~\ref{rigid-gram-reduction} give the same conclusion. One can also use the plane, cylinder, and polar formulas of Section~\ref{atlaspressure} at unit stretches.
+
+At an omitted coordinate locus use the smooth Cartesian extension required in Section~\ref{sec:maps}. For each law the identity $\LL(T_W)=0$ extends by continuity from the regular chart. Choose a sufficiently small current ball in this local description, fixed for all laws. On that ball each $\Div T_W$ has a potential $p_W$ by Section~\ref{sec:universal}. We need no continuation of an angular pressure around a hole.
+\end{proof}
+
+\par\lead{Returning to the bend.}
+Look again at the two arrows on the block in Figure~\ref{fig:bend}. Choose one particle on the marked face and move to another on the same face. Before bending, the first arrow at the new particle must be parallel to the first arrow at the old one. The same holds for the second arrow. Change instead to a face with a different value of $X$ and both inclinations may change. Under the bend the faces $X=\mathrm{constant}$ become cylinders $r=\mathrm{constant}$, as in Figure~\ref{fig:atlas_F1}. An energy that ignores the arrows already restricts the bend. The extra pressure equations tell us how the arrows may vary across the block.
+
+At identity the strain selects no layers at all. The Euclidean argument supplies the parallel planes or coaxial cylinders. Restoring the opening tells us which two arrows we may draw on them, as in Figure~\ref{fig:rigid_atlas}. These are the two ways geometry enters the same material question. They meet in Table~\ref{tab:atlas}.
+
+\par\lead{Scope and verification.}
+This is a proposed local proof for the eight-argument class of Part~\ref{part:I}. The passage from boundary configurations to dimension bounds in \appsFull{H}{K} requires independent mathematical review beyond the finite identities. The formal work on the isotropic input does not verify the added material equations. The guide opening Part~\ref{part:VII} leads to the detailed proofs. \appFull{L} identifies the finite calculations and the scope of their verification.
+

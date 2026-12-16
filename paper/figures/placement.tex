@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth,font=\small,box/.style={rounded corners=2pt,draw=water!65,fill=water!5,align=center,inner sep=5pt},figtitle/.style={font=\small\bfseries,text=water}]
+
+\foreach \a/\t/\bodycolor in {0/{material $\Omega_0$}/water,6/{current $\Omega$}/clay}{
+\begin{scope}[shift={(\a,0)}]
+\filldraw[draw=\bodycolor,fill=\bodycolor!6](-1.55,-.65) to[out=120,in=210](-1.2,1.05) to[out=45,in=140](1.1,.87) to[out=-15,in=60](1.55,-.3) to[out=-100,in=-45] cycle;
+\node[figtitle,text=\bodycolor] at (0,1.72){\t};\fill(0,0) circle(2pt);
+\end{scope}}
+\foreach \x/\y in {.86/.13,.11/.76,-.43/.36}{\draw[->,water,thick](0,0)--(\x,\y);}
+\foreach \x/\y in {.9785/.283,.311/.7201,-.383/.2495}{\draw[->,clay,thick](6,0)--({6+\x},\y);}
+\node[below] at (0,-.10){$X$};\node[below] at (6,-.10){$x$};
+\draw[->,thick](1.85,.65) -- node[above]{$\Xi$ on points}(4.13,.65);
+\draw[->,water](1.85,-.39) -- node[below]{$F$ on vectors}(4.13,-.39);
+\node at (0,-1.52){$T_X\Omega_0$};\node at (6,-1.52){$T_x\Omega$};
+
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+\begin{tikzpicture}[font=\small,>=Stealth,draw=navy,text=navy]
+
+\node[font=\bfseries\small] at (.52,4.7){Circumferential section};
+\draw[navy!70] (0,0)--(25:3.65);
+\draw[<->] (24:0.04)--(24:2.7)node[midway,below]{$R$};
+\draw[<->] (24:2.7)--(24:3.65)node[midway,below]{$h$};
+\foreach \r in {2.7,3.65}{
+\draw[teal,thick] (25:\r)arc(25:125:\r);
+\draw[clay,line width=1.5pt] (65:\r)arc(65:94:\r);}
+\foreach \a in {40,65,94,115}{\draw[navy!40] (0,0)--(\a:2.7);\draw[->] (\a:2.7)--(\a:4.15);}
+\node at (79:2.3) {$R\,d\theta$};\node at (79:4.05) {$(R+h)\,d\theta$};
+\begin{scope}[shift={(5.3,.55)}]
+\foreach \h in {0,1}{\draw[draw=teal,fill=wash] (0,\h)--++(3.8,0)--++(1.1,.76)--++(-3.8,0)--cycle;
+\draw[clay,line width=1.5pt](1.3,\h+.38)--++(2,0)node[midway,above,inner sep=1.1pt]{$dz$};}
+\foreach \x in {.4,3.8}{\draw[->](\x,.2)--++(0,1.85);}
+\node[font=\bfseries\small] at (2.35,4.15){Axial section};
+\end{scope}
+\end{tikzpicture}

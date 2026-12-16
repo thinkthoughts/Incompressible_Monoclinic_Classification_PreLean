@@ -1,0 +1,31 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[road box,text width=14.7cm] (a) at (0,0) {
+ \textbf{Case 2.2: Assume two similarities with independent spatial values}\\
+ On the same patch, close under brackets and count independent translations.};
+\node[road branch,text width=4.43cm,anchor=north west] (b) at ([yshift=-14pt]a.south west) {
+ \textbf{At least two translations}\\
+ Normal depends on one Cartesian coordinate.\\[2pt]
+ Use the affine products and test both trace-free forces.};
+\node[road branch,text width=4.43cm,anchor=north] (c) at ([yshift=-14pt]a.south) {
+ \textbf{One translation}\\
+ Distinguished axis.\\[2pt]
+ Test axial rotation on cylinders.\\
+ Axial forces vanish under scaling. Test the inclination.};
+\node[road branch,text width=4.43cm,anchor=north east] (d) at ([yshift=-14pt]a.south east) {
+ \textbf{No translations}\\
+ Common center.\\[2pt]
+ Test rotation with dilation on spheres.\\
+ All rotations force a radial normal.};
+\node[fit=(b)(c)(d),inner sep=0pt] (floor) {};
+\node[road return,text width=14.7cm,below=13pt of floor] (e) {
+ \textbf{\appFull{G} excludes every alternative}\\
+ Proposition~\ref{pair} rules out the pair wherever twist and shear are nonzero.};
+\node[road box,text width=14.7cm,below=10pt of e] (f) {
+ \textbf{Remaining task for Part~\ref{part:V}}\\
+ Obtain the two motions from relations among the five variations.};
+\coordinate (fork) at ([yshift=-6pt]a.south);
+\draw[road rule] (a.south)--(fork);
+\foreach \p in {b,c,d}\draw[road arrow](fork)-|(\p.north);
+\foreach \p in {b,c,d}\draw[road arrow](\p.south)--(\p.south|-e.north);
+\draw[road arrow,dashed] (e)--(f);
+\end{tikzpicture}

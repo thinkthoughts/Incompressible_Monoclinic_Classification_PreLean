@@ -1,0 +1,19 @@
+% Meridians of actual spheres. c(R)=(a(R-2.7),0,0), 1.6 <= R <= 3.8.
+% The normal ODE is d phi / dR = -a cos(phi)/R.
+\begin{tikzpicture}[font=\small,>=Stealth,text=navy]
+\foreach \j/\a/\hdr in {0/.62/{Moving centre},1/0/{Fixed centre}}{
+\begin{scope}[xshift={7.72cm*\j}]
+\node[font=\small\bfseries] at (0,4.23){\hdr};
+\foreach \r in {1.6,2.15,2.7,3.25,3.8}{
+\draw[water!65,line width=.62pt] ({\a*(\r-2.7)},0)++(45:\r)arc(45:135:\r);
+\fill[navy] ({\a*(\r-2.7)},0) circle (1.3pt);}
+\draw[water,line width=1.35pt] (45:2.7)arc(45:135:2.7);
+\draw[navy!55,densely dotted] (0,0)--(0,2.7);
+\foreach \p in {-24,-12,0,12,24}{
+\draw[clay,line width=.92pt,->,domain=1.6:3.8,samples=53,variable=\r]
+ plot ({\a*(\r-2.7)+\r*sin(2*atan(tan(45+\p/2)*pow(2.7/\r,\a))-90)},
+       {\r*cos(2*atan(tan(45+\p/2)*pow(2.7/\r,\a))-90)});}
+\filldraw[fill=white,draw=navy,thick] (0,2.7)circle(2pt)node[above right,inner sep=3pt]{$X$};
+\node[teal] at (0,-.38){\ifnum\j=0 $c'=0.62\,e_x$\else $c'=0$\fi};
+\end{scope}}
+\end{tikzpicture}

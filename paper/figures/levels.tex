@@ -1,0 +1,18 @@
+\begin{tikzpicture}[font=\small,>=Stealth,text=navy]
+\foreach \x/\what in {0/{One vertex},7.3/{Fixed radii}}{
+\begin{scope}[shift={(\x,0)}]
+\draw[navy,->](0,-1.03)--(0,1.16)node[above]{$z$};
+\draw[navy,->](0,0)--(2.9,0)node[right]{$r$};
+\ifdim\x pt=0pt
+\foreach \a in {-24,-12,12,24}{\draw[water,thick](0,0)--(\a:2.48);}
+\fill[clay](0,0)circle(1.7pt)node[left]{$z_*$};
+\node[anchor=west] at (3.4,.42){\bfseries\what};
+\node[anchor=west] at (3.4,-.31){$(z-z_*)/r$ fixed};
+\else
+\foreach \a in {.42,.93,1.44,1.95,2.46}{\draw[water,thick](\a,-1.03)--(\a,1.03);}
+\node[anchor=west] at (3.4,.42){\bfseries\what};
+\node[anchor=west] at (3.4,-.31){$r$ fixed};
+\fi
+\end{scope}}
+\node[navy] at (6.4,-1.6){Meridian sections of candidate tilt levels in the axial and radial cases};
+\end{tikzpicture}

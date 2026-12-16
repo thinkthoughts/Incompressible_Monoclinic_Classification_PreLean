@@ -1,0 +1,15 @@
+F0_shell    |FN1| = 1.19958897   |FN2| = 0.81532904
+F0_polar    |FN1| = 1.22000000   |FN2| = 1.22000000
+F1          |FN1| = 1.46803934   |FN2| = 1.17410392
+F2          |FN1| = 0.85340061   |FN2| = 1.03879014
+F3          |FN1| = 1.14442046   |FN2| = 1.38184551
+F4          |FN1| = 1.16199362   |FN2| = 1.16199362
+F5          |FN1| = 1.45757565   |FN2| = 1.49007531
+F0          |FN1| = 1.23230139   |FN2| = 0.91093571
+F5_zero     |FN1| = 1.14756674   |FN2| = 0.93118956
+Nine maps, 27 grid points plus the ring per map. Position, physical gradient, determinant, two tangent images and oriented unit normal agree within 3e-12.
+Values above at the ring, before projection. This numerical check concerns the illustrations only.
+Common square. Five grids, unit Jacobians and strain traces checked at 25 nodes each.
+Figure 15. Six pairs of maps checked at 125 nodes per map against the caption constants. Volume ratios agree to 1e-8.
+Regenerated Figures 4 and 27 with their cofactor, proper rotation, length, obliquity and cross product assertions.
+Figure 14. Four possible tips per example. The two directions in the first circle are not the stress eigenlines.

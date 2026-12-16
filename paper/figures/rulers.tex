@@ -1,0 +1,18 @@
+\begin{tikzpicture}[font=\small,>=Stealth]
+\foreach \a in {10,52}{\draw[gray](0,0)--(\a:3.9);}
+\foreach \r in {2,3.6}{\draw[water,thick](0:\r) arc(0:65:\r);\draw[line width=2pt,clay](10:\r) arc(10:52:\r);}
+\draw[navy,->](10:.72)arc(10:52:.72);
+\node at (31:1.27){$\dd\theta$};\node[anchor=west] at (29:3.72){$r\,\dd\theta$};
+\begin{scope}[shift={(8.35,1.56)}]
+\draw[water] (0,0) circle(1.81);
+\draw[navy!75](0,-1.85)--(0,2.06) node[above]{$z$};
+\draw[water] (0,.905) ellipse(1.568 and .32);
+\draw[clay,line width=1.7pt](1.568,.905)arc(0:-44:1.568 and .32);
+\draw[water,line width=1.7pt](30:1.81)arc(30:4:1.81);
+\draw[navy](0,0)--(30:1.81) node[midway,below]{$r$};
+\draw[clay] (0,.905)--(1.568,.905);
+\draw[clay,thin] (.86,.905)--(1.45,1.55)--(1.9,1.55) node[right]{$r\sin\phi$};
+\draw[navy](30:.47)arc(30:90:.47);\node[inner sep=.6pt,fill=white] at (59:.69){$\phi$};
+\node[right,water]at (1.84,.28){$r\,\dd\phi$};
+\end{scope}
+\end{tikzpicture}

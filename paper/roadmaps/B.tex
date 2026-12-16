@@ -1,0 +1,32 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries No twist, no shear}\\[-.5pt]Each leaf is umbilic.};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (-3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r1c0) at ([yshift=-13pt]floor0.south -| c10) {{\bfseries Planar leaves}\\[-.5pt]Can their normals turn?};
+\coordinate (c11) at (3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r1c1) at ([yshift=-13pt]floor0.south -| c11) {{\bfseries Spherical leaves}\\[-.5pt]Can their centers move?};
+\node[fit=(r1c0)(r1c1),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\draw[road arrow] (r1c1.north |- r0c0.south) -- (r1c1.north);
+\coordinate (c20) at (-3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r2c0) at ([yshift=-13pt]floor1.south -| c20) {{\bfseries Trace pressure}\\[-.5pt]Parallel or meridional planes.};
+\coordinate (c21) at (3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r2c1) at ([yshift=-13pt]floor1.south -| c21) {{\bfseries Trace pressure}\\[-.5pt]Concentric spheres.};
+\node[fit=(r2c0)(r2c1),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r1c0.south) -- (r2c0.north);
+\draw[road arrow] (r1c1.south) -- (r2c1.north);
+\coordinate (c30) at (-3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r3c0) at ([yshift=-13pt]floor2.south -| c30) {{\bfseries Trace-free pressures}\\[-.5pt]Rule out meridional marking.};
+\coordinate (c31) at (3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r3c1) at ([yshift=-13pt]floor2.south -| c31) {{\bfseries Trace-free pressures}\\[-.5pt]Rule out spherical marking.};
+\node[fit=(r3c0)(r3c1),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r2c0.south) -- (r3c0.north);
+\draw[road arrow] (r2c1.south) -- (r3c1.north);
+\coordinate (c40) at (0.000,0);
+\node[road return,anchor=north,text width=14.550cm] (r4c0) at ([yshift=-13pt]floor3.south -| c40) {{\bfseries Remaining geometry: Parallel planes}\\[-.5pt]The normal is constant. Apply the conditional classification in \appFull{A}.};
+\node[fit=(r4c0),inner sep=0pt] (floor4) {};
+\draw[road arrow] (r3c0.south) -- (r3c0.south |- r4c0.north);
+\draw[road arrow] (r3c1.south) -- (r3c1.south |- r4c0.north);
+\end{tikzpicture}

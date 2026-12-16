@@ -1,0 +1,26 @@
+32 review items match revised source lines and reference points.
+All 685 previous keys carried forward.
+Author, affiliation, email link, proposed status, law count, and current inclination locator confirmed.
+All four retitled entries occur in the TeX contents and PDF outline. All colon titles in the outline checked.
+Two Part V sections, seven subsections and nine nested headings agree in the linked contents, outline and address register.
+Legacy ap calls and double prefixes absent. Linked range endpoints ordered.
+Opening split, rank explanation, Table 12 details, and polar sampling pair checked.
+Within tab:rigid-routes on p. 84 8 appendix destinations including repetitions checked.
+Within road:pressure_grid on p. 95 2 appendix destinations including repetitions checked.
+Within road:obstruction on p. 100 1 appendix destinations including repetitions checked.
+Within road:paths on p. 85 5 appendix destinations including repetitions checked.
+Within fig:rank-chain on p. 105 5 appendix destinations including repetitions checked.
+Within fig:gallery on p. 116 2 appendix destinations including repetitions checked.
+Within road:case_tree on p. 131 12 appendix destinations including repetitions checked.
+Within road:case1 on p. 132 5 appendix destinations including repetitions checked.
+Within road:geometry_bridge on p. 172 7 appendix destinations including repetitions checked.
+Within road:dimension_path on p. 111 6 appendix destinations including repetitions checked.
+Within road:algebra on p. 189 5 appendix destinations including repetitions checked.
+Within tab:drivers on p. 336 10 appendix destinations including repetitions checked.
+p. 85 measured body-to-guide separation 37.11 pt.
+These checks cover explicit editorial targets. Serial punctuation elsewhere requires contextual reading.
+All six sections of Part VI and assembly in Section 37 agree with the linked contents and outline.
+Seven Part VI headings, three linked assembly subsections, and both closing proofs checked.
+Common energy function and variable readings checked on pages 1, 6, 25, 28, and in the source of Section 24.4.
+Appendices E, F, G end with their conclusions. F.2 and G.1 titles agree. Algebraic module opens on p. 189.
+Fresh openings for contents, Sections 1 and 2, all eight parts, and all twelve appendices.

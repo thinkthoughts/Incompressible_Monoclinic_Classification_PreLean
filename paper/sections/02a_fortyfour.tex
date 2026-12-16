@@ -1,0 +1,150 @@
+\clearpage
+\subsection{An experiment with 44 laws}\label{sec:shorttest}
+How often must we change the energy on the same block? Start with the difference of the two squared lengths and the coupling of the marks. Both stresses kill the normal. We shall see that they have no common eigenline in the plane.
+
+For this proof only, use the following letters for linear forms in the independent arguments of the law,
+\[
+ H=y_4-y_6,\qquad K=y_8,\qquad U=y_4+y_6,\qquad L=y_1+y_5,
+ \qquad Z_t=y_1+tU+\tfrac12t(t-1)y_9 .
+\]
+In particular $Z_0=y_1$, $Z_1=y_1+U$, and $Z_2=y_1+2U+y_9$. The second difference $Z_2-2Z_1+Z_0$ recovers $y_9$.
+
+\begin{theorem}[Forty-four laws]\label{fortyfour}
+On the fixed current ball, for a smooth incompressible placement and two smooth labelled lines with $0<q^2<1$, universal equilibrium is equivalent to equilibrium for the 44 laws in Table~\ref{tab:fortyfour}. Each law may have its own pressure. The reference angle may vary.
+\end{theorem}
+
+\readmark{tab:fortyfour}\begin{table}[tb]\recordfloat{tab:fortyfour}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}l L r@{}}\toprule
+Law for each $d$&Linear forms $d$&Laws\\\midrule
+$d$&$y_1,\ y_2,\ y_4,\ y_5,\ y_6,\ y_7,\ y_8$&7\\\midrule
+$d^2/2$ and $d^3/6$&$H,\ K,\ H+K,\ H-K$&8\\
+$d^2/2$ and $d^3/6$&$Z_0,\ Z_0+H,\ Z_0-H,\ Z_0+K,\ Z_0-K,\ Z_0+H+K$&12\\
+$d^2/2$ and $d^3/6$&$Z_t,\ Z_t+H,\ Z_t+K$ for each $t=1,2$&12\\
+$d^2/2$ and $d^3/6$&$L,\ L+H$&4\\\midrule
+$d^2/2$&$Z_3=y_1+3U+3y_9$&1\\\bottomrule
+\end{tabularx}
+\caption{Use $d^m/m!$ for each indicated degree $m$. For instance the corner $Z_0+H+K$ gives the square and cube of $y_1+y_4-y_6+y_8$ divided by two and six. No additional isotropic tests are required.}\label{tab:fortyfour}\end{table}
+
+These $7+19+18=44$ laws are fixed in advance. We make no claim of minimality. First the cubics locate five reading gradients. Then we reconstruct the strain in Gram axes, using two circles to settle the remaining readings. Finally the squares locate the forces and continuity gives equilibrium everywhere. To use the result, turn to Part~\ref{part:classification-overview}.
+
+\subsection{The direction of variation}\label{sec:centres}
+For $d=\sum_j d_j y_j$ write
+\[
+ s_d=d(\mathcal I),\qquad g_d=\nabla s_d,\qquad T_d=\sum_j d_jT_j,\qquad f_d=\Div T_d .
+\]
+Assume the listed balances. Each $f_d$ is a gradient by the seven linear laws and $T_9=0$. For any of the eighteen forms tested with both powers we therefore also have equilibrium for $(d-c)^3/6$ for any \emph{constant} $c$. Indeed this is $d^3/6-cd^2/2+c^2d/2$ up to a constant. Choose $c=s_d(x_0)$. The calculation for $y_4$ now gives, at $x_0$,
+\begin{equation}\label{shortcubic}
+ \mathcal P(d):=g_d\times (T_d g_d)=0 .
+\end{equation}
+Thus whenever this reading changes, its gradient is an eigenvector of its stress. Can we choose such vectors linearly?
+
+\begin{lemma}[A semicircle of stresses]\label{semicircle}
+Let $M(h,k)=hS_0+kR_0$ be a linear family of real symmetric plane matrices with negative determinant for every $(h,k)\ne(0,0)$. If a linear plane vector $p(h,k)$ is an eigenvector of $M(h,k)$ whenever $p(h,k)\ne0$, then $p$ vanishes identically.
+\end{lemma}
+\begin{proof}
+If the image is a line, every matrix preserves that line, by continuity also at parameters with $p=0$. Some nontrivial combination of $S_0,R_0$ would then kill the line. If the image is the plane, follow $(h,k)$ round a unit semicircle. The eigenvalue $p\cdot Mp/|p|^2$ is continuous and never zero. At the other end both $M$ and $p$ have changed sign. The eigenvalue has consequently reversed sign, which is impossible.
+\end{proof}
+
+\par\lead{Two stresses confined to the plane.}
+Here $S_0=T_H$, $R_0=T_K$ denote stresses. Write $A$ for the matrix with columns $a_1,a_2$ in the Gram pair $u,v$. Thus $A$ is upper triangular with positive diagonal entries. Table~\ref{tab:channels} gives
+\[
+ (hS_0+kR_0)|_P=A\begin{pmatrix}2h&qk\\qk&-2h\end{pmatrix}A\T,\qquad
+ \det\big((hS_0+kR_0)|_P\big)=-(\det A)^2(4h^2+q^2k^2).
+\]
+The two matrices have no common eigenline in $P$ by the first argument of the lemma. In space their only common eigenline is the normal, since each kills $n$ and is invertible on $P$.
+
+\begin{lemma}[Five readings]\label{fivegrad}
+The gradients of $I_1,I_4,I_6,I_8,I_9$ are normal to $P$. At a particle where $Bn$ is oblique to $n$ they all vanish.
+\end{lemma}
+\begin{proof}
+Each component of $\mathcal P(hH+kK)$ is a homogeneous cubic in $h,k$. The tests at $H,K$ kill the pure cubes. Those at $H+K,H-K$ kill the two mixed coefficients. Thus the identity holds for all $h,k$. Projecting the eigenvector condition onto $P$ and applying Lemma~\ref{semicircle} gives
+$g_H=\alpha n$ and $g_K=\beta n$.
+
+Now add $Z_0$. The cubic part in $h,k$ of $\mathcal P(Z_0+hH+kK)$ has just vanished. Of the six tests in this row, the centre gives the constant term. The opposite pairs along the two axes give the linear and pure quadratic terms. The corner $(1,1)$ gives the remaining mixed term. Thus this polynomial too vanishes identically.
+
+Write $b=(g_{Z_0})_P$, $v_0=(T_1 n)_P=2(Bn)_P$, with the subscript denoting orthogonal projection. Put $a=h\alpha+k\beta$. The new gradient is $g_{Z_0}+an$ and the added stress kills $n$. Hence the degree-two part is
+\[
+             a\,n\times\big(a v_0+(hS_0+kR_0)b\big)=0 .
+\]
+If $(\alpha,\beta)\ne(0,0)$, cancel the nonzero polynomial $a$. The bracket lies in the plane, so $S_0b=-\alpha v_0$ and $R_0b=-\beta v_0$. The combination $\beta S_0-\alpha R_0$ kills $b$ and is invertible on $P$. Thus $b=0$ and $v_0=0$. Hence at a nonprincipal particle $\alpha=\beta=0$. This also covers the case in which only one coefficient was initially zero.
+
+For each $t=0,1,2$ compare $Z_t,Z_t+H,Z_t+K$. The three gradients have the same projection onto $P$. At a principal particle the stresses preserve $P$. A nonzero projection would be an eigenvector of all three plane blocks and hence of their differences $S_0,R_0$. At a nonprincipal particle the three gradients actually coincide. A nonzero common gradient would be an eigenvector of both differences in space, hence normal. But $(T_{Z_t}n)_P=2(Bn)_P\ne0$ there. This settles $Z_0,Z_1,Z_2$. Recover $U=Z_1-Z_0$, $y_9=Z_2-2Z_1+Z_0$, and the two squared lengths from $U,H$.
+\end{proof}
+
+\subsection{Reconstruction of the mixed strain column}\label{sec:turn}
+How much of $B$ do the five readings determine? Use Gram axes $u,v,n$. The sign of $q$ is locally fixed, so $I_9$ determines $q$ on this choice of representatives. The diagonal entries of $A\T A$ are $I_4,I_6$ and the other entry is $I_8/q$. Thus we know $A$ by Section~\ref{sec:gram}. Since $a_i\cdot B^{-1}a_j=N_i\cdot N_j$, we also know the positive plane matrix $D_0$ defined by
+\[
+ D_0^{-1}=(B^{-1})_{PP}
+       =A^{-\mathsf T}\begin{pmatrix}1&q\\q&1\end{pmatrix}A^{-1}.
+\]
+Let $z=(Bn)_P$ and $\mu=n\cdot Bn>0$. Eliminating the last row and column of $B$ gives $B_{PP}-zz\T/\mu=D_0$. Using $\det B=1$ and then $\tr B=I_1$ yields
+\begin{equation}\label{tipblock}
+ B=\begin{pmatrix}D_0+zz\T/\mu&z\\z\T&\mu\end{pmatrix},
+ \qquad \mu=1/\det D_0,\qquad |z|^2=\mu(I_1-\tr D_0-\mu).
+\end{equation}
+On a principal patch $z=0$. Every reading and every stress matrix in this frame is then a smooth function of the five readings. Elsewhere we have found the length of $z$. Can its direction change relative to the marks?
+
+\begin{lemma}[The direction of the mixed column]\label{tip}
+On the open nonprincipal set all readings are locally constant.
+\end{lemma}
+\begin{proof}
+There $A,q,D_0,\mu,|z|$ are constant on a small connected neighbourhood by Lemma~\ref{fivegrad}. Recall the last pair of cubics, for $L=y_1+y_5$ and $L+H$. Both gradients equal $\nabla I_5$. If this vector is nonzero somewhere, shrink the neighbourhood so it stays nonzero. By \eqref{shortcubic} it is an eigenvector of $T_L$ and of the difference $S_0$. It cannot be normal, since Table~\ref{tab:channels} gives
+\[
+              (T_Ln)_P=2(I_P+a_1a_1\T)z\ne0 ,
+\]
+where $I_P$ is the identity on $P$ and $a_1$ is written in plane components. It must therefore lie along one of the two fixed plane eigenlines of $S_0$ in Gram coordinates. By symmetry of $T_L$ that line is perpendicular to $(T_Ln)_P$. The map $I_P+a_1a_1\T$ is fixed and invertible, leaving at most two possible lines for $z$.
+
+Each line cuts the fixed circle in just two points (Figure~\ref{fig:tipcircle}). Continuity now fixes $z$ in Gram coordinates. Thus \eqref{tipblock} makes $I_5=a_1\cdot Ba_1$ constant, contradicting our supposition.
+
+\readmark{fig:tipcircle}\begin{figure}[tb]\recordfloat{fig:tipcircle}\centering\input{figures/tipcircle}
+\caption{The tip of $z$ in moving Gram axes. At left the \inkword{clay}{rust} lines are the allowed directions of $z$. The vector $(I_P+a_1a_1\T)z$ is perpendicular to a possible eigenline for $\nabla I_5$. At right $z\cdot u=\pm c$ fixes the absolute projection. Only the marked intersections remain.}\label{fig:tipcircle}\end{figure}
+
+We now know $I_5$ is constant. This time use
+\[
+             I_5=a_1\cdot D_0a_1+(a_1\cdot z)^2/\mu .
+\]
+The same circle meets at most two parallel lines, with finitely many intersections even at tangency or when the two lines coincide. Again $z$ is constant. Formula~\eqref{tipblock} now fixes all readings, including $I_2$ and $I_7$.
+\end{proof}
+
+\subsection{Force directions from the square tests}\label{sec:squareforce}
+Call a point \emph{regular} if at least one reading has nonzero differential there. The regular set is open and by Lemma~\ref{tip} it is principal. All reading gradients are normal there by \eqref{tipblock} and Lemma~\ref{fivegrad}. Take a reading with nonzero differential as one local coordinate $s$ in a small product box. Its connected level sheets have tangent plane $P$. Every reading is constant on each sheet, so $\mathcal I=\iota(s)$ for a smooth curve $\iota$. The stress components in the Gram frame also depend only on $s$. In particular $T_dn=\lambda_d(s)n$.
+
+For a tested square $d^2/2$ the force density is
+\[
+ \Div(s_d T_d)=s_d f_d+T_d g_d
+             =s_d f_d+\lambda_d(s)s_d'(s)\nabla s .
+\]
+The last term is the gradient of a primitive in $s$. Since $\curl f_d=0$, taking the curl leaves
+\begin{equation}\label{shortsquare}
+                    s_d'(s)\,\nabla s\times f_d=0 .
+\end{equation}
+Which forces can we locate without knowing which readings change?
+
+\begin{lemma}[Three plane forces]\label{normalforces}
+At every regular point $f_H,f_K,f_U$ are normal to the plane. Equivalently $f_4,f_6,f_8$ are normal there.
+\end{lemma}
+\begin{proof}
+If $g_H,g_K$ are not both zero, at most one of $H,K,H+K,H-K$ has zero gradient. Two independent remaining forms in \eqref{shortsquare} give normal $f_H,f_K$. For each $t=0,1$ at least one of $Z_t,Z_t+H,Z_t+K$ has nonzero gradient. Subtracting the known normal forces as necessary gives normal $f_{Z_t}$ and hence normal $f_U=f_{Z_1}-f_{Z_0}$.
+
+Suppose both $g_H,g_K$ vanish. Some $g_{Z_t}$ for $t=0,1,2$ is nonzero, since otherwise all five differentials in Lemma~\ref{fivegrad} vanish and \eqref{tipblock} contradicts regularity. Its two shifts by $H,K$ have this same nonzero gradient. Subtracting forces again gives normal $f_H,f_K$.
+
+Here the final square, $Z_3^2/2$, earns its place. The reading of the reference angle contributes to a gradient but $T_9=0$. Consequently
+\[
+ (f_{Z_t})_P=(f_1)_P+t(f_U)_P,\qquad
+ g_{Z_t}=g_{Z_0}+t g_U+\tfrac12t(t-1)\nabla I_9 .
+\]
+If $(f_U)_P\ne0$, the first expression vanishes at most once among $t=0,1,2,3$. By \eqref{shortsquare} the second must then vanish at least three times. Being quadratic at most, it vanishes identically. This contradicts the nonzero gradient just found.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{fortyfour}]
+Necessity is immediate. For sufficiency, work first in a regular box. The tensors $T_H,T_K,T_U$ span the symmetric plane tensors. Indeed the marks are independent, $q\ne0$, and we have the difference and sum of their dyads and their symmetric product. Match the normal entry of $T_j$ and expand its plane block to obtain
+\[
+ T_j=\lambda_j I+\sum_{d\in\{H,K,U\}} b_{jd}T_d,\qquad
+ f_j=\lambda_j'\nabla s+\sum_{d\in\{H,K,U\}} b_{jd}f_d .
+\]
+The coefficients are smooth functions of $s$ in Gram coordinates and $T_d\nabla s=0$ for these three terms. Thus each $f_j$ is normal by Lemma~\ref{normalforces} and conservative by the linear tests.
+
+For any smooth law, the first sum $\sum_j W_j f_j$ in the force of Proposition~\ref{finite} has zero curl since each $\nabla W_j$ is normal. The second sum $\sum_{j,k} W_{jk}T_j\nabla I_k$ is a function of $s$ times $\nabla s$, hence a gradient. On any open set without regular points all readings are locally constant and the linear laws suffice. These regions together are dense. Continuity gives zero curl everywhere and the ball gives a pressure for this law.
+\end{proof}
+
+The 44 tests recover every isotropic balance. What does this tell us about the placement?

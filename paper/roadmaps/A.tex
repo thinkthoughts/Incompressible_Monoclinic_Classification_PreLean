@@ -1,0 +1,36 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries Zero twist and straight normal trajectories}\\[-.5pt]Conditional hypothesis; all three pressure equations.};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r1c0) at ([yshift=-13pt]floor0.south -| c10) {{\bfseries Parallel offsets}\\[-.5pt]Trace pressure and curvature evolution give a constant unordered curvature pair on each leaf.};
+\node[fit=(r1c0),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\coordinate (c20) at (-3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r2c0) at ([yshift=-13pt]floor1.south -| c20) {{\bfseries Equal curvatures}\\[-.5pt]Planes or concentric spheres. Use the independent spherical marking obstruction.};
+\coordinate (c21) at (3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r2c1) at ([yshift=-13pt]floor1.south -| c21) {{\bfseries Unequal curvatures}\\[-.5pt]Codazzi and Gauss give coaxial cylinders.};
+\node[fit=(r2c0)(r2c1),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r2c0.north |- r1c0.south) -- (r2c0.north);
+\draw[road arrow] (r2c1.north |- r1c0.south) -- (r2c1.north);
+\coordinate (c30) at (-3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r3c0) at ([yshift=-13pt]floor2.south -| c30) {{\bfseries Planes}\\[-.5pt]Integrate doubled phase using the shared polyanalytic lemma.};
+\coordinate (c31) at (3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r3c1) at ([yshift=-13pt]floor2.south -| c31) {{\bfseries Cylinders}\\[-.5pt]Determine pitch as a function of radius.};
+\node[fit=(r3c0)(r3c1),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r2c0.south) -- (r3c0.north);
+\draw[road arrow] (r2c1.south) -- (r3c1.north);
+\coordinate (c40) at (-3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r4c0) at ([yshift=-13pt]floor3.south -| c40) {{\bfseries Plane profiles or fixed polar angles}\\[-.5pt]Distinguish layerwise freedom and a fixed polar center.};
+\coordinate (c41) at (3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r4c1) at ([yshift=-13pt]floor3.south -| c41) {{\bfseries Cylinder profiles}\\[-.5pt]Free layerwise pitch.};
+\node[fit=(r4c0)(r4c1),inner sep=0pt] (floor4) {};
+\draw[road arrow] (r3c0.south) -- (r4c0.north);
+\draw[road arrow] (r3c1.south) -- (r4c1.north);
+\coordinate (c50) at (0.000,0);
+\node[road return,anchor=north,text width=14.550cm] (r5c0) at ([yshift=-13pt]floor4.south -| c50) {{\bfseries Three layouts, conditional on straightness}\\[-.5pt]\appsFull{B}{D} give straightness on the open cases. Return here after continuity.};
+\node[fit=(r5c0),inner sep=0pt] (floor5) {};
+\draw[road arrow] (r4c0.south) -- (r4c0.south |- r5c0.north);
+\draw[road arrow] (r4c1.south) -- (r4c1.south |- r5c0.north);
+\end{tikzpicture}

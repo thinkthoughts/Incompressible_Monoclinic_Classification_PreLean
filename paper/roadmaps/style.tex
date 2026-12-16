@@ -1,0 +1,31 @@
+% Native text, ordinary upright type, and separate, editable TikZ paths.
+\usetikzlibrary{fit}
+\tikzset{
+ road box/.style={rounded corners=3pt,draw=teal!60,line width=.55pt,fill=wash!48,
+ align=flush center,inner xsep=5pt,inner ysep=4pt,outer sep=0pt,font=\fontsize{9.4}{11.1}\selectfont,text=navy},
+ road branch/.style={road box,fill=white,draw=navy!55},
+ road return/.style={road box,fill=teal!12,draw=teal,line width=.8pt},
+ road arrow/.style={-{Stealth[length=3.8pt,width=3.8pt]},line width=.65pt,draw=teal!88!black,shorten <=1.4pt,shorten >=1.5pt},
+ road rule/.style={line width=.65pt,draw=teal!88!black},
+ road heading/.style={font=\bfseries\fontsize{13}{15}\selectfont,text=navy,anchor=west,inner sep=0pt},
+}
+\newcommand{\roadtitle}[1]{\par\noindent{\color{teal}\rule{2pt}{1.2ex}}\hspace{.6em}{\large\bfseries\color{navy}#1}\par\nobreak\smallskip}
+\newcommand{\roadplate}[2]{\begin{minipage}{\linewidth}\hypertarget{road:#1}{}\roadtitle{#2}\centering\input{roadmaps/#1.tex}\end{minipage}}
+
+% Keep the legend, vector artwork and reading paragraph together.
+\newcommand{\roadpanel}[1]{%
+  \par\addvspace{10pt}\noindent
+  \begingroup\setlength{\fboxsep}{8pt}\setlength{\fboxrule}{.45pt}%
+  \fcolorbox{teal!60}{white}{%
+    \begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+    #1\end{minipage}}%
+  \endgroup\par\addvspace{10pt}}
+
+% Register an unnumbered guide while its appendix opens. Blocking top floats
+% on the current page leaves the opening prose free to fill that page.
+\makeatletter
+\newenvironment{appendixroadmap}[1]{%
+  \readmark{road:#1}\par\suppressfloats[t]\begin{figure}[t]%
+  \recordfloat{road:#1}%
+}{\end{figure}}
+\makeatother

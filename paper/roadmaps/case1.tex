@@ -1,0 +1,34 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries Case 1: Zero twist}\\[-.5pt]Material surfaces exist, but their normals might turn.};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r1c0) at ([yshift=-13pt]floor0.south -| c10) {{\bfseries \appFull{A}: If normals are straight}\\[-.5pt]Parallel distance surfaces. Curvature and phase determine the three markings.};
+\node[fit=(r1c0),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\coordinate (c20) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r2c0) at ([yshift=-13pt]floor1.south -| c20) {{\bfseries What remains to be established?}\\[-.5pt]Straightness on a no-twist neighborhood; use shear and force directions.};
+\node[fit=(r2c0),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r2c0.north |- r1c0.south) -- (r2c0.north);
+\coordinate (c30) at (-5.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r3c0) at ([yshift=-13pt]floor2.south -| c30) {{\bfseries Case 1.1: \appShort{B}}\\[-.5pt]Zero shear. Constant normal.};
+\coordinate (c31) at (0.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r3c1) at ([yshift=-13pt]floor2.south -| c31) {{\bfseries Case 1.2: \appShort{C}}\\[-.5pt]Nonzero shear; purely normal forces. Straight trajectories.};
+\coordinate (c32) at (5.000,0);
+\node[road branch,anchor=north,text width=4.460cm] (r3c2) at ([yshift=-13pt]floor2.south -| c32) {{\bfseries Case 1.3: \appShort{D}}\\[-.5pt]Tangential forces. Exclude both auxiliary profiles.};
+\node[fit=(r3c0)(r3c1)(r3c2),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r3c0.north |- r2c0.south) -- (r3c0.north);
+\draw[road arrow] (r3c1.north |- r2c0.south) -- (r3c1.north);
+\draw[road arrow] (r3c2.north |- r2c0.south) -- (r3c2.north);
+\coordinate (c40) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r4c0) at ([yshift=-13pt]floor3.south -| c40) {{\bfseries Assemble the continuous straightness identity}\\[-.5pt]Extend across the transition sets. No case assumes straightness before proving it.};
+\node[fit=(r4c0),inner sep=0pt] (floor4) {};
+\draw[road arrow] (r3c0.south) -- (r3c0.south |- r4c0.north);
+\draw[road arrow] (r3c1.south) -- (r3c1.south |- r4c0.north);
+\draw[road arrow] (r3c2.south) -- (r3c2.south |- r4c0.north);
+\coordinate (c50) at (0.000,0);
+\node[road return,anchor=north,text width=14.550cm] (r5c0) at ([yshift=-13pt]floor4.south -| c50) {{\bfseries Return to the conditional result in \appFull{A}}\\[-.5pt]Parallel planes or coaxial cylinders with the three permitted markings.};
+\node[fit=(r5c0),inner sep=0pt] (floor5) {};
+\draw[road arrow] (r5c0.north |- r4c0.south) -- (r5c0.north);
+\end{tikzpicture}

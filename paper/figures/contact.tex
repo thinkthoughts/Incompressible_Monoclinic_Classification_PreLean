@@ -1,0 +1,17 @@
+\begin{tikzpicture}[font=\small,>=Stealth,x=1.07cm]
+\begin{scope}[shift={(7.55,0)}]
+\foreach \i in {0,...,7}{
+\pgfmathsetmacro{\dx}{.13*\i}
+\pgfmathsetmacro{\dy}{.2*\i}
+\fill[teal!8] plot[domain=-2.35:2.35,samples=51] (\x+\dx,{.2*\x*\x+\dy-1.2}) -- plot[domain=2.35:-2.35,samples=51](\x+\dx+.13,{.2*\x*\x+\dy-1})--cycle;
+\draw[teal!42] plot[domain=-2.35:2.35,samples=51] (\x+\dx,{.2*\x*\x+\dy-1.2});}
+\foreach \x in {-2.35,-1.8,-1.2,-.6,0,.6,1.2,1.8,2.35}{\draw[teal!42] (\x,{.2*\x*\x-1.2})--++(1.04,1.6);}
+\draw[navy,thick,->] (.52,-.4)--++(.74,1.14)node[above,align=center,yshift=5pt]{Transverse direction};
+\end{scope}
+\foreach \x/\lab in {0/{Base curve through the mark},7.55/{Germ of a surface}}{
+\begin{scope}[shift={(\x,0)}]
+\draw[water,very thick] plot[domain=-2.35:2.35,samples=61] (\x+.52,{.2*\x*\x-.4});
+\fill[clay] (.52,-.4)circle(2.9pt);
+\node[navy] at (.52,-1.69){\lab};
+\end{scope}}
+\end{tikzpicture}

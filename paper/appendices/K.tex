@@ -1,0 +1,393 @@
+\clearpage
+\paperappendix{Case 2.2 --- Twist with shear: Dimension at the nilpotent contact}\label{app:K}\crumb{Appendix K / Case 2.2 / Nilpotent contact}
+\smallmap{K}{The fork classifies departures. The proof of the last stationary exclusion in \S\ref{s:U18} uses the order comparison from the moving cylinder in \S\ref{s:U15}.}
+At the last mark every linearized motion is nilpotent. How can we recognize the first departure if no eigenvalue distinguishes it?
+
+\proofentry{\appFull{I} and \appFull{J} force a full stationary lift at $A_0(0)$.}{One component as in the conventions on p.~\pageref{guide:contact} of dimension $n\ge2$ after removing the two group directions.}{The sliced dimension through the full lift of $A_0(0)$ is at most one.}{This is the last compulsory contact of a component of full dimension at least four.}{$S_*$ denotes the signed mark. Weights here measure deviations from that mark. $x$ and $u$ are local readings, independent of their earlier use for a particle and a director.}
+\dependencies{The regular graph of \hyperref[unit:G]{\S\S\ref*{s:G2}--\ref*{s:J10}}, the comparison families, two integer identities, and the incidence conclusion of \hyperref[unit:P]{\S\S\ref*{s:S3}--\ref*{s:T9}}.}
+
+
+\begingroup
+\providecommand{\RRR}{\mathsf R}
+\renewcommand{\LL}{\mathsf L}
+\subsection{The last mark in signed coordinates}\label{s:U2}
+By \sref{N18} and \hyperref[unit:P]{\S\S\ref*{s:S3}--\ref*{s:T9}} the same component reaches a full lift of $A_0(0)$. Keep the signed coordinates of \sref{M3} and the graph equations of \sref{K4}. Write $H=e_1+\ii e_2$, $G=e_1-\ii e_2$, $T=\ii e_3$.
+Fix $S_0=1/2,S_8=1$, transverse to $E,Z$. Bars denote projection along these two fields. Use the completed recorded image of one normalized incoming germ, as in \hyperref[unit:L]{\S\S\ref*{s:T11}--\ref*{s:T27}}. This is a domain of dimension $n$, by the local product, finiteness, and excellence. Equivalently take the quotient of the formal record ring by its kernel in that completed domain upstairs. The twist reading $d=S_0+S_4=-\tau$ is nonzero in the domain. Only the two horizontal derivations are initially required to descend on every reading.
+
+\subsection{A choice of weights}\label{s:U3}
+Write $\Delta=S-S_*$, where the signed mark $A_0(0)$ is
+\[
+\begin{split}
+ S_*={}&(1/2,-1/2,0,-1/2,-1/2,0,0,0,1,\\
+ &0,-1,0,-1,1,0,0,0,0,\ 0,2,2,0,0,0).
+\end{split}
+\]
+Use the following local letters, independent of the earlier state blocks.
+\[
+\begin{aligned}
+ b&=\Delta_2,& x&=\Delta_1-\Delta_3,& h&=\Delta_9,& y&=\Delta_{17},\\
+ u&=\Delta_5-b,& L&=\Delta_1+\Delta_3+\Delta_4,& d&=\Delta_4,& w&=S_{23},\\
+ p&=2b+2\Delta_5-\Delta_6-\Delta_7,&&
+ j=-2b+2\Delta_5+\Delta_6-\Delta_7 .
+\end{aligned}
+\]
+Put $r=G w/2$ using the \emph{unsliced} polynomial. Use the weights in Table~\ref{tab:nilweights}.
+\readmark{tab:nilweights}\begin{dataresult}{nilweights}{Weights assigned to the local coordinates at zero spin.}
+\[
+\begin{array}{c|rrrrrrrrrrr}
+ a& b&x&h&y&u&p&L&d&w&j&r\\\hline
+ \nu&1&2&2&2&3&3&4&4&2&5&5 .
+\end{array}
+\]
+\end{dataresult}
+These are local state coordinates. In particular the letter $u$ in all the following calculations denotes the scalar reading above. The choice makes the opposite horizontal velocity of $w$ visible early. It also puts the two free readings $y,w$ at equal weight.
+
+\sub{Why these are generators}
+Write $R=f'(S_*)$, $A_H=H'(S_*)$, let $J$ select slots $0,8$ and $C$ be the linearization of the eleven readings. The rows $R A_H^i$ for $0\le i\le4$ together have rank eleven. They vanish to first order on the tangent space because $H$ vanishes at the mark and the unsliced equations hold before projection. Adjoin $J$ and take a kernel matrix $U$, normalized by $CU=1_{11}$. This is possible by exact row reduction. Thus $\Delta=Ua$ modulo the square of the maximal ideal, and the eleven readings generate by completeness. This calculation permits further relations among them.
+
+\subsubsection{Solving for the recorded state}\label{s:U4}
+Let $O=(ES_*,ZS_*)$. The matrix
+\[
+ B=\begin{pmatrix}
+ A_H&O&-U\\ R&0&0\\ J&0&0\\ C&0&0
+ \end{pmatrix}
+\]
+has size $53\times37$ and rank 37. Select the first independent rows in order and invert. At each stage solve for $(\Delta,\alpha,\beta,V)$ from
+\[
+ (H+\alpha E+\beta Z)S=UV+\partial_a(\Delta-Ua)V,
+ \quad f=0,\quad J\Delta=0,\quad a(S)=a .
+\]
+On the incoming ring $V=\ol H a$. The term with $\partial_a$ differentiates the chosen series representing the nonlinear remainder.
+
+\sub{Why the recursion works on a singular ring}
+In ordinary degree one the velocity is $Ma$ with
+$M=C(1-O(JO)^{-1}J)A_HU$ nilpotent. In ordinary degree $k\ge2$ the only delayed term involving an unknown degree-$k$ remainder is its differentiation by $Ma$. This operator on homogeneous degree $k$ is nilpotent. After using the fixed left inverse of $B$, it is composed with a constant matrix on the output slots, which commutes with that differentiation. Hence the identity minus the resulting operator is invertible.
+
+This also proves agreement on the actual ring. If the series agree through order $k-1$, the discrepancies in the next maximal-ideal layer solve the same homogeneous system, with the nilpotent derivation induced there. They vanish. The unused rows are therefore actual relations, even when the representative series away from the incoming ring depend on the chosen pivots.
+
+For example, the degree-one restriction on any such germ follows already from $R A_H^i$ and the slice. All higher steps use only the projected motion on the quotient and the linear inverse just described.
+
+The same argument applies on any of the exact comparison families below, with their own generators and the same linear bound. Thus the series simultaneously represent their states and the residuals vanish there too.
+
+\subsubsection{What survives on the cone}\label{s:U5}
+Compute by weight through ten. In the differentiated nonlinear term a velocity of weight $i$ in slot $k$ multiplies the derivative of a state part of weight $m-i+\nu_k$ at output weight $m$. Every nonzero such velocity has $i>\nu_k$, verified successively. The derivative of the nonlinear remainder uses only state parts of weight strictly greater than $\nu_k$. This gives the same solve ordered by weight. Beyond the largest slot weight an early velocity is impossible. Equivalently, the resulting formal recursion has the unique ordinary-degree solution of \sref{U4}.
+
+Compute $\ol G S$ by projection using $JO$. The first ten velocities follow by their linear selectors. To get the last, subtract the velocities already accounted for in the state series and apply the last row of $C$ to the remaining linear part. Its coefficient on the last column of $U$ is one. Subtract that column times this velocity and retain the unused rows. The same increasing-weight check applies. The two fields raise weight by at least one and three respectively.
+
+\sub{The cone}
+Filter the recorded ring by images of series of weight at least $k$. Its graded ring has dimension $n$. Denote the reduced affine cone by $Y$ and the induced fields by $\HH,\GG$. For the $G$ recursion the factor multiplying the unknown last velocity is $U_r$ plus terms of positive weight. The selector therefore determines the velocity successively, even if its analytic extension off the image differs from a direct derivative of $Gw/2$. The cone is pure dimensional, as seen from the extended Rees domain in \sref{U13}. In characteristic zero the derivations preserve the radical and each minimal prime. All support arguments below are on reduced components.
+
+The stacked unused rows of both solves vanish below seven. Each row through ten has a single parity. Take the rows at seven and eight, then combinations at nine and ten killing the corresponding earlier part two degrees lower. Row reduction gives lists $R_7,R_8,R_9,R_{10}$ of sizes $1,4,13,5$. Each vanishes on $Y$. They are also leading equations of actual series vanishing on all our comparisons.
+
+\subsection{Recovering a normal motion}\label{s:U6}
+Write $Q=r-3uw$. Some of the induced equations are
+\[
+\begin{aligned}
+ \HH b&=-4b^2-2h,&\HH x&=-4(bx-p+2u),\\
+ \HH h&=24b^3+12bh+2bx-3p/2+4u,&\HH y&=\HH x,\\
+ \HH u&=(2L-24bu+x^2)/4,&\HH p&=-6bp+2d,\\
+ \HH Q&=-6bQ-2dw,&\HH w&=0,\\
+ \GG b&=(2L+8bp-24bu+x^2)/8,&\GG w&=2Q .
+\end{aligned}
+\]
+For $\ol T$ on the nine readings other than $w,r$, the parts of degree zero as a derivation are $y\mapsto w$, $j\mapsto Q$, and zero elsewhere. There are no negative parts. Recover the last two velocities before using this on the cone.
+
+Differentiate the first 23 state series with these nine velocities and subtract from the specified projected normal motion. The remainder starts in weight five, with term $V_0Q$. The coefficients of $\ol T r,\ol T w$ on the other side start in weights zero and three, respectively, with
+\[
+ U_r,\qquad (p-3u)U_r-p V_0/2.
+\]
+Here $U_r$ is the last column of $U$ restricted to those entries. In slots $11,14,15,16,21,22$ the independent vector $V_0$ has entries $(3,-1,12,-4,-16,-32)/2$ and is zero elsewhere.
+
+Choose two rows distinguishing $U_r,V_0$. Cramer's rule, with determinant normalized to have first part $p$, gives a multiplied normal derivation on the recorded ring raising weight by at least three. Indeed its readings are series there and the equalities hold upstairs. This avoids assuming a normal velocity of $w$ downstairs. On $p\ne0$ divide the induced derivation by $p$.
+
+\subsubsection{Two pressure tests}\label{s:U7}
+The resulting degree-zero field $D$ on this open cone has
+\[
+ Dy=w,\qquad Dj=Q,\qquad Dw=-2Q/p,\qquad DQ=2Q
+\]
+and kills $b,x,h,u,p,L,d$. Set $v=Q/p$ and $c=w+v$. Then $Dc=0$, $Dv=2v$. Along its flow $j-pv/2$ is fixed and
+\[
+ v(s)=v(0)e^{2s},\qquad
+ y(s)=y(0)+cs-(v(s)-v(0))/2 .
+\]
+Here $s$ is only a flow parameter. Equivalently, on the cone the two coefficient equations are $Dr+(p-3u)Dw=0$ and $-pDw/2=Q$. The component contains these orbits and their algebraic limits within $p\ne0$.
+
+\sub{If $c$ is identically zero}
+The closure reaches $w=r=0$ with $p$ unchanged. This section is invariant under $\HH,\GG$ on the cone. The only less immediate check is $\GG r$, which restricts to the span of the restricted $R_8$. On the section the first certificate of \sref{U9} gives $b^2p^5=0$.
+
+On a component there with $p\ne0$ we would have $b=0$. In turn $\HH b=0$, $\HH h=0$, $\GG b=0$ give $h=0$, $u=3p/8$, $L=-x^2/2$. Then $\HH u=0$ gives $\HH p=0$, so $d=0$. But $\HH d=-px/2$ now forces $x=0$, whereas $\HH x=p$.
+
+\sub{If $c$ is generically nonzero}
+Translation of $y$ alone preserves the component. For example a complex period of $e^{2s}$ gives infinitely many shifts by $\pi\ii c$ at every such point. Their algebraic closure gives the whole line, and the polynomial identities extend by density. This argument also covers $v=0$. The reason for using the full flow is that retaining a single time value would not establish translation invariance.
+
+\subsubsection{Eliminating the translating case}\label{s:U8}
+On the open set just obtained, $[\partial_y,\HH]=-(d/4)\partial_j$. If $d$ were generically nonzero, $\partial_j$ would be tangent. Its bracket with $\HH$ is $-4\partial_L$ plus a multiple of $\partial_j$. This would make $\partial_L$ tangent. One row of $R_8$ has nonzero constant second $L$-derivative, a contradiction. Thus $d=0$ here.
+
+Take $v=0$ in the orbit closure, retaining $p\ne0$. This gives $Q=0$, and arbitrary $y$ remains available. The intersection of the component with $Q=0$ is $\HH$-invariant since $\HH Q=-6bQ$ there when $d=0$. It is translation invariant as well. On it use
+\[
+             d=0,\qquad r=3uw.
+\]
+The $\HH$-velocities of $(b,x,h,w,u,p,L,j)$ are independent of $y$ after this substitution. Take the following polynomials in those eight variables.
+\begin{itemize}[nosep]
+\item Use the restriction of $\HH d$ and the restriction of $\GG d$ at $y=0$. The latter vanishes because $d=0$ on the original invariant component.
+\item Take all coefficients in $y$ of the four restricted residual lists. Their degree in $y$ is at most two.
+\end{itemize}
+They and their successive restricted $\HH$ derivatives vanish on this intersection. The second certificate gives $p^4=0$, again impossible.
+
+\sub{Conclusion on the whole cone}
+On every reduced component we now have
+\[
+                            \boxed{p=d=0}
+\]
+by $\HH p=-6bp+2d$. This still allows higher-order twist on the actual germ. The rest of the argument addresses precisely that possibility.
+
+\subsection{Two exact certificates}\label{s:U9}
+In the first test use $(b,x,h,y,u,p,L,d,j)$, the restrictions of $R_k$ at $w=r=0$, and the two restricted derivations. In the second use the eight variables and rows of \sref{U8} and the single indicated derivation. The files \texttt{words.txt} and \texttt{words2.txt} specify the derivatives in order, starting from row-reduced bases. Multiply each resulting primitive integer row by every monomial of the complementary weight. The following are verified inclusions in the rational row spaces. See Table~\ref{tab:calcK145}.
+\readmark{tab:calcK145}\begin{dataresult}{calcK145}{Integer certificates for the two rational row-space inclusions.}
+\[
+\begin{array}{c|r|r|r|r|r}
+ \text{target}&\text{weight}&\text{columns}&\text{pivots}&B_0&k\\\hline
+ b^2p^5&17&2207&1952&91587&4821\\
+ p^4&12&368&281&14431&760
+\end{array}
+\]
+\end{dataresult}
+
+\sub{Why the integer check proves the inclusions}
+At the prime $P=1000003$, elimination selects $m$ independent rows, where $m$ is the pivot count. Solve for the target modulo $P$. Add the selected integer rows with the computed digit coefficients to cancel the residual and divide the \emph{entire} resulting vector by $P$, checking divisibility in every column. Repeat $k$ times. This gives a relation with target coefficient one modulo $P^k$.
+
+Every $(m+1)$-minor of the selected rows augmented by the target is divisible by $P^k$. A row with coefficient bit bound $a$ has Euclidean norm less than $2^{a+6}$, since the square root of the column count is below 64. The program sums these exponents to give $B_0$. The target has norm one. Hadamard's inequality bounds each minor by $2^{B_0}<P^k$. Thus every such integer minor vanishes. The selected rows are independent over the rationals by their modular minor, so the targets belong to their rational spans.
+
+The integer matrix entries are reconstructed from the ordered derivative lists in at most six base-$P$ digits. Accumulated products between carries are bounded by $2207P^2+5\cdot10^9$, within signed 64-bit range. The carry is checked at each step.
+
+The unused rows play no role in this conclusion. The calculation requires neither rank preservation of the entire matrix nor stabilization of a differential ideal.
+
+\subsubsection{Three shapes on the reduced cone}\label{s:U10}
+Retain $Q=r-3uw$. With $p=d=0$ the possibilities are
+\[
+\begin{array}{c|l}
+ \A& b=h=u=0,\quad L=-x^2/2\\
+ \mathcal C& x=-16b^2,\quad h=-2b^2,\quad u=8b^3,\quad L=-32b^4\\
+ \cT& x=u=L=0 .
+\end{array}
+\qquad j=Q=0 .
+\]
+The entries $y,w$ are unrestricted by this statement. An irreducible component on which $b=0$ has $h=u=0$, $2L+x^2=0$ by the equations in \sref{U6}. Then $\HH d=-Q/3$ and $\HH L=-4j$ successively give the assertion.
+
+\sub{A small elimination for $b\ne0$}
+Here are the exact instructions for the other chart. Use $Q$ in place of $r$ and substitute $p=d=0$ in the fields. Set $F=\HH d$ and $P_1=\GG p$ after substitution. Both vanish. For example,
+\[
+ 3F=-12Lb+288b^3x+624b^2u+96bhx+144hu-Q+12ux .
+\]
+Solve $F=0$ for $Q$ and then $P_1=0$ for $j$, with coefficients $-1/3$ and $-11b$ respectively. Differentiate before imposing these last two substitutions or normalizing $b$.
+
+Use $\HH F,\HH P_1$, the single restricted weight-seven row, the restricted weight-eight rows, and the $\HH$ derivatives of the first three entries of this list. Substitute the solutions and scale to $b=1$. Division by the first polynomial in lexicographic order $L,h,u,x,y,w$ leaves remainders independent of $y,w$. Retain the divisor. In each chart $t=x,L,u$ with $t\ne0$, adjoin $zt-1$. A rational Gr\"obner calculation gives zero remainders for the squares of
+\[
+                   x+16,\quad h+2,\quad u-8,\quad L+32 .
+\]
+If all three entries vanish we are on $\cT$. Substituting both possibilities gives $Q=j=0$. The divisions by $b$ and $t$ have now been exhausted.
+
+\subsection{Exact comparison families}\label{s:U11}
+A leading shape is an equation after passing to a graded ring. An exact comparison supplies actual identities before passing to that ring. The distinction matters when subtracting the comparison from a motion. A discarded term may be the first nonzero term of the difference.
+
+All comparisons below are families in the ambient graph equations. Their existence as real twisting solutions is neither needed nor asserted. Each has $d=0$ exactly. The first two have zero projected horizontal velocities. They can be written together with $i=0,1$ denoting $\A,\mathcal C$ respectively. Put $k=(1-m^4)^{-1}$ and use the following eleven readings, with $y,w$ free.
+\[
+\begin{aligned}
+ b&=i m(1-m^2)k/2,&x&=-2(1+i)m^2 k,\\
+ h&=-i m^2 k/2,&u&=i m^3 k,\\
+ L&=-2m^4 k,&r&=3i m^3 k w,\qquad p=d=j=0 .
+\end{aligned}
+\]
+The $\A$ array is a series in $x$ and the $\mathcal C$ array a series in $b$. To reconstruct, use the displayed first block, with $S_1+S_3=-1+L$ and the signed selectors of \sref{U3}. Impose $H=2imk E$, $G=2im^3k E$ on the record, where $i$ is the integer index. The first nine velocities solve eight further entries and the first eighteen solve five more, with constant pivots. Substitution verifies all velocities and the sixteen equations modulo $k(1-m^4)-1$.
+
+\sub{The moving comparison}
+Use $\cT$ of \sref{M3} at spin one. In our variables
+\[
+ b=A/2,\qquad h=(z_0-6A^2)/8,\qquad
+ x=u=p=L=d=j=r=0
+\]
+with arbitrary $y,w$. Here $G=0$ and $H=2AE+(A^2-z_0/2)\partial_A$ before projection. Hence, with $z=h+3b^2$,
+\[
+       \ol H b=2(b^2-z),\qquad \ol H z=\ol H y=\ol H w=0 .
+\]
+Its stationary part $h=-2b^2$ will be called $\mathcal D$. It is unrelated to the earlier $D_0,D_{-2}$ marks. The program checks the full moving comparison too.
+
+\subsubsection{Which points can be stationary?}\label{s:U12}
+We will use the following elementary local fact. Let a derivation $D$ of a reduced complete local complex algebra with finite embedding dimension fix its closed point. If some cotangent rate has negative real part, there is a positive-dimensional quotient supported by negative generators, on which the derivation still acts. Here rates are eigenvalues on the maximal ideal modulo its square.
+
+\sub{Proof and two uses}
+Lift cotangent generators compatibly in generalized eigenspaces on finite jets. Multiplication adds weights. Kill generators with nonnegative real part. Their ideal is invariant since products of negative generators have negative real part. If the quotient were finite dimensional, only finitely many weights could occur in it. Any generalized weight of sufficiently negative real part would lie in the killed ideal. Projecting a representation in this ideal to the given weight expresses it using killed generators times coefficients of at least as negative real part. Repetition and separation give zero. This contradicts arbitrarily high powers of a negative generator in the original reduced ring. The quotient remains positive dimensional after reduction.
+
+Suppose $D\eps=\eps\beta$ with $\beta$ zero at the point. In this negative quotient $\eps$ must vanish. Its first nonzero maximal-ideal layer would have eigenvalue zero, impossible since every positive layer there has negative real parts. Thus negative rates are impossible if the reduced exceptional locus $\eps=0$ has only nonnegative real parts. Reverse signs as needed. This reasoning does not require a reduced exceptional equation.
+
+Finally, for a stable ideal $I$, rates on $I/\mathsf m I$ occur among sums of cotangent rates. Indeed Artin--Rees makes this quotient a subquotient of a finite jet. If generators of $I$ have velocity matrix $V$ at the point, the dual of this quotient injects into the column space with action $V$, subject to every linearized relative relation. This is useful even when the branch is tangent to a comparison to high order.
+
+\subsection{The deformation to the cone}\label{s:U13}
+
+Subtracting a leading shape need not increase the order of a derivative unless the comparison solves the equations to every order. The exact families of \sref{U11} supply this property. As a guide to Figure~\ref{fig:deform}, in the $\mathcal C$ parametrization put $m=\epsilon M$. Then $b/\epsilon\to M/2$ and $x/\epsilon^2\to-4M^2$. This recovers the leading parabola. On the final plane one must retain the two independent coordinates $y,w$ rather than specialize them.
+\readmark{fig:deform}\begin{figure}[tb]\recordfloat{fig:deform}\centering\input{figures/deform}\caption{In the rescaled readings of \S\ref{s:U13}, the dashed parabola is the limit. The other curves at left are schematic. Figure~\ref{fig:leading} gives the exact finite projection. At right the base $(y,w)$ is stationary and the $b$ arrow belongs to the moving comparison.}\label{fig:deform}\end{figure}
+
+Let $A$ be the complete recorded domain, $F_k$ its weight filtration from \sref{U5}, extended by $A$ for $k\le0$. Form
+\[
+ \Rr=\sum_{k\in\mathbb Z} F_k\eps^{-k}
+     \subset A[\eps,\eps^{-1}].
+\]
+It is generated over $A$ by $\eps$ and the rescaled readings $a_i/\eps^{\nu_i}$. It is an excellent domain. Finite generation follows by distributing the requested weight across the factors of each monomial, with powers of $\eps$ absorbing the excess. Each $F_k$ is generated by finitely many monomials of bounded weight. Its quotient at $\eps=0$ is the graded ring and its localization away from zero is $A[\eps,\eps^{-1}]$. Every component over zero has dimension $n$ by the dimension formula over the complete local base. Indeed its generic prime has height one by principality and contracts to the closed point, with relative generic transcendence degree one for $\Rr$ over $A$.
+
+The displayed ring is the extended Rees algebra of this filtration, in the convention that negative indices impose no condition. It is torsion-free over the principal ideal domain $\CC[\eps]$ by the displayed inclusion, hence flat over it. The assertion about the dimension of \emph{each} component also used height and the dimension formula above. Flatness alone is not the purity argument. Compare the ordinary deformation to the normal cone in \cite[Ch.~5]{Fulton} and the local algebra in \cite{Eisenbud95}.
+
+Use the affine rescaled readings, again denoted by $a_i$. The fields $\eps^{-1}\ol H$ and $\eps^{-3}\ol G$ fixing $\eps$ are regular on $\Rr$ and reduce to $\HH,\GG$. Formal identities in these variables are understood in the $\eps$-adic completion or at completed points of the exceptional locus.
+
+\sub{Charts with a specified reading equal to one}
+At a point where $a_k=1$, take the local section $a_k=1$ of the scaling action. The action changes $\eps$ and inversely scales the readings with weights $\nu$. It is transverse there. Formally the full space is the product with the orbit, using a local $\nu_k$-th root of a unit. The chart completion is reduced and $d$ in the original ring stays a nonzero divisor, by excellence, flatness of completion, and this product description. Thus so does the scaled $d$.
+
+Write $D$ for the projected first field. On the section
+\[
+ D\eps=\eps\beta,\quad
+ Da_i=\eps^{-1-\nu_i}(\ol H a_i^{\rm old})-\nu_i a_i\beta,
+ \qquad \beta=\eps^{-1-\nu_k}(\ol H a_k^{\rm old})/\nu_k .
+\]
+Thus at a stationary point of the affine cone field, $\beta=0$.
+
+\subsubsection{Three stationary exclusions}\label{s:U14}
+Use $x=1$ on $\A$ with $x\ne0$, and $b=1$ on $\mathcal C$ and $\mathcal D$ with $b\ne0$. Take $I$ generated by differences from the corresponding exact family in \sref{U11} after rescaling. At $\mathcal D$ compare with the whole moving family. The free parameters in the first two charts are $\eps,y,w$, and at $\mathcal D$ also $h$. These ideals are stable by comparison, and contain the scaled twist.
+
+\sub{Reproducible linear tests}
+Let $K$ list the remaining readings, in the order of \sref{U3}. Use $V$ for the derivative of the chart motion on the differences, and $P$ for the derivatives in $K$ of the 23 rows $R_7,\ldots,R_{10}$. The actual relations divided by the corresponding powers of $\eps$ vanish on both the germ and the comparison. Therefore $P$ annihilates the dual of $I/\mathsf m I$. At the exceptional point compute $V$ by differentiating $\HH_i-\nu_i a_i\HH_k/\nu_k$ in $K$. In $\mathcal C$ subtract 24 times the $w$ velocity row from the last row, since $r=24w$ there. The tests valid for every $y,w$ are
+\[
+\begin{array}{c|l}
+ \A&\text{rows of }1_8\text{ lie in the span of }[P;V]\text{ and their multiples by }y,w\\
+ \mathcal C&\det V=3317760\\
+ \mathcal D&\text{rows of }V+6\,1_7\text{ lie in the span of }P,yP,wP .
+\end{array}
+\]
+Spans here are over $\mathbb Q$ as polynomial rows. No exceptional parameter has been inverted.
+
+On $\A,\mathcal C$ the reduced exceptional motion vanishes locally by \sref{U10}. Thus every cotangent rate is zero by \sref{U12}. A nonzero ideal quotient would admit a zero eigenvector in the indicated kernel, impossible. At $\mathcal D$ the only available shape nearby is $\cT$. Its chart velocity on $h$ is $4(3+h)(2+h)$, with rate 4, and $y,w$ have rate zero. Negative rates are impossible, whereas the relative test requires $-6$. In all three cases Nakayama would give $I=0$, contradicting the twist.
+
+\subsection{The surviving Riccati trajectories}\label{s:U15}
+
+Follow a level of $z$ in Figure~\ref{fig:riclines}. Only a single variable moves. This is why the closure of a nonconstant short trajectory supplies every finite value needed for the test at infinity in Figure~\ref{fig:infty}. The argument below must also ensure that a coefficient measured on that line is integral at the finite points.
+
+We have excluded every point on the first two shapes away from $b=x=0$, and all $\mathcal D$ with $b\ne0$. On $\cT$, the affine motion fixes $y,w,z=h+3b^2$ and moves $b$ by $2(b^2-z)$. If $z\ne0$ a nonstationary trajectory is dense in its affine $b$-line and forces a forbidden stationary point at $b^2=z$. Consequently
+\[
+  Y\subset\{h=-3b^2,\ x=u=p=L=d=j=r=0\}\simeq\mathbb A^3_{b,y,w}.
+\]
+An irreducible component is either stationary in $b=0$ or an entire cylinder $\mathbb A^1_b\times B$ by the same density argument, where $B$ is a closed irreducible subset in the $(y,w)$ plane.
+
+\sub{A valuation observation}
+Normalize the deformation ring of \sref{U13}, allowing also a root of $\eps$. At a prime divisor over zero its residue field is a finite extension of the field of a component of $Y$. This follows by finiteness and the dimension formula. The scaled derivations fixing $\eps$ can be computed in series in a uniformizer with $\eps$ a power of it. We recall why this retains the full ramification.
+
+Localize at the generic prime of the component in the original ring and use its finite semilocal normalization. The derivations are continuous in the $\eps$-adic topology there as fraction-valued maps, with bounded loss of order. Indeed multiply by a common conductor element and differentiate, using finiteness and the quotient rule. One can first adjoin any specified root of $\eps$ with derivative zero. Completion separates the branches, since derivations kill idempotents.
+
+Choose lifts of a residue transcendence basis. They generate a coefficient subfield, extended to the finite separable residue field by Hensel lifting. After a finite unramified extension take the needed root of the unit in $\eps=\pi^e$ times a unit. The adjusted uniformizer is killed by both derivations. The motions of the lifted basis are regular, so coefficientwise differentiation preserves orders. If those motions have order at least $a$, differentiation raises orders by at least $a$. This follows by the chain rule, including implicit differentiation with separable denominator a unit.
+
+\subsubsection{No first departure on a cylinder}\label{s:U16}
+On the affine deformation use the seven rescaled readings
+\[
+                      U=(x,u,p,L,d,j,r)^\top.
+\]
+Their simultaneous vanishing is the moving comparison, with $b,h,y,w$ free. Let $\lambda>0$ be the smallest order of any of these seven functions over \emph{all} divisors above $\eps=0$, normalized by the order of $\eps$. They vanish on $Y$. The minimum is finite since $d$ is nonzero. After adjoining a root, $U/\eps^\lambda$ lies in the finite normalization. Indeed there are no poles at height one over zero by definition, and no denominators elsewhere. The same order ratios persist after the root extension.
+
+Here is the order test explicitly. For any prime divisor $D$ over zero and any one entry $U_i$, the difference $\operatorname{ord}_D U_i-\lambda\operatorname{ord}_D\eps$ is nonnegative. In a root extension both orders are multiplied by the same ramification index. Thus there is no height-one pole in the normal domain \cite[Tag~0AVB]{StacksLocal}. Choosing the minimum over just one cylinder would not imply this assertion at a second divisor.
+
+Choose a divisor attaining the minimum. Its residue column $W$ is nonzero and integral over the corresponding reduced cone component. This is the reason to take a common minimum. A rational leading coefficient computed on just one open orbit could have hidden poles.
+
+Suppose the component is a cylinder. Put $k=\mathbb C(B)$. Then each entry of $W$ is integral over $k[b]$ in a finite extension of $k(b)$. The exact comparison makes every transverse velocity a sum of the seven transverse entries times series. Divide by $\eps^\lambda$ and reduce on the divisor. By \sref{U15} the residue equation is
+\[
+                 2b^2\frac{\dd W}{\dd b}=A(b,y,w) W,
+\]
+where $A$ is the transverse derivative of $\HH$ at $h=-3b^2$, $U=0$. Differentiation fixes $k$.
+
+\sub{The only entries needed after the estimate}
+The $u,p$ equations are $2b^2 W_u'=-6b W_u+W_L/2$ and $2b^2 W_p'=-6b W_p+2W_d$. If $W_x,W_u,W_p$ vanish, these give $W_L=W_d=0$. In the $L,d$ equations the two remaining columns $j,r$ form the invertible matrix
+\[
+                        \begin{pmatrix}-4&4/3\\0&-1/3\end{pmatrix}.
+\]
+Thus it suffices to prove decay of just three entries at infinity.
+
+\subsubsection{Infinity on the whole line}\label{s:U17}
+Put $m=(2,3,3,4,4,5,5)$ and write $W_i=b^{m_i}v_i$. Homogeneity gives
+\[
+ 2b\,v'=V(y/b^2,w/b^2)v,\qquad
+ V(Y,W)=A(1,Y,W)-2\diag(m).
+\]
+At zero the characteristic polynomial is
+\[
+       (s+8)^2(s+12)(s+16)^2(s^2+27s+144).
+\]
+This is the same chart derivative as in the stationary tests but taken at $b=1,h=-3,y=w=0$. The verifier computes it directly.
+
+After extending constants to an algebraic closure of $k$, take any place over infinity. The first nonzero Puiseux term $b^\mu v_0$ has rational $\mu$ and $2\mu$ an eigenvalue of $V(0,0)$. The quadratic has discriminant $153$ and contributes no rational rate. Therefore $\mu\le-4$. In particular $W_x,W_u,W_p$ tend to zero, even for the double eigenvalue $-8$. No diagonalizability is required.
+
+By integrality these three functions are regular away from the places above infinity on the smooth projective curve of the field extension. At every place above infinity they have a zero. Thus all three vanish identically. \sref{U16} forces the rest of $W$ to vanish, contradicting the choice of divisor.
+
+\sub{Why the remaining locus is a plane}
+The divisor attaining the minimum must therefore lie over a stationary component in $b=0$. If $n\ge2$, purity and \sref{U15} force $n=2$ and this component is the entire plane with independent coordinates $y,w$. This does not exclude additional cylindrical components by itself. The final argument only needs the generic point of the plane.
+
+\subsection{Separating three stationary families}\label{s:U18}
+
+A minimum attained over the plane leaves no moving direction for an argument at infinity. Use instead the three comparison traces of Figure~\ref{fig:interpolate}. The two tangent traces have to be separated before testing the remaining velocity. This order of operations is what retains the factor of degree three in the product below.
+
+Near the generic point of the plane in the affine deformation, use $b,x$ and
+\[
+                    a'=(h,u,p,L,d,j,r)
+\]
+as the nine vanishing coordinates. Work formally with coefficient field $\mathbb C(y,w)$ and also allow the parameter $\eps$. We first describe the union of the three exact stationary comparisons $\A,\mathcal C,\mathcal D$ in these variables.
+
+Their projections to $b,x$ are respectively
+\[
+               b=0,\quad x=\chi(b,\eps),\quad x=0,
+ \qquad \chi(b,0)=-16b^2 .
+\]
+Here $\chi$ is $b^2$ times a unit, by inverting the second parametrization in \sref{U11} after rescaling. Their other seven readings admit a common interpolating graph $a'=P(b,x,\eps,y,w)$.
+
+\sub{Why there is an interpolant}
+All three traces must be compared in one completed ring with the same two base readings. Fitting values on the axes requires agreement at their intersection. Fitting the third trace is more restrictive because it has higher contact with one axis. The divisibility below tests that extra order. It is a formal construction and requires no analytic convergence.
+
+First add the graph on $b=0$ to the graph on $x=0$, subtracting the common value at the origin. On $x=\chi$ the discrepancy in each slot is divisible by $b\chi$. Indeed the $h$ terms agree through degree two in $b$ and the $u,r$ terms start in degree three. The $L$ terms start in degree four and $p,d,j$ vanish. Add $bx$ times the discrepancy divided by $b\chi$, with the sign chosen to correct the values. These are formal series, including at $\eps=0$.
+
+It follows by substitution and divisibility by the three distinct prime factors that the ideal of the union is
+\[
+              I=(a'-P,\ f_*),\qquad f_*=bx(x-\chi).
+\]
+Indeed after taking the quotient by $a'-P$ each of the three principal ideals is prime in the power series ring, and the factors are pairwise nonassociated. This calculation is in the ambient formal variables. We will pull the generators into a single valuation ring. It is useful that $d$ itself is among the differences.
+
+At $\eps=0$ one may take the interpolant
+\[
+             P_0=(-2b^2,-bx/2,0,-6b^2x-x^2/2,0,0,-3bwx/2).
+\]
+Any two choices differ by a multiple of $bx(x+16b^2)$ there.
+
+\par One slot shows the interpolation particularly clearly. At $\eps=0$ the second entry of $P_0$ is $u=-bx/2$. Both axes give zero. Substituting $x=-16b^2$ gives $8b^3$. This is the first order at which the correction can distinguish this entry on the curved trace. In Figure~\ref{fig:last-plane} compare the coordinate that moves on the cylinder with this coordinate on the stationary comparison.
+\readmark{fig:last-plane}\begin{figure}[tb]\recordfloat{fig:last-plane}\centering\input{figures/last-plane}
+\caption{Left, the real direction of the moving comparison at $z=0$ and translation in the reciprocal coordinate. Right, the $(b,u)$ projection of the stationary comparisons at $\eps=0$. The entire $b=0$ trace projects to the dot. The horizontal axes in the two panels have different jobs.}\label{fig:last-plane}\end{figure}
+
+
+\subsubsection{\texorpdfstring{The last coefficient is $-3$}{The last coefficient is -3}}\label{s:U19}
+Use the formal representatives of the two scaled horizontal motions from \sref{U4}--\sref{U5} and \sref{U13}. All their velocities belong to $I$ since they vanish on each exact stationary family. In particular take the eight velocities
+\[
+          \HH_{\eps}(b,x,h,u,p,L,d),\qquad \GG_{\eps} x .
+\]
+These eight generate $I$ near the generic point of the plane. To prove it, reduce their coefficient matrix on $(a'-P,f_*)$ at $\eps=b=x=0$, $a'=0$. For the first seven columns use ordinary partial derivatives in $a'$. For the last, substitute $P$ and divide by $f_*$ before evaluating.
+
+At $\eps=0$ use $P_0$. The first seven velocities then vanish as polynomials in $b,x$. Their seven-by-seven derivative determinant at the origin is $32/3$. The remaining velocity is exactly
+\[
+                    (\GG x)|_{P_0}=-3bx(x+16b^2).
+\]
+Thus the matrix is invertible. Changing the interpolant only adds combinations of the first seven columns to the last. This check leaves $y,w$ independent and is exact over their function field.
+
+\sub{The contradiction in a ramified valuation}
+Pull $I$ into the completed valuation ring above the plane. Its order $a$ is finite since it contains the scaled twist, and positive since every generator vanishes on the plane. The velocities of $y,w$ under both scaled fields have order at least $a$. These two readings lift a residue transcendence basis. \sref{U15} now shows that differentiating any of the nine vanishing readings gives order \emph{strictly greater} than $a$. This applies to all eight velocities just proved to generate $I$. It is impossible for their ideal to have order $a$.
+
+Thus no plane component can occur. The cylinder argument and purity give $n\le1$. This step uses the opposite spatial motion on one reading. The first seven equations alone leave the product of the three branches undetected.
+\endgroup
+
+
+
+
+\par\lead{Back to real measurements.} Suppose four of the five real variations were independent at an actual point. Select four readings on which the corresponding minor is nonzero. Varying those four parameters of the augmented record would fill an open set in the four selected real coordinates. No nonzero complex polynomial in those coordinates vanishes on such a set. Yet on each component the four functions are algebraically dependent by the dimension bound. Multiplying one relation from each component gives the contradiction, even at a point common to several components.
+
+We now have the rank bound wherever the original twist and shear are nonzero. Apply Appendix~\ref{app:F} on a ball of constant maximal rank inside a hypothetical patch, then Appendix~\ref{app:G}. No point of the complex boundary has been used as a point of the body.
+
+\deliver{The last contact has sliced dimension at most one. Restoring length and constant rotation gives full dimension at most three (Theorem~\ref{dimension}). This supplies the rank bound for transport in \appFull{F} and the ensuing geometric exclusion in \appFull{G}.}

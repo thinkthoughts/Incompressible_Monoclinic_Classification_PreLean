@@ -1,0 +1,22 @@
+\begin{tikzpicture}[font=\small,>=Stealth,text=navy]
+\foreach \q/\lab in {0/{P \quad Plane stack},1/{R \quad Unrolled shells},2/{Q \quad Polar field}}{
+\begin{scope}[shift={({5.35*\q},0)}]
+\node[font=\small\bfseries] at (0,3.63){\lab};
+\ifnum\q=2
+\foreach \r in {.64,1.21}{\draw[navy!28](0,1.45) circle(\r);
+\foreach \a in {15,75,...,315}{
+\draw[->,firstline,thick] (\a:\r)++(0,1.45)--++({\a+18}:.48);
+\draw[->,secondline,thick] (\a:\r)++(0,1.45)--++({\a+78}:.48);}}
+\fill[navy] (0,1.45)circle(1.5pt);
+\node at (0,-.52){Same at every height};
+\else
+\foreach \h/\a/\b in {0/11/62,1/30/79,2/5/74}{
+\filldraw[fill=wash,draw=navy!30](-1.58,\h)rectangle(1.58,\h+.84);
+\foreach \x in {-1.37,-.43,.52}{
+\draw[firstline,thick,->](\x,\h+.08)--++(\a:.70);
+\draw[secondline,thick,->](\x,\h+.08)--++(\b:.70);}}
+\draw[navy,->](-1.89,.1)--(-1.89,2.78)node[above]{\ifnum\q=0 $s$\else $R$\fi};
+\node at (0,-.52){\ifnum\q=0 axes $E,G$\else axes $E_\Theta,E_Z$\fi};
+\fi
+\end{scope}}
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[casebox/.style={road branch,inner xsep=3pt},warm/.style={casebox,draw=clay!80,fill=clay!4}]
+\node[road return,text width=14.65cm] (start) at (0,0){\textbf{Does the material plane field twist?}};
+\node[casebox,text width=8.53cm] (yes) at (-3.02,-1.32){\textbf{Case 1 \quad Zero twist}\\Work on a family of leaves.};
+\node[warm,text width=5.01cm] (no) at (4.89,-1.32){\textbf{Case 2 \quad Twist}\\There are no such leaves.};
+\node[casebox,text width=2.56cm,minimum height=1.25cm] (b) at (-6.16,-3.00){\textbf{Case 1.1}\\Zero shear\\Umbilic leaves};
+\node[casebox,text width=5.44cm,minimum height=1.25cm] (s) at (-1.57,-3.00){\textbf{Nonzero shear}\\Project both trace-free forces onto the plane.};
+\node[casebox,text width=3.10cm,minimum height=1.32cm] (c) at (-3.54,-4.82){\textbf{Case 1.2}\\Both projections vanish.};
+\node[casebox,text width=3.13cm,minimum height=1.32cm] (d) at (.05,-4.82){\textbf{Case 1.3}\\Both projections are nonzero.};
+\node[warm,text width=4.68cm,minimum height=1.25cm] (e) at (4.74,-3.00){\textbf{Case 2.1 \quad Zero shear}\\Test a screw normal.};
+\node[warm,text width=4.68cm,minimum height=1.32cm] (f) at (4.74,-4.82){\textbf{Case 2.2 \quad Nonzero shear}\\Seek two independent similarity velocities.};
+\foreach \k/\l/\r in {start/yes/no,yes/b/s,s/c/d}{
+\coordinate (q) at ([yshift=-6pt]\k.south);
+\draw[road rule] (\k.south)--(q);
+\foreach \p in {\l,\r}\draw[road arrow](q)-|(\p.north);}
+\draw[road arrow](no.south)--(no.south|-e.north);
+\draw[road arrow](no.east)--++(.22,0)|-(f.east);
+\end{tikzpicture}

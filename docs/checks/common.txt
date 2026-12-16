@@ -1,0 +1,3 @@
+Plane basis and determinant checked with r m q nonzero.
+Eight regular-coordinate choices, 64 gradient polynomials agree through degree two.
+Only the displayed polynomial identities were tested.

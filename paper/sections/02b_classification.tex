@@ -1,0 +1,281 @@
+\clearpage\part{Classification at a glance}\label{part:classification-overview}
+\crumb{Classification at a glance}
+We can now ask which placements and layouts pass all the tests of Part~\ref{part:I}. Every isotropic energy belongs to our class. Thus every admissible placement occurs among the six families of Section~\ref{sec:maps}. The converse can fail. Even an entire nonrigid family admits no drawing of the two lines.
+
+Fix the constants and examine the actual map. For a nonrigid placement Section~\ref{sec:nonrigid-atlas} gives the allowable reference drawings and their images. For a rigid motion all stretches are one. Undoing it leaves a problem in one Euclidean space. Section~\ref{sec:rigid-atlas} gives the rigid list and the combined atlas. Proving the rigid list exhaustive takes most of the appendices. Section~\ref{sec:routes} traces both proofs.
+
+\section{The local classification for isotropic materials}\label{sec:maps}\crumb{The six prescribed maps}
+Take $W(y)=w(y_1,y_2)$. Theorem~\ref{fortyfour} makes every such choice available. We invoke the smooth local case of Theorem~10.1 and Table~11 of \cite{iso}. Up to fixed Euclidean motions, Table~\ref{tab:families} gives exactly the incompressible placements universal for these laws without body forces, including their regular Cartesian extensions.
+
+The reported formal development of the general $C^3$ result uses Morrey's interior regularity theorem \cite{Morrey} externally in the varying-invariant argument \cite[Lemma B.18]{iso}. We use no formal conclusion about the added material equations.
+
+\par\lead{Regular charts.} Use positive radii, nonzero denominators, and local angular branches. At an axis require smooth Cartesian extension of both placement and labelled lines before passing the curl equations to the limit. A horizontal line of fixed radial inclination has no such limit. Of the directions tangent to concentric cylinders only the axial one survives every azimuth, too few for an oblique pair.
+
+In $\F0$ the symbols $X,x$ are vectors. Elsewhere $(X,Y,Z)$ and $(x,y,z)$ are Cartesian components, $(R,\Theta,Z)$ and $(r,\theta,z)$ cylindrical coordinates. In $\F4$ write $X=R\omega$ with $Q$ orthogonal. Constants are real and local to each row. Angular and axial origins may shift. In $\F5$ take $R_*>0$.
+
+\readmark{tab:families}\begin{table}[tb]\recordfloat{tab:families}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}p{.23\linewidth}L@{}}\toprule
+Family and geometry & Material-to-current map and volume condition\\\midrule
+$\F0$ Affine & $x=FX+b$ with constant $F,b$; $\det F=1$.\\[2pt]
+$\F1$ Plane to cylinder & $r^2=2\alpha X+d,\ \theta=\beta Y,\ z=Z/(\alpha\beta)+\gamma Y$, $\alpha\beta\ne0$.\\[2pt]
+$\F2$ Cylinder to plane & $x=\alpha R^2/2,\ y=\beta\Theta,\ z=Z/(\alpha\beta)+\gamma\Theta$, $\alpha\beta\ne0$.\\[2pt]
+$\F3$ Cylinder to cylinder & $r^2=AR^2+C_0,\ \theta=k\Theta+\delta Z,\ z=a\Theta+bZ$, $A(kb-\delta a)=1$.\\[2pt]
+$\F4$ Sphere to sphere & $x=rQ\omega$, $|\omega|=1$, $\varepsilon=\det Q$, $r^3=\varepsilon R^3+C_0$.\\[2pt]
+$\F5$ Logarithmic cylinder & $r=A_rR,\ \theta=M\Theta+K\log(R/R_*),\ z=EZ$, $A_r>0$, $A_r^2ME=1$.\\\bottomrule
+\end{tabularx}
+\caption{The six local isotropic placements \cite{iso}. The right column maps reference to current coordinates. Fix the constants, including their signs, before choosing a layout.}\label{tab:families}
+\end{table}
+In Figure~\ref{fig:case_atlas} follow the heavy curves from reference to current body. We have yet to select either preferred line.
+\readmark{fig:case_atlas}\begin{figure}[tb]\recordfloat{fig:case_atlas}\centering
+\includegraphics[width=.93\linewidth]{figures/case_atlas.pdf}
+\caption{Representatives of the six local isotropic maps \cite{iso}, in table order. Each heavy curve is a finite material curve. Its tangents are line elements. The shaded sheets in Families 1--4 are representative regular strain-invariant levels. In Family 0 the diagonal stretches are $(1.35,1,1/1.35)$. In Families 1--2 take $\alpha=\beta=1$ and zero offsets and shear. In Family 3 take $r^2=R^2+0.5$, $\theta=\Theta+0.65Z$, $z=Z$. In Family 4 take $Q=I$, $r^3=R^3+0.6$. In Family 5 take $r=R$, $z=Z$, $\theta=\Theta+0.96\log(R/R_*)$ with $R_*=1$. The bottom inset views Family 5 along the cylinder axis.}\label{fig:case_atlas}\end{figure}
+
+\par\lead{Signs.} The factors $\alpha,\beta$ can have either sign. In $\F3$, $A$ can be negative if $C_0\ne0$. In $\F4$ the radial derivative compensates for the sign of $\det Q$. At $C_0=0$ positive radii require $\varepsilon=1$ and the map is rigid. In $\F5$, $M$ and $E$ have the same sign, possibly negative.
+
+\par\lead{Overlapping formulas.} In $\F3$ set $C_0=a=\delta=0$. Then $A>0$ and we have $\F5$ with $A_r=\sqrt A$, $M=k$, $K=0$, $E=b$. Whenever $K=0$ and $M^2=1$, use the affine row $\F0$. The choice $M=-1$ reverses the angular and axial directions together.
+
+A rigid member of \emph{any} row goes to Section~\ref{sec:rigid-atlas}. Otherwise the map is now fixed, incompressible, and already in isotropic equilibrium. Which layouts pass the additional tests?
+
+\FloatBarrier
+\section{The local classification for nonrigid deformations of monoclinic materials}\label{sec:nonrigid-atlas}\crumb{Nonrigid placements and their markings}
+\subsection{Uniform pairs and three reference layouts}\label{sec:layouts}
+A \emph{uniform} pair has two fixed line directions throughout the reference body. To describe a varying pair, first ask which particles share the same inclinations. Figure~\ref{fig:freedom} compares a plane profile $\mathrm P$, a shell profile $\mathrm R$, and a polar layout $\mathrm Q$. These upright letters name reference layouts. The italic $P$ still denotes the current plane.
+For $\mathrm P$ each row in the drawing is a separate plane. For $\mathrm R$ it is a separate cylinder cut and unrolled. The $\mathrm Q$ drawing looks down the axis. In cylindrical coordinates take the reference basis $E_R,E_\Theta,E_Z$ of Section~\ref{sec:coords}. The two cylindrical descriptions are
+\begin{align}
+ N_i&=\cos\beta_i(R)E_\Theta+\sin\beta_i(R)E_Z ,
+       &&\text{cylinder tangent},\label{Rcase}\\
+ N_i&=\cos\gamma_i E_R+\sin\gamma_i E_\Theta ,
+       &&\text{horizontal polar}.\label{Qcase}
+\end{align}
+In $\mathrm R$ the signed inclination $\beta_i(R)$ is measured from $E_\Theta$ toward $E_Z$. When finite the axial rise per positive turn is $2\pi R\tan\beta_i(R)$. An axial line has no such pitch. In $\mathrm Q$ the angles $\gamma_i$ from $E_R$ toward $E_\Theta$ are constant, even between heights. For $\mathrm P$ use $m$ locally for a fixed \emph{reference} unit normal and write
+\begin{equation}\label{Pcase}
+ N_i=\cos\beta_i(s)E+\sin\beta_i(s)G,\quad s=m\cdot X,
+\end{equation}
+with $E,G$ fixed orthonormal vectors perpendicular to $m$. Here $m$ is parallel to the reference normal $N$. In the current body the face normal is along $F^{-\mathsf T}N$. In every case retain $0<(N_1\cdot N_2)^2<1$. If the reference opening is prescribed to be constant, the difference of the two continuously chosen profile angles is locally constant. Otherwise the two profiles may be chosen independently subject to genuine obliquity.
+
+\readmark{fig:freedom}\begin{figure}[tb]\recordfloat{fig:freedom}\centering\input{figures/freedom}\caption{Reference layouts. The \inkword{firstline}{teal} and \inkword{secondline}{rust} lines keep their inclinations within each plane or unrolled shell. Compare the openings on different rows. In the polar drawing the two angles to the radius stay fixed at every point and height.}\label{fig:freedom}\end{figure}
+
+\subsection{The admissible pairs}
+\begin{theorem}[Nonrigid placements]\label{nonrigid}
+Fix a smooth local orientation-preserving incompressible nonrigid placement and a smooth labelled pair of reference lines with $0<(N_1\cdot N_2)^2<1$. A local balancing pressure exists for every smooth law of Part~\ref{part:I} if and only if, up to the coordinate choices and smooth extensions of Section~\ref{sec:maps}, the map and reference pair occur together in Table~\ref{tab:fixed}. Resolve overlaps using the actual constants of the map.
+\end{theorem}
+Table~\ref{tab:fixed} is exhaustive. A pair can have more than one description. The final column leads to the necessity proofs. Section~\ref{sec:pressure} constructs the pressures.
+\readmark{tab:fixed}\begin{table}[tb]\recordfloat{tab:fixed}\centering\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.28}
+\def\AtlasRigidRows{% 
+}
+\begin{tabularx}{\linewidth}{@{}l l >{\hsize=.94\hsize\linewidth=\hsize}L >{\hsize=1.06\hsize\linewidth=\hsize}L r@{}}
+\toprule
+\textbf{Placement}&\textbf{Layout}&\textbf{Reference geometry}&\textbf{Current geometry and scope}&\textbf{Proof}\\
+\midrule
+\AtlasBody
+\bottomrule
+\end{tabularx}
+\caption{Nonrigid placements and their reference layouts. In \eqref{Pcase} and \eqref{Rcase} the two angles may depend on distance and radius respectively. Both angles in \eqref{Qcase} are fixed. Retain genuine reference obliquity. At double stretch the axis may be offset. For $\F5$ with $K=0$ and $M^2=1$ use $\F0$. For pressures see \S\ref{atlaspressure}. Rigid members enter Table~\ref{tab:atlas}.}\label{tab:fixed}\end{table}
+
+Two readings of the table are useful. Begin with a given deformation and move across a row. In the bend the normal to the drawing is fixed by the block coordinate $X$, while the two angle functions remain to be supplied. Or begin with a given drawing and move down a column. A pair of helices of fixed inclination on each shell occurs in the opening map, in the cylinder-to-cylinder map, in certain affine stretches, and in a special logarithmic family. To decide between these possibilities one must keep the constants of the actual map.
+
+At a double stretch, compare the axis with the plane of the marks. In R the axis direction is tangent to the shell. In Q it is normal to every marked plane. Either axis can be offset in the transverse plane.
+
+\par\lead{Reading the paired drawings.} Follow the ring from reference to current body. \inkword{firstline}{Teal} is line 1 and \inkword{secondline}{rust} line 2. Numbered arrows in Figures~\ref{fig:atlas_F0}--\ref{fig:atlas_F5_zero} show $N_i$ and $FN_i$ at one scale per pair, without renormalizing. \inkword{patchgold}{Gold} shows a tangent patch and \inkword{faceblue}{navy} its unit normal.
+
+In the developed views the ruler legs each measure $0.3$. The polar end views instead follow a material ray and the spherical sections compare curvatures. At the foot of each admissible example compare two \emph{reference} samples, a circle for line 1 and a square for line 2. In the profiles the opening changes from $0.88$ to $0.63$ radians. In the polar drawings it stays fixed.
+
+\subsection{Family 0. The freedom of an affine strain}
+\par\lead{The uniform pair.}
+Let $F=\diag(5/4,4/5,1)$ and identify the two sets of coordinate axes for this example. Put $E=(E_1+E_3)/\sqrt2$, $G=E_2$, and $m=E\times G$. Draw $N_1=E$, $N_2=(E+\sqrt3G)/2$ everywhere. Then $q=1/2$. The plane tilts across two distinct stretches. For example,
+\[
+  (Fm)\cdot(FE)=\tfrac12(1-25/16), \qquad
+  (F^{-\mathsf T}m)\cdot(FE)=0.
+\]
+The carried normal line has tipped relative to the face, just as in the shear of Section~\ref{sec:marks}. All readings and every stress are constant. We can take a constant pressure. Figure~\ref{fig:uniform} exhibits the distinction between constancy and alignment.
+\readmark{fig:uniform}\begin{figure}[tb]\recordfloat{fig:uniform}\centering\input{figures/uniform}
+\caption{A uniform pair in a nonprincipal plane. This same section represents the drawing at every particle. Look along $G$ in the upper views to compare the carried normal with the perpendicular to the face. Below, turn each face towards the reader. The two marked arrows have the actual lengths in that face.}\label{fig:uniform}\end{figure}
+In the developed views the first unit edge has new length $\sqrt{41/32}$ and the second basis direction has multiplier $4/5$. The squared length of the second mark is therefore
+\[
+       |FN_2|^2=\tfrac14\,\tfrac{41}{32}+\tfrac34\,\tfrac{16}{25}.
+\]
+The same constant matrix acts on both marks, yet they give different readings. The test for uniformity compares each mark with itself at neighbouring particles.
+
+\par\lead{A profile on parallel planes.}
+Keep this same diagonal $F$. To vary the drawing with height, take horizontal planes as in Figure~\ref{fig:atlas_F0}. The normal is now an eigenvector of $C$. The first arrow may turn through any smooth function of height. The second may choose its own function, provided the lines stay oblique. Section~\ref{sec:response} illustrates the stress. Section~\ref{atlaspressure} constructs a pressure for every law on these planes. A varying profile on the tilted slices of Figure~\ref{fig:uniform} would fail the classification.
+
+For instance take the first mark at angle $\beta_1$ from $E_1$. On its plane the two components after stretching are
+\[
+      \left(\tfrac54\cos\beta_1,\ \tfrac45\sin\beta_1\right).
+\]
+A line at $45^\circ$ thus acquires slope $16/25$. At the next height one starts afresh, and one does the same calculation independently for the second mark. There is no single angular offset which one could add to both reference angles to obtain the current ones.
+
+What if the angles do not change between slices? We recover a uniform pair. In this overlap we can forget the special choice of slices entirely. It is the variation of the two directions across the stack that makes its normal observable.
+
+One can check the plane condition directly. The three distinct stretches here leave just three possible normal lines for a nonconstant profile. Choosing the vertical one makes $T_{13}=T_{23}=0$ for every law. No size restriction on the rate of turning is needed.
+\readmark{fig:atlas_F0}\plate{atlas_F0}{The affine map with stretches $1.25,0.8,1$ preserves the horizontal planes. Their two inclinations may change independently with height subject to obliquity. This illustrates P. A uniform pair can also occupy a nonprincipal plane.}
+
+\renewcommand{\textfraction}{.065}
+\par\lead{A repeated stretch.}
+Give the two horizontal directions equal stretches $\lambda$ and set the vertical stretch to $\lambda^{-2}$. The simple axis is the vertical line direction when $\lambda\ne1$. There is no distinguished radial origin in the horizontal plane. Pick one, draw an axis through it, and put two helices on each cylinder about that axis. A circumferential step is multiplied by $\lambda$, a vertical step by $\lambda^{-2}$. Consequently a finite slope on the unrolled shell is multiplied by $\lambda^{-3}$. This ratio is visible in Figure~\ref{fig:atlas_F0_shell}.
+
+To see the effect on a whole turn, start with the pitch $2\pi R\tan\beta_i$ whenever the tangent is finite. The image radius is $\lambda R$, so the new pitch is
+\[
+    2\pi(\lambda R)\lambda^{-3}\tan\beta_i
+     =\lambda^{-2}(2\pi R\tan\beta_i).
+\]
+It has acquired exactly the stretch of an axial segment. This computation also distinguishes the change of pitch from the change of inclination. The purely axial line is carried along the axis direction without any need to use a pitch formula.
+
+For a numerical comparison take a unit reference slope. At $\lambda=1.22$ the developed slope is about $0.55$, whereas the ratio of the new pitch to the old pitch is about $0.67$. The difference is accounted for entirely by the enlarged circumference.
+\readmark{fig:atlas_F0_shell}\plate{atlas_F0_shell}{Family 0, shell profile $\mathrm R$. The simple axis is tangent. At $\lambda=1.22$ slopes scale by $\lambda^{-3}$. Each radius allows two inclinations.}
+
+\par\lead{A transverse pair.} Keep the same axis and look down it. Draw both marks in the transverse plane as in Figure~\ref{fig:atlas_F0_polar}. A ray and its circumferential tangent stretch equally. Every polar inclination is therefore carried unchanged. The restriction is on the drawing itself. Once the inclinations are set at the ring, they must be used at every other radius, azimuth, and height in the patch. With the previous drawing we were free to choose anew on each shell.
+
+\readmark{fig:atlas_F0_polar}\lowplate{atlas_F0_polar}{Family 0, polar layout $\mathrm Q$. The ring is at $R=1.3$, $\Theta=0.06$. The end views follow the \inkword{patchgold}{gold} ray $\Theta=0$ at that radius.}
+There is a way to distinguish the two drawings without watching the motion. In the shell drawing walk once around a circle and record the dot products of each mark with $E_\Theta$ and $E_Z$. At a different radius those two numbers may have changed. In the polar drawing record the dot products with $E_R$ and $E_\Theta$ instead. Neither number may change anywhere, after continuous choices of arrows.
+
+The extra freedom at a repeated stretch is already visible. The normal may run through all the radial directions in the double eigenspace, or it may stay on the simple axis while the marked lines turn in the double eigenspace. The two constructions use the same strain for quite different purposes.
+
+Follow the first mark as a curve. Where $\cos\gamma_1\ne0$ it obeys $R\,\dd\Theta/\dd R=\tan\gamma_1$. It is a logarithmic spiral for a nonzero finite slope. Zero slope gives a ray, and the omitted circumferential case a circle.
+
+\renewcommand{\textfraction}{.08}
+\subsection{Families 1 and 2. Bending and opening}
+Pick a layer of the rectangular block in Figure~\ref{fig:atlas_F1}. A unit step along $Y$ acquires the components $(\beta r,\gamma)$ along $e_\theta,e_z$. A unit step along $Z$ acquires $(0,1/(\alpha\beta))$. The two components are constant on this cylinder. Thus a straight line drawn in a layer rolls into a straight line on its developed image. The two reference angles may change with $X$, even when the resulting pitch changes in quite a different way.
+
+\readmark{fig:atlas_F1}\lowplate{atlas_F1}{The ring follows a particle of a plane $X=\mathrm{const}$ into a cylindrical bend. Each line is parallel to itself across the reference plane. Both inclinations can depend on $X$ alone, independently of $Y,Z$. Arrows show $FN_i$ with their lengths retained. Below, unrolling the image shows how an axial component arises even from a horizontal step. Here $\alpha=\beta=1$, $d=2.1$, $\gamma=0.18$ with angular shift $0.15$.}
+Let $\eta$ denote the angle of one mark measured from $E_Y$ towards $E_Z$. The small parallelogram in the lower view gives its image by addition,
+\[
+ FN_i=(\beta r\cos\eta)e_\theta+
+          \left(\gamma\cos\eta+\frac{\sin\eta}{\alpha\beta}\right)e_z .
+\]
+Even $\eta=0$ gives a helix when $\gamma\ne0$. The line with $\cos\eta=0$ remains axial. The component formula covers both extremes and avoids division by a vanishing circumferential component.
+
+The lower cell has area multiplier $|r/\alpha|$. The normal step has multiplier $|\alpha/r|$. Their product checks the volume constraint.
+
+\par\lead{Opening the sector.} For Figure~\ref{fig:atlas_F2} put the cylinder on the left. One unit around a reference shell now changes $\Theta$ by $1/R$. Its two components in the current plane are $(\beta/R,\gamma/R)$. A line of fixed slope on the unrolled reference shell becomes a straight line in that plane. The geometric operations are inverse to one another. To undo a particular bend one must also invert its tangential map, including the axial shear.
+
+\readmark{fig:atlas_F2}\lowplate{atlas_F2}{A cylinder of fixed $R$ opens into a plane. Two helical markings have constant inclinations on each shell, with new choices as $R$ changes, independent of $\Theta,Z$. The arrows show the actual lengths after transport. In the lower panels the developed grid maps to straight lines with different slopes. Here $\alpha=\beta=1$, $\gamma=0.25$.}
+As a check take $\alpha=\beta=1$ in the bend, suppress the offsets, and give the bend shear $\gamma_b$. Start with displacements $u_\theta,u_z$ in circumferential distance and height. Undo the bend by setting
+\[
+           \dd Y=u_\theta/r,\qquad
+           \dd Z=u_z-\gamma_b u_\theta/r.
+\]
+The shear has reversed sign. Figures~\ref{fig:atlas_F1} and~\ref{fig:atlas_F2} exchange the geometries, but use separate positive shears. In both experiments the radius in the denominator is essential. Treating angles as distances would give a different answer on each shell.
+
+One can also check the normal spacing. The normal multiplier is $|\alpha R|$. The area multiplier in the developed plane is $1/|\alpha R|$. The shear contributes to the inclination but drops out of this area calculation.
+
+\subsection{Family 3. Two cylindrical grids}
+In Figure~\ref{fig:atlas_F3} cut both shells along generators. A small step with components $(R\,\dd\Theta,\dd Z)$ on the first grid becomes
+\[
+ (r\,\dd\theta,\dd z)=\big(rk\,\dd\Theta+r\delta\,\dd Z,\ a\,\dd\Theta+b\,\dd Z\big)
+\]
+on the second. All four coefficients in physical components are fixed on a shell. The slopes of both marks therefore remain constant there. The converse restriction is substantial. Except at the overlap in Table~\ref{tab:fixed}, the shells themselves are forced by the strain.
+
+\readmark{fig:atlas_F3}\lowplate{atlas_F3}{Both marks stay tangent to the shell. Their inclinations may vary with $R$ alone. The developed image of an axial step gains a circumferential component under torsion. Here $A=k=b=1$, $C_0=a=0$, and $\delta=0.52$.}
+In the illustrated torsion $r=R$, $\theta=\Theta+\delta Z$, and $z=Z$. A step along a generator therefore has current components $(r\delta,1)$, while a circumferential unit step has components $(1,0)$. The two steps enclose unit area before and after the twist. Their angle changes with radius.
+
+Contrast this with the case $C_0=a=\delta=0$. The map then multiplies the radius by a constant and the angle and height by two other constants. Looking only at a shell would miss the transverse polar alternative. This is the reason for the overlap instruction in the table.
+
+Using physical increments, the signed area multiplier of the shell is $r(kb-\delta a)/R$. Its product with $\dd r/\dd R=AR/r$ is $A(kb-\delta a)=1$. A reversal of the radial order must reverse the tangential orientation as well.
+
+\subsection{Family 4. The excluded spherical layout}
+At the ring in Figure~\ref{fig:atlas_F4}, choose any oblique pair in the tangent plane. It sees equal stretches and keeps its angle. Why is this row empty? Try to keep the pair parallel in the surface as we move the ring in two independent directions. The test of Section~\ref{sec:diff} gives the obstruction $1/r^2$. The work in the proof will be to show that universal equilibrium requires exactly this parallelism on the regular spheres.
+
+\readmark{fig:atlas_F4}\lowplate{atlas_F4}{Rejected trial at $R=1.3$ with $Q=I$, $C_0=1.25$. The lower arcs are perpendicular normal sections of a single sphere in each configuration. Their curvature product is positive. A parallel pair on a regular layer requires zero Gaussian curvature.}
+With $Q=I$ the radius law differentiates to $r^2\,\dd r=R^2\,\dd R$. Hence the physical stretches are
+\[
+       \lambda_{\rm radial}=(R/r)^2,\qquad
+       \lambda_{\rm tangent}=r/R
+\]
+along the radius and in each tangent direction. Both tangent arrows are multiplied by the same number. No test of their opening at a single particle will expose the obstruction.
+
+At $C_0=0$ the equality $r=R$ removes the variation used to select spherical levels. A rigid placement then admits drawings on other sheets. The exclusion in this figure concerns the nonrigid maps only.
+
+The two lower arcs compare sections through the same normal. Both bend towards the centre of the sphere. Their signed curvatures therefore have the same sign. Reversing the normal reverses both signs and leaves the product positive.
+
+\subsection{Family 5. A polar pair and a second choice}
+At a fixed height, a radial unit step becomes $A_r(e_r+K e_\theta)$ and a unit step around a circle becomes $A_r M e_\theta$. In particular the radial side of the little grid in Figure~\ref{fig:atlas_F5} tips through the same angle at every radius. A line of inclination $\gamma_i$ acquires components proportional to
+\[
+       (\cos\gamma_i,\ K\cos\gamma_i+M\sin\gamma_i).
+\]
+The current inclination to the radius is constant, even for a circumferential line. Here the strain eigenvalues alone could never locate the layers. They are constant throughout the body.
+
+For the indicated reference ray the image satisfies
+\[
+      \theta=K\log\!\left(\frac r{A_r R_*}\right),\qquad
+      r\,\frac{\dd\theta}{\dd r}=K.
+\]
+This second equality is what the end view measures. It is the slope relative to a local radius. The value $M$ changes how two rays separate. It drops out of this particular slope because the reference angle is fixed on each ray.
+
+In particular the inclined image of a radius and the image of a circle still span the transverse plane. The change of angle takes place entirely within that plane.
+\readmark{fig:atlas_F5}\lowplate{atlas_F5}{Horizontal polar pair. The marked particle above has $R=1.3$, $\Theta=0.06$. Below, the \inkword{patchgold}{gold} ray $\Theta=0$ becomes a logarithmic spiral. \inkword{faceblue}{Navy} follows its tangent below and the face normal above. Both inclinations are constant in each configuration, generally with different values. Here $A_r=1$, $M=1.16$, $E=1/M$, $K=0.85$, $R_*=1.3$.}
+
+\par\lead{Vanishing logarithmic shear.} Set $K=0$ while keeping $M^2\ne1$. We may retain the drawing just described. We may also turn the drawing onto a shell, as in Figure~\ref{fig:atlas_F5_zero}. The radial line then remains perpendicular to the carried tangent plane. On the shell the physical multipliers are $A_rM$ and $E$. Changing the reference radius permits two new inclinations. At $M^2=1$ with $K=0$ we must return to the affine row to find all the possibilities.
+
+\readmark{fig:atlas_F5_zero}\lowplate{atlas_F5_zero}{At $K=0$ the circumferential and axial directions form another admissible plane. On the developed grids the two steps scale by $1.16$ and $1/1.16$ for $M=1.16$, $A_r=1$. This nonaffine option requires $M^2\ne1$. For $M^2=1$ use $\F0$.}
+To see the distinction between the two drawings, try a radial mark in the transverse drawing. With $K=0$ it stays radial. In the shell drawing a radial mark would be perpendicular to the entire drawing. Here one may instead take an axial mark. In both cases the companion must satisfy the obliquity constraint.
+
+Turn on $K$ again. The carried radial unit element has dot product $A_r^2 KM$ with the carried circumferential unit element. A shell is still mapped to a shell, yet its normal line now tips. This recovers the distinction drawn in Section~\ref{sec:marks}. The exclusion of every shell layout in this constant-stretch case will require an argument in Section~\ref{sec:fam5}.
+
+The two choices also allow different reference openings. On the shells one may vary $\beta_2(R)-\beta_1(R)$ with radius. In the polar pair both $\gamma_i$ are fixed. In either drawing a rigid change of the observer preserves the measured angle.
+
+This completes the nonrigid list. Part~\ref{part:II} will work back from an arbitrary drawing on each prescribed map to the listed possibilities and then construct their pressures. What selects the layers when the strain can no longer distinguish any direction?
+
+\FloatBarrier
+\section{The local classification for rigid deformations of monoclinic materials}\label{sec:rigid-atlas}\crumb{Rigid placements and the complete atlas}
+\subsection{The two lines under one rigid motion}
+Every rigid motion is affine. Yet the affine rule involving a simple axis has lost its starting point. All three stretches are one. Undo $x=Q_mX+b$ with $Q_m$ a proper rotation. At identity the forces can still be nonzero, and the example in Section~\ref{sec:universal} even gives a force with circulation. The drawing itself must supply the geometry. Table~\ref{tab:rigid} gives the choices.
+\begin{itemize}
+\item In P choose any unit normal $m$. Use \eqref{Pcase} with two smooth inclinations depending only on the signed distance $s$. The uniform case uses constant inclinations.
+\item In R choose any straight axis. Use \eqref{Rcase} with two smooth inclinations depending only on distance $R$ from the axis.
+\item In Q choose any straight axis. Use \eqref{Qcase} with two constant inclinations to the radius in planes perpendicular to that axis.
+\end{itemize}
+Keep genuine obliquity. In P and R the two smooth profiles can vary independently. Fixing the opening still leaves a common turn from layer to layer. Both P and Q use parallel planes. In P the lines are uniform within each plane. In Q they turn with the radius vector, even within one plane.
+One scalar measurement distinguishes these freedoms. Follow two continuously chosen arrows in the reference body. The dot product $q$ is
+\[
+ q=\begin{cases}
+ \cos(\beta_2(s)-\beta_1(s)) &\text{on parallel planes},\\
+ \cos(\beta_2(R)-\beta_1(R)) &\text{on cylindrical shells},\\
+ \cos(\gamma_2-\gamma_1) &\text{in the polar drawing}.
+ \end{cases}
+\]
+Thus a change of opening between two heights immediately rules out Q for a drawing about the vertical axis. A common rotation of both marks within a horizontal plane, by contrast, is invisible to this measurement.
+
+\readmark{tab:rigid}\begin{table}[tb]\recordfloat{tab:rigid}\centering\tabletext\renewcommand{\arraystretch}{1.37}
+\begin{tabularx}{\linewidth}{@{}l L L L@{}}\toprule
+Pair&Fixed reference choice&Angles of lines 1 and 2&Current choice\\\midrule
+P&Any plane normal $m$&$\beta_1(s),\beta_2(s)$&$Q_m m$, same signed distance\\
+R&Any axis $\ell_0$&$\beta_1(R),\beta_2(R)$&$Q_m\ell_0+b$, same radius\\
+Q&Any axis $\ell_0$&Constants $\gamma_1,\gamma_2$&$Q_m\ell_0+b$, same radial angles\\\bottomrule
+\end{tabularx}\caption{Rigid placements. Use \eqref{Pcase}, \eqref{Rcase}, and \eqref{Qcase}, respectively, for both lines. Uniform pairs are included in P. Section~\ref{sec:restore} restores the two inclinations from the frame theorem.}\label{tab:rigid}\end{table}
+
+For example, write $\beta_1(s)=s/h$ and $\beta_2(s)=s/h+\pi/3$ in P with a fixed length $h>0$. Moving a distance $h$ turns both arrows by one radian. The reference angle stays fixed. Adding $\tfrac1{10}\sin(s/h)$ to the second inclination alone produces a varying opening which remains oblique. The planes and their normal do not change in this experiment.
+
+To check the current column of Table~\ref{tab:rigid} against Figure~\ref{fig:rigid_atlas}, carry each basis vector by $Q_m$ and the chosen origin to its image. Both lengths and scalar products are preserved. Thus $a_i=Q_m N_i$ are already unit vectors, the face normal is $Q_m N$, and the signed distances or radii measured from the transported plane or axis are the original ones. This accounts for every rigid placement at once.
+
+\readmark{fig:rigid_atlas}\plate{rigid_atlas}{One rotation $Q_m$ acts on all three pairs of drawings. Translation is omitted. The ring identifies one corresponding point in each row. The \inkword{firstline}{teal} and \inkword{secondline}{rust} arrows represent the two oblique lines. Carry the normal, distance, and radius rulers with them. In Q compare the \inkword{patchgold}{gold} radial rays at two heights.}
+The rigid drawing can also be read backwards. Take a pair at the right of Figure~\ref{fig:rigid_atlas}. Carry the two arrows, the origin, and the basis back together. For instance, if $m$ is the original normal in P, the layer label recovered from the current position is
+\[
+        (Q_m m)\cdot(x-b)=m\cdot X.
+\]
+Thus the same material classification holds for every proper rigid placement. The substantial question is why no other drawings are possible even at identity. The answer is a theorem about two line fields in Euclidean space, derived from the pressure equations in Part~\ref{part:III}.
+
+\subsection{The complete classification}
+\begin{theorem}[Complete local material atlas]\label{atlas}
+Fix a smooth orientation-preserving incompressible placement and two smooth labelled reference lines with $0<(N_1\cdot N_2)^2<1$. On a sufficiently small fixed current ball, equilibrium without body forces holds for every smooth law of the class in Part~\ref{part:I}, with a pressure allowed to depend on the law, if and only if the given placement and layout occur together in Table~\ref{tab:atlas}. Use the coordinates, smooth extensions, and overlap conventions of Section~\ref{sec:maps}.
+\end{theorem}
+\readmark{tab:atlas}\begin{table}[tb]\recordfloat{tab:atlas}\centering\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}
+\def\AtlasRigidRows{% 
+\midrule
+$\F0$ rigid & P & Parallel planes with any fixed normal & Carried planes. Uniform pairs included. & \S\ref{sec:restore}\\
+ & R & Coaxial cylinders about any fixed line & Cylinders about the carried line. & \S\ref{sec:restore}\\
+ & Q & Transverse planes about any fixed line & Carried planes with the same fixed polar inclinations. & \S\ref{sec:restore}\\}
+\begin{tabularx}{\linewidth}{@{}l l >{\hsize=.94\hsize\linewidth=\hsize}L >{\hsize=1.06\hsize\linewidth=\hsize}L r@{}}
+\toprule
+\textbf{Placement}&\textbf{Layout}&\textbf{Reference geometry}&\textbf{Current geometry and scope}&\textbf{Proof}\\
+\midrule
+\AtlasBody
+\bottomrule
+\end{tabularx}
+\caption{Complete local atlas after restoration of the reference angle. In \eqref{Pcase} and \eqref{Rcase} the two angles may depend on distance and radius respectively. Both angles in \eqref{Qcase} are fixed. Retain genuine reference obliquity. At double stretch the axis may be offset. For $\F5$ with $K=0$ and $M^2=1$ use $\F0$. For rigid necessity see Parts~\ref{part:III}--\ref{part:VI}. For the converse see \S\ref{atlaspressure} and \S\ref{sec:restore}.}\label{tab:atlas}\end{table}
+\section{From the classification to its proof}\label{sec:routes}\crumb{The two proofs}
+For the answer, stop at Table~\ref{tab:atlas}. Part~\ref{part:II} uses strain to find the nonrigid layouts and their pressures. When all stretches are one, which axis should we keep? Part~\ref{part:III} removes the motion and derives three Euclidean field equations.
+
+Part~\ref{part:IV} treats zero twist and twist without shear. For twist with shear it gives the geometric obstruction. Part~\ref{part:V} supplies the dimension bound and transport. Part~\ref{part:VI} restores the opening and assembles both results. Part~\ref{part:VII} gives the detailed proofs.

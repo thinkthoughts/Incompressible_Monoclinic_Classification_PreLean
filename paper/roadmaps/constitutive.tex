@@ -1,0 +1,30 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries One smooth energy throughout the body}\\[-.5pt]Vary the law on eight readings while holding the geometry fixed.};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r1c0) at ([yshift=-13pt]floor0.south -| c10) {{\bfseries Elastic stress and pressure}\\[-.5pt]Differentiate with respect to strain before evaluating on a placement.};
+\node[fit=(r1c0),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\coordinate (c20) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r2c0) at ([yshift=-13pt]floor1.south -| c20) {{\bfseries Curl of the elastic force}\\[-.5pt]Pressure is law-dependent. Vanishing curl is a local condition.};
+\node[fit=(r2c0),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r2c0.north |- r1c0.south) -- (r2c0.north);
+\coordinate (c30) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r3c0) at ([yshift=-13pt]floor2.south -| c30) {{\bfseries Cubic test at a mark}\\[-.5pt]If a combination of readings has nonzero gradient, its stress preserves that line.};
+\node[fit=(r3c0),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r3c0.north |- r2c0.south) -- (r3c0.north);
+\coordinate (c40) at (-3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r4c0) at ([yshift=-13pt]floor3.south -| c40) {{\bfseries Nonprincipal plane}\\[-.5pt]Full symmetric stress span. All reading gradients vanish.};
+\coordinate (c41) at (3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r4c1) at ([yshift=-13pt]floor3.south -| c41) {{\bfseries Principal plane}\\[-.5pt]Plane-preserving stress span. Reading gradients are normal.};
+\node[fit=(r4c0)(r4c1),inner sep=0pt] (floor4) {};
+\draw[road arrow] (r4c0.north |- r3c0.south) -- (r4c0.north);
+\draw[road arrow] (r4c1.north |- r3c0.south) -- (r4c1.north);
+\coordinate (c50) at (0.000,0);
+\node[road return,anchor=north,text width=14.550cm] (r5c0) at ([yshift=-13pt]floor4.south -| c50) {{\bfseries Apply to known strain geometry}\\[-.5pt]Regular layers, fixed eigenspaces, or turning eigenspaces. Check all exceptional sets.};
+\node[fit=(r5c0),inner sep=0pt] (floor5) {};
+\draw[road arrow] (r4c0.south) -- (r4c0.south |- r5c0.north);
+\draw[road arrow] (r4c1.south) -- (r4c1.south |- r5c0.north);
+\end{tikzpicture}

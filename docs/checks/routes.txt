@@ -1,0 +1,60 @@
+686 current keys agree with resolved PDF destinations. Legacy overview anchor preserved.
+p. 9 verified 22 distinct route targets
+p. 50 verified 13 distinct route targets
+p. 72 verified 3 distinct route targets
+p. 74 verified 4 distinct route targets
+p. 83 verified 3 distinct route targets
+p. 84 verified 12 distinct route targets
+p. 85 verified 8 distinct route targets
+Equation (24.1) and Lemma 24.1 have distinct destinations.
+p. 105 verified 4 distinct route targets
+p. 116 verified 2 distinct route targets
+p. 131 verified 9 distinct route targets
+p. 132 verified 4 distinct route targets
+p. 134 verified 2 distinct route targets
+p. 172 verified 4 distinct route targets
+p. 174 verified 3 distinct route targets
+p. 189 verified 5 distinct route targets
+p. 336 verified 8 distinct route targets
+p. 4 verified 15 distinct route targets
+p. 95 verified 4 distinct route targets
+p. 97 verified 6 distinct route targets
+p. 99 verified 3 distinct route targets
+p. 100 verified 5 distinct route targets
+p. 101 verified 8 distinct route targets
+p. 102 verified 2 distinct route targets
+p. 104 verified 2 distinct route targets
+p. 105 verified 5 distinct route targets
+p. 111 verified 7 distinct route targets
+p. 127 verified 5 distinct route targets
+p. 4 verified 6 distinct route targets
+p. 5 verified 4 distinct route targets
+p. 39 verified 2 distinct route targets
+sec:restore 21 destinations on the indicated assembly pages.
+sec:opening-restored 11 destinations on the indicated assembly pages.
+sec:material-completion 17 destinations on the indicated assembly pages.
+p. 164 verified 2 distinct route targets
+p. 172 verified 10 distinct route targets
+p. 173 verified 1 distinct route target
+Page 172 guide verified in reading order from F.1 through F.3, via H and K, back to F.4, then all three G branches.
+p. 116 fig:transfer verified in order: app:I
+p. 189 road:algebra verified in order: app:H app:I app:J app:K app:F
+p. 191 road:H verified in order: s:G2 s:J10 s:G6 s:G9 s:H3 s:G6 s:H8 app:I
+p. 210 fig:cut-data verified in order: tab:calcH759 s:H4 tab:calcH794
+p. 211 verified 1 distinct route target
+p. 212 verified 2 distinct route targets
+p. 213 road:I verified in order: app:H s:K3 s:K14 s:L2 s:L19 s:L21 s:M16 s:T11 s:T27 s:M18 s:N19 app:J app:K
+p. 222 road:incidence verified in order: app:J app:K
+p. 256 road:I_counts verified in order: app:J app:K
+p. 271 verified 2 distinct route targets
+Endpoint labels link left to Appendix J, right to Appendix K. Both targets recur in the concluding paragraph.
+p. 273 road:J verified in order: app:I s:O2 s:P9 s:Q3 s:Q11 s:R3 s:P19 s:S3 s:S16 s:T3 s:T9 app:I app:K
+p. 323 road:K verified in order: app:I app:J s:U2 s:U9 s:U11 s:U13 s:U18 s:U15 app:F s:U18 s:U15
+p. 328 fig:deform verified in order: s:U13 fig:leading
+p. 272 verified 1 distinct route target
+p. 321 verified 2 distinct route targets
+p. 322 verified 2 distinct route targets
+p. 333 verified 3 distinct route targets
+p. 336 verified 11 distinct route targets
+Four different destinations numbered 21.1 remain distinct. Global Table 13 and local Table L.1 checked.
+All three pending questions located. The H through K range links its endpoints. The ledger resolves each of the four appendices.

@@ -1,0 +1,6 @@
+Null family and C0 motion verified
+Divided graph, dh[0]/dw = -1/2, row rank 16, d(t/p) vanishes on kernel
+Available characteristic polynomial x**5*(x - 2)**2*(x + 3)
+Available characteristic polynomial x**8
+Available characteristic polynomial x**3*(x - 2)*(x - 1)*(x + 1)**2*(x + 2)
+Rank-one action of G checked

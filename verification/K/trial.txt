@@ -1,0 +1,3 @@
+Null family and C0 motion verified
+C0 spin -1, candidate pressure pair (-300,150) and rates (-3,0,0)
+F and h consistent on trial curve to degree 11, twist zero to that order only

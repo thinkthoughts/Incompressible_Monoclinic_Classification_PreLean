@@ -1,0 +1,24 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,draw=navy,text=navy]
+\draw[navy!28] (7.6,.05)--(7.6,3.9);
+\node[anchor=west,font=\bfseries\small] at (0,3.72){Graph over a regular arc};
+\node[anchor=west,font=\bfseries\small] at (7.9,3.72){Full records over one point};
+
+\draw[->,navy!65](.55,.71)--(6.7,.71)node[right]{$t$};
+\draw[->,navy!65](1,.35)--(1,2.93)node[above]{$w$};
+\draw[dashed,clay,thick](1,.77)--(1,2.88);
+\draw[teal,thick](1,1.55)--(6.04,2.8);
+\fill[teal](1,1.55)circle(2.5pt);
+\node at(4.5,1.42){$B=t(1+t)$};\node at(3.5,.18){model $w=1+t$};
+
+\begin{scope}[xshift=7.9cm]
+
+\foreach \x in {1.5,5.45}{
+\draw[thick,teal](\x-1,2.63)to[bend left=19](\x+1,2.63);
+\fill[teal](\x,2.80)circle(2pt);
+\draw[->,navy!60](\x,2.65)--(3.5,1.19);}
+\node at(3.48,3.15){normalization};
+\fill[clay](3.5,1.06)circle(2.5pt);
+\node at(3.5,.49){one recorded array};
+
+\end{scope}
+\end{tikzpicture}

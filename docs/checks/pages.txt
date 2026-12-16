@@ -1,0 +1,3 @@
+344 pages match the preceding pre-Lean PDF in text and 72 dpi rendering.
+On p. 336 only the computation record and introduction to the three review questions changed.
+All page labels and 512 outline entries agree. Two links on p. 335 now open I.27 and J.23 directly. Other link targets agree.

@@ -1,0 +1,20 @@
+\usepackage{etoolbox}
+\setcounter{topnumber}{2}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{3}
+\renewcommand{\floatpagefraction}{.79}
+\setlength{\textfloatsep}{13pt plus 3pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{5pt}\setlength{\belowcaptionskip}{1pt}
+\makeatletter
+\setlength{\@fptop}{0pt}\setlength{\@fpsep}{12pt}\setlength{\@fpbot}{0pt plus 1fil}
+% Record the boxes chosen by the output routine, independently of their options.
+\newcommand\recordfloat[1]{\expandafter\xdef\csname paperfloat@\number\@currbox\endcsname{#1}\figmark{#1}{start}\typeout{FLOATSOURCE #1 \the\inputlineno}}
+\newcommand\recordzone[2]{\typeout{PAPERFLOAT #1 \csname paperfloat@\number#2\endcsname\space \thepage}}
+\pretocmd{\@cflt}{\def\paperedge{top}}{}{}
+\pretocmd{\@cflb}{\def\paperedge{bottom}}{}{}
+\pretocmd{\@comflelt}{\recordzone{\paperedge}{#1}}{}{}
+\pretocmd{\@wtryfc}{\recordzone{float-page}{#1}}{}{}
+\newwrite\paperdims\immediate\openout\paperdims=\jobname.boxes
+\apptocmd{\@endfloatbox}{\immediate\write\paperdims{\csname paperfloat@\number\@currbox\endcsname\space\number\ht\@currbox\space\number\dp\@currbox}}{}{}
+\makeatother
+
+\newcommand{\localguide}[2]{\par\begin{figure}[tb]\recordfloat{road:#1}\roadpanel{\roadplate{#1}{#2}}\end{figure}}

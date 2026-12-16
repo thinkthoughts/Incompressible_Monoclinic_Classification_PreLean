@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1.25,font=\small,>=Stealth]
+\foreach \x/\title/\ang/\len/\second in {0/Reference/45/1/1,6.7/Current/38.65981/1.131923/.8}{
+\begin{scope}[shift={(\x,0)}]
+\node[scale=1.25,font=\bfseries\small,text=water]at(0,2.12){\title};
+\draw[patchgold,very thick](\ang:-2.1)--(\ang:2.1);
+\draw[->,firstline,very thick](0,0)--(\ang:{1.55*\len}) node[right] {\ifdim\x pt=0pt $E$\else $FE$\fi};
+\draw[->,faceblue,very thick](0,0)--({90+\ang}:1.83) node[above]{\ifdim\x pt=0pt $m$\else $n$\fi};
+\draw[faceblue](\ang:.2)--++({90+\ang}:.2)--++(\ang:-.2);
+\ifdim\x pt>0pt\draw[->,clay,thick](0,0)--({180-\ang}:{1.83*\len}) node[left]{$Fm$};\fi
+\begin{scope}[shift={(-.84,-3.48)}]
+\filldraw[fill=patchgold!5,draw=patchgold!65](-.38,-.33)rectangle({2*\len+.97},{1.73*\second+.27});
+\draw[->,firstline,very thick](0,0)--({2*\len},0)node[right]{\ifdim\x pt=0pt $N_1$\else $a_1$\fi};
+\draw[->,secondline,very thick](0,0)--(\len,{1.73205*\second})node[right]{\ifdim\x pt=0pt $N_2$\else $a_2$\fi};
+\end{scope}
+\end{scope}}
+\draw[->,navy,thick](2.07,0)--node[above]{$F$}(4.32,0);
+\node[align=center,navy]at (3.35,-2.63){in the\\face};
+\end{tikzpicture}

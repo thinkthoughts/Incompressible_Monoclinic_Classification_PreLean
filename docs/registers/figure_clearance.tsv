@@ -1,0 +1,125 @@
+key	number	page	source	treatment	clearance review	flagged pixels at 360 dpi	inspection of residual flags
+fig:bend	1	7	scripts/illustrate.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:overview	2	8	paper/roadmaps/overview.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:placement	3	15	paper/figures/placement.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:case_cell	4	16	scripts/render_case_figures.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:ellip	5	17	paper/figures/ellip.tex	Artwork and caption retained	Print compared with Edition 21.	8	Radical and overbar join within a formula. No annotation covered.
+fig:directors	6	19	scripts/illustrate.py	Artwork and caption retained	Print compared with Edition 21.	7	Radical and overbar join within a formula. No annotation covered.
+fig:gram	7	20	paper/figures/gram.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:placements	8	21	scripts/placement_grid.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:rulers	9	22	paper/figures/rulers.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:walks	10	24	paper/figures/walks.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:curvature	11	25	scripts/illustrate.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:columns	12	28	paper/figures/columns.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:experiments	13	28	paper/figures/experiments.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:tipcircle	14	33	paper/figures/tipcircle.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:case_atlas	15	36	scripts/render_case_figures.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:freedom	16	37	paper/figures/freedom.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:uniform	17	39	paper/figures/uniform.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:atlas_F0	18	40	scripts/draw_atlas.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:atlas_F0_shell	19	41	scripts/draw_atlas.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:atlas_F0_polar	20	41	scripts/draw_atlas.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:atlas_F1	21	42	scripts/draw_atlas.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:atlas_F2	22	43	scripts/draw_atlas.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:atlas_F3	23	44	scripts/draw_atlas.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:atlas_F4	24	45	scripts/draw_atlas.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:atlas_F5	25	46	scripts/draw_atlas.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:atlas_F5_zero	26	47	scripts/draw_atlas.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:rigid_atlas	27	49	scripts/rigid_atlas.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:halfturn	28	52	paper/figures/halfturn.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:constitutive	guide	53	paper/roadmaps/constitutive.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:bending	29	55	paper/figures/bending.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:family	guide	55	paper/roadmaps/family.tex	Guide retained	Print compared with Edition 21.	0	No flag
+road:family5	guide	59	paper/roadmaps/family5.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:tilt	30	61	paper/figures/tilt.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:rates	31	63	paper/figures/rates.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:levels	32	64	paper/figures/levels.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:continuation	33	64	paper/figures/continuation.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:carried	34	66	paper/figures/carried.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:stretch	35	66	paper/figures/stretch.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:repeated	36	67	paper/figures/repeated.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:center	37	68	paper/figures/center.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:inclination	38	69	paper/figures/inclination.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:dyads	39	73	paper/figures/dyads.tex	Artwork and caption retained	Print compared with Edition 21.	8	Radical and overbar join within a formula. No annotation covered.
+fig:polar	40	75	paper/figures/polar.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:raw	41	76	paper/figures/raw.tex	Artwork and caption retained	Print compared with Edition 21.	6	Radical and overbar join within a formula. No annotation covered.
+fig:plane-marks	42	76	paper/figures/plane-marks.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:twist_circuit	43	77	paper/figures/twist_circuit.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:planegrid	44	77	scripts/sections.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:normal_measurements	45	78	paper/figures/normal_measurements.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:swirl	46	78	paper/figures/swirl.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:normal	47	79	paper/figures/normal.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:force-shadows	48	80	paper/figures/force-shadows.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:textures	49	82	scripts/illustrate.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:decisions	50	83	paper/figures/decisions.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:paths	guide	85	paper/roadmaps/paths.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:offsets	51	87	paper/figures/offsets.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:plane_trials	52	88	paper/figures/plane_trials.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:coordinates	53	90	scripts/illustrate.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:cylinder_charts	54	91	scripts/isothermic_figures.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:torus_charts	55	92	scripts/isothermic_figures.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:drift	56	93	paper/figures/drift.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:directions	57	95	scripts/illustrate.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:pressure_grid	guide	95	paper/roadmaps/pressure_grid.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:orbits	58	98	paper/figures/orbits.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:helix	59	99	scripts/sections.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:obstruction	guide	100	paper/roadmaps/obstruction.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:state	60	103	paper/figures/state.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:transport	61	105	paper/figures/transport.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:rank-chain	62	105	paper/figures/rank-chain.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:closure	63	107	paper/figures/closure.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:cone	64	108	scripts/algebra_plates.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:weights	65	108	scripts/sections.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:proof-architectures	66	109	paper/figures/proof-architectures.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:weighted_contact	67	111	paper/figures/weighted_contact.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:dimension_path	guide	111	paper/roadmaps/dimension_path.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:poleflow	68	112	scripts/sections.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:heisenberg	69	114	paper/figures/heisenberg.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:ordinary-cut	70	114	paper/figures/ordinary-cut.tex	Artwork and caption retained	Print compared with Edition 21.	8	Radical and overbar join within a formula. No annotation covered.
+fig:contact	71	115	paper/figures/contact.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:gallery	72	116	paper/figures/gallery.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:transfer	73	116	paper/roadmaps/incidence.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:ratios	74	117	scripts/sections.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:record	75	118	scripts/sections.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:branches	76	119	paper/figures/branches.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:two_cones	77	120	scripts/algebra_plates.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:pressurecut	78	121	scripts/sections.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:returnfan	79	122	scripts/algebra_plates.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:proportional	80	122	scripts/sections.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:leading	81	124	scripts/algebra_plates.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:riclines	82	125	scripts/sections.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:infty	83	125	scripts/sections.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:interpolate	84	127	scripts/algebra_plates.py	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:case_tree	guide	131	paper/roadmaps/case_tree.tex	Guide retained	Print compared with Edition 21.	0	No flag
+road:case1	guide	132	paper/roadmaps/case1.tex	Guide retained	Print compared with Edition 21.	0	No flag
+road:A	guide	134	paper/roadmaps/A.tex	Guide retained	Print compared with Edition 21.	0	No flag
+road:B	guide	138	paper/roadmaps/B.tex	Guide retained	Print compared with Edition 21.	0	No flag
+road:C	guide	142	paper/roadmaps/C.tex	Guide retained	Print compared with Edition 21.	0	No flag
+road:D	guide	145	paper/roadmaps/D.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:unwind	85	154	scripts/sections.py	Artwork and caption retained	Print compared with Edition 21.	5	Radical and overbar join within a formula. No annotation covered.
+road:D_parallel	guide	155	paper/roadmaps/D_parallel.tex	Guide retained	Print compared with Edition 21.	0	No flag
+road:D_radial	guide	160	paper/roadmaps/D_radial.tex	Guide retained	Print compared with Edition 21.	0	No flag
+road:E	guide	165	paper/roadmaps/E.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:thread	86	168	paper/figures/thread.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:geometry_bridge	guide	172	paper/roadmaps/geometry_bridge.tex	Guide retained	Print compared with Edition 21.	0	No flag
+road:F	guide	174	paper/roadmaps/F.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:slots	87	175	paper/figures/slots.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:G	guide	178	paper/roadmaps/G.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:generate	88	178	paper/figures/generate.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:algebra	guide	189	paper/roadmaps/algebra.tex	Guide retained	Print compared with Edition 21.	0	No flag
+road:H	guide	191	paper/roadmaps/H.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:graphlift	89	191	paper/figures/graphlift.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+fig:cut-data	90	210	paper/figures/cut-data.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:I	guide	213	paper/roadmaps/I.tex	Guide retained	Print compared with Edition 21.	0	No flag
+road:incidence	guide	222	paper/roadmaps/incidence.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:tangents	91	232	paper/figures/tangents.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:I_counts	guide	256	paper/roadmaps/I_counts.tex	Guide retained	Print compared with Edition 21.	0	No flag
+fig:liftcount	92	269	paper/figures/liftcount.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:J	guide	273	paper/roadmaps/J.tex	Guide revised	Identify the positive lift from Appendix I. Link the equilibrium curve argument. Link the bound from the normal cone. Distinguish the divisor bound from the slice bound. Link the dimension-three exclusion. Link the dimension-two exclusion. Return to I for the alternative treated in K.	0	No flag
+road:J_dims	guide	290	paper/roadmaps/J_dims.tex	Guide revised	Name both branch dimensions as sliced dimensions.	0	No flag
+fig:orders	93	290	paper/figures/orders.tex	Artwork and caption revised	Use the associated graded notation from the opening. Identify where the selected readings vanish. Identify the schematic pressure cut.	0	No flag
+fig:rate-section	94	318	paper/figures/rate-section.tex	Samples revised	Remove the point at zero from the ratio samples.	0	No flag
+road:K	guide	323	paper/roadmaps/K.tex	Guide revised	Link the two preceding appendices. Link the leading data and motion. Link the exact comparisons and deformation. Separate the two departures and the use of K.7 in K.8.	0	No flag
+fig:deform	95	328	paper/figures/deform.tex	Artwork and caption revised	Center the rescaled axes at the vertex. Name the limiting parabola. Distinguish schematic curves, the stationary base, and moving arrow.	0	No flag
+fig:last-plane	96	332	paper/figures/last-plane.tex	Artwork and caption retained	Print compared with Edition 21.	0	No flag
+road:L	guide	335	paper/roadmaps/L.tex	Guide revised	Use a verification title only on the last guide.	0	No flag

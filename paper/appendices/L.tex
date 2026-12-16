@@ -1,0 +1,70 @@
+\clearpage
+\paperappendix{Verification, reproducibility, and proof provenance}\label{app:L}\crumb{Appendix L / Verification and provenance}
+\smallmap{L}{For each computation reconstruct the input before testing its finite consequence. Returning to the indicated mathematical step is essential even for a successful certificate.}
+What has to be checked when a geometric argument uses a matrix with hundreds of columns? The answer depends on which implication the matrix is asked to prove.
+
+\proofentry{This appendix identifies the finite checks in the preceding proofs.}{The equations, variable orders, specializations, and open charts specified in the corresponding arguments.}{The finite conclusions have reproducible inputs and can be inspected separately from their geometric use.}{A rank assertion at a sample and a statement on an entire complex component have different hypotheses.}{The letters in typewriter font identify directories under \texttt{verification}.}
+\dependencies{Exact rational arithmetic, reduction at good primes, and polynomial identities over the integers.}
+
+\subsection{What a calculation has to decide}
+Consider the translation in \sref{compact}. We have already used the second motion to show that the three axial pressure derivatives vanish. Without this observation three more entries would be needed in the first differential. Holding the material axes fixed at the mark, we differentiate three rotation coordinates and three pressures in two directions. There are twelve entries. The first nine equations are independent at the chosen inclination. Thus we need just three numbers $X,Y,Z$ to specify the first differential.
+
+It is helpful to follow one column through the next calculation. Keep, for example, the column $X^5$. Each third-order compatibility polynomial has a coefficient of $X^3$. When we multiply by $X^2$ it contributes to this column. Multiplication by any of the other five quadratic monomials gives zero in that column. The fourth-order rows contribute through multiplication by $X$ and the fifth-order rows directly. Performing the same operation for all exponents gives the following dimensions. Here the equations row counts all differentiated equations, before any row selection. See Table~\ref{tab:calcL14}.
+\readmark{tab:calcL14}\begin{dataresult}{calcL14}{Equation counts and contributions to the rows of degree five.}
+\[
+\begin{array}{c|rrrrr}
+ \text{order}&1&2&3&4&5\\\hline
+ \text{equations}&9&18&27&36&45\\
+ \text{new unknowns}&12&18&24&30&36\\
+ \text{unused equations}&0&0&3&6&9\\
+ \text{rows at degree five}&0&0&18&18&9
+\end{array}
+\]
+\end{dataresult}
+At a solution the vector of monomial values must lie in the kernel. Full column rank kills $X^5,Y^5,Z^5$ in particular. It is here that we have used the vanishing axial forces. A calculation made with them set to zero would say nothing about a single translation with an unrestricted axial pressure.
+
+\subsection{Where a finite test applies}
+Choose the pivots in this example at $c=4/5$, $s_0=3/5$. Use the same minors as functions of $u=s_0/(1+c)$, so that $c=(1-u^2)/(1+u^2)$ and $s_0=2u/(1+u^2)$. The pivot minors and a final maximal minor reduce to nonzero elements of a prime field at $u=1/3$. Consequently their numerators are nonzero polynomials in $\mathbb Q[u]$. Removing their zeros and the finitely many denominator zeros leaves a nonempty open subset of any interval. Variation of the inclination is essential. At a constant inclination the argument would need a certificate at that particular value. Appendix~\ref{app:G} treats the entire constant case separately.
+
+In the proof at a stationary mark the direction of the implication can be quite different. To discard a parameter value by a polynomial identity one may exhibit
+\[
+             a\,d^m=\sum_\nu b_\nu f_\nu,\qquad a\in\mathbb Z\setminus\{0\},
+\]
+where the $f_\nu$ vanish and $d$ is a product of quantities already known to be nonzero. The identity can be checked by multiplying out, even when its discovery used a field of fractions. If $d$ is allowed to vanish one must return to the corresponding case. In a calculation of a leading form one must also verify that terms suppressed in taking the form have strictly higher order along the branch being considered. A calculation on the reduced set alone cannot supply a local multiplicity.
+
+\subsection{Following a quantity through the proof}
+The directories below are indexed by calculation. Different arguments often use the same array. In particular the reconstruction in \texttt{F} is used on both sides of the passage from real to complex geometry. To compare arrays, first use the order of \sref{F10}, then the change of signs at the start of the discussion of stationary marks. Check the extra slot $w$ separately. In the original real calculation it is a quotient. On the normalized graph it is a regular function. The last normal velocity is a further derivative.
+
+\readmark{tab:drivers}\begin{table}[tb]\recordfloat{tab:drivers}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}p{.17\linewidth}p{.23\linewidth}L@{}}\toprule
+Proof&Verification directories&Quantity to compare\\\midrule
+Part~\ref{part:II}&\texttt{atlas}&Radii, principal lines, pressure forces, and both tilt resultants.\\
+\appsShort{A}{E}&\texttt{A, B, C}&Normal and screw identities, the angle calculation, the pressure profile, and the two types of moving centre.\\
+\appShort{F}&\texttt{F}&The 18 rows, the two constant rank solves, and the coefficient $-x_0-x_4$ in the last solve.\\
+\appShort{G}&\texttt{E, E2, E3, E4}&The normal, the cylindrical and spherical orbits, and the translation with a change of scale.\\
+\appShort{H}&\texttt{G, H, I, J}&The marked matrices, the relative velocities on the polar line, and the central and horizontal tests.\\
+\appShort{I}&\texttt{K, L, M}&The null entries, spin values, and transfer through the $B$ equilibrium.\\
+\appShort{I}&\texttt{T, M, N}&The two isolated $D$ marks, the array of equilibria, and the branch count.\\
+\appShort{J}&\texttt{O, P, Q, R}&The lifted curve, leading pressures, and twist divisor.\\
+\appShort{J},\newline \appShort{K}&\texttt{S, T, U}&The returning lift at $-2$, the stationary alternatives at zero, and the last moving line.\\
+\bottomrule\end{tabularx}\caption{Directories under \texttt{verification/}. Their letters are independent of the appendix letters.}\label{tab:drivers}\end{table}
+In the last row of Table~\ref{tab:drivers} there is a useful check independent of any choice of monomial order. One can substitute the marked family from \hyperref[s:M18]{\S\S\ref*{s:M18}--\ref*{s:N19}} directly in the array used for the last mark, compare its specialization with the array in \hyperref[s:S3]{\S\S\ref*{s:S3}--\ref*{s:T9}}, and only then calculate the two residual spans in Appendix~\ref{app:K}. This tests the identification of the point at which dimension is measured. The assertion that a branch of the \emph{same component} reaches that point is the geometric part of the argument.
+
+
+
+\subsection{What has been reproduced}
+The verification register distinguishes old calculation names from current case addresses. In particular \texttt{atlas/assessor\_fibre.py} computes the Hessian pivots and both resultants of Lemma~\ref{tiltfinite}. The specialization tests a coefficient ideal in the inclination, while the argument on connected tilt levels remains a smooth geometric argument. The shear-free check in directory \texttt{A} uses a reconstruction of the six-scalar system in Appendix~\ref{app:E}. It starts with the displayed first derivatives of expansion, twist, and acceleration, recovers the remaining derivatives from curvature and commutation, and forms the nine bracket numerators.
+ 
+All 31 commands in the 24 verification groups ran successfully. The source archive includes the transcripts and their SHA-256 digests.
+
+\par\lead{From an arithmetic result to a proof obligation.}
+The last zero in the ordinary cut gives a dimension bound in characteristic zero only via the marked section in \sref{H4}. At the last contact the determinant and coefficient still leave us to choose a divisor attaining a common minimum and compare orders of the pulled-back ideal.
+
+\par\lead{In the source archive.} See \texttt{docs/REVIEW.md}. Under \texttt{docs/registers/}, \texttt{replays.tsv} maps calculations to proofs, \texttt{replay\_runs.tsv} records runs, \texttt{appendix\_L\_review.tsv} lists the questions below, and \texttt{declaration\_plan.tsv} outlines proposed formal statements.
+
+\par\lead{Independent review pending.} The proposed classification has not been formalized in Lean. Three questions deserve particular attention.
+\par\hangindent=1.45em\noindent\makebox[1.45em][l]{1.}\emph{Does a rotation remain free inside a repeated eigenspace?} Trace both scalar motions and the exceptional levels in Lemma~\ref{tiltfinite}, \S\ref{sec:turning-frame}, and \S\ref{sec:fam0}.
+\par\hangindent=1.45em\noindent\makebox[1.45em][l]{2.}\emph{Can the grid drift between surfaces that work individually?} Follow the common pressure reduction, drift, and spacing in \appFull{D} and \S\S\ref{sec:pressureparallel}--\ref{sec:pressureradial}.
+\par\hangindent=1.45em\noindent\makebox[1.45em][l]{3.}\emph{Is the dimension estimate about the correct component of the complex closure?} In Theorem~\ref{dimension} and \appsFull{H}{K}, track the same irreducible component, the selected normalization branch, and the last normal velocity. A projected crossing is insufficient.
+
+\deliver{The finite checks concern identities and ranks. The geometric implications and the assembly of Theorems~\ref{rigid} and~\ref{atlas} are in the text.}

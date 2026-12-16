@@ -1,0 +1,22 @@
+% Elementary toy example: cusp y^2=x^3 and a weighted scaling.
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small]
+\begin{scope}
+\node[font=\bfseries,text=navy] at (2.35,3.54) {Two branches at a mark};
+\draw[->,navy!50] (.25,1.5)--(4.45,1.5) node[right] {$x$};
+\draw[->,navy!50] (2.3,-.1)--(2.3,2.94) node[right,inner sep=2pt] {$y$};
+\draw[water,thick,domain=-1.8:1.8,samples=80] plot ({2.3+\x},{1.5+.38*\x*\x});
+\draw[clay,thick,domain=-1.8:1.8,samples=80] plot ({2.3+\x},{1.5-.38*\x*\x});
+\fill[navy] (2.3,1.5) circle (2pt);
+\node[text=navy] at (2.3,-.45) {$y=\pm x^2$: Same tangent, distinct branches};
+\end{scope}
+\begin{scope}[shift={(7.7,0)}]
+\node[font=\bfseries,text=navy] at (2.5,3.54) {A weighted magnification};
+\draw[->,navy!50] (.1,1.5)--(4.9,1.5) node[right] {$x$};
+\draw[->,navy!50] (.7,-.1)--(.7,2.94) node[right,inner sep=2pt] {$y$};
+\draw[teal,thick,domain=-1.13:1.13,samples=100] plot ({.7+2.55*\x*\x},{1.5+.92*\x*\x*\x});
+\draw[clay,dashed] (.7,.86) rectangle (2.33,2.14);
+\draw[clay,dashed] (.7,1.31) rectangle (1.35,1.69);
+\fill[navy] (.7,1.5) circle (2pt);
+\node[text=navy,align=center] at (2.7,-.45) {$y^2=x^3$,\quad $(x,y)\mapsto(a^2x,a^3y)$};
+\end{scope}
+\end{tikzpicture}

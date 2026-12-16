@@ -1,0 +1,13 @@
+\begin{tikzpicture}[font=\small,>=Stealth,draw=navy,text=navy]
+
+\foreach \j/\lim in {0/.56,1/1.25}{
+\begin{scope}[xshift={6.8cm*\j},x={(1.42cm,.26cm)},y={(-.82cm,.52cm)},z={(0cm,.82cm)}]
+\ifnum\j=1\foreach \u in {-1.2,-1,...,1.2}{
+\draw[teal!50] (\u,-\lim,{-\u*\lim})--(\u,\lim,{\u*\lim});
+\draw[teal!50] (-\lim,\u,{-\u*\lim})--(\lim,\u,{\u*\lim});}\fi
+\foreach \u in {-.55,-.33,...,.55}{
+\draw[clay,thick] (\u,-.55,{-.55*\u})--(\u,.55,{.55*\u});
+\draw[clay,thick] (-.55,\u,{-.55*\u})--(.55,\u,{.55*\u});}
+\end{scope}}
+\node at (0,-2){Observed values};\node at (6.8,-2){Real points of $w=uv$};
+\end{tikzpicture}

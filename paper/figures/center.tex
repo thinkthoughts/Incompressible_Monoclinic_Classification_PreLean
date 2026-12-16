@@ -1,0 +1,14 @@
+\begin{tikzpicture}[font=\small,>=Stealth,text=navy]
+\draw[navy!36] (0,0)circle(1.24);
+\fill[clay](0,0)circle(1.7pt)node[below left]{center};
+\foreach \a in {15,115}{
+\draw[water,very thick,->](\a:1.24)--++({\a+90}:.87)node[above]{$k$};
+\draw[clay,thick,->](\a:1.24)--(0,0);
+\fill[navy](\a:1.24)circle(1.55pt);}
+
+\node[clay] at (.54,-.21){$m/p$};
+\node[anchor=west,font=\bfseries] at (3,1.1){Looking down the simple axis};
+\node[anchor=west] at (3,.42){Start at horizontal position $x_{xy}$ with $p\ne0$.};
+\node[anchor=west] at (3,-.21){The signed step $m/p$ reaches the same center};
+\node[anchor=west] at (3,-.73){from every point. The height is immaterial.};
+\end{tikzpicture}

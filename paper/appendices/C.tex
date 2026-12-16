@@ -1,0 +1,134 @@
+\clearpage
+\paperappendix{Case 1.2 --- Zero twist, nonzero shear, and purely normal forces}\label{app:C}\crumb{Appendix C / Case 1.2 / Purely normal forces}
+\smallmap{C}{Both trace-free pressures are constant on each leaf. Use their relative phase before following the spacing of the leaves.}
+\proofentry{What does a pair of forces normal to the same surfaces tell us about their separation?}{Zero twist, $J=0$, $K\ne0$, and all three tests.}{The normal acceleration vanishes.}{This is the branch on which a pressure grid would collapse.}{$h$ combines the two trace-free pressures.}
+\dependencies{Local surface derivatives and Euclidean commutation.}
+\begingroup
+\subsection{A purely normal force and straight normals}
+Write the two tracefree projector forces as the complex one-form
+\[
+ dh=\bigl(\operatorname{div}[(u+iv)^{\otimes2}]\bigr)^\flat.
+\]
+This section treats the stratum where $dh$ is everywhere normal to
+the director plane and is nonzero. We prove that $n$ is geodesic.
+
+\subsubsection{An allowed phase rotation makes the normal shape diagonal}
+Write $dh=K\omega_n$, with $K\ne0$. The real and imaginary parts of
+$dh$ are parallel, so $n^\perp$ is integrable. On a small patch take
+$t$ as the common level coordinate of the pressure, giving $h=h(t)$.
+Thus the argument of $K=h'(t)\,nt$ is constant along each leaf.
+A rotation of $u,v$ depending only on $t$ can make $K$ real.
+One should check two products here. A derivative of the angle along a tangent arrow would change the divergence. A derivative of the multiplier along a pressure level would change the closedness test through a wedge product. In this particular calculation both differentials in the wedge product are multiples of $\dd t$, and every tangent derivative of the multiplier vanishes.
+
+This rotation preserves the stress conditions: for its unit complex
+factor $W(t)$,
+\[
+ \operatorname{div}\{W(t)(u+iv)^{\otimes2}\}
+ =W(t)\operatorname{div}[(u+iv)^{\otimes2}],
+\]
+because $(u+iv)W=0$, and the resulting one-form is still a function
+of $t$ times $dt$. Its real and imaginary parts are closed.
+After the rotation, the mixed force is zero and the two normal shape
+directions are principal.
+
+Use the rotated frame, still denoted $u,v,n$, with connection
+\[
+ \nabla u=\alpha v+\beta n,\qquad
+ \nabla v=-\alpha u+\gamma n,\qquad
+ \nabla n=-\beta u-\gamma v.
+\]
+The vanishing tangential tracefree forces and the diagonal normal
+shape give
+\[
+ \alpha=\tfrac I2\omega_u-\tfrac F2\omega_v+C\omega_n,
+ \qquad \beta=D\omega_u+F\omega_n,
+ \qquad \gamma=H\omega_v+I\omega_n.
+\]
+Set $\Delta=D-H\ne0$. The acceleration to be eliminated is
+$\nabla_n n=-Fu-Iv$. The coefficient $C$ measures the remaining
+twist of the tangent director distributions.
+
+\subsubsection{The complete small first-order system}
+Euclidean flatness and closedness of the two nonzero projector
+pressure forms
+\[
+ ds=F\omega_u+I\omega_v+(D+H)\omega_n,
+ \qquad dh=\Delta\omega_n
+\]
+give the following system of directional derivatives. The quantities $R=vI$ and $Q=nC$ are
+temporarily free.
+\[
+\begin{array}{c|ccc}
+ &u&v&n\\ \hline
+ C&-CF&-CI&Q\\
+ D&-3F\Delta/2&I\Delta/2&D^2+2DH+3F^2/2-R\\
+ H&-F\Delta/2&3I\Delta/2&H^2-F^2/2+I^2+R\\
+ F&2DH+(F^2+I^2)/2-R&C\Delta-3FI/2&CI+3FH\\
+ I&C\Delta-3FI/2&R&-CF+3DI
+\end{array}
+\]
+The frame brackets are
+\[
+ [u,v]=-\tfrac I2u+\tfrac F2v,\qquad
+ [u,n]=-Du-Cv-Fn,\qquad
+ [v,n]=Cu-Hv-In.
+\]
+All subsequent obstructions are short differentiations of this system.
+
+\subsubsection{The tangent twist must vanish}
+Apply $[u,v]$ to $D$ and compare with the displayed bracket. The
+result is
+\[
+ 2\Delta(C\Delta-3FI)=0.
+\]
+Consequently $P:=C\Delta-3FI=0$. Its derivatives are exactly
+\begin{align*}
+ uP&=-5FP-3I\{2DH+4F^2+I^2/2-R\},\\
+ vP&=-5IP-3F\{R+7I^2/2\}.
+\end{align*}
+Suppose $C\ne0$ on a patch. Since $\Delta\ne0$, the constraint
+$C\Delta=3FI$ makes $F,I$ both nonzero. The two derivative constraints
+then give
+\[
+ R=-7I^2/2,\qquad DH=-2(F^2+I^2).
+\]
+Set $S=F^2+I^2$ and $L=DH+2S$. Differentiate $L=0$ in $u,v$, using
+the preceding constraints. The results are
+\[
+ \frac{uL}{F}=\frac{-D^2+3H^2-24F^2+16I^2}{2}=0,
+\]
+\[
+ \frac{vL}{I}=\frac{3D^2-H^2+16F^2-24I^2}{2}=0.
+\]
+Adding gives $D^2+H^2=4S$, and hence
+\[
+ (D+H)^2=D^2+H^2+2DH=0.
+\]
+Thus $D+H=0$ throughout this patch. However, the first-order table says
+$u(D+H)=-2F\Delta\ne0$, a contradiction. Therefore $C=0$ everywhere.
+
+\subsubsection{A two-term sum of squares eliminates normal acceleration}
+The relation $C\Delta=3FI$ now becomes $FI=0$. Suppose $F\ne0$ on a
+patch. Then $I=0$ there and $R=vI=0$. The remaining derivative fields
+on $(D,H,F)$ are
+\[
+ u=\left(-\tfrac32F\Delta,-\tfrac12F\Delta,2DH+\tfrac12F^2\right),
+\]
+\[
+ n=\left(D^2+2DH+\tfrac32F^2,H^2-\tfrac12F^2,3FH\right).
+\]
+The $(u,n)$ commutator on $D$, with $[u,n]=-Du-Fn$, gives
+\[
+ -3F P_1=0,\qquad P_1=D^2-6DH+H^2-2F^2.
+\]
+But direct differentiation gives the exact identity
+\[
+ uP_1=-2F(F^2+4H^2).
+\]
+Since $P_1=0$ and $F\ne0$, this would require
+$F^2+4H^2=0$, impossible for real fields. Therefore $F=0$.
+Interchanging the tangent labels gives the same conclusion for $I$.
+Thus $F=I=0$ and $\nabla_n n=0$.
+
+\endgroup
+\deliver{Straightness holds without dividing by the tangential force.}

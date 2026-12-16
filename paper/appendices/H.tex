@@ -1,0 +1,864 @@
+\clearpage
+\paperappendix{Case 2.2 --- Twist with shear: Stationary orbits and boundary incidence}\label{app:H}\crumb{Appendix H / Case 2.2 / Boundary incidence}
+\smallmap{H}{A regular motion is needed in each of the three spatial directions. Restore the normal component before seeking their common zero modulo the actions.}
+\proofentry{Where can an oversized component first touch the boundary?}{An irreducible invariant component of the augmented closure meeting the ordinary chart and of complex dimension at least four.}{Above marked shear it has a full stationary lift on the zero-twist table.}{Ordinary contact and an apparent pole must both be investigated.}{$K_+$ is a selected shear polarization. The normal velocity on the finite graph is obtained below.}
+\dependencies{The differential system of Appendix~\ref{app:F}, finite normalization, orders on divisors, and the stationary-orbit argument below.}
+
+\subsection*{Restoring the normal motion}\label{unit:G}\addcontentsline{toc}{subsection}{Restoring the normal motion}
+
+We divided by twist in taking the step normal to the plane. What would a pole at zero twist have to look like?
+
+The normal equation of Appendix~\ref{app:F} is the only one in which a denominator can vanish. The normal reading $w$ and the normal motion are regular on the normalization. We will seek a mark stationary for all three motions at once.
+
+\noindent\emph{In this calculation.} $N$ differentiates along $n$, $t=-\tau$, $w=Nq_8$. We use an invariant irreducible component meeting $\tau K_+\ne0$, restricted to $K_+\ne0$.
+\par\noindent\emph{Inputs.} {Appendix~\ref{app:F}, finite normalization, and orders along divisors.}
+
+\begingroup
+\subsection{Recording the normal derivative}\label{s:G2}
+\par\lead{Record and component.}
+Keep the component of Part~\ref{part:V} fixed, together with the open part on which $tK_+\ne0$. Below, $V$ in a formula for a differential operator will denote a vertical vector field. The component itself will be specified by its coordinate ring. The passage from vanishing to differentiated identities here uses actual measurements. One cannot begin with an arbitrary zero of the differentiated equations (compare the differentiation of ideals in \cite{NovikovYakovenko99}).
+
+Use the rows and state constructed in \sref{F4}--\sref{F10}. Let $H_u,H_v,N$ denote differentiation in the three frame directions, $H_\pm=H_u\pm\ii H_v$. Set
+\[
+ t=x_0+x_4=-\tau,\quad K_\pm=-x_1-x_3\pm\ii(x_0-x_4),\quad
+ J_\pm=2x_5-x_7\pm\ii(x_6-2x_2).
+\]
+Every identity imposed here holds on the actual augmented records. The ideal of their complex Zariski closure is invariant under the two polynomial horizontal fields, under the two group actions, and under $tN$. This follows by differentiating an identity on the actual layouts before taking closure. At points belonging to just one irreducible component it gives tangency to that component and hence, by density, invariance. Each component meets the ordinary chart. For otherwise its part outside the other components would be an open set of the closure missing every actual point.
+
+Write $c=K_+/(2\ii)$, $w=Nq_8$. The rank calculations of Appendix~\ref{app:F} give
+\[
+ N=N_0+wV,\quad w=B/t,\quad Nt=2(x_3-x_1)t,
+\]
+\[
+ V=\partial_{q_8}-(4x_0+2x_4)\partial_{r_1}
+ -(x_1+x_3)\partial_{r_2}+x_7\partial_{r_3}-x_6\partial_{r_4}.
+\]
+Both $B$ and $N_0$ are polynomial and $N_0q_8=0$. In the complex calculations all pairings are bilinear. In particular a nonzero vector of square zero is possible.
+
+To see what can go wrong locally, restrict $tw=B$ to an arc with $B=t(1+t)$. At $t=0$ the equation alone allows every $w$. Continuation from the punctured arc selects $w=1$. An arc with $B$ a unit would instead require a pole. The model in Figure~\ref{fig:graphlift} explains why the next task concerns the numerator along divisors and why keeping the last entry does not entitle us to identify different points upstairs.
+\readmark{fig:graphlift}\begin{figure}[tb]\recordfloat{fig:graphlift}\centering\input{figures/graphlift}\caption{A model restriction of the graph equation and a schematic finite projection. The broken vertical line belongs to the uncancelled equation. Neither the model numerator nor the indicated fiber size is prescribed for the frame.}\label{fig:graphlift}\end{figure}
+
+
+\subsection{The positive grading}\label{s:G3}
+Let $P$ generate the constant material rotation, so $PX=X\HH-\HH X$, $\HH z=e_3\times z$. Write $Z=-\ii P$. The complex actions are legitimate on the closure by density of the real group in its complex torus. In the ordered basis
+\[
+           m,\quad \bar m=u-\ii v,\quad N=\ii n
+\]
+write $F_+,F_-,F_N$ for the three fields. To distinguish the two conventions, $F_N=\ii F_n$ in this basis, while the unscaled derivation in $w=Nq_8$ is always $N=F_n$. Their characters under $Z$ are $z_i=-1,1,0$, respectively. Thus $[Z,F_i]=z_i F_i$, $[E,F_i]=F_i$, and $ZK_+=-2K_+$.
+
+On $K_+\ne0$ use the length action to set $K_+=2\ii$. This choice is possible everywhere on the original real shear chart. The new Euler field
+\[
+                  R=2E+Z
+\]
+preserves that slice. Apart from the single fixed shear coordinate, every affine coordinate in a suitable linear representation has strictly positive weight.
+
+Indeed one can embed the state by $X$, all $F_i X$, and the entries of $F_n^2 X$ except the spin slot, together with $F_n F_h(x_2,x_5)$ for $h=u,v$. The missing entries of this list in the original state are polynomial by the first two solves. For $F_n^2 x_0$ use $F_n\tau=2(x_3-x_1)\tau$. The list contains all state coordinates and is closed under constant rotations. The angular weights have absolute values at most $2,3,2$ on these three blocks. In the first block only $K_+$ has weight zero for $R$. In particular the other first weights are $1,1,2,2,2,3,3,4$.
+
+The origin on the slice is the pure shear $X_*=(1,-\ii,0)^\top(1,-\ii,0)/2$ with zero higher readings. The new projectivization removes this automatic contact. A nonzero-twist state cannot be the origin. The weighted projective closure is compact.
+
+\sub{Spatial fields on the slice}
+Put $\alpha_i=F_i K_+/K_+$ and $Y_i=F_i-\alpha_i E$ on the slice. The $\alpha_i$ use just first derivatives of $X$ and are regular. The $Y_i$ have degrees $d_i=2+z_i$, so $d_+=1,d_-=3,d_N=2$. Write $c_{ij}^k$ in the current basis. Direct commutation gives
+\[
+ [Y_i,Y_j]=C_{ij}^kY_k,\qquad
+ C_{ij}^k=c_{ij}^k-\alpha_i\delta_j^k+\alpha_j\delta_i^k .             \tag{H.1}\label{e:G3}
+\]
+In a horizontal bracket the normal term involving $tN$ must be read as a product. In particular it need not disappear just because $\tau=0$.
+\endgroup
+
+\begingroup
+\subsection{A valuation on the marked chart}\label{s:H5}
+For an irreducible affine variety over $\CC$ the normalization map is finite and birational \cite[Lemma~33.27.1]{StacksNorm}. A prime divisor on that normal space gives a discrete valuation, the exponent of a local parameter at its generic point \cite[Tag~00PD]{StacksRings}. Testing all such orders suffices for regularity on this affine chart by the intersection property of a Noetherian normal domain \cite[Tag~0AVB]{StacksLocal}. This test applies to a rational function. It does not grant regularity of a vector field with that function as a coefficient.
+
+Work before slicing, with $K_+\ne0$. This open cone is a product of the marked slice $K_+=2\ii$ with a nonzero scale, and so is its normalization. On each irreducible component coming from $t\ne0$, $w$ is a rational function. If it fails to be regular on the normalization it has a pole along a prime divisor $D$ there. Its image $\Sigma$ has the same dimension by finiteness. Both are preserved by the connected torus, since the polar set is homogeneous. Necessarily $t=0$ on $D$.
+
+\sub{Tangency at a generic divisor}
+For a derivation preserving the original complex domain, the extension to its fraction field preserves the integral closure \cite{Seidenberg66}. This applies first to the horizontal fields. For the rational normal field we have to test a multiple directly in a local coframe. These two justifications for tangency are different.
+
+The polynomial horizontal fields lift to the normalization. One justification for lifting a derivation $H$ of a complex affine domain $A_0$ is to apply $\exp(zH)$ formally to the fraction field. The image of an integral element is integral over $\overline A_0[[z]]$, where $\overline A_0$ is the normalization, and is a fraction of two such series. This power series ring is normal. The coefficient of $z$ proves the claim.
+
+Commuting on $q_8$ gives $H_i w=\lambda_i w+g_i$ with regular coefficients, since $F_n=N_0+wV$. Thus each $H_i$ preserves $D$. Indeed with $\theta=1/w$ we have $H_i\theta=-\lambda_i\theta-g_i\theta^2$, and one may factor $\theta$ by the local parameter at the generic point.
+
+Set $\delta=\theta F_n$. It sends the original coordinates to regular functions there, and $\delta t/t=2\theta(x_3-x_1)$ is regular. These facts suffice even on a singular image. At a general smooth point upstairs choose functions from downstairs whose restrictions to $D$ have independent differentials of rank $\dim D$. They exist by finite separability. Complete them by a parameter $z$ for $D$. If $t=z^m u$, $u$ a unit, then $\dd t/t=m\,\dd z/z+\dd u/u$. These differentials form a logarithmic coframe there. Pairing with $\delta$ proves regularity and tangency. In particular $\delta$ induces $V$ on $\Sigma$.
+
+Finally $[H_i,\delta]=\theta\sum_h c_{in}^h H_h+(c_{in}^n-\lambda_i-\theta g_i)\delta$ with $h$ horizontal. Hence $[H_i,V]$ is proportional to $V$ on $\Sigma$. Thus the two horizontal fields descend along its affine vertical lines.
+\endgroup
+
+\begingroup
+\subsection{The two multipliers and translation in spin}\label{s:I3}
+Use order $\nu$ on the divisor $D$, $k=-\nu(w)>0$, $\theta=1/w$, $\delta=\theta N$. The three derivations $H_u,H_v,\delta$ preserve the valuation filtration by \sref{H5}. Write $s=x_8$ and $\ii e=x_3-x_1$. The letter $e$ now denotes a scalar. At the divisor the action of $\delta$ on functions from downstairs is $V$. Since $V^2$ vanishes on each coordinate, its flow fills the affine line $S+\lambda V(S)$ on the image divisor. We use the equations for every value of $\lambda$.
+\sub{Use two specific multipliers}
+Put
+\[
+ f_1=[H_u,V]r_0,\qquad f_2=[H_v,V]r_0-H_u\tau,\qquad p_i=w f_i .
+\]
+Both $p_i$ are polynomial readings. Indeed $V r_0=0$, so the bracket of $H_i$ with $N$ on $r_0$ solves for $w[H_i,V]r_0$. Also $wH_i t=H_i B-\lambda_i B-tg_i$. Direct substitution gives
+\[
+  2(f_1\pm\ii f_2)\equiv -K_\pm J_\pm\pmod t,\quad
+  V f_i=V(N_0 f_i)=V^2p_i=0,\qquad V^2B=0.
+\]
+In particular $J_+=0$ and $K_-J_-=0$ on the divisor.
+
+Let $\gamma$ be the residue of $\delta\theta/\theta$, allowing the upstairs residue field. In the next formulas all other readings are restricted to $D$. Differentiating $t=\theta B$ and $f_i=\theta p_i$ gives
+\[
+                  VB+\gamma B=0,\qquad N_0 f_i=Vp_i+\gamma p_i.        \tag{H.2}\label{e:G4}
+\]
+These are identities along a translation line. The second application of the residue derivation will be essential. No value of $\gamma$ has been fixed in advance.
+
+\subsubsection{The single-pressure alternative}\label{s:I4}
+Suppose $j=J_-\ne0$ generically on $D$. Then $K_-=0$ there. Define $a,b,U,W$ by
+\[
+ \ii a=x_2+\ii x_5,\quad \ii b=x_2-\ii x_5,\qquad
+ \ii U=NJ_+,\quad \ii W=NJ_- .
+\]
+On this calculation and \sref{I5} put $T=VB/\ii$ and $L=NK_-$. Evaluate at $K_+=2\ii$, retaining the \emph{unsliced} derivatives in \eqref{e:G5}. In particular $j$ has length weight one and $U$ has length weight two. For identities initially obtained at the mark one must restore the scale before differentiating.
+\[
+\begin{array}{c|cc}
+ & H_+&H_-\\\hline
+ b&-ab-e^2/4+T/2&(-6b^2-6bj-j^2+L)/2\\
+ j&-aj-2T& bj\\
+ e&2(-4b-j+U)&\text{unused}\\
+ s&\text{unused}&-2s(b+j)\\
+ T&\text{unused}&(4b-j)T/2\\
+ U&aU&-bU-j^2-3jU+4Ts\\
+ L&-(4aL+6be^2+12bT+3e^2j+3jT)/2&-L(4b+3j)
+\end{array}                                                              \tag{H.3}\label{e:G5}
+\]
+Also $H_+(K_+/2\ii)=2a$, $H_-(K_+/2\ii)=-2b-j+U$. Set $A=(N_0 f_1,N_0 f_2/\ii)$ and $P=(p_1,p_2/\ii)$. One finds
+\[
+ 4A=(-jL+2U,-jL-2U),
+\]
+\[
+ \begin{aligned}
+ 4(VP+2A)_1&=(6a+6b+2j)T+jL-2j,\\
+ 4(VP+2A)_2&=(-14a+14b+8j)T+jL+2j .
+ \end{aligned}                                                           \tag{H.4}\label{e:G6}
+\]
+For reproducibility, impose the first and second horizontal derivatives of $t=J_+=K_-=0$ before evaluating the table. Their linear slots are eliminated by constant pivots, leaving a possible unused compatibility. The file \texttt{audit.py} checks the identities with the phases of every reading retained. These checks and the following calculation use no regularity of $N$ at the divisor.
+
+\subsubsection{Why the opposite pressure also vanishes}\label{s:I5}
+Let $c=K_+/(2\ii)$, so at the mark $c=1$. Use the derivatives of $c$ given after \eqref{e:G5}.
+
+\sub{If $T\ne0$}
+Then $B\ne0$ in the residue field, since $VB=\ii T$. Eliminate $\gamma$ in \eqref{e:G4} to get $BA=BVP-(VB)P$. Differentiate this identity by $V$ on the line. Since $VA=V^2B=V^2P=0$, we get $(VB)A=0$. Thus $A=0$, so $U=L=0$ by \eqref{e:G6}. Now $H_- U=0$ forces $4Ts=j^2$ at the mark. On the full orbit this reads $4Ts=cj^2$. The logarithmic $H_-$ derivatives at the mark are $-5j/2$ on the left and $-j$ on the right by \eqref{e:G5}. This is impossible.
+
+\sub{If $T=0$}
+The vectors $A$ and $VP$ are collinear. Indeed if $\gamma=0$ they coincide. Otherwise \eqref{e:G4} makes $P$ a multiple of the $V$-constant vector $A-VP$, so its residue derivative lies on that line as well. Their determinant by \eqref{e:G6} is $jL(U-j)/4$. If $L\ne0$, restore $U=cj$. Its two $H_-$ derivatives at the mark give $-bj-4j^2=-bj$, impossible.
+
+Hence $L=0$. Now $H_+L=0$ gives $(2b+j)e^2=0$. Even if $2b+j=0$, its $H_+$ derivative gives $e=0$. Thus $H_+e=0$ yields $U=c(4b+j)$ on the orbit. At the mark, differentiating in $H_-$ gives
+\[
+       -4b^2-13bj-4j^2=-4b^2-9bj-2j^2 .
+\]
+We are left with $2b=-j$, $U=-j$ at $c=1$.
+
+\sub{The last candidate}
+Here $H_+T=0$ eliminates the remaining $r_4$ slot. Direct substitution as checked in \texttt{audit.py} gives
+\[
+              B=-j^2s,\qquad wH_u t=j^2(4as+2js+j)/2 .
+\]
+If $B\ne0$, \eqref{e:G4} gives $\gamma=0$, whereas \eqref{e:G6} gives $VP\ne A$. Hence $B=s=0$. Tangency then gives $wH_u t=H_u B-\lambda_u B-tg_u=0$, contradicting $j^3/2\ne0$. This proves $J_-=0$ on the divisor.
+
+\subsection{A closed horizontal system on nine readings}\label{s:I6}
+We now have $t=J_+=J_-=0$ along the entire divisor. The same calculation will be used with these three equations holding modulo an order of vanishing. On the marked slice $c=1$ use
+\[
+ d=-K_-/(2\ii),\qquad Z=NK_+-4s,\qquad Y=NK_--4ds .
+\]
+Use $a,b,e,s,U,W$ as in \sref{I4}. The tuple is $(a,b,d,e,s,U,W,Z,Y)$. Its weights for the residual positive grading are $(1,3,4,2,2,3,5,2,6)$. The reading $q_8=Ns$ is still free. The actual spin $s$ is a physical parameter. The residual field is $2E-\ii P_{\rm rot}$, where $P_{\rm rot}X=X\mathsf H-\mathsf H X$ and $\mathsf H z=n_0\times z$. This fixes $K_+$ and gives the stated weights.
+
+Here the two columns are the \emph{projected} derivatives $P=H_+-2aE$, $Q=H_--(U-2b)E$ at $c=1$. Both are tangent to the slice. We reuse $P$ as a field only from this point onward.
+{\small
+\[
+\begin{array}{c|ll}
+ &P&Q\\\hline
+ a&a^2-e-Z/2&-Ua+3ab+d+e^2/4\\
+ b&-3ab-d-e^2/4&-Ub+Y/2-b^2-de\\
+ d&-W&-Ud\\
+ e&2U-2ae-8b&-Ue+2W-8ad+2be\\
+ s&U/2&-Us-W/2\\
+ U&-3aU&-2U^2+6Ub+3Wa+Y+Zd-12a^2d-12b^2\\
+ W&-3Ub-6Wa-Y-Zd+12a^2d+12b^2&-2UW+3Wb\\
+ Z&6U-4ae-16b&-2UZ-4Ue-2W+6Zb+20ad+3ae^2+16be\\
+ Y&2Ud-4We-6Ya+16ade-20bd-3be^2&-2UY-6Wd+16ad^2-4bde
+\end{array}                                                               \tag{H.5}\label{e:G7}
+\]}
+For the derivation, fix the first matrix by $a,b,d,e,s$ and the three zero conditions. The first horizontal derivatives of the latter solve four $q$ slots. The second solve all five $r$ slots. Use $U,W,Z,Y$ for the other four nonspin $q$ slots by constant linear inversion. These substitutions express the entire marked state polynomially in the tuple and $q_8$. The shifted variables $Z,Y$ remove the explicit spin from eight of the nine evolution rows. This follows by substitution, without rotating the material frame by a variable angle.
+
+\subsubsection{A finite rational pressure identity}\label{s:I7}
+The horizontal bracket on the nine readings is $[P,Q]=(U-3b)P-3aQ$. The possible vertical term $BV$ acts trivially on them. Define $R_f=[P,Q]f-(U-3b)Pf+3aQf$ using the displayed polynomial fields, and put
+\[
+\begin{aligned}
+ L_5={}&-96a^2b+30a^2U+12ad-21ae^2-12aeZ-36be-30bZ\\
+       &+14eU+11UZ-4Us-8W,\\
+ L_9={}&96ab^2d-36ad^2e+30adY-30b^2W-12bd^2+21bde^2\\
+       &-12beY+8d^2U+14deW+4dWs-11WY .
+\end{aligned}
+\]
+The six rows
+\[
+               \mathcal F=(L_5,L_9,R_U,R_W,R_Z,R_Y)                     \tag{H.6}\label{e:G8}
+\]
+vanish. Independently of the bracket interpretation, their rational span agrees with the full third horizontal derivative rows of $t,J_+,J_-$ after the constant solves of \sref{I6}. One forms these derivatives on the full state before substituting the zero conditions. Both spans have rank six. This check keeps all lower-order terms, including $s$.
+
+\sub{Eliminate twice, then work by weight}
+$L_5$ solves for $W$ with coefficient $-8$. Then $R_Z$ solves for $Y$ with coefficient $4$. Substitute in \eqref{e:G8} and also in $P,Q$ applied to these two solved rows. Retain the seven fields of coordinates $a,e,b,s,Z,d,U$ with the substitutions made in their rates. Starting with the residual equations, in each weight take the linear span of the seed rows of that weight, the variable multiples of earlier rows, and their two derivatives of the required weight. The weights of $P,Q$ are one and three. See Table~\ref{tab:calcH204}.
+\readmark{tab:calcH204}\begin{dataresult}{calcH204}{Size and rank of the rational row space by weight.}
+\[
+\begin{array}{c|rrrrrrr}
+ \text{weight}&6&7&8&9&10&11&12\\\hline
+ \text{columns}&35&49&80&110&165&221&315\\
+ \text{rational rank}&1&4&11&28&60&122&220
+\end{array}
+\]
+\end{dataresult}
+At weight twelve the row $U^4$ itself occurs after exact elimination over $\mathbb Q$. This is checked in \texttt{exact.py}. Hence $U=0$. Where the opposite shear survives, exchanging the two polarizations by $(u,v,n)\mapsto(u,-v,-n)$ gives $W=0$ too. If $d=0$ identically, $Pd=-W$ gives the same conclusion. Thus both first normal pressure rates vanish.
+
+\subsubsection{Three possible images before attachment}\label{s:I8}
+Because $U=W=0$ identically on the divisor, $QU=0$ yields
+\[
+                        Y=12a^2d+12b^2-Zd .
+\]
+Substitute this in \eqref{e:G8}. We can now read off the geometry using just two small algebraic eliminations.
+
+\sub{The opposite shear vanishes identically}
+With $d=0$ the substituted ideal contains $b^3$. Thus $b=0$ and $Pb=0$ forces $e=0$. Then $Y=0$, and $a,s,Z$ remain. This is the family in \sref{I11}.
+
+\sub{The opposite shear survives generically}
+Use the residual scaling to put $d=-1$. The scalar $d$ is horizontally constant by \eqref{e:G7}, so on this divisor the displayed derivatives preserve this further mark. A lexicographic elimination in $(a,b,Z,e)$ gives
+\[
+        b(e^2-16)^2(e^2-3e+7)(e^2+3e+7)=0 .
+\]
+If $b=0$ identically, $Pb=0$ gives $e^2=4$. If $b\ne0$ generically the displayed polynomial again makes $e$ locally constant. The equations $Pe=Qe=0$ say $ae=-4b$, $be=-4a$. In the second case $e^2=16$. The remaining finite scale choices allow $e=2$ or $4$ respectively.
+
+In the first case $a=0$, so $Pa=0$ gives $Z=-4$. In the second $b=-a$ and $P(a+b)=0$ gives $Z=8a^2-14$. Now $R_Z=-144(a^2-1)$. A half turn fixes the sign. In summary, with $U=W=0$ and spin still free, the two marks are in Table~\ref{tab:calcH231}.
+\readmark{tab:calcH231}\begin{dataresult}{calcH231}{The two candidate marks with spin still free.}
+\[
+\begin{array}{c|rrrrrr}
+ &a&b&d&e&Z&Y\\\hline
+ \mathrm{I}&0&0&-1&2&-4&-4\\
+ \mathrm{II}&1&-1&-1&4&-6&-6
+\end{array}
+\]
+\end{dataresult}
+The check uses the polynomial ideals before taking radicals. These are necessary marks of the boundary. We show in turn that neither can carry an incoming pole.
+
+\subsection{Relative sections with the spin free}\label{s:I9}
+Work at the generic divisor in a discrete valuation ring. If needed, make a finite extension to take a root of a unit for the mark $d=-1$. All orders below are measured in the same valuation. The scale and constant rotation actions preserve the divisor since the polar set is homogeneous and the group connected. Evaluating equivariant identities at a variable mark is legitimate pointwise. We differentiate the identities before making that last choice.
+
+Suppose $d$ is a unit. Write
+\[
+               m=\min\{\nu(t),\nu(J_+),\nu(J_-)\}.
+\]
+This is finite since the component comes from $t\ne0$. It is positive. Both horizontal fields and the length field preserve the order filtration. Consequently all the horizontal substitutions in \sref{I6}--\sref{I7} hold modulo order $m$, including reconstruction and \eqref{e:G8}. More explicitly, on the $c=1$ chart use $H_i-(H_i c/c)E$ as the exact projected fields. The replacements by \eqref{e:G7} are accurate modulo order $m$. The errors keep this order under the actual fields. Therefore
+\[
+                  \mathcal G=(\mathcal F,\,P F_i,\,Q F_i\ (i=1,\ldots,6))
+                                                                    \tag{H.7}\label{e:G9}
+\]
+vanishes modulo order $m$, with derivative rows interleaved in the order of \eqref{e:G8}. Finally evaluate these polynomial readings at $d=-1$. This last operation uses their homogeneity. No derivative holding $d$ fixed away from the divisor is assumed.
+
+\sub{The first mark}
+Leave $s$ and $q_8$ free, and take displacements from mark I in $(a,b,e,U,W,Z,Y)$. The equations \eqref{e:G9} vanish along the centre for every spin. Their normal matrix has two maximal minors
+\[
+           -21233664s^2,\qquad 339738624(s+3)(2s-3).
+\]
+They have no common zero. Thus all seven displacements have order at least $m$. Indeed a smaller least order would supply a nonzero vector in the kernel by taking its leading coefficients.
+
+The polynomial readings $B,p_1,p_2$ vanish on this centre for all spins, checked by reconstruction. Hence they have order at least $m$. Multiplying by $\theta$ in $t=\theta B$, $f_i=\theta p_i$ and using the congruences in \sref{I3} gives order at least $m+k$ for $t,J_+,J_-$, since both shear polarizations are units. This contradicts the choice of $m$.
+
+\subsubsection{The exceptional direction at the second mark}\label{s:I10}
+At mark II let $x=a-1$. Use $(b,e,U,W,Z,Y)$ as the other six normal coordinates after centring. The first six rows of \eqref{e:G9} give the determinant on those six columns displayed first below. Replacing the sixth row by the seventh gives the second.
+\[
+              -5529600(8s^2-117),\qquad179159040(s-2)(s+2).
+\]
+Together they have full rank everywhere. The full linearized kernel in the seven normal coordinates $(a,b,e,U,W,Z,Y)$ consists of multiples of
+\[
+                             v=(1,-1,2,0,0,4,4).
+\]
+In particular the linear test alone allows bending along this direction.
+
+If every displacement has order at least $m$ we obtain the previous contradiction. Otherwise $x$ has the least order $l<m$. The whole displacement is
+\[
+                 x v + O\big(\min(2l,m)\big),
+\]
+where $O(r)$ means valuation at least $r$. This follows by solving with the unit minor on the other six columns. The linear and quadratic estimates are uniform in $s$, which stays a free variable.
+
+\sub{Why the quadratic test applies}
+The reconstructions of $B,p_1,p_2$ vanish on the centre and their derivatives along $v$ vanish there for every $s,q_8$. The reconstruction error has order at least $m$. Thus $m\ge k+\min(2l,m)$ by the same multiplier calculation as before. This forces $m>2l$.
+
+Append to the six normal columns the column $\partial_v^2\mathcal G/2$ at the centre. Two seven-row minors, using the first six rows with the seventh or eighth, are
+\[
+ \begin{aligned}
+ -132710400(120s^2+952s-1755),\\
+ \phantom{-}132710400(32s^2+140s+351).
+ \end{aligned}
+\]
+They are coprime. But \eqref{e:G9} at order $2l$ would express the appended column as a linear combination of the first six, since $x^2$ has nonzero leading coefficient. This contradiction removes mark II, including every exceptional spin. This is the relative section principle of Appendix J.7 of \cite{iso} with a gain in order supplied by the pole itself.
+
+\subsubsection{What remains on the null family}\label{s:I11}
+Here $b=d=e=U=W=Y=0$. Put $\rho=-\ii q_8$. The first matrix, with $\ell=(1,-\ii,0)^\top$ and $n_0=(0,0,1)^\top$, is $\ell\ell^\top/2+\ii a\ell n_0^\top/2+\ii a n_0\ell^\top+s n_0n_0^\top$. In full this reads
+\[
+             X=\begin{pmatrix}1/2&-\ii/2&\ii a/2\\
+               -\ii/2&-1/2&a/2\\ \ii a&a&s\end{pmatrix}.
+\]
+With $z=s+Z/4$, $p=2s^2+sZ-\rho$ the other slots are
+\[
+\begin{aligned}
+ q&=\big(\ii(Z-6a^2)/8,-z,as/2,-z,\ii z,-\ii as/2,as,-\ii as,\ii\rho\big),\\
+ r&=\big(s(Z-6a^2)/4,\ii p,p,\ii a(\rho-s^2),a(\rho-s^2)\big).
+\end{aligned}
+\]
+These equations give an embedded four-parameter family on the marked slice. Each displayed parameter is recovered polynomially. Restoring scale adds one dimension. The polar image before slicing therefore has dimension at most five.
+
+\sub{The common null direction}
+The same constant complex null vector $l$ is killed on both sides of the first matrix at every point of this family. Also $H_-=0$ on the full state. Subtracting the length component of $H_+$ leaves $(a^2-Z/2)\partial_a$. Thus, at fixed $s,Z,\rho$, the remaining horizontal motion lies on an affine line with at most two stationary points unless they coalesce. This gives a useful distinction between $2a^2=Z$ on the divisor and a divisor containing whole $a$-lines. In the latter case, a polynomial vanishing on an open piece of a nonstationary trajectory vanishes on the line.
+
+The whole family, with length restored, is tangent to $V$ and even to $N_0$ by direct substitution. For example $V=-\ii\partial_\rho$ at fixed mark. The regular normal part has the following decomposition on the family.
+\[
+\begin{aligned}
+ N_0={}&-\tfrac{\ii}2(Z+4s)E+\tfrac{\ii a}2(Z+2s)\partial_a
+        +\tfrac{\ii}2(Zs+4s^2+2\rho)\partial_s\\
+       &+\ii Z(Z+2s)\partial_Z+\ii\rho(Z+4s)\partial_\rho .
+\end{aligned}
+\]
+Tangency of the whole family does not require an individual divisor inside it to be $N_0$-invariant. The null-direction theorem is proved.
+\endgroup
+
+\begingroup
+\subsection{Relative equations on the marked slice}\label{s:J2}
+We now test how the component can approach this four-parameter family. Among all pole divisors use the least ratio between the order of departure from the family and pole order. This makes the functions used in the test regular everywhere on the chart. The unknown normal derivative has to satisfy that one choice simultaneously.
+\sub{Fix the nonzero shear mark}
+The open cone is a product of the slice $c=1$ and a nonzero scale. This also holds on normalization. On the slice use the projected fields
+\[
+ P=H_+-\alpha_+ E,\qquad Q=H_--\alpha_- E,\qquad
+ \alpha_\pm=H_\pm c\quad(c=1).
+\]
+Use the symbols $w,B$ for their restrictions to the slice. For $\theta=1/w$, commutation on $q_8$ gives the polynomial coefficients $\lambda_\pm,g_\pm$ in
+\[
+ H_\pm w=\lambda_\pm w+g_\pm,\qquad
+ \frac{P\theta}{\theta}=3\alpha_+-\lambda_+-\theta g_+ ,
+\]
+with the same formula for $Q$ using the minus sign. We only use logarithmic derivatives of rational functions. These require no choice of logarithm.
+
+\subsubsection{The null family and translation}\label{s:J3}
+On the marked slice the image of every pole divisor lies in the following polynomial graph $\TT$. For $z=s+Z/4$ and $p=2s^2+sZ-y$ its entries are
+\[
+ \begin{aligned}
+ X&=\begin{pmatrix}1/2&-\ii/2&\ii a/2\\
+ -\ii/2&-1/2&a/2\\ \ii a&a&s\end{pmatrix},\\
+ q&=(\ii(Z-6a^2)/8,-z,as/2,-z,\ii z,-\ii as/2,as,-\ii as,\ii y),\\
+ r&=(s(Z-6a^2)/4,\ii p,p,\ii a(y-s^2),a(y-s^2)).
+ \end{aligned}
+\]
+Extend the parameters off the graph by $a=x_2/\ii+x_5$, $s=x_8$, $Z=-4(q_1+s)$, and $y=q_8/\ii$. This extension of $Z$ is convenient for linear projection. Only its restriction is used as a divisor coordinate.
+
+Substitution on the whole graph gives
+\[
+ P=F\partial_a,\quad F=a^2-Z/2,\qquad Q=0,\qquad \ii V=\partial_y,
+ \quad \alpha_+=2a,\quad\alpha_-=0,\quad \lambda_\pm=3\alpha_\pm .
+\]
+Both $g_\pm$ vanish there. The regular normal part $N_0$, after scale projection, is tangent to $\TT$.
+
+\sub{Two readings that vanish to higher order}
+For $i=u,v$ let $p_i=w f_i$, where
+\[
+ f_u=[H_u,V]r_0,\qquad f_v=[H_v,V]r_0+H_ut .
+\]
+Commutation on $r_0$ with $Vr_0=0$, and $wH_ut=H_uB-\lambda_u B-tg_u$, express the $p_i$ as polynomials in $S$. They vanish on $\TT$ along with $B$. Moreover
+\[
+                 2(f_u+\ii f_v)\equiv-K_+ J_+\pmod t .
+\]
+These checks are repeated from the frame equations. Thus at a pole of order $k$, if the least order of the ideal of $\TT$ is $l$, then
+\[
+                         \ord(t),\ \ord(J_+)\ \ge k+l.                 \tag{H.8}\label{e:G10}
+\]
+There is no assumption on the separate orders of $J_-$ and $K_-$.
+
+\subsection{Orders on the normalization}\label{s:J4}
+Let $A$ be the coordinate ring of the marked irreducible component and $\widetilde A$ its normalization. It is finite over $A$. Write $D$ for a pole divisor on this normalization and $\nu$ for its discrete valuation. Put $k=\nu(\theta)>0$, and $l=\nu(I_{\TT})$. Both are positive and finite since $t$ vanishes on $\TT$ and is nonzero in the component field.
+
+\sub{A useful test for a vector field}
+Choose functions $z_1,\ldots,z_m$ from the marked state coordinates whose restrictions to $D$ form a separating transcendence basis. This is possible by finiteness and characteristic zero. At a generic smooth point upstairs complete these local coordinates with a parameter $\pi$ for $D$. Then
+\[
+                       \dd z_i,\quad\dd\theta/\theta
+\]
+form a logarithmic coframe. Indeed $\theta=\pi^k v$ with $v$ a unit, so the coefficient of $\dd\pi/\pi$ in the last form is $k$ modulo $\pi$.
+
+If a rational derivation $T$ pairs with these forms to order at least $m_0\ge0$, it raises every order by at least $m_0$. In these coordinates it is a combination of the tangential coordinate derivatives and $\pi\partial_\pi$ with coefficients of that order. The same test works with $t$ in place of $\theta$ since $\nu(t)>0$.
+
+Apply the test to $P,Q$ using \sref{J2}. Both preserve the filtration. In fact $Q$ raises order by at least $l$, since all its coordinate velocities and $3\alpha_--\lambda_-,g_-$ vanish on $\TT$. If $F=0$ on $D$, $P$ raises order by at least one as well.
+
+\sub{The spin line survives normalization}
+Use $\mathcal V=\ii\theta(N-(Nc)E)$ on the slice. It is regular on the original coordinates at the generic divisor and $\mathcal V t/t$ is regular by \sref{J2}. The test gives tangency, with residue $\partial_y$ downstairs. Hence the image of $D$ contains full $y$-lines. In fact its polynomial ideal in $\TT$ is stable under $\partial_y$, so expansion by powers of $y$ shows it is extended from the other parameters. This also explains why specializing the spin reading before differentiation could lose a condition.
+
+\subsubsection{A single choice across all poles}\label{s:J5}
+Suppose the polar set is nonempty. Among its finitely many prime divisors choose $D$ minimizing
+\[
+                 \frac{l_D}{k_D}=
+                 \frac{\ord_D(I_{\TT})}{-\ord_D(w)}.
+\]
+Retain $l,k$ at this choice. For \emph{every} polynomial $z$ in the ideal of $\TT$ on the marked slice,
+\[
+                            w^l z^k\in\widetilde A .                 \tag{H.9}\label{e:G11}
+\]
+Indeed its order at any pole divisor $D'$ is at least $k l_{D'}-l k_{D'}\ge0$. It is regular at all other height-one points as well. The intersection property of a normal Noetherian domain proves \eqref{e:G11}. This is the step that lets us use the endpoints of the motion on one divisor. A choice made separately at each divisor would not justify \eqref{e:G11}.
+
+For $\nu(z)\ge l$, write $[z]$ for its class at order $l$, allowing zero. If $[z]\ne0$ the function $G=(w^l z^k)|_D$ is regular and nonzero in the divisor field. Whenever $P[z]=h[z]$ there,
+\[
+                              P G=k hG,                              \tag{H.10}\label{e:G12}
+\]
+since $P w/w$ has residue zero. The class is a normal displacement and $G$ an ordinary regular function. No root of a parameter has been chosen.
+
+\sub{The moving image is a product}
+Suppose $F$ is generically nonzero on $D$. Its image in $\TT$ is closed by finiteness. The prime ideal of this image is stable under $F\partial_a$, hence under $\partial_a$. Together with \sref{J4} this says the image is
+\[
+                       \mathbb A^1_a\times\mathbb A^1_y\times B_0,
+                       \qquad B_0\subset\mathbb A^2_{s,Z}.
+\]
+The assertion follows by successively differentiating off the highest coefficients in each variable in characteristic zero. Thus $D$ is finite and surjective over this product. Over $K=\CC(B_0)(y)$ the divisor field is finite over $K(a)$, and every $G$ in \eqref{e:G12} is integral over $K[a]$.
+
+\subsubsection{The Riccati endpoint test}\label{s:J6}
+On the moving divisor the induced derivation is $P=F\partial_a$ on $K(a)$. It extends uniquely to the finite function field above it. Every constant of $P$ in this extension is algebraic over $K$. To see this, differentiate its monic minimal polynomial over $K(a)$. The polynomial formed by differentiating the coefficients has smaller degree, hence is zero. The coefficients therefore belong to $K$.
+
+\sub{Two forbidden rates}
+If $P[z]=-h a[z]$ with $h$ a positive integer, then by \eqref{e:G12}
+\[
+                         P(F^{hk}G^2)=0 .
+\]
+A nonzero constant algebraic over $K$ is a unit at every place above a finite point of the $a$-line, since it and its inverse are integral over $K$. Yet $F^{hk}G^2$ vanishes above a root of $F$ by integrality of $G$. Thus $[z]=0$. The argument includes the double root $Z=0$.
+
+A second rate has the same consequence,
+\[
+                  P[z]=\left(-a-\frac{Z}{2a}\right)[z].
+\]
+Indeed $P(a/F)/(a/F)=-a-Z/(2a)$. Thus $(F/a)^k G$ is constant. For $Z\ne0$ a root of $F$ has $a\ne0$. For $Z=0$, $F/a=a$ as a rational function. In each case the same contradiction applies.
+
+\sub{What the test requires}
+The rates need only hold in the divisor field. They may be deduced after earlier normal classes have vanished. The corresponding $z$ must still be a polynomial vanishing on the \emph{whole} common family for \eqref{e:G11} to apply. All the readings used in \sref{J8} have this property. The argument uses integrality, so it works when the divisor is singular and when the finite projection is ramified at the equilibrium. There is no need to follow a real body trajectory into an equilibrium.
+
+We now write the relative equations. Their derivation by two explicit matrices is detailed in \sref{J9}--\sref{J10}.
+
+\subsection{Six normal readings}\label{s:J7}
+Use the ideal $I_{\TT}$ and order $l$ chosen in \sref{J5}. Define the polynomial readings
+\[
+ d=-K_-/(2\ii),\quad e=(x_3-x_1)/\ii,\quad
+ b=x_2/\ii-x_5,\quad j=J_-,
+\]
+\[
+ R=Pj+3aj,\qquad U=(Pe+2ae+8b+2j)/2.
+\]
+All vanish on $\TT$. In the formulas on this calculation and the next, each of the six letters denotes its order-$l$ class. The letters $a,s,Z,y$ denote residues. At least one of the six classes is nonzero. Their rates are
+\[
+\begin{aligned}
+ Pd&=-4ad, & Pe&=-2ae-8b-2j+2U,\\
+ Pb&=-d-3ab-R/4, & Pj&=-3aj+R,\\
+ PU&=-3aU,
+\end{aligned}
+\]
+\[
+\begin{aligned}
+ PR={}&10ad+6Za e+3(5Z+16a^2)b\\
+      &+(7Z+18a^2+4s)j/2+3aR/2+(-11Z-30a^2+4s)U/2 .
+\end{aligned}                                                         \tag{H.11}\label{e:G13}
+\]
+Two additional equations suffice,
+\[
+                                  Zd=sR,                              \tag{H.12}\label{e:G14}
+\]
+\[
+\begin{aligned}
+0={}&4(56Z+33a^2)d-12Z(-Z+7a^2)e\\
+   &-42a(-7Z+16a^2)b-3a(-21Z+42a^2+4s)j\\
+   &-7(3a^2+8s)R-3a(25Z-70a^2+4s)U . 
+\end{aligned}                                                         \tag{H.13}\label{e:G15}
+\]
+The original eighteen transverse entries are recovered polynomially from these six classes. Their reconstruction is affine in $y$, and translation makes the six classes constant in the induced normal connection. In particular the coefficients of \eqref{e:G13}--\eqref{e:G15} do not depend on a choice of point on the spin line. This is checked with the spin parameter left indeterminate.
+
+\subsubsection{Elimination on the whole moving image}\label{s:J8}
+Assume first that $F\ne0$ generically. Apply the first endpoint test to $d$ and $U$ in \eqref{e:G13}. Both classes vanish. Now
+\[
+                       P(4b+j)=-3a(4b+j).
+\]
+The test gives $4b+j=0$, whence $Pe=-2ae$ and $e=0$ as well.
+
+If $s\ne0$, \eqref{e:G14} gives $R=0$. The first endpoint test on $j$ finishes. If $s=0$, \eqref{e:G15} with $b=-j/4$ becomes
+\[
+                 \tfrac{21}{2}a(4a^2-Z)j-21a^2 R=0 .
+\]
+Here $a$ is a variable on the full affine line. Solving in its function field gives
+\[
+              R=\left(2a-\frac Z{2a}\right)j,\qquad
+              Pj=\left(-a-\frac Z{2a}\right)j .
+\]
+The second endpoint test gives $j=0$, and then $R=b=0$. In all cases this contradicts nonvanishing of the six-vector. In particular the coalescing equilibria of the moving equation at $Z=0$ do not require another case of higher-order analysis.
+
+\sub{A stationary divisor with $a\ne0$}
+Suppose $F=0$ on $D$, so $Z=2a^2$. By \sref{J4}, $P$ acts by zero on leading classes. If $a\ne0$ then \eqref{e:G13} immediately gives
+\[
+             d=U=0,\quad R=3aj,\quad b=-j/4,\quad e=0.
+\]
+By \eqref{e:G14} we may assume $s=0$ or all entries vanish. But with $s=0$ the last row of \eqref{e:G13} becomes $0=a^2j$. This also contradicts nonvanishing.
+
+\sub{What is left}
+The chosen divisor would have $a=Z=0$ on its image. The only free parameters there are $s$ and $y$. Since the original component has dimension at least four, the marked divisor has dimension at least two. Finiteness of normalization forces $s\ne0$ generically. \sref{J11}--\sref{J12} treat this intersection by changing the family against which we measure departure.
+
+\subsubsection{Deriving the relative equations}\label{s:J9}
+Here are full specifications of the linear calculations. They use only the constant derivative solves and the first variations of the resulting polynomial fields. Index the 23 entries from zero and set $\widehat S_i=\ii^{-p_i}S_i$ with
+\[
+ p=(0,1,1,1,0,0,1,0,0\,|\,1,0,0,0,1,1,0,1,1\,|\,0,1,0,1,0).
+\]
+These are constant complex changes of coordinate. Let $S_*$ be the graph in \sref{J3} in these coordinates. Write $M$ for the linear map reading
+\[
+                 (c,a,s,q_1,y).
+\]
+Let $C$ be the inclusion of $\ker M$ using the nonpivot indices $I$, the complement of $(0,2,8,10,17)$ in increasing order. The two dependent nonzero variations are $\delta\widehat S_0=\delta\widehat S_4+\delta\widehat S_1+\delta\widehat S_3$ and $\delta\widehat S_2=-\delta\widehat S_5$. Put
+\[
+ T=[E S_*,\ \partial_a S_*,\ \partial_s S_*,\ \partial_Z S_*,\ \partial_y S_*],
+ \qquad L_0=(1-T(MT)^{-1}M)_{I,:}.
+\]
+The inverse is polynomial, as seen by recovering the scale first and then the four graph parameters. On the slice $\widehat S=S_*+C\eta$ exactly. Thus the components of $\eta$ generate $I_{\TT}$.
+
+\sub{The relative connection}
+Use the diagonal weight matrix $E_0$ and take Jacobians in hatted coordinates at $S_*$. Set
+\[
+ A=L_0(\dd H_+-2aE_0)C,\quad A_-=L_0(\dd H_-)C,\quad
+ W=L_0\dd(\ii V)C .
+\]
+The derivative of the scale coefficient multiplies $ES_*$ and drops out. Since $C$ is constant, no derivative of the transverse basis remains. At order $l$, the class $\xi=[\eta]\ne0$ satisfies
+\[
+                  P\xi=A\xi,\qquad 0=A_-\xi,\qquad \mathcal V\xi=W\xi.
+\]
+The middle equality uses the order increase of $Q$. In the last equation the regular projected normal term is multiplied by $\theta$ and is tangent to the graph, so its transverse contribution has order at least $l+k$.
+
+\subsection{A constant pivot over both motions}\label{s:J10}
+For a row $v$ define $\mathsf p v=F\partial_a v+vA$ and $\mathsf q v=v A_-$. Applied to a row times $\xi$, these are the induced horizontal derivatives. Indeed $P$ acts by $F\partial_a$ on graph parameters and $Q$ kills them at order zero. Write $v_f$ for the row of a linear reading $f$ on $C$. For brevity use $t_0=v_t$ and $j_0=v_{J_+}$.
+
+Form a square matrix $\mathcal A$ by stacking the following rows in the indicated order, with row indices starting at zero,
+\[
+\begin{gathered}
+ t_0,\ j_0,\ \mathsf p t_0,\ \mathsf q t_0,\ \mathsf q j_0,\ 
+ \mathsf p^2 t_0,\ \mathsf p\mathsf q t_0,\ \mathsf q^2 t_0,\ \mathsf q^2 j_0,\\
+ (A_-)_{0,:},\ (A_-)_{3,:},\ \mathsf p^3t_0,\\
+ v_d,\ v_e,\ v_b,\ v_j,\ \mathsf p v_j+3a v_j,\
+ (\mathsf p v_e+2av_e+8v_b+2v_j)/2 .
+\end{gathered}
+\]
+The first twelve rows annihilate $\xi$ by \eqref{e:G10} and \sref{J9}. The last six read the vector $z=(d,e,b,j,R,U)^\top$ of \sref{J7}. Exact multiplication gives
+\[
+             \det\mathcal A=-2^{21},\qquad
+             \xi=Lz,\quad L=\mathcal A^{-1}\binom{0_{12\times6}}{I_6}.
+\]
+Thus $z\ne0$. With $y$ free, $W$ is constant, $W^2=0$, and $\partial_y L=WL$. Hence $L=(I+yW)L|_{y=0}$ and $\mathcal Vz=0$. This identifies the translation along the entire family without choosing a local parameter upstairs.
+
+\sub{The rows that decide the problem}
+Compute $\mathcal A(AL-F\partial_a L)$. Its bottom six rows give \eqref{e:G13}. Its rows 9 and 11 annihilate $z$ and give \eqref{e:G14} and \eqref{e:G15} respectively. Row 11 of $A_-L$ gives \eqref{e:G14} again with the opposite sign to row 9. The supplied \texttt{normal.py} verifies these statements identically in $a,s,Z,y$. No rank at a sample point is used.
+
+\subsubsection{Three stationary families together}\label{s:J11}
+We now treat $a=Z=0$ on $D$, where $s\ne0$ generically. Use $a,e,s,y$ as parameters, with $e$ the actual scalar of \sref{J7}. Consider the graph $\Gamma$ with first entries specified by
+\[
+ c=1,\quad t=J_+=J_-=0,\quad b=-ae/4,\quad
+ d=(3a^2e-e^2)/4,\quad x_8=s,\quad q_8=\ii y.
+\]
+Restrict it to
+\[
+                            H=a e(e-4a^2)=0.                          \tag{H.14}\label{e:G16}
+\]
+The three factors are the stationary part of the null family and the two earlier stationary types with the residual scaling allowed on the slice. We give a direct construction so their interpretation is unnecessary for this calculation.
+
+\sub{Higher entries of the graph}
+Use signs $+,-$ and trial scale rates $\beta_+=2a,\ \beta_-=ae/2$. On the first nine coordinates impose $(H_\pm-\beta_\pm E)\widehat S_i=0$ for the rows
+\[
+                 (+,0),(+,1),(+,2),(+,3),(+,5),(+,6),(-,0),(-,2).
+\]
+This solves $q_0,\ldots,q_7$ by a constant invertible matrix. On the next nine entries use $(+,9),(+,11),(+,12),(+,14),(-,11)$ to solve the five $r$ slots. These two solves define $\Gamma$ polynomially even off \eqref{e:G16}.
+
+On $\Gamma$, $\alpha_\pm=\beta_\pm$. Modulo $H$, both projected velocities vanish on \emph{all} entries, and the polynomials
+\[
+               3\alpha_\pm-\lambda_\pm,\quad g_\pm,\quad B,\quad p_u,\ p_v
+\]
+vanish. These are direct substitutions checked in \texttt{stationary.py}. At $a=e=0$ this graph is exactly \sref{J3} with $a=Z=0$.
+
+\sub{New measure of departure}
+Take $m$ to be the least order of the eighteen deviations from $\Gamma$ at fixed $c,a,e,s,y$ and the single function $H$. It is positive and finite by $t\ne0$ in the component field. By the log coframe test \emph{both} $P,Q$ raise order by at least $m$. Also $\nu(t),\nu(J_+)\ge m+k$ by exactly the multiplier argument of \sref{J3}. These conclusions do not require $m=l$ or another global minimum.
+
+\subsubsection{The intersection has no incoming pole}\label{s:J12}
+In hatted coordinates write $\widehat S=\Gamma+C_*\zeta$ with $C_*$ the inclusion fixing $c,a,e,s,y$. It uses the nonpivot indices complementary to $(0,2,3,8,17)$ and
+\[
+ \delta\widehat S_3=\delta\widehat S_1,\qquad
+ \delta\widehat S_0=\delta\widehat S_4+2\delta\widehat S_1,\qquad
+ \delta\widehat S_2=-\delta\widehat S_5 .
+\]
+At $a=e=0$ the hatted graph entries are functions $g_i(s,y)$ read from \sref{J3}. For example $g_{10}=g_{12}=-s$, $g_{13}=s$, and $g_{19}=g_{20}=2s^2-y$. For each $i\ne8,17$ take $f_i=\widehat S_i-g_i(s,y)$. These functions vanish on $D$. Thus $P f_i,Q f_i$ have order strictly above $m$.
+
+\sub{A single relative section}
+Use the rows $t,J_+$, then $P f_i$ in increasing order, and then $Q f_i$ in increasing order. Each row $f$ vanishes on $\Gamma$ modulo $H$. Its order-$m$ class is the following row on the nineteen classes of $(\zeta,H)$,
+\[
+        \left.\left(\dd f|_\Gamma C_*,\quad (f|_\Gamma)/H\right)
+                                      \right|_{a=e=0}.               \tag{H.15}\label{e:G17}
+\]
+Here division on the graph is polynomial before evaluation. Taylor expansion in $\zeta$ proves \eqref{e:G17}. Coefficients containing $a$ or $e$ multiply an order-$m$ quantity and disappear. No relative sizes of $a,e$ or $e-4a^2$ are prescribed.
+
+The resulting $44\times19$ matrix has the following minor, with zero-based rows and all columns in order,
+\[
+ \begin{gathered}
+ (0,1,2,3,4,5,7,8,10,11,12,13,14,15,16,17,18,21,24),\\
+                          \det=3072s .
+ \end{gathered}
+\]
+All nineteen classes must vanish, contradicting the definition of $m$. The case $s=0$ was removed by dimension in \sref{J8}. This finishes the proof.
+
+It remains to lift the field itself. Off $t=0$ use the lifting argument in \sref{H5}. At each prime divisor over $t=0$ repeat the logarithmic coframe argument there with $N$ in place of $\delta$. Its coordinate values are now regular and $Nt/t$ is regular. By normality the resulting rational derivation is regular everywhere on the chart. Adjoining $w$ gives a finite graph over the original records because $w$ belongs to their finite normalization.
+\endgroup
+
+
+
+\subsection*{A stationary orbit on the boundary}\label{unit:H}\addcontentsline{toc}{subsection}{A stationary orbit on the boundary}
+
+Can a projective family of frame readings keep moving without containing a stationary point?
+
+Regularity from \hyperref[unit:G]{\S\S\ref*{s:G2}--\ref*{s:J10}} lets us impose stationarity for all three motions together. After the ordinary orbit is excluded on a component of dimension at least four, a full stationary orbit there must have zero twist. This replaces a dimension problem on a large set by questions at specific marks.
+
+\noindent\emph{In this calculation.} $E$ generates scaling, $Z$ complexifies phase, and $R=2E+Z$ preserves marked shear. We now take an irreducible component of dimension at least four with the regular lifts of \hyperref[unit:G]{\S\S\ref*{s:G2}--\ref*{s:J10}}.
+\par\noindent\emph{Inputs.} {\appFull{F} and \appFull{H}, Chern--Weil, and the dimension theorem for a hypersurface cut.}
+
+\begingroup
+\subsection{The scale direction on a minimal family}\label{s:G6}
+There are two spaces in the following argument. The punctured cone retains the scale direction. The projective quotient identifies all points on a nonzero weighted scaling orbit. In coordinates of weights $d_j>0$, a parameter $\lambda\in\CC^\times$ acts by $z_j\mapsto\lambda^{d_j}z_j$. Setting a nonzero coordinate equal to one leaves a finite ambiguity. Keep this ambiguity in the local charts \cite{Dolgachev82}.
+
+On the marked slice take the normalization and the grading in \sref{G3}. Its weights remain positive apart from constants. Indeed a homogeneous integral element satisfies a monic homogeneous relation. This precludes negative degree, and a degree-zero element is algebraic over $\CC$. A point over the vertex has all positive-degree coordinates zero by the same argument. Remove the vertex and divide by the positive action. Take a minimal nonempty closed irreducible projective subset $T$ preserved by the three projected fields. This means tangency on its punctured cone $\widehat T$. Existence follows by Noetherianity, taking an irreducible component at each step. The singular locus off the vertex would be a smaller invariant subset since local flows preserve smoothness. Thus the punctured cone is smooth.
+
+Use $Y_i=F_i-\alpha_i E$ and $R=2E+Z$ with the notation in \sref{G3}. The three fields are now regular by \hyperref[unit:G]{\S\S\ref*{s:G2}--\ref*{s:J10}}. They are bracket-closed, with positive degrees $d_i$. Call their span $D$. The ranks of $D$ and of $D+\CC R$ are constant by minimality. In detail, the brackets and $[R,Y_i]=d_iY_i$ imply that both spans are flow-invariant, so their rank-drop sets would give smaller closed invariant subsets.
+
+Use the positive scale line bundle $\cL$ on $T$. With the weighted action this notation means the orbifold bundle whose weight-$k$ functions are sections of $\cL^k$. One may work in charts setting a nonzero homogeneous coordinate equal to one, retaining the finite group of roots of unity. These are smooth local covers because the punctured cone is smooth and the scale field is transverse to that equation. All bundle and connection arguments below work equivariantly in these charts. Some positive power of $\cL$ is an ample ordinary bundle by the weighted projective embedding. In particular for $m_0=\dim T>0$,
+\[
+                            \int_T c_1(\cL)^{m_0}>0 .
+\]
+This can also be seen by using the ample power and dividing by its degree to the $m_0$th power, with the finite stabilizer factors in quotient integration.
+
+One can choose the power first divisible by all the coordinate weights and then take a sufficiently large multiple for the projective embedding. Pullback to each finite chart and averaging preserve the vanishing of the curvature power used below. Positivity only has to be compared with zero. The partial connection argument follows the curvature approach of \cite{Atiyah57,Bott,BottTu} on the smooth charts just obtained. In particular no curvature integral on the whole possibly singular ambient variety is being invoked.
+
+Suppose $D$ has positive rank and misses $R$. Then its projection is a regular holomorphic foliation of positive rank on $T$. Its scale-invariant lifts are bracket-closed and give a flat holomorphic partial connection on $\cL$. As in Appendix J of \cite{iso}, extend locally and patch with a partition of unity, averaging in the finite charts. The mixed curvature vanishes on a holomorphic leaf direction and an antiholomorphic direction. The $(2,0)$ curvature vanishes on two leaf directions, and the $(0,2)$ part is zero. Every term contains a holomorphic conormal factor. There are fewer than $m_0$ independent such factors. The top curvature power vanishes, contradicting the displayed integral by Chern--Weil \cite{BottTu}.
+
+Hence $R\in D$ whenever the rank is positive. If the fields were independent on a positive-dimensional $T$, the coefficients in the unique lift $R=\sum p_iY_i$ would be regular of weights $-d_i$. Such sections of negative powers of $\cL$ vanish, which is impossible.
+
+Ranks zero and one give projective stationarity, hence a singleton by minimality. This also rules out rank three. The sole possible moving family has three available fields and rank two. The mixed stress now supplies a further restriction.
+
+\subsubsection{A pressure of negative weight}\label{s:G7}
+Assume $T$ is positive-dimensional with all three fields available and rank two. On the scale bundle the kernel of $(Y_+,Y_-,Y_N)$ is a line. Downstairs it is a line subbundle
+\[
+            \cK\ \subset\ \cL^{-1}\oplus\cL^{-3}\oplus\cL^{-2}.
+\]
+For a local generator $v$ its components upstairs have weights $-d_i$. Bracketing $Y_v=0$ with $Y_i$ gives
+\[
+                 Y_i v^k+C_{ij}^k v^j=\mu_i v^k .                       \tag{H.16}\label{e:H5}
+\]
+For any row $f$ satisfying $Y_i f_j-Y_j f_i=C_{ij}^k f_k$ this implies
+$Y_i(f(v))=\mu_i f(v)$. Its zero set is invariant whenever $f(v)$ is homogeneous. The complex pressure row
+\[
+            f=\big(\Div(m\otimes m)\big)^\flat,\qquad
+            f(m)=0,\qquad f(n)=K_+=2\ii
+\]
+has exactly this closure by \eqref{e:E2}, since subtracting $\alpha_i E$ gives the two correction terms in \eqref{e:G3}. Its components have degrees $d_i-2$ because the tensor has angular character $-2$ under $Z$. Thus $f(v)$ is a section of $\cK^*\otimes\cL^{-2}$.
+
+Suppose $f(v)$ is not identically zero. By minimality it has no zeros. The map $f:\cK\to\cL^{-2}$ is then an isomorphism. Take its inverse applied to one upstairs, giving a globally defined triple $v$ with $f(v)=1$, whose components now have weights $2-d_i$. The component along $\bar m$ has weight $-1$ and must vanish. Since $f(m)=0$ and $f(n)=2\ii$, in the $(m,\bar m,n)$ basis this triple is
+\[
+                          v=\lambda m+(2\ii)^{-1}n.                       \tag{H.17}\label{e:H6}
+\]
+Equation \eqref{e:H5} with this generator has $\mu_i=0$. In particular
+$Y_m v+c(m,v)-\alpha_m v+\alpha(v)m=0$.
+Pair with $m$ using the bilinear Euclidean product. The derivative and both correction terms disappear. Write $\Gamma_x y=\nabla_x y$ on constant frame components. Torsion gives $c(m,v)=\Gamma_m v-\Gamma_v m$, and skewness gives
+\[
+       0=\langle m,c(m,v)\rangle
+        =(2\ii)^{-1}\langle m,\Gamma_m n\rangle
+        =-(2\ii)^{-1}K_+=-1.
+\]
+This contradiction proves that the complex pressure kills the kernel.
+
+\subsubsection{The end of the moving-family argument}\label{s:G8}
+Because $f$ annihilates the kernel there is a well-defined holomorphic one-form along $D$ with
+\[
+                      \eta(Y_i)=f_i .
+\]
+It is closed along $D$ by the bracket and closure equations. Moreover
+\[
+ (\Lie_R\eta)(Y_i)=R(f_i)-\eta([R,Y_i])=-2f_i .
+\]
+Since $R$ lies in $D$, $\eta(R)$ is a regular function of weight $-2$ on the punctured bundle. It must vanish. The leafwise Cartan identity consequently gives
+\[
+             -2\eta=\Lie_R\eta=\dd_D(\eta(R))+\iota_R\dd_D\eta=0 .
+\]
+But $\eta(Y_N)=\ii K_+\ne0$. This excludes the last possible positive-dimensional minimal family. The argument works before one needs to decide whether such a family is a curve.
+
+\sub{The forced orbit}
+At the resulting projective point all three fields are multiples of $R$ in the slice. In the unsliced state this says
+\[
+              F_i S=a_i ES+b_i ZS,\qquad i=+,-,N,                         \tag{H.18}\label{e:H7}
+\]
+where $F_N$ is the field for $\ii n$. The two vertical vectors are independent here because $K_+$ is nonzero, $RK_+=0$, and $R$ has no zero off the vertex. Thus these coefficients are well-defined on the two-dimensional group orbit. On it,
+\[
+ E a_j=a_j,\quad Z a_j=z_j a_j,\qquad
+ E b_j=b_j,\quad Z b_j=z_j b_j.
+\]
+Commuting the indicated directions in \eqref{e:H7} now gives, for $h=a,b$,
+\[
+       (a_i+z_j b_i)h_j-(a_j+z_i b_j)h_i=c_{ij}^k h_k.                 \tag{H.19}\label{e:H8}
+\]
+At zero twist the coefficient of the normal direction in the horizontal bracket vanishes. We have already proved regularity of the normal field there.
+
+\subsection{An ordinary contact is Heisenberg}\label{s:G9}
+
+Keep Figure~\ref{fig:ordinary-cut} in view. There are two different operations here. First identify the possible orbit with two scalar normalizations. Then, at a convenient representative of that orbit, bound the dimension through it by making one more cut. Counting isolated stationary orbits alone would give no bound on a component passing through one of them.
+
+At a nonzero-twist contact the two actions allow $x_0+x_4=1$ and $K_+=2\ii$. The following parametrization has seven independent complex entries,
+\[
+ X=\begin{pmatrix}
+ (1+d)/2&\ii(d-2-e)/2&\ii p\\
+ \ii(d-2+e)/2&(1-d)/2&l\\
+ \ii g&h&s
+ \end{pmatrix}.
+\]
+With the three $a_i$ and three $b_i$ of \eqref{e:H7} there are thirteen scalar unknowns. Write $U$ for the matrix with columns $m,\bar m,\ii n$. The three derivatives in that basis are $a_i X-\ii b_i PX$. Apply $U^{-\top}$ to their direction index for substitution in \eqref{e:E2}. In \eqref{e:H8} use $U^{-1}c(U_i,U_j)$. This gives twenty-four equations of degree at most two over $\mathbb Q$ after constant row factors are removed.
+
+\sub{A finite verification}
+Here is the linear algebra of \texttt{relative.py}. In the 560 monomials through degree three, reduce the 24 rows by rational elimination, highest monomials first. Whenever a new independent row has degree at most two, also enter its thirteen variable multiples. At termination the row rank is 546. Every cubic is a leading monomial. The other fourteen monomials span the true quotient because these exact reductions also reduce higher products by induction.
+
+The resulting fourteen-square multiplication matrices commute and satisfy the original equations. For the matrices of $a_i,b_i,e,s+1,d-5/4$, the fourteenth powers are zero. This gives
+\[
+                  a=b=0,\qquad e=0,\quad s=-1,\quad d=5/4.
+\]
+Substitution gives the residual basis $g-3l,\ h-l,\ p-3l,\ l^2-1/8$. Both signs yield a symmetric matrix of rank one and square zero. The simultaneous half turn of the material pair interchanges them. All higher readings vanish since every $F_i S$ vanishes.
+
+In invariant language the matrix is a multiple of $bb^\top$ for a null vector $b$ with nonzero third entry. Its bracket is proportional to $\det(b,x,y)b$, the Heisenberg bracket with a null central line. This proves the ordinary part of the incidence theorem. For the local calculation choose the representative
+\[
+             b=(1,0,\ii)^\top,\qquad X_0=bb^\top .
+\]
+It has $x_0+x_4=1$ and $K_+=\ii$, another point of the same two-parameter orbit. There is no real nonzero matrix of this null form in the Euclidean metric.
+\endgroup
+
+\begingroup
+\subsection{Local dimension at the ordinary orbit}\label{s:H3}
+We show that the ordinary orbit cannot lie on our component. Use $t=-\tau$ and the 23 entries of Appendix~\ref{app:F}. Take $S_0=(b b^\top,0,0)$, $b=(1,0,\ii)^\top$. Here $t=1$. Intersect with $x_0=1,\ x_1=0$. The orbit is transverse since $Ex_0=1$, $Ex_1=0$, $Px_1=x_4-x_0=-1$. In this slice set
+\[
+ y=(x_2-\ii,x_3,x_4,x_5,x_6-\ii,x_7,x_8+1),\qquad z=(q,r).
+\]
+Keep the full nonlinear action. For $D_i=H_u,H_v,tF_n$, respectively, use
+\[
+ G_i=(Px_1)(D_i-(D_i x_0)E)-(D_i x_1)(P-(Px_0)E).
+\]
+These polynomial fields preserve the slice and the component in it, and vanish at the mark. Let $h$ be the following seventeen rows restricted \emph{after} computing the brackets. On $r$ take $[H_u,H_v]-c_{uv}^uH_u-c_{uv}^vH_v-tF_n$. For each horizontal $H_i$ take on $(q_8,r)$
+\[
+ t[H_i,D_3]-(H_i t)D_3
+        -t^2(c_{in}^u H_u+c_{in}^v H_v)-t c_{in}^n D_3,\qquad D_3=tF_n .
+\]
+Let $I$ be the ideal generated by $h$ and all words in the $G_i$ applied to $h$. It is finitely generated by Noetherianity and vanishes on every component in question. There is no assertion that its zero set is a solution space.
+
+Fourteen rows among $h,G_i h$ have invertible $z$-Jacobian. They give a formal graph $z=Z(y)$ over the local coefficient ring in \sref{H4}. Write $U_i=G_i^y(y,Z)$ and $T_i=G_i^z(y,Z)$. The completed quotient by $I$ is consequently a quotient of the seven-variable ring by
+\[
+                 h(y,Z),\qquad T_i-\dd Z\,U_i,                           \tag{H.20}\label{e:H10}
+\]
+and by all their derivatives under $U_i$. Indeed $z-Z(y)$ belongs to the completed ideal by formal inversion. Differentiating it gives \eqref{e:H10}. Restriction then intertwines the derivations modulo that ideal. Because the fields vanish at the origin these operations preserve each power of the maximal ideal in the variables.
+
+\subsubsection{One cut suffices in characteristic zero}\label{s:H4}
+The question is local. After fixing the two orbit parameters we still have to bound the dimension through the marked section. An isolated intersection with one additional hyperplane will bound it by one. We first prove a statement about powers of a maximal ideal in a special fibre. The section through the two characteristics is essential for the second step.
+
+Use the single hyperplane $\ell=y_1+y_2=x_2-\ii+x_3$ with $y$ numbered from one. Work over the Gaussian integers localized at $(1009,\ii-469)$, a discrete valuation ring $A$ with uniformizer $1009$. The input denominators are units. In its residue field, compute through total degree six in seven variables. The $1716$ monomials include the constant. The certificate gives the dimensions by order of the truncated quotient used in the calculation. See Table~\ref{tab:calcH759}.
+\readmark{tab:calcH759}\begin{dataresult}{calcH759}{Dimensions by order of the truncated quotient in the special fibre.}
+\[
+\begin{array}{c|rrrrrrr}
+\text{order}&0&1&2&3&4&5&6\\\hline
+\text{before the cut}&1&7&21&36&47&36&31\\
+\text{after the cut}&1&6&14&15&11&1&0
+\end{array}
+\]
+\end{dataresult}
+The graph is obtained degree by degree with the same fourteen-square inverse. Substitution checks the fourteen rows through order six. Start with \eqref{e:H10} and close the row space under the three derivations and seven coordinate multiplications, in increasing order of leading degree. Only then add $\ell$ and close under multiplication alone. Differentiating the cut would invalidate the argument. The second run at $(1013,\ii-968)$ uses a different row order, derivative direction, and implicit minor. It gives the same table.
+
+\sub{Why this proves the bound}
+Use the local form of Nakayama's lemma \cite[Tag~00DV]{StacksLocal} and the principal ideal theorem \cite[Tag~00KV]{StacksRings}. In particular the module in the first application is the finitely generated sixth power in the special fibre. The chain argument that follows concerns the local ring over the discrete valuation ring.
+
+Let $R$ be the polynomial ring over $A$ localized at the marked closed point, modulo $(I,\ell)$. In its special fibre the final zero means $\mathcal M^6=\mathcal M^7$ for the maximal ideal. Truncation commutes with passage to the completion here. Nakayama gives $\mathcal M^6=0$. The special fibre has length at most $48$. Thus the maximal ideal of $R$ is minimal over the uniformizer, and the principal ideal theorem gives $\dim R\le1$.
+
+The marked section persists since $h$ and all $G_i$ vanish there. Its prime is strictly below the closed point. Any further prime strictly below the section in the generic fibre would give a chain of length two in $R$ by contraction. Hence the characteristic-zero cut germ has dimension zero. Extension to $\CC$ preserves this isolated rational mark. Undoing one cut raises local dimension by at most one. Restoring the two orbit directions gives the required bound at this orbit. This argument requires neither equality of modular and rational ranks nor stabilization of a differential elimination.
+
+For clarity, the check uses row order $(u,v),(u,n),(v,n)$ and the state order in \sref{F10}, indexed from zero. The first run inverts rows 0 through 8 of $h$ and $G_u$ of rows 0 through 4. The other run inverts rows $16,15,14,13,12,11,10,8,7$ and $G_v$ of rows $16,15,14,13,11$. Only the zero in order six after the cut is needed for the proof.
+\endgroup
+
+\begingroup
+\subsection{Stationarity at zero twist}\label{s:H8}
+
+The preceding bound used nonzero twist to set $t=1$. That choice is lost. We can still fix the shear, and in each row with a nonzero entry of positive weight we can choose one more scale. Read the horizontal table first and add the normal characters only afterwards. Figure~\ref{fig:gallery} is the smaller signed list reached after the opposite polarization test. In particular it would be premature to discard the row $C_4$ here.
+
+At $t=0$, $K_+=2\ii$ put
+\[
+ X=\begin{pmatrix}
+ d/2&\ii(d-2-e)/2&\ii p\\
+ \ii(d-2+e)/2&-d/2&l\\
+ \ii g&h&s
+ \end{pmatrix},\quad
+ \begin{matrix} C=p+l,\quad C'=p-l,\\G=g+h,\quad G'=g-h,\\
+ D=d-1,\qquad y=\ii q_8.\end{matrix}
+\]
+Here $e$ is a scalar. Set $b=b_+$, $b'=b_-$. In the table the entries with $C\ne0$ use the residual scale to put $C=1$. Each row has $b'=0$. A star leaves that entry free. The first row excludes $(e,s,y)=(0,0,0)$. See Table~\ref{tab:calcH794}.
+\readmark{tab:calcH794}\begin{dataresult}{calcH794}{Horizontal readings at stationary marks. Stars denote free entries.}
+\[
+\begin{array}{c|rrrrrrr|rr}
+ & b&C&G&e&s&C'&y&a_+&a_-\\\hline
+ A&0&0&0& *& *&0& * &0&0\\
+ B&1&1&2&0&0&0&0&4&0\\
+ C_0&0&1&2&0& *&0& * &2&0\\
+ C_4&0&1&2&4& *&-1& *&2&2\\
+ D_0&1&1&0&0&0&0&0&0&0\\
+ D_{-2}&5&1&-2&0&0&0&0&4&0
+\end{array}
+\]
+\end{dataresult}
+To compare with Figure~\ref{fig:gallery}, read the column $b$ here before discarding the other coordinates. At $e=s=y=C'=0$, $C=1$, $G=2$, the two values of $b$ still distinguish $B$ and $C_0$. The table uses $y=\ii q_8$. In the signed chart used for the comparison in Appendix~\ref{app:I} the coordinate is $q_8/\ii$, hence the opposite sign.
+
+This table records the horizontal entries of the possible full stationary orbits at zero twist. We shall add the normal entries in \sref{H9}. All entries are complex. On the first four rows $G=2C$, $G'=2C'$, so both tangential pressure characters vanish. The last two rows have just one vanishing character.
+
+\par Compare the two readings of Figure~\ref{fig:cut-data}. In the ordinary calculation the last pair of bars answers a question about an ideal. At zero twist, even distinguishing the rows takes care. The two $C$ rows give the same point in the $(b,G)$ projection. Inspect $e$ or $C'$ before combining them.
+\readmark{fig:cut-data}\begin{figure}[tb]\recordfloat{fig:cut-data}\centering\input{figures/cut-data}
+\caption{At left, quotient dimensions by order from Table~\ref{tab:calcH759}. The cut follows differential closure (\sref{H4}). At right, the exact $(b,G)$ projection of Table~\ref{tab:calcH794}. The records $C_0$ and $C_4$ project to the same point but differ in other coordinates.}\label{fig:cut-data}\end{figure}
+
+
+\sub{Reconstruction common to all tests}
+In the basis $(m,\bar m,\ii n)$ of \sref{G3}, substitute the two prescribed horizontal changes of $X$ into \eqref{e:E2}, leaving $X_1=F_N X$ unknown. Its coefficient matrix has eight constant pivots, omitting spin. Add the horizontal pair of the character equations \eqref{e:H8} in \sref{H9}. The residuals give
+\[
+\begin{aligned}
+ a_+&=-2C+2G+2b,\qquad G'=(C-G-b)e/2+2bs,\\
+ a_-&=(-C+G+b)e+2C'+2b',\\
+ D&=CC'-2C'G-4C'b+b(C-G-b)e-bb'-e^2/4,\\
+ 0&=(2C-G)(-C+2G+b).
+\end{aligned}
+\]
+The remaining coordinates $(b,C,G,e,s,b',C',y)$ have weights $(1,1,1,2,2,3,3,4)$. Since $w$ is regular, $B=tw=0$ here. We can now use the normal equations at the same point.
+
+\subsubsection{The full list of stationary marks}\label{s:H9}
+Apply \eqref{e:H8} to each pair of the three spatial motions. Use the structure coefficients in the $(+,-,N)$ basis. These equalities use independence of $E,Z$ off the vertex. Indeed $EK_+\ne0$, $RK_+=0$, and $R$ acts nontrivially there. As $F_N x_8=a_Ns$, $y=a_Ns$. Also $F_N q_8=2a_Nq_8$, so $w=-2a_Ny$.
+
+\sub{The smaller list}
+Write $\alpha=a_N$, $\beta=b_N$. In row $A$ one has
+\[
+         \alpha=2\beta-e+2s,\qquad e(\beta+s)=0,\qquad y=\alpha s .
+\]
+If $e\ne0$ this says $\alpha=-e$ and $y=-es$. If $e=0$, then $s\ne0$ and $y$ is free. In the other rows the remaining readings are in Table~\ref{tab:calcH835}.
+\readmark{tab:calcH835}\begin{dataresult}{calcH835}{Remaining normal readings outside the first row.}
+\[
+\begin{array}{c|rrr}
+ &\alpha&\beta&y\\\hline
+ B,\ D_0,\ D_{-2}&0&0&0\\
+ C_0&-1&-s-1&-s\\
+ C_4&-3&-s&-3s
+\end{array}
+\]
+\end{dataresult}
+Thus the possible projective contacts have dimension at most one.
+
+\sub{Verification directly from the first matrix}
+Use \eqref{e:E2} and \eqref{e:H8} in the three directions. In the $C=0$ charts the last equation in \sref{H8} gives $G=0$ or $b=-2G$. Normalize the first nonzero weight-one entry. The $G=1$ chart is empty and the $G=0,b=1$ chart gives only the vertex. For $C=1,G=2$ one gets $4C'=-e$, $e(e-4)=0$, $b(b-1)=be=bs=0$, $b'=0$. The other chart $C=1,b=1-2G$ gives $e^2=G^2(G+2)=0$, $C'=b'=s=0$. The complete ideals, including the normal coefficients, are compared over $\mathbb Q(\ii)$ in \texttt{charts.py}.
+\endgroup
+
+
+
+\par\lead{What must be retained at a boundary mark?} Keep the component chosen at the start, the chosen point of its normalization, and the array read off at that point. Forgetting the first item would allow a curve on a different component to supply the next mark. Forgetting the second would allow different branches over the same array to supply different derivatives. The table specifies the third item. It is an entry point for the next test.
+
+This distinction explains the change in method from the ordinary orbit. There a local cut already supplied the required dimension estimate. Here a moving comparison can be forced onto the component. It can carry information about the approach to a second mark even when the array at that second mark would have admitted several alternatives. Appendix~\ref{app:I} follows that information.
+
+\deliver{The chosen component of dimension at least four has a full stationary lift over a zero-twist record on the marked shear chart. \appFull{I} follows this same component.}

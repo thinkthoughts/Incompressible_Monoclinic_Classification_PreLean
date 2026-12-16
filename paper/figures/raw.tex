@@ -1,0 +1,25 @@
+% Same arrow ruler in all three views. The last dyad has trace three.
+\begin{tikzpicture}[>=Stealth,font=\small,text=navy]
+\foreach \j/\a/\title/\mult in {0/0/{N_1}/1,1/60/{N_2}/1,2/30/{N_1+N_2}/3}{
+\begin{scope}[xshift={5.05cm*\j}]
+\node at (0,2.16) {$\title$};
+\fill[wash,even odd rule] (0,0) circle (1.83) (0,0) circle (.46);
+\begin{scope}
+\pgfseteorule\clip (0,0) circle(1.83) (0,0) circle(.46);
+\ifnum\j=0
+\foreach \r in {.51,.63,.78,.96,1.19,1.47,1.82}{\draw[teal!58](0,0)circle(\r);}
+\else
+% Solve p/mult=b for angle as a function of radius, r=exp(t).
+\foreach \b in {-3.36,-3.08,...,3.36}{
+\draw[teal!64,domain=-.8:.62,samples=36] plot ({max(-180,min(180,deg((\b-cos(2*\a)*\x)/sin(2*\a))))}:{exp(\x)});}
+\draw[white,line width=2.5pt](180:.46)--(180:1.84);
+\draw[navy,dashed](180:.46)--(180:1.84);
+\fi
+\end{scope}
+\foreach \r in {.90,1.49}{
+\foreach \b in {-150,-120,...,150}{
+\draw[->,clay,line width=.85pt] (\b:\r) ++({\b+2*\a+180}:{.115*\mult/\r})--++({\b+2*\a}:{.23*\mult/\r});}}
+\fill[navy](0,0)circle(1.2pt);
+\node at(0,-2.15){\ifcase\j $\log r$\or $-\frac12\log r+\frac{\sqrt3}2\theta$\else $3\big(\frac12\log r+\frac{\sqrt3}2\theta\big)$\fi};
+\end{scope}}
+\end{tikzpicture}

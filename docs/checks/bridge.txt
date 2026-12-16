@@ -1,0 +1,5 @@
+Channel derivatives at I, all three laws and Gram determinant 4 q s_q^3. Normal multiplication and parallel cross term.
+All nine free connection entries. Trace, height, quarter turn, twist, bracket, acceleration, shear norm and both phase weights.
+Lifted circuit and horizontal turns. Exact pressure gradients for all marked inclinations and the full diagonal.
+Sphere normal ODE and acceleration. All 530 sampled tangents agree with the outward normals.
+Scope limited to the displayed local formulas and underlying figure models.

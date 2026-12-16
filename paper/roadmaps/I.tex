@@ -1,0 +1,25 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries Stationary boundary contact on the same component}\\[-.5pt]Full stationary lift over marked shear (\appFull{H}).};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r1c0) at ([yshift=-13pt]floor0.south -| c10) {{\bfseries Classify the stationary types (\S\S\ref{s:K3}--\ref{s:K14})}\\[-.5pt]Test the opposite shear polarization. Find the common null direction and restrict the spins.};
+\node[fit=(r1c0),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\coordinate (c20) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r2c0) at ([yshift=-13pt]floor1.south -| c20) {{\bfseries Test compulsory incidence}\\[-.5pt]Test spins on the null family (\S\S\ref{s:L2}--\ref{s:L19}). Follow curves from the outgoing mark (\S\S\ref{s:L21}--\ref{s:M16}).\\[-.5pt]Exclude the isolated marks by local dimension (\S\S\ref{s:T11}--\ref{s:T27}).};
+\node[fit=(r2c0),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r2c0.north |- r1c0.south) -- (r2c0.north);
+\coordinate (c30) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r3c0) at ([yshift=-13pt]floor2.south -| c30) {{\bfseries Equilibrium family $A_0$ (\S\S\ref{s:M18}--\ref{s:N19})}\\[-.5pt]All surviving routes meet this family. Count branches with multiplicities.};
+\node[fit=(r3c0),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r3c0.north |- r2c0.south) -- (r3c0.north);
+\coordinate (c40) at (-3.750,0);
+\node[road return,anchor=north,text width=6.885cm] (r4c0) at ([yshift=-13pt]floor3.south -| c40) {{\bfseries Positive contracting lift at $A_0(-2)$}\\[-.5pt]\appFull{J}.};
+\coordinate (c41) at (3.750,0);
+\node[road return,anchor=north,text width=6.885cm] (r4c1) at ([yshift=-13pt]floor3.south -| c41) {{\bfseries Full nilpotent lift at $A_0(0)$}\\[-.5pt]\appFull{K}.};
+\node[fit=(r4c0)(r4c1),inner sep=0pt] (floor4) {};
+\draw[road arrow] (r4c0.north |- r3c0.south) -- (r4c0.north);
+\draw[road arrow] (r4c1.north |- r3c0.south) -- (r4c1.north);
+\end{tikzpicture}

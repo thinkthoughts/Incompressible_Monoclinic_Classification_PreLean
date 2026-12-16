@@ -1,0 +1,35 @@
+\begin{tikzpicture}[x=1cm,y=1cm]\providecommand{\IncidenceDestination}[1]{}
+\coordinate (xr0c0) at (-5.0,0);
+\node[road branch,anchor=north,text width=4.36cm] (r0c0) at (xr0c0) {$C_0$ with negative spin};
+\coordinate (xr0c1) at (0.0,0);
+\node[road branch,anchor=north,text width=4.36cm] (r0c1) at (xr0c1) {$C_0$ with zero spin};
+\coordinate (xr0c2) at (5.0,0);
+\node[road branch,anchor=north,text width=4.36cm] (r0c2) at (xr0c2) {$B$ without the zero-spin data};
+\node[fit=(r0c0)(r0c1)(r0c2),inner sep=0pt] (f0) {};
+\coordinate (xr1c0) at (-5.0,0);
+\node[road branch,anchor=north,text width=4.36cm] (r1c0) at ([yshift=-14pt]f0.south -| xr1c0) {Spin tests exclude this route};
+\coordinate (xr1c1) at (0.0,0);
+\node[road branch,anchor=north,text width=4.36cm] (r1c1) at ([yshift=-14pt]f0.south -| xr1c1) {$B$ with a forced return, hence both $D$ marks};
+\coordinate (xr1c2) at (5.0,0);
+\node[road branch,anchor=north,text width=4.36cm] (r1c2) at ([yshift=-14pt]f0.south -| xr1c2) {$A_0$ or both $D$ marks};
+\node[fit=(r1c0)(r1c1)(r1c2),inner sep=0pt] (f1) {};
+\draw[road arrow] (r0c0.south) -- (r0c0.south |- r1c0.north);
+\draw[road arrow] (r0c1.south) -- (r0c1.south |- r1c1.north);
+\draw[road arrow] (r0c2.south) -- (r0c2.south |- r1c2.north);
+\coordinate (xr2c0) at (0.0,0);
+\node[road box,anchor=north,text width=14.36cm] (r2c0) at ([yshift=-14pt]f1.south -| xr2c0) {Either $D$ mark, including direct arrival, bounds the slice by one. Thus an oversized slice must reach $A_0$, possibly directly.};
+\node[fit=(r2c0),inner sep=0pt] (f2) {};
+
+\draw[road arrow] (r1c1.south) -- (r1c1.south |- r2c0.north);
+\draw[road arrow] (r1c2.south) -- (r1c2.south |- r2c0.north);
+\coordinate (xr3c0) at (0.0,0);
+\node[road box,anchor=north,text width=14.36cm] (r3c0) at ([yshift=-14pt]f2.south -| xr3c0) {On the chosen component $V$, follow full lifts and count orders on normalized curves.};
+\node[fit=(r3c0),inner sep=0pt] (f3) {};
+\draw[road arrow] (r2c0.south) -- (r2c0.south |- r3c0.north);
+\coordinate (xr4c0) at (-3.75,0);
+\node[road return,anchor=north,text width=6.86cm] (r4c0) at ([yshift=-14pt]f3.south -| xr4c0) {Positive lift at $A_0(-2)$\\Contracting contact\IncidenceDestination{J}};
+\coordinate (xr4c1) at (3.75,0);
+\node[road return,anchor=north,text width=6.86cm] (r4c1) at ([yshift=-14pt]f3.south -| xr4c1) {Full lift at $A_0(0)$\\Nilpotent contact\IncidenceDestination{K}};
+\node[fit=(r4c0)(r4c1),inner sep=0pt] (f4) {};
+\draw[road arrow] (r4c0.north |- r3c0.south) -- (r4c0.north);
+\draw[road arrow] (r4c1.north |- r3c0.south) -- (r4c1.north);\end{tikzpicture}

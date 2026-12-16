@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth,x=1cm,y=1cm,font=\small,text=navy]
+\foreach \X/\L/\ttl in {0/1.27/{Positive projection},5.5/-1.27/{Negative projection}}{
+  \begin{scope}[shift={(\X,0)}]
+    \node[font=\bfseries] at (0,2.47) {\ttl};
+    \draw[navy!70,->] (-1.8,0)--(2.15,0) node[right] {$u$};
+    \draw[navy!70,->] (0,-.25)--(0,1.95) node[above] {$v$};
+    \draw[-Stealth,water,very thick] (0,0)--(1.8,0);
+    \node[water,anchor=north] at (1.25,-.10) {$a_1=r_1u$};
+    \draw[-Stealth,clay,very thick] (0,0)--(\L,1.34);
+    \node[clay,anchor=south] at (\L,1.34) {$a_2$};
+    \draw[densely dashed,navy!65] (\L,0)--(\L,1.34);
+    \draw[densely dashed,navy!65] (0,1.34)--(\L,1.34);
+    \draw[->,navy!80] (0,-.6)--(\L,-.6);
+    \node[anchor=north] at ({\L/2},-.66) {$\ell$};
+    \node[navy,fill=white,inner sep=1pt] at ({\L+0.28*sign(\L)},.67) {$r_2$};
+    \node[anchor=south west] at (-.55,-.52) {$\odot$};
+    \fill[navy] (0,0) circle (1.1pt);
+  \end{scope}
+}
+\end{tikzpicture}
+

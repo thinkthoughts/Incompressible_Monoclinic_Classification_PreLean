@@ -1,0 +1,18 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries Parallel pressure directions}\\[-.5pt]Stationary exponential density; affine complex drift.};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r1c0) at ([yshift=-13pt]floor0.south -| c10) {{\bfseries Moving rotation center}\\[-.5pt]Apply the Euclidean compatibility equations and exclude this branch.};
+\node[fit=(r1c0),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\coordinate (c20) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r2c0) at ([yshift=-13pt]floor1.south -| c20) {{\bfseries Remaining translations}\\[-.5pt]Separate parallel, other fixed directions, and changing direction.};
+\node[fit=(r2c0),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r2c0.north |- r1c0.south) -- (r2c0.north);
+\coordinate (c30) at (0.000,0);
+\node[road return,anchor=north,text width=14.550cm] (r3c0) at ([yshift=-13pt]floor2.south -| c30) {{\bfseries No positive lapse satisfies compatibility}\\[-.5pt]Exclude the parallel branch of Case 1.3.};
+\node[fit=(r3c0),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r3c0.north |- r2c0.south) -- (r3c0.north);
+\end{tikzpicture}

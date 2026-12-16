@@ -1,0 +1,30 @@
+% In the plane z = constant. Arrow length is 0.23 times force magnitude.
+\begin{tikzpicture}[>=Stealth,font=\small]
+\foreach \k/\shiftx/\stress/\potential in
+{0/0/{D(e_r)}/{\log r},1/5.05/{D(e_\theta)}/{-\log r},2/10.1/{S(e_r,e_\theta)}/{2\theta}}{
+ \begin{scope}[xshift=\shiftx cm]
+ \node[text=navy] at (0,2.15) {$\stress$};
+ \fill[wash] (0,0) circle (1.75);
+ \fill[white] (0,0) circle (.51);
+ \ifnum\k=2
+    \foreach \ang in {0,20,...,340}{\draw[teal!38] (\ang:.51)--(\ang:1.75);}
+    \draw[white,line width=2.3pt] (180:.5)--(180:1.76);
+    \draw[navy,dashed] (180:.5)--(180:1.76);
+ \else
+    \foreach \r in {.55,.72,.945,1.24,1.63}{\draw[teal!47] (0,0) circle (\r);}
+ \fi
+ \foreach \r/\start in {.90/10,1.49/30}{
+   \foreach \j in {0,...,7}{
+    \pgfmathsetmacro{\ang}{\start+45*\j}
+    \ifnum\k=2
+       \draw[clay,line width=.85pt,->] (\ang:\r) ++({\ang-90}:{.23/\r})--++({\ang+90}:{.46/\r});
+    \else
+       \pgfmathsetmacro{\dr}{(1-2*\k)*.115/\r}
+       \draw[clay,line width=.85pt,->] (\ang:{\r-\dr}) -- (\ang:{\r+\dr});
+    \fi
+   }
+ }
+ \node[text=navy] at (0,-2.13) {$p=\potential$};
+ \end{scope}
+}
+\end{tikzpicture}

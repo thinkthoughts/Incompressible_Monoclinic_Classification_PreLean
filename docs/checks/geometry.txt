@@ -1,0 +1,5 @@
+Cylinder rotation and normal component, principal torus metric and exponential chart agree.
+Real-linear equation, planar curl sign and both derivatives of the pressure centre agree.
+Gauss determinant and complex Codazzi from the covariant form, plus the moving-grid drift sign, agree.
+Radial Gauss requirement for both signs checked with positive amplitude and reciprocal lapse.
+Screw normal force, signed twist, dyadic divergence and both scalar closedness equations agree.

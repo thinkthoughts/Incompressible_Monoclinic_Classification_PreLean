@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Stealth,font=\small,box/.style={rounded corners=2pt,draw=water!65,fill=water!5,align=center,inner sep=5pt},figtitle/.style={font=\small\bfseries,text=water}]
+
+\node[box,text width=2.8cm] (body) at (0,-1.67){Fixed specimen\\$\Xi,N_1,N_2$};
+\foreach \i in {1,2,3,4,5,6}{
+\pgfmathsetmacro{\yy}{1.2-.82*\i}\node (en\i) at (3.4,\yy){$W^{(\i)}$};
+\node (st\i) at (5.8,\yy){$T^{(\i)}$};
+\node (ff\i) at (8.2,\yy){$f^{(\i)}$};\node (p\i) at (10.7,\yy){$\nabla p^{(\i)}$};
+\draw[->,water!65](body.east)--(en\i.west);\draw[->](en\i)--(st\i);\draw[->](st\i)--(ff\i);\draw[->](ff\i)--(p\i);}
+\node[figtitle] at (3.4,1.1){energy};\node[figtitle] at (5.8,1.1){stress};\node[figtitle] at (8.2,1.1){force};\node[figtitle] at (10.7,1.1){balance?};
+
+\node[font=\footnotesize,text=water,align=center] at (0,-2.76){Same ball\\New pressure};
+\end{tikzpicture}

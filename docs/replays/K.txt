@@ -1,0 +1,45 @@
+K python -Bu verify.py
+Pressure equation verified
+Horizontal centre and normal mark verified 1
+Ranks away from s = 0 by minors of degrees [30, 31] monic gcd s**4
+Uniform square test 2 unit gcd for 16 residuals
+Uniform square test -2 unit gcd for 16 residuals
+Special characteristic polynomial x**7*(x - 2)*(x + 2)
+Horizontal centre and normal mark verified 5
+Ranks away from s = 0 by minors of degrees [35, 36] monic gcd s**3
+Uniform square test -2 unit gcd for 16 residuals
+Special characteristic polynomial x**4*(x - 5)*(x - 2)*(x + 2)**2
+Special square test -2 independent columns 3
+Special square test 5 independent columns 1
+Order 2 pivots [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 16, 17, 18, 19, 21, 50, 52]
+Order 3 pivots [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 16, 17, 18, 19, 21, 50, 52]
+Cubic equation ranks before and after slicing 39 27
+Six equations and pressure cancellation verified.
+Direct ambient rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 16, 17, 18, 19, 21, 48, 50]
+Cubic equation ranks before and after slicing 39 27
+Six equations and pressure cancellation verified.
+Null family and C0 motion verified
+Relative minors 39 56 gcd up to a constant s**19*(s + 1)**2*(2*s - 1)**3*(2*s + 1)**6*(2*s + 3)*(6*s + 7)*(48*s + 25)
+C0 spin -1 rank 17, one candidate at -3, quadratic obstruction False
+C0 spin 1/2 rank 17, one candidate at -3, quadratic obstruction True
+C0 spin -3/2 rank 17, one candidate at -3, quadratic obstruction True
+C0 spin -7/6 rank 17, one candidate at -3, quadratic obstruction True
+C0 spin -25/48 rank 17, one candidate at -3, quadratic obstruction True
+Remaining relative rank 0 11
+Remaining relative rank -1/2 12
+Remaining relative rank -1 17
+All stated symbolic checks passed.
+Exit 0 seconds 112.14
+K python -Bu trial.py
+Null family and C0 motion verified
+C0 spin -1, candidate pressure pair (-300,150) and rates (-3,0,0)
+F and h consistent on trial curve to degree 11, twist zero to that order only
+Exit 0 seconds 12.22
+K python -Bu division.py
+Null family and C0 motion verified
+Divided graph, dh[0]/dw = -1/2, row rank 16, d(t/p) vanishes on kernel
+Available characteristic polynomial x**5*(x - 2)**2*(x + 3)
+Available characteristic polynomial x**8
+Available characteristic polynomial x**3*(x - 2)*(x - 1)*(x + 1)**2*(x + 2)
+Rank-one action of G checked
+Exit 0 seconds 5.97

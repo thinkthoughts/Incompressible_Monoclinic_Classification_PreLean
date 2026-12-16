@@ -1,0 +1,12 @@
+\begin{tikzpicture}[font=\small,>=Stealth]
+\foreach \x/\t/\a in {0/Equal lengths/30,6.1/Equal angles/50}{\begin{scope}[shift={(\x,0)}]
+\node[text=water,font=\small\bfseries] at (2,3.5){\t};
+\draw[gray!65] (0,0)--(50:4.05) (0,0)--(2.4,0);
+\draw[clay,very thick,->](2.4,0)--(4,0) arc(0:\a:4);
+\draw[water,very thick,->](2.4,0) arc(0:50:2.4)--(50:4);
+\fill (2.4,0) circle(1.8pt) node[below]{start};
+\fill[water] (50:4) circle(2pt);
+\fill[clay] (\a:4) circle(1.5pt);
+\ifnum\a=30 \draw[densely dotted,navy](30:4) arc (30:50:4);\node at (3.98,2.72){gap};\fi
+\end{scope}}
+\end{tikzpicture}

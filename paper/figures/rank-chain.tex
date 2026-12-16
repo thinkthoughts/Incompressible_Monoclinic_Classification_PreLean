@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth,font=\small,cell/.style={draw=teal!65,fill=wash,rounded corners=3pt,align=center,text width=3.42cm,minimum height=1.63cm,inner sep=5pt},arr/.style={->,thick,teal!85!black}]
+\node[cell] (s) at (0,0) {\appShort{F}\\Reconstruction\\$\mathcal M_S$ (5 columns)};
+\node[cell] (cl) at (4.15,0) {\appsShort{H}{K}\\Augmented closure\\$d\leq3$};
+\node[cell] (rk) at (8.3,0) {Return to real patch\\$\operatorname{rank}\mathcal M_S\leq3$};
+\draw[arr] (s)--(cl);\draw[arr] (cl)--(rk);
+\node[cell] (g) at (0,-2.3) {\appShort{G}\\Exclude the pair of similarities};
+\node[cell] (f) at (4.15,-2.3) {\appShort{F}\\Transport gives two real similarities};
+\node[cell] (k) at (8.3,-2.3) {At least two\\kernel relations};
+\draw[arr] (rk)--(k);\draw[arr] (k)--(f);\draw[arr] (f)--(g);
+\node[anchor=west,text=ink!70] at (-1.86,1.24) {Logical order on the given patch};
+\end{tikzpicture}

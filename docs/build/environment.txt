@@ -1,0 +1,10 @@
+Python 3.12.16
+pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)
+g++ (Debian 14.2.0-19) 14.2.0
+# Python 3.12
+sympy==1.14.0
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+PyMuPDF==1.26.6
+Pillow==13.0.0

@@ -1,0 +1,51 @@
+provisional interface	paper key	address	page	source	proposed earlier inputs	obligation including hypotheses	status
+isotropic	sec:maps	12	35	sections/02b_classification.tex:7		External classification, use its smooth specialization including overlaps and regular charts	external input
+cubic	finite	11.1	29	sections/02_foundations.tex:350		Local pressure per law, one common eight-reading law at every particle	paper dependency proposed, unformalized
+centredForms	shortcubic	11.1	31	sections/02a_fortyfour.tex:36	cubic	Test-list assumptions imply centred cubic at each mark for the eighteen indicated forms	paper dependency proposed, unformalized
+halfCircle	semicircle	11.3	32	sections/02a_fortyfour.tex:41		Negative determinant on each nonzero parameter, linear image allowed to vanish	paper dependency proposed, unformalized
+fiveReadings	fivegrad	11.4	32	sections/02a_fortyfour.tex:56	centredForms halfCircle	Pointwise normality and nonprincipal vanishing, both obliquity factors retained	paper dependency proposed, unformalized
+turningColumn	tip	11.5	33	sections/02a_fortyfour.tex:87	fiveReadings	Gram reconstruction and the two finite intersections on an open nonprincipal patch	paper dependency proposed, unformalized
+planeForces	normalforces	11.6	34	sections/02a_fortyfour.tex:123	turningColumn fiveReadings	Tested squares on regular boxes, including zero H and K rates	paper dependency proposed, unformalized
+laws44	fortyfour	11.2	31	sections/02a_fortyfour.tex:12	cubic planeForces	Single ball, 44 explicit pressures equivalent to all laws, including critical points	paper dependency proposed, unformalized
+pencil	pencil	16.1	51	sections/03_tests.tex:8	cubic	Cubic polynomial centred at the mark, gradient and force coefficients tested jointly	paper dependency proposed, unformalized
+stressSpan	span	16.1	51	sections/03_tests.tex:15	pencil	Gram congruence, both obliquity factors nonzero	paper dependency proposed, unformalized
+readingGradients	variation	16.2	52	sections/03_tests.tex:33	stressSpan halfCircle	Principal and nonprincipal branches include zero gradient	paper dependency proposed, unformalized
+commonPlane	common	16.3	53	sections/03_tests.tex:78	readingGradients planeForces	Product rule with coefficients smooth in the readings. Closed everywhere, normal at regular points, converse on the principal patch.	paper dependency proposed, unformalized
+rigidReduction	rigid-gram-reduction	24.1	74	sections/05_frame.tex:76	fiveReadings planeForces	Identity, 0 < q^2 < 1. Frame equations everywhere, grad q normal and all three frame forces normal wherever grad q is nonzero. Include critical points in the converse.	paper dependency proposed, unformalized
+regularLayer	regularlayer	16.4	54	sections/03_tests.tex:98	commonPlane	One regular reading, surface parallelism and straightness	paper dependency proposed, unformalized
+planeFactor	poly	A.1	133	appendices/A.tex:16		Local holomorphic polynomial coefficients and unit modulus only	paper dependency proposed, unformalized
+planeMark	planemark	A.3	136	appendices/A.tex:127	planeFactor	Fixed normal and the two trace-free tests only	paper dependency proposed, unformalized
+meridian	meridianTest	B.1	139	appendices/B.tex:94		Azimuthal normal tested directly, no general zero-twist theorem	paper dependency proposed, unformalized
+fixedAxis	fixedaxis	22.1	67	sections/04_families.tex:324	commonPlane	Fixed simple axis, retain both alternatives	paper dependency proposed, unformalized
+tiltFibre	tiltfinite	21.1	62	sections/04_families.tex:196	commonPlane	Nonzero c and variable tilt, shrink off gh=0 and exceptional resultant values	paper dependency proposed, unformalized
+affineOther	fixedaxis	22.1	67	sections/04_families.tex:324	fixedAxis planeFactor regularLayer stressSpan	Nonrigid affine, constant or repeated stretches and all obliquities	paper dependency proposed, unformalized
+logCylinder	radius	21.1	59	sections/04_families.tex:112	tiltFibre meridian commonPlane regularLayer stressSpan	Nonaffine F5, separate c=0, constant tilt, K=0	paper dependency proposed, unformalized
+variableStrain	regularlayer	16.4	54	sections/03_tests.tex:98	regularLayer	Families 1–4, reduce exceptional parameters first	paper dependency proposed, unformalized
+fixedPlacements	nonrigid	13.1	37	sections/02b_classification.tex:59	isotropic affineOther logCylinder variableStrain laws44	All nonrigid rows and constructive pressure converse	paper dependency proposed, unformalized
+rawTests	raw	24.2	73	sections/05_frame.tex:49	cubic	Fixed q, equivariance for rigid displacement, three independent pressure potentials	paper dependency proposed, unformalized
+sphere	sphere	A.1	133	appendices/A.tex:11	planeFactor	Concentric spheres, simultaneous test	paper dependency proposed, unformalized
+offsets	offsets	A.2	135	appendices/A.tex:91	sphere planeMark	Classification assuming straight normals on an open zero-twist patch	paper dependency proposed, unformalized
+umbilic	app:B	B	137	appendices/B.tex:2	sphere meridian	K=0 open case	paper dependency proposed, unformalized
+pureNormal	app:C	C	141	appendices/C.tex:2		J=0 and K nonzero open case	paper dependency proposed, unformalized
+grid	s:B10	D.1	144	appendices/D.tex:8		Zero twist, J and K nonzero. L positive and flatness required	paper dependency proposed, unformalized
+parallelGrid	case:parallel	D.13	154	appendices/D.tex:489	grid	Parallel pressure direction and all ambient tests	paper dependency proposed, unformalized
+radialGrid	case:radial	D.15.3	160	appendices/D.tex:749	grid	Radial pressure direction and all ambient tests	paper dependency proposed, unformalized
+straight	zero	29.1	86	sections/06_geometry.tex:10	umbilic pureNormal parallelGrid radialGrid	Glue acceleration on a dense open subset	paper dependency proposed, unformalized
+screw	app:E	E	164	appendices/E.tex:2		Nonzero twist, K identically zero, tangent rotation unrestricted	paper dependency proposed, unformalized
+reconstruct23	s:F10	F.2	173	appendices/F.tex:36		Nonzero twist, all three pressure equations, directional brackets	paper dependency proposed, unformalized
+augment	s:rotation	F.3	174	appendices/F.tex:58	reconstruct23	Scale and constant phase, 5 real columns	paper dependency proposed, unformalized
+poleTest	s:J10	H.10	203	appendices/H.tex:530	augment	One component, tK+ ordinary open, regular extension on the marked chart	paper dependency proposed, unformalized
+stationary	s:G6	H.11	205	appendices/H.tex:622	poleTest	Minimal invariant family with projected bracket closure, including rank-two step	paper dependency proposed, unformalized
+ordinaryCut	s:H4	H.13.1	208	appendices/H.tex:758	stationary	Ordinary Heisenberg orbit, marked section over mixed characteristic ring	paper dependency proposed, unformalized
+boundary	s:H9	H.14.1	210	appendices/H.tex:833	ordinaryCut	Zero-twist stationary contacts on same component	paper dependency proposed, unformalized
+incidence	s:M18	I.27	257	appendices/I.tex:1719	boundary	Distinguish forced return and arbitrary B. Exclude D contacts at large dimension	paper dependency proposed, unformalized
+lifts	s:N18	I.32.3	269	appendices/I.tex:2134	incidence	Signed local multiplicity and regrouping on normalized complete curves	paper dependency proposed, unformalized
+contracting	app:J	J	272	appendices/J.tex:2	lifts	Positive minus-two lift, order along curve and separate point grading	paper dependency proposed, unformalized
+nilpotent	app:K	K	322	appendices/K.tex:2	lifts contracting	Full zero lift, Rees and common order, interpolant	paper dependency proposed, unformalized
+dimension	dimension	32.1	106	sections/07_algebra.tex:92	ordinaryCut contracting nilpotent	Dimension of all relevant complex components at most three	paper dependency proposed, unformalized
+realRank	matrix	31.1	104	sections/07_algebra.tex:46	dimension augment	Four independent columns imply a real open projection and polynomial independence	paper dependency proposed, unformalized
+transport	motion	31.1	104	sections/07_algebra.tex:52	realRank augment	Restrict to regular ball and integrate kernel, spatial projection injective	paper dependency proposed, unformalized
+pairExclusion	pair	30.1	100	sections/06_geometry.tex:335		Two realized similarities and full generated Lie algebra	paper dependency proposed, unformalized
+twistImpossible	app:G	G	177	appendices/G.tex:2	transport pairExclusion screw	If twist occurs there is an open patch, split by shear	paper dependency proposed, unformalized
+frames	rigid	28.1	82	sections/05_frame.tex:291	straight offsets twistImpossible	Euclidean classification with smooth local assembly	paper dependency proposed, unformalized
+restore	atlas	14.1	50	sections/02b_classification.tex:260	frames rawTests rigidReduction fixedPlacements	Restore q dependence, coefficient terms, pressure sufficiency	paper dependency proposed, unformalized

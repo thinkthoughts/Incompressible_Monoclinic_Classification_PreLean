@@ -1,0 +1,20 @@
+% Unit representatives at 60 degrees. Highlight one tensor at a time.
+\begin{tikzpicture}[>=Stealth,font=\small,text=navy]
+\foreach \k/\lab/\pres in {0/{N_1\otimes N_1}/{p_1},1/{N_2\otimes N_2}/{p_2},2/{(N_1+N_2)\otimes(N_1+N_2)}/{p_+}}{
+\begin{scope}[shift={({5.22*\k},0)}]
+\node at (0,2.00) {$\lab$};
+\coordinate (O) at (-1.32,-.23);
+\coordinate (A) at ($(O)+(1.78,0)$);
+\coordinate (B) at ($(O)+(60:1.78)$);
+\coordinate (C) at ($(B)+(1.78,0)$);
+\fill[wash] (O)--(A)--(C)--(B)--cycle;
+\draw[navy!52,densely dashed] (A)--(C)--(B);
+\draw[->,firstline,line width=.84pt] (O)--(A)node[below]{$N_1$};
+\draw[->,secondline,line width=.84pt] (O)--(B)node[above left,inner sep=1pt]{$N_2$};
+\ifcase\k\draw[->,firstline,line width=1.66pt] (O)--(A);
+\or\draw[->,secondline,line width=1.66pt] (O)--(B);
+\else\draw[->,navy,line width=1.46pt] (O)--(C)node[right,inner sep=1pt]{$\sqrt3$};\fi
+\fill[navy] (O) circle (1.65pt);
+\node[font=\small,text=teal] at(0,-1.00){$\Div\ \longrightarrow\ \nabla \pres$};
+\end{scope}}
+\end{tikzpicture}

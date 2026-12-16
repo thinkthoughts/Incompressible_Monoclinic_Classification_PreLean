@@ -1,0 +1,18 @@
+% As in the Ericksen manuscript, resume the main pagination at the
+% first unused Arabic folio. Keep all the technical destinations stable.
+\begingroup
+\makeatletter
+\edef\savedarabicfolio{\number\c@page}
+\edef\savedlinkcounter{\the\Hy@linkcounter}
+\let\originalautohref\Hy@MakeCurrentHrefAuto
+\def\Hy@MakeCurrentHrefAuto#1{\originalautohref{preface.#1}}
+\pagenumbering{roman}
+\crumb{Preface from the Human Author}
+\linespread{0.977}\selectfont
+\input{preface}
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{\savedarabicfolio}
+\global\Hy@linkcounter=\savedlinkcounter\relax
+\makeatother
+\endgroup

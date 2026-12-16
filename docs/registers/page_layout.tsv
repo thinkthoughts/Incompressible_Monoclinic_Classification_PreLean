@@ -1,0 +1,346 @@
+page	section in outline	number of words	first ink pt	last ink pt	unused tail pt	largest inner gap pt	gap starts pt	output boxes	boundary after	layout flag
+1	Title	310	112	543	185	23	243		Contents	boundary
+2	Contents	1352	70	707	21	25	142			
+3	Contents	1020	71	709	19	23	255			
+4	Contents	1276	71	634	94	24	298			
+5	Contents	348	71	545	183	23	135		Preface from the Human Author	boundary
+i	Preface from the Human Author	691	70	714	14	17	79			
+ii	Preface from the Human Author	603	72	622	106	5	160			short
+iii	Preface from the Human Author	527	72	531	197	6	410		1 Introduction	boundary
+6	1.2 Geometry of the material layouts	628	70	718	10	19	560			
+7	1.3 Structure of the proof	430	72	717	11	39	459	fig:bend=bottom		
+8	1.3 Structure of the proof	551	72	712	16	13	461	fig:overview=bottom		
+9	1.4 How to read the paper	561	71	726	2	52	420	tab:reading-route=bottom	2 Literature review	gap
+10	2.2 Universal deformations in anisotropic elasticity	608	70	707	21	20	507			
+11	2.3 Mathematical context of the proof	569	72	686	42	18	543			
+12	2.3 Mathematical context of the proof	631	72	728	0	21	650			
+13	2.3 Mathematical context of the proof	595	71	723	5	20	577			
+14	2.3 Mathematical context of the proof	339	72	465	263	22	92		I Foundations of the monoclinic problem	boundary
+15	3 Material and current configurations	421	70	721	7	23	188	fig:placement=bottom		
+16	4 Deformation kinematics, strain, and incompressibility	438	72	725	3	25	201	fig:case_cell=bottom		
+17	4 Deformation kinematics, strain, and incompressibility	398	72	670	58	19	176	fig:ellip=bottom tab:notation=bottom		check last bottom
+18	5 Geometry of the material layout	487	70	728	0	25	566			
+19	6 Material invariants	433	74	728	0	29	83	fig:directors=top		
+20	6 Material invariants	428	72	725	3	18	464	fig:gram=top tab:readings=bottom		
+21	7 Rigid and nonrigid placements	460	72	725	3	22	109	fig:placements=bottom		
+22	8 Cartesian, cylindrical, and spherical frames	451	70	708	20	20	422	fig:rulers=bottom		
+23	9 Geometric differentiation and surface geometry	508	69	728	0	18	479	tab:axes=top		
+24	9 Geometric differentiation and surface geometry	444	72	725	3	19	238	fig:walks=bottom		
+25	10 Constitutive response and ordinary equilibrium	477	72	716	12	28	510	fig:curvature=bottom		
+26	10 Constitutive response and ordinary equilibrium	560	70	724	4	19	122	tab:channels=bottom		
+27	10 Constitutive response and ordinary equilibrium	587	71	707	21	18	295			
+28	11 Universal equilibrium and constitutive tests	471	72	705	23	17	505	fig:columns=top fig:experiments=bottom		
+29	11 Universal equilibrium and constitutive tests	538	71	712	16	19	564			
+30	11 Universal equilibrium and constitutive tests	613	72	728	0	19	244			
+31	11 Universal equilibrium and constitutive tests	477	71	725	3	19	330	tab:fortyfour=bottom		
+32	11 Universal equilibrium and constitutive tests	648	72	728	0	18	665			
+33	11 Universal equilibrium and constitutive tests	458	71	725	3	17	564	fig:tipcircle=bottom		
+34	11 Universal equilibrium and constitutive tests	583	71	728	0	15	704		II Classification at a glance	
+35	12 The local classification for isotropic materials	588	70	721	7	22	216	tab:families=bottom		
+36	13 The local classification for nonrigid deformations of monoclinic materials	319	72	718	10	26	143	fig:case_atlas=top		
+37	13 The local classification for nonrigid deformations of monoclinic materials	460	72	716	12	26	653	fig:freedom=bottom		
+38	13 The local classification for nonrigid deformations of monoclinic materials	537	69	727	1	18	571	tab:fixed=top		
+39	13 The local classification for nonrigid deformations of monoclinic materials	422	73	723	5	17	346	fig:uniform=top		
+40	13 The local classification for nonrigid deformations of monoclinic materials	417	72	726	2	17	395	fig:atlas_F0=top		
+41	13 The local classification for nonrigid deformations of monoclinic materials	200	74	723	5	24	86	fig:atlas_F0_shell=top fig:atlas_F0_polar=bottom		
+42	13 The local classification for nonrigid deformations of monoclinic materials	334	72	713	15	19	95	fig:atlas_F1=bottom		
+43	13 The local classification for nonrigid deformations of monoclinic materials	328	72	711	17	17	307	fig:atlas_F2=bottom		
+44	13 The local classification for nonrigid deformations of monoclinic materials	334	71	686	42	17	296	fig:atlas_F3=bottom		
+45	13 The local classification for nonrigid deformations of monoclinic materials	331	71	704	24	31	523	fig:atlas_F4=bottom		
+46	13 The local classification for nonrigid deformations of monoclinic materials	318	71	721	7	16	318	fig:atlas_F5=bottom		
+47	13 The local classification for nonrigid deformations of monoclinic materials	382	70	725	3	29	325	fig:atlas_F5_zero=bottom		
+48	14 The local classification for rigid deformations of monoclinic materials	504	70	708	20	17	97	tab:rigid=bottom		
+49	14 The local classification for rigid deformations of monoclinic materials	239	75	708	20	21	507	fig:rigid_atlas=top		
+50	15 From the classification to its proof	485	71	726	2	31	157	tab:atlas=bottom	III Material layouts supported by nonrigid deformations	
+51	16 Additional constitutive tests for a prescribed placement	546	70	728	0	23	129			
+52	16 Additional constitutive tests for a prescribed placement	526	72	726	2	18	485	fig:halfturn=bottom		
+53	16 Additional constitutive tests for a prescribed placement	368	69	727	1	26	338	road:constitutive=top		
+54	16 Additional constitutive tests for a prescribed placement	622	72	728	0	18	231			
+55	16 Additional constitutive tests for a prescribed placement	377	72	663	65	16	329	fig:bending=bottom road:family=bottom		check last bottom
+56	18 Family 2. Opening a sector	505	70	728	0	22	475			
+57	19 Family 3. Cylindrical shear and torsion	521	72	700	28	23	252			
+58	21 Family 5. A cylinder with logarithmic shear	510	70	701	27	25	370			
+59	21 Family 5. A cylinder with logarithmic shear	440	72	716	12	21	178	road:family5=bottom		
+60	21 Family 5. A cylinder with logarithmic shear	669	72	714	14	19	366			
+61	21 Family 5. A cylinder with logarithmic shear	490	71	715	13	21	485	fig:tilt=bottom		
+62	21 Family 5. A cylinder with logarithmic shear	561	70	726	2	20	276			
+63	21 Family 5. A cylinder with logarithmic shear	526	71	726	2	20	398	tab:fibre=top fig:rates=bottom		
+64	21 Family 5. A cylinder with logarithmic shear	534	72	723	5	17	508	fig:levels=bottom fig:continuation=bottom		
+65	21 Family 5. A cylinder with logarithmic shear	637	71	712	16	19	415			
+66	22 Family 0. An affine stretch with fixed axes	514	70	726	2	17	546	fig:carried=top fig:stretch=bottom		
+67	22 Family 0. An affine stretch with fixed axes	537	72	726	2	18	219	fig:repeated=bottom		
+68	22 Family 0. An affine stretch with fixed axes	620	70	713	15	21	668	fig:center=bottom		
+69	22 Family 0. An affine stretch with fixed axes	491	72	723	5	19	359	fig:inclination=bottom		
+70	23 The converse and a material test	592	72	728	0	22	280			
+71	23 The converse and a material test	355	72	400	328	18	123		IV Rigid placements: The Euclidean geometry problem	boundary
+72	24 Reduction of rigid equilibrium to three Euclidean equations	469	70	728	0	22	200			
+73	24 Reduction of rigid equilibrium to three Euclidean equations	412	73	706	22	18	491	fig:dyads=top		
+74	25 Geometry of two vector fields	522	71	726	2	24	485			
+75	25 Geometry of two vector fields	423	71	702	26	18	337	fig:polar=bottom		
+76	26 Geometry of the plane field and its normal	431	72	720	8	15	205	fig:raw=top fig:plane-marks=top		
+77	26 Geometry of the plane field and its normal	335	72	721	7	20	237	fig:twist_circuit=top fig:planegrid=top		
+78	26 Geometry of the plane field and its normal	307	72	706	22	18	380	fig:normal_measurements=top fig:swirl=bottom		
+79	27 Trace-free dyads and force components	411	72	726	2	32	626	fig:normal=bottom		
+80	27 Trace-free dyads and force components	432	72	705	23	21	147	fig:force-shadows=bottom		
+81	27 Trace-free dyads and force components	559	72	726	2	18	237	tab:normal-key=bottom		
+82	28 The Euclidean frame theorem and roadmap	348	70	723	5	39	470	fig:textures=bottom		
+83	28 The Euclidean frame theorem and roadmap	518	72	718	10	19	248	fig:decisions=bottom		
+84	28 The Euclidean frame theorem and roadmap	552	69	714	14	16	284	tab:rigid-routes=top		
+85	28 The Euclidean frame theorem and roadmap	540	72	716	12	34	478	road:paths=bottom	V Rigid placements: Geometric classification by case	
+86	29 Case 1 — Zero twist	565	70	728	0	21	311			
+87	29 Case 1 — Zero twist	513	72	714	14	19	391	fig:offsets=bottom		
+88	29 Case 1 — Zero twist	503	71	714	14	18	373	fig:plane_trials=bottom		
+89	29 Case 1 — Zero twist	656	72	728	0	19	411			
+90	29 Case 1 — Zero twist	534	80	728	0	17	231	fig:coordinates=top		
+91	29 Case 1 — Zero twist	240	72	728	0	24	225	fig:cylinder_charts=top		
+92	29 Case 1 — Zero twist	280	71	728	0	23	207	fig:torus_charts=top		
+93	29 Case 1 — Zero twist	441	72	677	51	20	94	fig:drift=bottom		check last bottom
+94	29 Case 1 — Zero twist	642	72	728	0	14	153			
+95	29 Case 1 — Zero twist	371	88	700	28	18	288	fig:directions=top road:pressure_grid=bottom		
+96	29 Case 1 — Zero twist	601	72	726	2	19	404			
+97	30 Case 2 — Nonzero twist	509	72	728	0	24	441			
+98	30 Case 2 — Nonzero twist	496	72	725	3	18	190	fig:orbits=bottom		
+99	30 Case 2 — Nonzero twist	402	76	726	2	22	326	fig:helix=top		
+100	30 Case 2 — Nonzero twist	505	72	716	12	16	94	road:obstruction=bottom		
+101	30 Case 2 — Nonzero twist	587	70	659	69	8	135		VI Rigid placements: Algebraic rigidity	
+102	31 Case 2.2: Frame measurements and transport	580	70	725	3	23	269			
+103	31 Case 2.2: Frame measurements and transport	577	72	719	9	19	377	fig:state=bottom		
+104	31 Case 2.2: Frame measurements and transport	617	72	726	2	19	286			
+105	31 Case 2.2: Frame measurements and transport	449	72	707	21	16	332	fig:transport=bottom fig:rank-chain=bottom		
+106	32 Algebraic closure and its projectivization	593	70	726	2	18	463			
+107	32 Algebraic closure and its projectivization	467	70	725	3	18	229	fig:closure=top		
+108	32 Algebraic closure and its projectivization	372	76	722	6	21	251	fig:cone=top fig:weights=bottom		
+109	32 Algebraic closure and its projectivization	519	71	725	3	12	356	fig:proof-architectures=bottom		
+110	32 Algebraic closure and its projectivization	664	72	716	12	20	94			
+111	33 Stationary orbits and boundary incidence	329	72	716	12	22	348	fig:weighted_contact=top road:dimension_path=bottom		
+112	33 Stationary orbits and boundary incidence	579	72	726	2	24	665	fig:poleflow=bottom		
+113	33 Stationary orbits and boundary incidence	696	72	728	0	19	95			
+114	33 Stationary orbits and boundary incidence	496	72	722	6	17	252	fig:heisenberg=top fig:ordinary-cut=bottom		
+115	34 Stationary configurations and connecting curves	479	72	715	13	23	190	fig:contact=bottom		
+116	34 Stationary configurations and connecting curves	488	72	717	11	19	217	fig:gallery=bottom fig:transfer=bottom		
+117	34 Stationary configurations and connecting curves	537	72	720	8	24	660	fig:ratios=bottom		
+118	34 Stationary configurations and connecting curves	499	72	725	3	22	665	fig:record=bottom		
+119	35 Dimension at the contracting contact	463	72	695	33	22	368	fig:branches=bottom		
+120	35 Dimension at the contracting contact	499	71	721	7	49	493	fig:two_cones=bottom		gap
+121	35 Dimension at the contracting contact	460	78	715	13	21	649	fig:pressurecut=top		
+122	35 Dimension at the contracting contact	327	77	717	11	24	85	fig:returnfan=top fig:proportional=bottom		
+123	36 Dimension at the nilpotent contact	601	72	713	15	22	245	tab:weightintro=bottom		
+124	36 Dimension at the nilpotent contact	431	70	691	37	23	631	fig:leading=bottom		
+125	36 Dimension at the nilpotent contact	380	77	720	8	24	509	fig:riclines=top fig:infty=bottom		
+126	36 Dimension at the nilpotent contact	605	72	728	0	20	120			
+127	36 Dimension at the nilpotent contact	310	77	527	201	23	264	fig:interpolate=top	VII Assembly of the nonrigid and rigid classifications	boundary
+128	37 Returning to the physical body	562	70	694	34	25	224			
+129	37 Returning to the physical body	584	71	710	18	16	275			
+130	37 Returning to the physical body	518	71	559	169	16	328		VIII Detailed proofs for rigid placements and verification	boundary
+131	VIII Detailed proofs for rigid placements and verification	413	70	716	12	20	129	road:case_tree=bottom		
+132	Case 1 — Zero twist	350	70	716	12	129	318	road:case1=bottom	Appendix A — Case 1 — Zero twist: Classification with straight normals	gap
+133	Appendix A — Case 1 — Zero twist: Classification with straight normals	460	70	714	14	19	258			
+134	Appendix A — Case 1 — Zero twist: Classification with straight normals	346	69	728	0	26	390	road:A=top		
+135	Appendix A — Case 1 — Zero twist: Classification with straight normals	481	72	684	44	22	270			
+136	Appendix A — Case 1 — Zero twist: Classification with straight normals	258	71	393	335	14	141		Appendix B — Case 1.1 — Zero twist and zero shear	boundary
+137	Appendix B — Case 1.1 — Zero twist and zero shear	439	70	728	0	21	82			
+138	Appendix B — Case 1.1 — Zero twist and zero shear	344	69	709	19	27	313	road:B=top		
+139	Appendix B — Case 1.1 — Zero twist and zero shear	471	71	728	0	11	82			
+140	Appendix B — Case 1.1 — Zero twist and zero shear	217	70	314	414	18	123		Appendix C — Case 1.2 — Zero twist, nonzero shear, and purely normal forces	boundary
+141	Appendix C — Case 1.2 — Zero twist, nonzero shear, and purely normal forces	412	70	664	64	24	97			
+142	Appendix C — Case 1.2 — Zero twist, nonzero shear, and purely normal forces	302	69	728	0	26	275	road:C=top		
+143	Appendix C — Case 1.2 — Zero twist, nonzero shear, and purely normal forces	274	70	517	211	20	230		Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	boundary
+144	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	524	70	712	16	18	259			
+145	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	417	69	728	0	25	375	road:D=top		
+146	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	463	71	728	0	18	552			
+147	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	572	70	711	17	21	355			
+148	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	560	70	728	0	19	169			
+149	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	697	72	726	2	18	394			
+150	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	589	72	728	0	18	163			
+151	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	479	72	702	26	20	432			
+152	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	555	72	728	0	21	160			
+153	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	578	69	707	21	15	352			
+154	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	393	72	718	10	25	656	fig:unwind=bottom		
+155	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	413	69	728	0	25	247	road:D_parallel=top		
+156	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	522	72	717	11	20	187			
+157	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	623	72	704	24	15	79			
+158	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	561	72	710	18	15	219			
+159	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	581	72	728	0	12	295			
+160	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	373	71	716	12	19	142	road:D_radial=bottom		
+161	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	468	72	728	0	19	454			
+162	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	493	72	725	3	19	319	tab:calcD890=bottom tab:calcD907=bottom		
+163	Appendix D — Case 1.3 — Zero twist, nonzero shear, and tangential forces	468	72	542	186	15	147		Appendix E — Case 2.1 — Twist without shear: Shear-free normals and screw geometry	boundary
+164	Appendix E — Case 2.1 — Twist without shear: Shear-free normals and screw geometry	329	70	718	10	21	100			
+165	Appendix E — Case 2.1 — Twist without shear: Shear-free normals and screw geometry	304	69	726	2	27	315	road:E=top		
+166	Appendix E — Case 2.1 — Twist without shear: Shear-free normals and screw geometry	411	72	723	5	20	488			
+167	Appendix E — Case 2.1 — Twist without shear: Shear-free normals and screw geometry	365	72	721	7	20	514			
+168	Appendix E — Case 2.1 — Twist without shear: Shear-free normals and screw geometry	424	71	690	38	21	235	fig:thread=bottom		
+169	Appendix E — Case 2.1 — Twist without shear: Shear-free normals and screw geometry	407	72	728	0	19	432			
+170	Appendix E — Case 2.1 — Twist without shear: Shear-free normals and screw geometry	506	72	726	2	18	570			
+171	Appendix E — Case 2.1 — Twist without shear: Shear-free normals and screw geometry	327	72	522	206	20	202			short
+172	Case 2.2 — Geometric rigidity and the algebra–geometry bridge	346	70	716	12	155	298	road:geometry_bridge=bottom	Appendix F — Case 2.2 — Twist with shear: Frame compatibility and transport to two similarities	gap
+173	Appendix F — Case 2.2 — Twist with shear: Frame compatibility and transport to two similarities	490	70	728	0	22	269			
+174	Appendix F — Case 2.2 — Twist with shear: Frame compatibility and transport to two similarities	447	69	721	7	27	353	road:F=top		
+175	Appendix F — Case 2.2 — Twist with shear: Frame compatibility and transport to two similarities	535	70	718	10	19	267	fig:slots=bottom		
+176	Appendix F — Case 2.2 — Twist with shear: Frame compatibility and transport to two similarities	299	70	422	306	14	161		Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	boundary
+177	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	590	70	728	0	19	243			
+178	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	369	69	728	0	24	297	road:G=top fig:generate=top		
+179	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	698	72	714	14	19	184			
+180	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	641	71	728	0	21	588			
+181	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	665	70	720	8	19	355			
+182	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	687	72	728	0	19	210			
+183	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	586	71	724	4	18	130			
+184	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	741	72	727	1	19	542			
+185	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	765	70	713	15	19	326			
+186	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	564	72	721	7	20	454			
+187	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	603	70	725	3	19	342			
+188	Appendix G — Case 2.2 — Twist with shear: Euclidean geometry of two similarities	275	71	321	407	11	287			short
+189	Case 2.2 — Algebraic rigidity and the dimension bound	331	70	716	12	157	271	road:algebra=bottom	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	gap
+190	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	502	70	728	0	21	100			
+191	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	369	69	717	11	27	326	road:H=top fig:graphlift=bottom		
+192	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	683	71	728	0	18	392			
+193	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	537	72	728	0	20	489			
+194	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	605	72	689	39	19	205			
+195	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	518	72	720	8	19	313	tab:calcH204=bottom		
+196	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	528	71	718	10	19	122	tab:calcH231=bottom		
+197	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	551	72	728	0	21	303			
+198	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	506	72	726	2	19	472			
+199	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	487	72	715	13	20	478			
+200	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	554	72	728	0	19	179			
+201	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	441	72	725	3	20	628			
+202	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	554	72	727	1	18	344			
+203	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	523	71	728	0	19	383			
+204	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	546	72	691	37	18	123			
+205	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	676	71	726	2	11	82			
+206	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	414	72	728	0	20	81			
+207	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	572	72	726	2	18	251			
+208	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	553	71	725	3	22	452	tab:calcH759=bottom		
+209	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	616	72	718	10	20	368	tab:calcH794=bottom		
+210	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	532	72	725	3	19	384	fig:cut-data=bottom		
+211	Appendix H — Case 2.2 — Twist with shear: Stationary orbits and boundary incidence	328	71	407	321	17	142	tab:calcH835=top	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	boundary
+212	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	553	70	717	11	22	609			
+213	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	488	69	725	3	27	330	road:I=top		
+214	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	423	72	726	2	20	239	tab:calcI46=bottom		
+215	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	553	72	722	6	18	413	tab:calcI116=bottom		
+216	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	559	70	722	6	22	174			
+217	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	459	72	710	18	22	315			
+218	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	528	72	715	13	18	449	tab:calcI223=bottom		
+219	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	549	72	718	10	20	162			
+220	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	532	72	688	40	19	292			
+221	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	569	72	728	0	18	438			
+222	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	459	70	707	21	18	136	road:incidence=bottom		
+223	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	565	72	728	0	19	582			
+224	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	645	72	727	1	19	247			
+225	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	613	72	728	0	19	308			
+226	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	489	72	728	0	18	396			
+227	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	444	72	704	24	20	520	tab:calcI535=bottom		
+228	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	624	72	726	2	19	330			
+229	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	630	71	728	0	19	457			
+230	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	465	72	725	3	20	108	tab:calcI644=bottom		
+231	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	480	72	726	2	20	189	tab:calcI667=bottom		
+232	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	509	72	718	10	22	440	fig:tangents=bottom		
+233	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	549	72	699	29	19	313			
+234	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	545	71	679	49	18	252	tab:calcI795=bottom		check last bottom
+235	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	599	72	726	2	19	373			
+236	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	584	72	720	8	22	404	tab:calcI873=bottom		
+237	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	609	72	728	0	19	162			
+238	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	573	72	725	3	20	285	tab:calcI944=bottom		
+239	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	514	72	728	0	21	357			
+240	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	571	72	715	13	20	346	tab:calcI1037=bottom tab:calcI1051=bottom		
+241	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	519	72	728	0	20	546			
+242	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	644	72	710	18	19	269			
+243	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	620	71	725	3	19	283			
+244	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	627	72	724	4	19	377			
+245	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	608	72	728	0	18	404			
+246	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	482	72	667	61	20	274	tab:calcI1272=bottom		check last bottom
+247	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	490	72	726	2	19	418			
+248	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	382	72	623	105	19	155			short
+249	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	411	72	728	0	18	432			
+250	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	547	72	728	0	19	94			
+251	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	496	72	728	0	19	421			
+252	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	567	72	722	6	22	495			
+253	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	640	72	728	0	18	190			
+254	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	521	72	721	7	21	571	tab:calcI1588=bottom		
+255	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	486	72	675	53	19	327			
+256	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	394	72	716	12	26	466	road:I_counts=bottom		
+257	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	574	72	728	0	20	455			
+258	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	596	72	728	0	19	149			
+259	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	600	72	728	0	19	204			
+260	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	603	72	705	23	19	177			
+261	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	435	72	716	12	19	309			
+262	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	510	72	728	0	22	417			
+263	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	611	70	725	3	20	454	tab:calcI1945=bottom		
+264	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	674	72	721	7	19	204			
+265	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	557	72	728	0	20	246			
+266	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	605	72	728	0	19	464			
+267	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	524	72	688	40	17	219	tab:calcI2061=bottom		
+268	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	615	72	728	0	18	437			
+269	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	438	72	726	2	19	162	fig:liftcount=bottom		
+270	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	645	72	728	0	18	223			
+271	Appendix I — Case 2.2 — Twist with shear: Stationary configurations and their connecting curves	322	72	443	285	19	200		Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	boundary
+272	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	497	70	695	33	21	100			
+273	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	431	69	728	0	25	381	road:J=top		
+274	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	487	71	712	16	19	439			
+275	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	499	72	726	2	19	165	tab:calcJ112=bottom		
+276	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	527	72	682	46	20	298			
+277	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	579	72	725	3	17	334	tab:stationaryP=bottom		
+278	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	584	72	728	0	20	380			
+279	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	633	71	728	0	21	385			
+280	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	623	72	686	42	18	366			
+281	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	545	72	706	22	19	448			
+282	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	461	70	714	14	21	474	tab:calcJ383=bottom		
+283	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	545	72	728	0	19	273			
+284	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	503	72	726	2	19	520	tab:calcJ459=bottom		
+285	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	574	72	724	4	22	329			
+286	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	547	72	728	0	21	324			
+287	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	457	72	720	8	19	376			
+288	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	590	72	722	6	19	584			
+289	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	612	72	728	0	18	248			
+290	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	418	69	728	0	24	226	road:J_dims=top fig:orders=top		
+291	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	561	72	728	0	21	663			
+292	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	448	72	728	0	18	370			
+293	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	421	71	728	0	18	434			
+294	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	472	72	701	27	21	150			
+295	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	465	72	728	0	20	548			
+296	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	440	72	698	30	20	228			
+297	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	510	72	710	18	20	576	tab:calcJ984=bottom		
+298	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	472	72	728	0	20	396			
+299	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	540	71	728	0	19	390			
+300	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	446	72	726	2	19	414			
+301	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	516	72	728	0	22	160			
+302	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	445	72	726	2	21	458	tab:calcJ1210=bottom		
+303	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	455	70	728	0	21	546			
+304	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	504	72	728	0	20	515			
+305	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	522	70	715	13	20	520			
+306	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	571	72	728	0	20	227			
+307	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	590	70	728	0	19	638			
+308	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	553	72	726	2	19	550	tab:calcJ1500=bottom		
+309	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	511	72	715	13	21	373			
+310	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	500	72	728	0	19	400			
+311	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	423	71	728	0	20	413			
+312	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	565	72	728	0	19	383			
+313	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	509	72	724	4	22	413			
+314	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	509	70	728	0	19	474			
+315	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	520	72	728	0	19	509			
+316	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	508	72	726	2	21	479	tab:calcJ1879=bottom		
+317	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	479	72	682	46	19	250			
+318	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	404	72	726	2	17	230	fig:rate-section=top tab:calcJ1949=bottom		
+319	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	542	72	728	0	20	262			
+320	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	469	71	720	8	20	632	tab:limitP=top		
+321	Appendix J — Case 2.2 — Twist with shear: Dimension at the contracting contact	188	72	342	386	15	204		Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	boundary
+322	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	480	70	725	3	18	286	tab:nilweights=bottom		
+323	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	397	69	717	11	26	330	road:K=top		
+324	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	601	72	728	0	21	201			
+325	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	586	72	728	0	22	551			
+326	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	520	72	714	14	22	536	tab:calcK145=bottom		
+327	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	586	72	728	0	19	339			
+328	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	501	72	720	8	21	387	fig:deform=bottom		
+329	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	683	72	721	7	20	404			
+330	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	687	71	727	1	18	453			
+331	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	503	70	726	2	20	241			
+332	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	518	72	725	3	20	486	fig:last-plane=bottom		
+333	Appendix K — Case 2.2 — Twist with shear: Dimension at the nilpotent contact	456	72	529	199	15	194		Appendix L — Verification, reproducibility, and proof provenance	boundary
+334	Appendix L — Verification, reproducibility, and proof provenance	503	70	725	3	19	520	tab:calcL14=bottom		
+335	Appendix L — Verification, reproducibility, and proof provenance	447	69	728	0	26	288	road:L=top		
+336	Appendix L — Verification, reproducibility, and proof provenance	494	69	704	24	18	337	tab:drivers=top	Concluding Remarks from the Human Author	
+337	Concluding Remarks from the Human Author	530	70	564	164	14	82			short
+338	Concluding Remarks from the Human Author	445	72	461	267	5	216		References	boundary
+339	References	421	70	712	16	15	79			
+340	References	403	72	702	26	12	405			
+341	References	377	72	710	18	12	511			
+342	References	158	72	322	406	9	94		End	boundary

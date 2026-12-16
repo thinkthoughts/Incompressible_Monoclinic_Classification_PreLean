@@ -1,0 +1,12 @@
+\begin{tikzpicture}[font=\small,>=Stealth,draw=navy,text=navy]
+
+\foreach \j in {0,1,2}{
+\begin{scope}[shift={({1.25*\j}, {1.15*\j})}]
+\draw[teal,fill=wash](-3,0)--(4.5,0)--(5.3,.55)--(-2.2,.55)--cycle;
+\foreach \x in {-2,-1,...,4}{\draw[teal!55] (\x,0)--++(.8,.55);}
+\node[right] at (5.4,.3){$t=\j$};
+\end{scope}}
+\draw[->,clay,very thick](.4,.275)--(2.9,2.575)node[above right=10pt]{fixed label};
+\draw[->,navy,very thick](.4,.275)--(.4,2.575)node[above left=10pt]{normal};
+\draw[dashed,<->](.4,2.575)--(2.9,2.575)node[midway,above=10pt]{$\Delta a$};
+\end{tikzpicture}

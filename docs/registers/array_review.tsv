@@ -1,0 +1,52 @@
+source	line	treatment	excerpt
+paper/appendices/C.tex	61	equation or relation system	\begin{array}{c|ccc} &u&v&n\\ \hline C&-CF&-CI&Q\\ D&-3F\Delta/2&I\Delta/2&D^2+2DH+3F^2/2-R\\ H&-F\Delta/2&3I\Delta/2&H^2-F^2/2+I^2+R\\ F&2DH+(F^2+I^2)/2-R&C\Delta-3FI/2&
+paper/appendices/D.tex	87	equation or relation system	\begin{array}{lll} Ds=su,& Es=-v/s,& D\log s=u,\\ Eu=(v-u)/s,& Dv=2uv+s(u-v),& E\log s=-v/s^2 .
+paper/appendices/D.tex	232	equation or relation system	\begin{array}{ll} \text{Parallel} & x=e^{\ii\theta_0},\quad \rho=C\exp(\Re(\bar x z)),\\[2pt] \text{Radial} & x=\sigma (z-z_0)/l,\quad \rho=C e^{\sigma l}/l,\quad l=|z-z_
+paper/appendices/D.tex	891	result table	\begin{array}{c|cc|c} \sigma&\deg F_{\sigma,1}&\deg F_{\sigma,2} &\gcd(F_{\sigma,1},F_{\sigma,2})\\ \hline +1&77&79&2\lambda-1\\ -1&79&79&(2\lambda-1)^4(4\lambda-1).
+paper/appendices/D.tex	910	result table	\begin{array}{c|c|r} \sigma&\lambda&\det\widehat{\boldsymbol M}\\ \hline +1&1/2& -846861679339040734001987279919242171642180480067964259920773120000\\ -1&1/4& 37281735578
+paper/appendices/H.tex	115	equation or relation system	\begin{array}{c|cc} & H_+&H_-\\\hline b&-ab-e^2/4+T/2&(-6b^2-6bj-j^2+L)/2\\ j&-aj-2T& bj\\ e&2(-4b-j+U)&\text{unused}\\ s&\text{unused}&-2s(b+j)\\ T&\text{unused}&(4b-j)T
+paper/appendices/H.tex	170	equation or relation system	\begin{array}{c|ll} &P&Q\\\hline a&a^2-e-Z/2&-Ua+3ab+d+e^2/4\\ b&-3ab-d-e^2/4&-Ub+Y/2-b^2-de\\ d&-W&-Ud\\ e&2U-2ae-8b&-Ue+2W-8ad+2be\\ s&U/2&-Us-W/2\\ U&-3aU&-2U^2+6Ub+3W
+paper/appendices/H.tex	205	result table	\begin{array}{c|rrrrrrr} \text{weight}&6&7&8&9&10&11&12\\\hline \text{columns}&35&49&80&110&165&221&315\\ \text{rational rank}&1&4&11&28&60&122&220
+paper/appendices/H.tex	234	result table	\begin{array}{c|rrrrrr} &a&b&d&e&Z&Y\\\hline \mathrm{I}&0&0&-1&2&-4&-4\\ \mathrm{II}&1&-1&-1&4&-6&-6
+paper/appendices/H.tex	764	result table	\begin{array}{c|rrrrrrr} \text{order}&0&1&2&3&4&5&6\\\hline \text{before the cut}&1&7&21&36&47&36&31\\ \text{after the cut}&1&6&14&15&11&1&0
+paper/appendices/H.tex	801	result table	\begin{array}{c|rrrrrrr|rr} & b&C&G&e&s&C'&y&a_+&a_-\\\hline A&0&0&0& *& *&0& * &0&0\\ B&1&1&2&0&0&0&0&4&0\\ C_0&0&1&2&0& *&0& * &2&0\\ C_4&0&1&2&4& *&-1& *&2&2\\ D_0&1&1
+paper/appendices/H.tex	844	result table	\begin{array}{c|rrr} &\alpha&\beta&y\\\hline B,\ D_0,\ D_{-2}&0&0&0\\ C_0&-1&-s-1&-s\\ C_4&-3&-s&-3s
+paper/appendices/I.tex	35	equation or relation system	\begin{array}{rl} {\rm I}\quad\widehat X=&(0,-2,0,0,0,0,0,0,s),\\ \widehat q=&(0,4,0,0,2s,0,0,0,y),\\ \widehat r=&(0,4s^2,-8s-2y,0,0),\\[3pt] {\rm II}\quad\widehat X=&(0,
+paper/appendices/I.tex	47	result table	\begin{array}{c|rrrr} &\alpha &\beta & y&w\\\hline {\rm I}&-2&-s&2s&-8s\\ {\rm II}&-3&-s&3s&-18s
+paper/appendices/I.tex	119	result table	\begin{array}{c|cc} &s\ne0&s=0\\\hline {\rm I}& X^5(X-2)(X+2)& X^7(X-2)(X+2)\\ {\rm II}& X^4(X-2)(X+2)& X^4(X-2)(X-5)(X+2)^2
+paper/appendices/I.tex	228	result table	\begin{array}{c|rrrrr} &a&g&s&y&w\\\hline A_0&0&0&s\ne0&\text{free}&-2y^2/s\\ B&1&2&0&0&0\\ C_0&1&2&s&s&-2s\\ D_0&1&0&0&0&0\\ D_{-2}&1&-2&0&0&0
+paper/appendices/I.tex	542	result table	\begin{array}{c|l} \ker O&X^4(X-2)^4(X-1)^2(X+2)(X+3)^2\\ T\TT&X^4(X-2)^2 .
+paper/appendices/I.tex	653	result table	\begin{array}{c|c|c|c} l &\text{amplitudes}&\text{residual up to scale}&\text{consequence}\\\hline 1 & u & u^2 & v=0\\ 2 & u,v_2 & (u+v_2/2)^2 & v\in T\TT
+paper/appendices/I.tex	678	result table	\begin{array}{c|l} -1&\text{no leading column}\\ -2&\text{nonzero square, excluded}\\ -3&\text{two amplitudes, the square forces }\dd j(v)=0\\ 2&\text{two amplitudes, the
+paper/appendices/I.tex	808	result table	\begin{array}{c|rrr} &x^2&x^3&x^4\\ \hline 2&-20&&\\ 0&0&0&891/256
+paper/appendices/I.tex	888	result table	\begin{array}{c|l|l|l} &\text{before}&\text{after}&\text{orders left}\\\hline B&(3,5,4,2,1)&(3,2,1,0,1)&1,2\\ D_{-2}&(0,1,2,1,3,2,1,1)&(0,1,2,1,2,1,1,0)&2,3,4,5
+paper/appendices/I.tex	961	result table	\begin{array}{c|l|l|r|r|r} k&\text{readings on } X_k&\text{names}&\rk L_k& \text{old products}&\text{new rows}\\\hline 1&t,s,q_1&a,b,c_1&23&0&0\\ 2&j,p,s,y,q_1&d,e,f,g,h_
+paper/appendices/I.tex	1056	result table	\begin{array}{c|l|l} &\text{initial conditions}&\text{consequence}\\\hline 1&a=1,\ \text{conditions above}&1=0\\ 2&a=0,\ b=1,\ d=0,\ g=-\rho-2-2c_1&\rho^5(c_1+1)=0\\ 3&a=
+paper/appendices/I.tex	1072	result table	\begin{array}{c|l} 2& b=1,\ c_1\ \text{free},\ f=2u,\ g=-2u,\ h_2=2c_1u,\ k_3=4u^2,\ l=-8u^2\\ 7& b=1,\ c_1=-1,\ g=-\rho,\ l=-2\rho^2,\ \rho\ \text{free}\\ 6& b=1,\ c_1=-
+paper/appendices/I.tex	1295	result table	\begin{array}{c|ccccccc} j&2&3&4&5&6&7&8\\\hline \text{slots}&6&3,6&1&1,3,5,6&1,3&1&1,3\\ \text{names}&a&b,c&d&e,f,g,h&i,j'&k&l,m
+paper/appendices/I.tex	1385	equation or relation system	\begin{array}{c|cc} &U&V\\\hline a&3B/2+4f+3g&-K/3\\ c&6J&0\\ d&cd&0\\ f&cf&A_1/120\\ g&2cg&-2g^2\\ I&2cI&-I(9B+6f+16g)/2\\ J&-Ic/2+Jc+4df&-I(24B+16f+71g)/40\\ K&A_2/10&-
+paper/appendices/I.tex	1435	equation or relation system	\begin{array}{c|l} \text{weight}&\text{relations}\\\hline 12&Bcd=Cd=0\\ 13&Bd^2=0,\quad BC=0\text{ if also }d=0 .
+paper/appendices/I.tex	1613	result table	\begin{array}{c|rrr} \text{degree}&2&3&4\\\hline \text{independent initial forms}&1&6&22 .
+paper/appendices/I.tex	1972	result table	\begin{array}{c|ccccc} \text{rate}&1&2&3&4&5\\ \hline \text{upper bound}&2&3&3&2&1
+paper/appendices/I.tex	2090	result table	\begin{array}{c|ccccc} \eqref{e:M7}& a & K & v & u & L\\ &1/2&1&1&3/2&2\\ \hline \eqref{e:M8}& a & K & v & b_0 & p\\ &1/2&1&1&3/2&3/2
+paper/appendices/J.tex	113	result table	\begin{array}{c|l|l|c} r &\text{deviation slots at }r&\text{base slot at }r-1&\text{residual rank}\\\hline 2& 1,3,9\quad(t,k,v)& &0\\ 3& 2,5,6\quad(b,c,d)&\alpha_2=y&0\\ 
+paper/appendices/J.tex	187	result table	\begin{array}{c|cc} \lambda&a&v\\\hline 1/2&-1/4&-3/16\\ 5/4&-3/8&-15/64
+paper/appendices/J.tex	248	equation or relation system	\begin{array}{c|c} \lambda=1,\ a=1/2&\zb=0\\ \lambda=0\ \text{or all readings zero}&\zb=2A^2 .
+paper/appendices/J.tex	387	result table	\begin{array}{c|c|c} (\deg_w,\deg_s)&\text{multiplicity}&\text{leading coefficient in }w\\\hline (0,2)&4&\text{nonconstant}\\ (1,5)&2&\text{nonconstant}\\ (8,28)&1&\text{
+paper/appendices/J.tex	465	result table	\begin{array}{c|rrrrrrrrrrr} &P&a&t&k&v&y&b&c&d&m&z\\ \hline \text{weight}&1&1&2&2&2&2&3&3&3&4&4
+paper/appendices/J.tex	971	equation or relation system	\begin{array}{c|ccc} &a&K&v\\ \hline H&-K-v&0&0\\ G&0&0&0\\ M&ya/2&yK&yv
+paper/appendices/J.tex	992	result table	\begin{array}{c|rrrrrrrrrrr} &P&a&t&k&v&y&b&c&d&m&z\\ \hline \text{weight}&1&1&2&2&2&2&3&3&3&4&4
+paper/appendices/J.tex	1185	equation or relation system	\begin{array}{ll} I=J=0 &\text{with }k=3/2,\\ S=0 &\text{with }J=-6k^2+6k+2 .
+paper/appendices/J.tex	1220	result table	\begin{array}{c|cc} &\text{total degree}&\text{coefficient gcd up to units}\\ \hline \delta&6&1\\ (W N_v)\delta-N_v W\delta-N_x\delta&14&1 .
+paper/appendices/J.tex	1512	result table	\begin{array}{c|l|l} r&\text{readings}&\text{names}\\\hline 1&t,s,q_1 &a,b,c\\ 2&j_*,p_*,s,y,q_1 &d,e,f,g,h\\ 3&t,j_*,s,w &i,j,k,\ell\\ 4&t,j_* &m,n_*\\ 5&t&o
+paper/appendices/J.tex	1893	result table	\begin{array}{c|rrrrrrrrrrr} &P&a&t&k&v&y&b&c&d&m&z\\\hline &1&1&2&2&2&2&3&3&3&4&4 .
+paper/appendices/J.tex	1965	result table	\begin{array}{c|rrrr|rrrr} &A&B&F&H_7&M_a&M_T&M_k&M_v\\\hline \deg&2&2&4&5&2&2&2&3 .
+paper/appendices/J.tex	2026	result table	\begin{array}{c|rr} UP/P&a&v\\\hline 1/2&-1/4&-3/16\\ 5/4&-3/8&-15/64
+paper/appendices/K.tex	37	result table	\begin{array}{c|rrrrrrrrrrr} a& b&x&h&y&u&p&L&d&w&j&r\\\hline \nu&1&2&2&2&3&3&4&4&2&5&5 .
+paper/appendices/K.tex	148	result table	\begin{array}{c|r|r|r|r|r} \text{target}&\text{weight}&\text{columns}&\text{pivots}&B_0&k\\\hline b^2p^5&17&2207&1952&91587&4821\\ p^4&12&368&281&14431&760
+paper/appendices/K.tex	168	equation or relation system	\begin{array}{c|l} \A& b=h=u=0,\quad L=-x^2/2\\ \mathcal C& x=-16b^2,\quad h=-2b^2,\quad u=8b^3,\quad L=-32b^4\\ \cT& x=u=L=0 .
+paper/appendices/K.tex	258	equation or relation system	\begin{array}{c|l} \A&\text{rows of }1_8\text{ lie in the span of }[P;V]\text{ and their multiples by }y,w\\ \mathcal C&\det V=3317760\\ \mathcal D&\text{rows of }V+6\,1_
+paper/appendices/L.tex	15	result table	\begin{array}{c|rrrrr} \text{order}&1&2&3&4&5\\\hline \text{equations}&9&18&27&36&45\\ \text{new unknowns}&12&18&24&30&36\\ \text{unused equations}&0&0&3&6&9\\ \text{rows
+paper/sections/04_families.tex	219	result table	\begin{array}{c|c|c|c} \text{eliminate}&\text{variable}& \text{degrees in variable and }\zeta &\text{coefficient gcd in }\mathbb Q[\zeta]\\\hline P&T&(16,16)&1\\ T&P&(16,
+paper/sections/07_algebra.tex	353	result table	\begin{array}{c|rrrrrrrrrrr} &b&x&h&y&u&p&L&d&w&j&r\\ \hline \nu&1&2&2&2&3&3&4&4&2&5&5 .
+paper/sections/07_algebra.tex	363	equation or relation system	\begin{array}{c|l} \mathcal A& b=h=u=0,\quad L=-x^2/2\\ \mathcal C&x=-16b^2,\quad h=-2b^2,\quad u=8b^3,\quad L=-32b^4\\ \mathcal T&x=u=L=0 .

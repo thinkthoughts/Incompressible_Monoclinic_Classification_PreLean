@@ -1,0 +1,968 @@
+\clearpage
+\paperappendix{Case 1.3 --- Zero twist, nonzero shear, and tangential forces}\label{app:D}\crumb{Appendix D / Case 1.3 / Tangential forces}
+\smallmap{D}{First solve a common problem on the pressure plane. The two resulting patterns refer to that drawing alone. Both must still pass the same surface equations.}
+The potentials of the trace-free forces mark a square to first order if their tangential parts are independent. What does the motion of that square from surface to surface require?
+\proofentry{Can a grid of pressure levels move with positive spacing in Euclidean space?}{$\tau=0$, $JK\ne0$ on a product of leaf patches, with all three pressures.}{No such product exists.}{This removes the remaining open obstruction to straightness.}{$z,w$ are conjugate coordinates, subsequently complexified. Later $h$ denotes the pressure coordinate, $v=1/L$, and $D$ follows the normal.}
+\dependencies{Moving frames, orders of functions on curves, then Gauss and Codazzi. The linear equation for the angle precedes any Euclidean evolution test.}
+\begingroup
+\subsection{From the three force equations to the plane}\label{s:B10}
+Keep two planes separate. A pair of vectors at a particle spans a plane in the body. The numbers obtained by integrating the two trace-free forces give a point in an auxiliary plane. The latter is a coordinate system on a sheet only after we check independence. The holomorphic quantity called $\Phi$ in Part~\ref{part:IV} will first be denoted by $P$.
+
+Let $e_1,e_2,n=e_1\times e_2$ be an oriented orthonormal frame with closed work covectors for $e_1\otimes e_1$, $e_2\otimes e_2$, and $e_1\otimes e_2+e_2\otimes e_1$. Denote the potentials by $p_1,p_2,p_{12}$. Constant orthonormalization of the fixed-angle pair preserves the real span of the three dyads. Set
+\[
+ \log L=p_1+p_2,\quad z=p_1-p_2+\ii p_{12},\quad
+ m_0=e_1+\ii e_2,\quad \nu=n^\flat .
+\]
+The trace and the complex force satisfy
+\[
+ \nabla\log L=-\nabla_n n-(\Div n)n,\qquad
+ \nabla z=\Div(m_0\otimes m_0)=Jm_0+Kn .
+\]
+The second decomposition follows from $m_0\cdot m_0=0$ with bilinear pairing. At $\tau=0$, $\dd\nu=\nu\wedge(\nabla_n n)^\flat$, so $\dd(\nu/L)=0$. Write $\nu=L\dd t$. On $J\ne0$ the real and imaginary parts of $z$ together with $t$ are coordinates. Put $b=LK$, $\zeta=\sqrt L/J$, $\rho=|\zeta|^2$, and $P=\zeta^2 b$. Then
+\[
+ g=\frac{\rho}{L}|\dd z-b\dd t|^2+L^2\dd t^2,\qquad
+ Ln=\partial_t+b\partial_z+\bar b\partial_w,\qquad m_0=2\bar J\partial_w .
+\]
+Indeed $e_1^\flat+\ii e_2^\flat=J^{-1}(\dd z-b\dd t)$. The volume density is $\rho$, so $\Div(Ln)=0$ gives $\rho_t+(\rho b)_z+(\rho\bar b)_w=0$. Here $w=\bar z$, $s=\zeta/\bar\zeta$, $x=1/s$, and $\rho b=P/s$.
+
+To check the full complex force put $q_*=\rho/L=|J|^{-2}$. The tangential coefficient of $\Div(m_0\otimes m_0)$ is
+\[
+ 2\bar J\left(\frac{(\rho\bar J)_w}{\rho\bar J}
+       +\frac{(q_*\bar J)_w}{q_*\bar J}\right)
+       =4\bar J\,\zeta_w/\zeta.
+\]
+The first term comes from divergence in three dimensions, the second from the leaf connection $\nabla^\Sigma_{\partial_w}\partial_w=(\log q_*)_w\partial_w$. Equating with $J$ gives $4\zeta_w=\bar\zeta$. The shape operator $-\nabla n$ gives $\mathrm{II}_{ww}=-q_* b_w/(2L)$ by the tangential Lie derivative. Thus $K=4\bar J^2\mathrm{II}_{ww}=b/L$ gives $b_w=-bx/2$, or $P_w=0$. Differentiating the linear equation at fixed $z$ gives the equation for $\chi=\zeta_t$. This gives the equations below on the pressure chart.
+\subsection{The Euclidean conclusion and its scope}
+\textbf{The converse and the principal directions.} For a flat positive metric of the displayed form, use $J=\sqrt L/\zeta$, $K=b/L$, and the two coframe expressions in \sref{B10}. These define a real orthonormal frame in a local Euclidean development. The same calculations recover the complex force. In particular
+\[
+       \mathrm{II}_{zz}=\frac{\bar P}{4L^2x^2},\qquad
+       \kappa_1-\kappa_2=\frac{|P|}{L\rho}.
+\]
+On $P\ne0$ this gives the principal angle in the pressure plane as $\theta+\arg P/2$ modulo $\pi$, where $x=e^{\ii\theta}$. Also $\nu=L\dd t$ gives the tangential part of the trace force, and continuity gives $\Div(Ln)=0$ for its normal part. The true three pressure potentials can therefore be taken to be $(\log L\pm\Re z)/2$ and $\Im z$. This check retains the full physical phase.
+
+\subsection{The joint problem on one leaf}
+Consider two smooth complex functions $\zeta,\chi$ on a connected planar domain, with $\zeta$ nowhere zero. Let $P$ be holomorphic and not identically zero. Write $z=\xi+\ii\eta$, $w=\bar z$, and let subscripts denote the usual Wirtinger derivatives. Suppose
+\[
+ \zeta_w=\bar\zeta/4,\qquad \chi_w=\bar\chi/4,\qquad
+ \bar\zeta\chi+\zeta\bar\chi+(P\bar\zeta/\zeta)_z+
+              (\bar P\zeta/\bar\zeta)_w=0.                         \tag{D.1}\label{e:B1}
+\]
+Here $\chi$ is the instantaneous derivative at fixed pressure coordinates in the application. No dependence of $P$ on a transverse label is needed in \eqref{e:B1}.
+
+We prove that the angle of $\bar\zeta/\zeta$ is harmonic. The instantaneous change $\chi$ is taken at fixed pressure coordinates. This is essential in taking the transverse derivative of the first equation. The fixed leaf carries two solutions of the same real-linear problem.
+\subsection{A primitive of continuity}\label{s:B2}
+Work locally with $P\ne0$. Use
+\[
+ D=4\partial_z,\quad E=4\partial_w,\quad U=\zeta,\quad V=\bar\zeta,
+ \qquad X=\log U,\quad Y=\log V,\quad s=U/V=1/x .
+\]
+Choose conjugate logarithms. In this proof $u,v$ below are scalar readings. None of these changes rotates the physical material frame. Put $Q=\bar P$. The logarithms and all readings may be taken as spatial Taylor series. In fact $U,\chi$ satisfy $\Delta f=f/4$, so they are real analytic. No transverse analyticity enters.
+
+Since $(U^2)_w=(V^2)_z=UV/2$, there is a local real primitive with derivatives $U^2,V^2$. Its infinitesimal variation $G$ has
+\[
+ G_z=2U\chi,\qquad G_w=2V\bar\chi .
+\]
+These two equations agree by \eqref{e:B1} even without a family. Since $X_w=1/(4s)$ and $Y_z=s/4$, the last equation of \eqref{e:B1} gives
+\[
+ (G+2PX+2QY)_{zw}=0,\qquad
+ G+2PX+2QY=H(z)+I(w),\quad I=\bar H.                         \tag{D.2}\label{e:B2}
+\]
+Define
+\[
+ \begin{gathered}
+ a=DX,\quad b=EY,\qquad p=\frac{DP}{2P},\quad q=\frac{EQ}{2Q},
+ \quad r=P/Q,\\
+ c=-\frac{DH+2DP}{4P},\quad d=-\frac{EI+2EQ}{4Q},\qquad
+ A=a+pX+c,\quad B=b+qY+d .
+ \end{gathered}
+\]
+Differentiate \eqref{e:B2} in each direction and use the prescribed derivatives of $G$. For example $8U\chi=DH-2(DP)X-2Pa-2Qs$. Substitution into four times the last row of \eqref{e:B1} gives $-2(PA/s+QsB)=0$. Consequently
+\[
+                         \boxed{rA+s^2 B=0.}                       \tag{D.3}\label{e:B3}
+\]
+The two logarithms enter \eqref{e:B3} precisely through derivatives of the holomorphic profiles. Changing a log branch alters its pure correction correspondingly.
+
+Set $u=a-s$ and $v=s^2 b-s$. Direct differentiation gives
+\[
+ \begin{array}{lll}
+ Ds=su,& Es=-v/s,& D\log s=u,\\
+ Eu=(v-u)/s,& Dv=2uv+s(u-v),& E\log s=-v/s^2 .
+ \end{array}                                                       \tag{D.4}\label{e:B4}
+\]
+Indeed $Ea=D(1/s)=-u/s$ and $Db=Es=-v/s$. The desired harmonicity is precisely $Eu=0$.
+
+\subsection{The relative algebraic system}\label{s:B3}
+Use independent Taylor variables centered at an ordinary real point. Write
+\[
+ \cS=\operatorname{Frac}\big(\CC((z))\otimes_{\CC}\CC((w))\big),
+ \qquad \cK=\overline{\cS}.
+\]
+These fields are taken in an algebraic closure of the ambient fraction field of bivariate series. The tensor injection follows by expanding a finite sum in independent one-variable factors and comparing coefficients. The derivations $D,E$ preserve $\cS$ and extend uniquely to its algebraic extensions. A nonconstant $P$ gives $p,q\ne0$ in this field and $r\ne-1$. We treat constant $P$ in \sref{B7}.
+
+Set
+\[
+ m=Dp/p,\quad n=Eq/q,\quad R=m+2p,\quad S=n+2q,\quad
+ h=Dc-mc,\quad k=Ed-nd.
+\]
+Thus $R=D^2P/DP$ and $S=E^2Q/EQ$. In particular these vanish together for an affine profile. Differentiating the definitions and \eqref{e:B3} gives the following full system in addition to \eqref{e:B4}:
+\[
+\begin{aligned}
+ EA&=(p-u)/s,&
+ DA&=2(u-p)A+s(v-qs^2)/r,\\
+ Du&=DA-m(A-u-s)-p(u+s)-h-su,\\
+ Ev&=s^2\{EB-n(B-b)-qb-k\}-(2v+s)v/s^2 .
+\end{aligned}                                                      \tag{D.5}\label{e:B5}
+\]
+In the last row take $b=(v+s)/s^2$, $B=-rA/s^2$ and differentiate that expression for $B$ by $E$. For the first row use $DB=qs-v/s$, $Dr=2pr$, $Er=-2qr$. In $Du,Ev$ the coefficients of $A$ are $2u-R$ and $r(S-2v/s^2)$, respectively.
+
+The compatibility equation $s[D,E]A=0$ takes a symmetric form. Write
+\[
+ F(y,t;p,R,h)=3y^2-(R+2p)y+(4p-R)t+pR+h .
+\]
+Then
+\[
+ \boxed{\cM=(R-Ss^2)A+F(u,s;p,R,h)
+      +\frac{s^4}{r}F(v/s^2,1/s;q,S,k)=0.}                         \tag{D.6}\label{e:B6}
+\]
+To expand, compute $D((p-u)/s)$ and subtract $E(2(u-p)A+s(v-qs^2)/r)$ using \eqref{e:B4}--\eqref{e:B5}. The $uA,vA$ terms cancel after multiplying by $s$. As a cross-check, in the original variables $[D,E]a=\cM/s$ and $[D,E]b=-r\cM/s^3$. We will use $\cM,D\cM,E\cM$ only as necessary equations. No assumption about stabilization of a differential ideal is involved.
+
+\subsection{Finiteness over the phase}\label{s:B4}
+The conjugate term in the leaf equation puts it in the real-linear setting of generalized analytic functions \cite{Bers53,Vekua62}. In particular multiplying a solution by an arbitrary complex constant need not preserve the equation. The finite choice considered next concerns the relative equations at a specified phase. It cannot be used to set that phase to zero.
+
+Suppose $P$ is nonconstant and $s$ is transcendental over $\cK$. Consider $(u,v,A)$ in affine three-space over $\overline{\cK(s)}$. First compute the three equations using \eqref{e:B4}--\eqref{e:B5}, including all changes of $s$ and of the pure coefficients. Only then regard their coefficients as fixed.
+
+\textbf{Finiteness lemma.} The common locus of $\cM,D\cM,E\cM$ in these three variables is finite.
+
+A positive-dimensional affine algebraic set over an algebraically closed field contains a curve. For example, use a finite projection and take a curve above an affine line. On a complete nonsingular model of such a curve, a nonconstant coordinate has a pole. We show that no pole is possible. This uses no extension of $D,E$ to the trial curve.
+
+\textbf{One or both slopes have a pole.} Let $l>0$ be the larger pole order of $u,v$. If $A$ has pole order at most $l$, multiply all three coordinates by the local parameter to the power $l$ and take their leading values, denoted again by $u,v,A$. The homogeneous parts of degrees $2,3,3$ give
+\[
+ u^2+v^2/r=0,\qquad
+ u(uA+v^2/r)=0,\qquad v^2(rA+v)=0 .
+\]
+The multipliers of these three expressions in the original equations are $3,12,-12/(rs^2)$. The first forces both slopes nonzero. The others give $A=u$ and $v=-ru$, hence $r=-1$, impossible.
+
+If $A$ has pole order greater than $l$, both differentiated rows are linear in $A$. The quadratic parts of their $A$ coefficients are $12u^2$ and $-12v^2/s^2$. The remainders independent of $A$ have degree at most three in the slopes. For a slope of order $l$ the corresponding term therefore strictly dominates, another contradiction.
+
+\textbf{Only $A$ has a pole.} Equation \eqref{e:B6} forces $R-Ss^2=0$. Transcendence gives $R=S=0$ as germs, so their derivatives vanish as well. In this affine case the coefficients of $A$ in $D\cM,E\cM$ are
+\[
+            2u(6u-2p),\qquad -2v(6v/s^2-2q).
+\]
+The residues of $u,v$ must belong respectively to $\{0,p/3\}$ and $\{0,qs^2/3\}$. For every such choice \eqref{e:B6} reduces to a polynomial in $s$ with linear coefficient $4p$ and cubic coefficient $4q/r$. Neither is zero. This exhausts the poles and proves the lemma.
+
+\subsection{The logarithm excludes the remaining curve}\label{s:B5}
+Here and in \sref{B6} we use the following elementary rule for complete algebraic curves in characteristic zero. Let $t$ be a transcendental coordinate over an algebraically closed differential field $L$, and take a place above zero in a finite extension of $L(t)$. Local series use powers $t^{1/e}$ for some positive integer $e$. Indeed the completed local ring has a uniformizer $\pi$ with $t$ a unit times $\pi^e$, and the unit has an $e$th root by successive coefficient comparison. A derivation $\partial$ extending the one on $L$ acts on such series by
+\[
+ \partial f=\partial_0 f+(\partial t/t)\,t f_t,
+\]
+where $\partial_0$ differentiates only coefficients. This rule agrees on algebraic elements by implicit differentiation in characteristic zero. It holds whether $\partial t$ is prescribed in the base or in the finite extension. Orders are measured with $\ord t=1$.
+
+\textbf{Logarithm lemma.} If $Z$ belongs to the extension and $\partial Z=\partial t/t$, then $\partial t/t$ is bounded at this place. Here bounded means order at least zero. Indeed
+\[
+              (1-tZ_t)(\partial t/t)=\partial_0 Z .
+\]
+If $Z$ has a pole, $1-tZ_t$ has the same pole order, and $\partial_0Z$ has no worse pole. If $Z$ is bounded, the left factor has constant term one. In either case the derivation cannot lower orders, by the preceding series rule.
+
+\textbf{Apply the lemma.} The finiteness lemma makes $u,v,A$ algebraic over $\cK(s)$. Then $X=(A-a-c)/p$ and $Y=(B-b-d)/q$ are algebraic too. Take a place above $s=0$ in this finite field. Use $Z=X-Y$ and $\partial=E$. The identity $EZ=Es/s$ gives $v=O(s^2)$ by \eqref{e:B4}. The same rule applied to $u$ in
+\[
+                     u+sEu=v
+\]
+gives $u=O(s^2)$, since the second term has strictly higher order than a nonzero $u$. Equation $EA=(p-u)/s$ forces $A$ to have a pole.
+
+If $R\ne0$, the first term in \eqref{e:B6} is now the only pole. If $R=0$, reality gives $S=0$, and \eqref{e:B6} starts with
+\[
+                         0=h+4ps+O(s^2).
+\]
+The nonzero coefficient $4p$ gives the contradiction even when $h=0$. Thus for every nonconstant $P$ the phase $s$ is algebraic over $\cS$. The logarithm was used as an element of a function field with a specified derivative. No logarithm was continued around a complex zero.
+
+\subsection{Turning algebraicity into harmonic angle}\label{s:B6}
+Suppose $s$ is algebraic over $\cS$. Then $u,v,a,b$ are algebraic by differentiation. For nonconstant $P$, the $Du$ equation in \eqref{e:B5} determines $A$ algebraically unless $2u=R$. In the latter case $Eu=0$ already. Thus assume $A$ and hence $X,Y$ algebraic. We will prove that $E\log s$ is algebraic over $\CC((w))$ alone, which gives $D(E\log s)=0$.
+
+\textbf{Vary one pure generator at a time.} Choose a finitely generated subfield of $\CC((z))$ containing the pure $z$ coefficients needed to express these algebraic dependences and the listed $z$ profiles. Let $t_1,\ldots,t_l$ be a transcendence basis over $\CC$. It stays independent over $L_w=\CC((w))$ by the tensor injection. Our functions are algebraic over $L_w(t_1,\ldots,t_l)$. Fix one $t_i=t$ and take the algebraic closure $L$ of the field generated by $L_w$ and all other $t_j$. Work on a complete curve finite over the $t$ line over $L$. The derivation $E$ preserves $L$ and $Et=0$.
+
+At infinity and over each $t=t_0$ with $Et_0=0$, the local parameter downstairs is killed by $E$. The series rule makes $Es/s$ regular there, even for a ramified zero or pole of $s$. At a moving mark $\pi=t-t_0$ with $Et_0\ne0$, differentiation of an element of nonzero order $\alpha$ has leading term $\alpha(E\pi)f/\pi$. Any nonzero pure $z$ coefficient has order zero there, since it is killed by $E$. Pure $w$ coefficients are in $L$.
+
+The same series calculation gives a residue test. At a moving mark a derivative $EZ$ of an algebraic function cannot have order exactly $-1$. A pole differentiates to order strictly below $-1$, and a bounded series differentiates to order strictly above $-1$. Thus $E(X-Y)=Es/s$ precludes any zero or pole of $s$ there.
+
+When $s$ is a unit, $EX=1/s$ and $EY=b$ with $b$ initially unknown. The equation $Ea=1-a/s$ precludes a pole of $a$. Hence $EA=Ea+p/s$ is bounded, so $A$ and $B=-rA/s^2$ are bounded. Finally $EY=B-qY-d$ precludes a pole of $Y$ and makes $b$ bounded. This proves regularity of $Es/s=s-b$ throughout. In particular fractional powers in a unit cannot conceal a pole of its logarithmic derivative.
+
+A regular function on a complete curve is constant. Applying this for each $i$ kills all partial derivatives of $Es/s$ with respect to the independent $t_i$ over $L_w$. Indeed its monic minimal polynomial over $L_w(t_1,\ldots,t_l)$ then has every coefficient killed by those partial derivatives, since differentiating drops the degree. Its coefficients belong to $L_w$. This also covers $l=0$.
+
+\subsection{The constant holomorphic profile}\label{s:B7}
+Now let $P$ be a nonzero constant on the leaf. The two corrections $c,d$ in \eqref{e:B3} remain conjugate pure functions. Write $h=Dc$, $k=Ed$. The undivided equations \eqref{e:B3}--\eqref{e:B4} yield
+\[
+ G_0=v+ru+rc+(1+r)s+ds^2=0,\qquad
+ M_0=3ru^2+3v^2+rh+ks^4=0.                                      \tag{D.7}\label{e:B7}
+\]
+Indeed $DG_0=EG_0=0$ determine $Du,Ev$ and then $rs[D,E]u=M_0$. This calculation never uses $p^{-1}$ or $q^{-1}$.
+
+\textbf{Vanishing corrections.} If $c=d=0$, an identically zero $u$ gives $Eu=0$. Otherwise $v=\lambda u$ with a constant $\lambda^2=-r$. If $r+\lambda=0$, then $\lambda=1$ and $Eu=0$. Otherwise $G_0=0$ gives $u=C s$ for a nonzero constant $C$. Substitution into $Eu,Dv$ gives both $\lambda C=1-\lambda$ and $\lambda C=\lambda-1$, impossible.
+
+\textbf{Nonzero corrections.} Work with $cd\ne0$ as germs. Put $T=sE$ and $F_0=TM_0/6$. The polynomial rules are
+\[
+ Ts=-v,\quad Tu=v-u,\quad Tv=ru+v+2dsv-ks^3,\quad Td=sk .
+\]
+Here $Tc=Th=0$, and $T$ on any pure $w$ reading is $sE$. Compute before specializing. At $s=0$ the rows become
+\[
+ F_0|_0=v^2+2ruv-ru^2,\qquad
+ (T^2F_0)|_0=4(r+1)F_0|_0-14dv^2(ru+v).                         \tag{D.8}\label{e:B8}
+\]
+There can be no place over $s=0$ with the pure coefficients regular and $r,c,d$ units. In fact $G_0$ eliminates $v$ from $M_0$ with leading coefficient $3r(1+r)$ in $u$. If $r=-1$, it is linear with coefficient $6(c-ds^2)$. Thus both slopes are bounded at this place. Now \eqref{e:B8} on residues and $ru+v=-rc$ force $v=0$, then $u=0$, a contradiction. This argument uses only the identities before taking residues and requires no tangency at the place.
+
+If $s$ were transcendental, \eqref{e:B7} would give a finite extension of $\cK(s)$ with just such a place. Thus $s$ is algebraic. Use the curves of \sref{B6}. At a moving mark, \eqref{e:B8} excludes zeros. A pole of $s$ of order $l>0$ makes $v=-sEs$ have pole order $2l+1$. Then $G_0$ gives the same order for $u$, impossible in $Eu=(v-u)/s$. At a unit $s$, the same two equations preclude a pole of $u$ or $v$. Thus $Es/s$ is regular everywhere, and \sref{B6} gives $Eu=0$ also for constant $P$.
+
+\subsection{The geometry of the pressure plane}\label{s:B8}
+We now return to the physical real plane. From $Eu=0$ we have $DE\log s=0$. This vanishing of Taylor series gives local harmonicity by spatial analyticity. Equivalently, one could run the argument at every putative point where $DE\log s\ne0$. At isolated zeros of $P$ the conclusion extends by continuity when $P$ is not the zero germ.
+
+Write $x=e^{\ii\theta}$, let $e=(\cos\theta,\sin\theta)$, and let $f$ be its positive quarter-turn. In this section $*$ denotes positive quarter-turn on flat covectors. The equation for $\zeta$ gives
+\[
+  \dd\log\rho=e^\flat+*\dd\theta,\qquad
+  \Delta\theta+e\theta=0,\qquad \rho=|\zeta|^2 .
+\]
+Indeed $\zeta=\sqrt\rho\,e^{-\ii\theta/2}$ locally up to a constant sign. Substitution in $4\zeta_w=\bar\zeta$ gives the first equation, and its exterior derivative gives the second. Harmonicity therefore says that the integral curves of $e$ are straight.
+
+Let $b_0=f\theta$. Then $[e,f]=-b_0 f$ and
+\[
+                     e b_0=-b_0^2,\qquad f b_0=0 .
+\]
+The first identity comes from the bracket on $\theta$, the second from $\Delta\theta=0$ and $e\theta=0$. A zero of $b_0$ propagates locally by uniqueness along the two vector fields. Where $b_0\ne0$, both directional derivatives of the point $z-e/b_0$ vanish. Thus all the lines on this piece meet one fixed center $z_0$.
+
+Integrate the first equation for $\rho$. The two possibilities are
+\[
+\begin{array}{ll}
+ \text{Parallel} & x=e^{\ii\theta_0},\quad
+    \rho=C\exp(\Re(\bar x z)),\\[2pt]
+ \text{Radial} & x=\sigma (z-z_0)/l,\quad
+    \rho=C e^{\sigma l}/l,\quad l=|z-z_0|,\quad \sigma=\pm1 .
+\end{array}
+\]
+The factor $C$ is positive. These local descriptions use no assumptions about an entire straight line or a full circle lying in the specimen.
+
+\sub{Why the phase result matters}
+In the actual pressure chart the principal direction in the conformal coordinate has angle $\theta+\tfrac12\arg P$ modulo $\pi$. The second term is harmonic wherever $P$ is holomorphic and nonzero. Hence that angle is harmonic. A local holomorphic change of coordinate whose derivative has the negative of this argument makes both principal directions coordinate lines. This is exactly isothermy of the material leaf.
+\endgroup
+The pressure plane gives us directions of bending. Their lengths still depend on the spacing of the leaves. We now ask for that spacing.
+\begingroup
+\providecommand{\tens}{\vct}
+\subsection{Stationarity and normal forms on the harmonic-phase branch}\label{app:harmonic}
+
+Work locally on a product
+pressure chart with $h=x+iy$, $\Delta_h=4\partial_h\partial_{\bar h}$,
+and smooth nonzero $\zeta$ satisfying
+\[
+ \zeta_{\bar h}=\bar\zeta/4,\qquad
+ \Phi_{\bar h}=0,\qquad
+ (|\zeta|^2)_t+2\operatorname{Re}
+          \partial_h(\Phi\bar\zeta/\zeta)=0.
+\]
+Suppose $\Delta_h\arg\zeta=0$ throughout the chart.  Then $\zeta_t=0$.
+After restricting the chart, exactly one of the following local forms
+holds, with all square roots taken on a fixed local branch.
+\begin{enumerate}[itemsep=2pt]
+\item The phase is constant.  There are constants $C>0$ and
+  $\alpha\in\mathbb C$, $|\alpha|=1$, such that
+  \[
+    \rho=|\zeta|^2=C\exp\bigl(\operatorname{Re}(\bar\alpha h)\bigr),
+    \qquad \bar\zeta/\zeta=\alpha,
+    \qquad \alpha\Phi=i k(t)h+d(t),
+  \]
+  where $k$ is real and $d$ is complex.
+\item The phase is nonconstant.  There are constants $C>0$,
+  $h_c\in\mathbb C$, and $\sigma\in\{1,-1\}$ such that, with
+  $z=h-h_c=r e^{i\varphi}$ and $r>0$,
+  \[
+    \rho=C e^{\sigma r}/r,\qquad
+    \bar\zeta/\zeta=\sigma e^{i\varphi},\qquad
+    \Phi=i k(t)+d(t)z^{-1/2}.
+  \]
+  Here again $k$ is real and $d$ is complex.  One may write
+  $\zeta=\sqrt C e^{r/2}r^{-1/2}e^{-i\varphi/2}$ for $\sigma=1$;
+  for $\sigma=-1$ replace $e^{r/2}$ by $e^{-r/2}$ and multiply by $i$.
+  A constant sign is immaterial.
+\end{enumerate}
+
+\paragraph{Leaf classification.}
+Let $\chi=\arg\zeta$ and identify $\alpha=e^{-2i\chi}$ with the
+unit real vector $(\cos2\chi,-\sin2\chi)$.  The Vekua equation gives
+\[
+ \nabla\log\rho=\alpha^\sharp-2R\nabla\chi,
+ \qquad
+ \Delta_h\chi=-\alpha^\sharp\cdot\nabla\chi,
+\]
+where $R$ is rotation through $+\pi/2$.  Choose a leafwise holomorphic
+function $g$ with $\operatorname{Re}g=\chi$.  Harmonicity of $\chi$
+implies $\operatorname{Re}(e^{-2ig}g')=0$.  The holomorphic expression
+is therefore an imaginary constant, so
+\[
+ e^{-2ig}=a(t)h+b(t),\qquad a(t)\in\mathbb R.
+\]
+The harmonic conjugate can be normalized at a fixed pressure basepoint,
+so these data depend smoothly on $t$.  If $a=0$, then $\chi$ is constant
+on the leaf and integration gives the first density form.  If $a\ne0$,
+put $h_c=-b/a$ and $\sigma=\operatorname{sgn}a$.  Taking phases and
+then integrating the radial logarithmic-density equation gives the
+second form.  In this case the phase gradient is nowhere zero on the
+leaf patch.  The center does not lie in its smooth nonzero domain.
+
+\paragraph{Continuity fixes the geometric parameters.}
+On an open constant-phase piece, allow initially $C=C(t)$ and
+$\alpha=\alpha(t)$.  Continuity makes
+$\rho_t=-2\operatorname{Re}(\alpha\Phi_h)$ harmonic in $h$.
+But $\Delta_h\rho=\rho$ for every $t$, whence
+$\Delta_h\rho_t=\rho_t$.  Thus $\rho_t=0$.  The identity
+\[
+ C'/C+\operatorname{Re}(\bar\alpha' h)=0
+\]
+on an open pressure set implies $C'=\alpha'=0$.  Holomorphicity now
+makes $\alpha\Phi_h$ a purely imaginary constant on each leaf,
+giving the stated affine $\Phi$.  Both amplitude and phase of $\zeta$
+are stationary, hence $\zeta_t=0$.
+
+On a nonconstant-phase piece initially allow $C=C(t)$ and $h_c=h_c(t)$.
+Multiplying continuity by $r$ gives
+\[
+ C'e^{\sigma r}
+ -C(\sigma-1/r)e^{\sigma r}
+       \operatorname{Re}(h_c'e^{-i\varphi})
+ =-\sigma\operatorname{Re}(2z\Phi_h+\Phi).
+\]
+The right side is harmonic.  The Laplacian of the left side is
+\[
+ C'(1+\sigma/r)e^{\sigma r}
+ -C\sigma^3e^{\sigma r}\operatorname{Re}(h_c'e^{-i\varphi}).
+\]
+Independence of $1,\cos\varphi,\sin\varphi$ on every open angular
+interval, together with openness in $r$, forces $C'=h_c'=0$.
+Consequently $\zeta_t=0$ and
+$\operatorname{Re}(2z\Phi_h+\Phi)=0$.  The expression in parentheses
+is holomorphic, so it equals $ik(t)$ with $k$ real; solving this
+first-order equation gives the stated $\Phi$.
+
+\paragraph{Transitions cause no additional class.}
+The set $\{\nabla_h\chi\ne0\}$ and the interior of its complement
+are open and have dense union.  The argument just given proves
+$\zeta_t=0$ on both.  Smoothness therefore extends $\zeta_t=0$ to
+the whole harmonic-phase chart.  On a smaller connected product chart,
+$\zeta$ equals its value on the initial leaf.  The planar or radial
+normal form of that leaf persists for all nearby $t$.  Thus neither a
+moving normal-form type nor a transition locus supplies a missing case.
+No real analyticity in all three variables has been used.
+
+We now use flatness.
+\subsection{Ambient Gauss and Codazzi}
+We return to dimensional lengths in the body. The pressure coordinate $z$ of \sref{B10} is now $h$, its conjugate is $\bar h$, and $P$ there is $\Phi$. Differentiation at fixed $h$ follows a point of the grid. The operator $D$ below follows the normal and therefore includes the drift. A derivative of the spacing in the two directions can give different answers.
+
+Use $q=(\rho/L)|dh|^2$ for the leaf metric and $D=\partial_t+b\partial_h+\bar b\partial_{\bar h}$, $b=\Phi/\zeta^2$. In this calculation the second form uses the sign of $\nabla n$, opposite to the shape operator in the regular-layer calculation of Part~\ref{part:II}. The determinant is unchanged.
+
+Write \(x=\xi,y=\eta,v=1/L,s=\rho v,r=\log\rho,w=Dv\), and set
+\[
+d=b_h,\quad c=b_{\bar h}=-\Phi\bar\zeta/(2\zeta^3),
+\quad M=-2\rho c=\Phi\bar\zeta^2/\zeta^2.
+\]
+Here \(v\) denotes reciprocal lapse, not the physical second director. Define \(S(z)\) as the real endomorphism \(Z\mapsto z\bar Z\) on a leaf tangent plane in the coordinate basis. Let \(T=B^\sharp\), \(B(X,Y)=\langle\nabla_Xn,Y\rangle\). Then \(2LB=(\partial_t+\mathcal L_b)q\). Continuity gives \(D\log\rho=-2\Re d\). As the matrix of the derivative of the shift acts by \(Z\mapsto d Z+c\bar Z\), it follows that
+\[
+T=wI/2+v S(c).
+\]
+Taking its determinant gives the Gauss equation
+\[
+-\Delta\log s/(2s)=w^2/4-v^2|c|^2.
+\]
+Its Codazzi equation is \(\partial_h B_{\bar h\bar h}=(s/4)\partial_{\bar h}w\), where \(B_{\bar h\bar h}=sv c/2\), hence
+\[
+w_{\bar h}=-\rho^{-1}(2M v_h+M_hv).
+\]
+\subsection{A reusable jet and coefficient argument}\label{app:jet}
+The next argument compares identities holding throughout a patch. Its use of coefficients is legitimate only in the independent variables specified in each comparison. In particular, satisfying a truncation at one point would give no existence assertion for a Euclidean motion of the sheets.
+
+
+The two exceptional pressure geometries lead to linear equations for the
+positive reciprocal lapse $v=1/L$. Their common structure is more useful
+than a separate parametrization of each family.
+
+\begin{lemma}[Thirteen formal jets]\label{lem:thirteen}
+Let $P_1,P_2$ be scalar second-order operators in coordinates $(x,y,t)$,
+with principal symbols
+\[
+ p_1=\xi\ell,\qquad p_2=\eta\ell,\qquad
+ \ell=\tau+b^1\xi+b^2\eta.
+\]
+Suppose $\partial_yP_1-\partial_xP_2$ is a spatial operator of order at
+most two whose quadratic symbol has two distinct real projective roots.
+Assume that the coefficient of $\partial_i\partial_t$ is one and that all
+remaining terms are spatial. The matrix of $P_1v=P_2v=0$ and their ordinary
+derivatives through order five has a kernel containing thirteen independent
+seventh jets with zero value. If an actual solution has nonzero value, all
+minors of order $107$ of this $112\times120$ matrix vanish.
+\end{lemma}
+
+\begin{proof}
+There are $\binom{10}{3}=120$ ordinary derivatives through order seven
+and $2\binom{8}{3}=112$ equations. Let $H_d$ denote homogeneous
+polynomials of degree $d$ in $(\xi,\eta,\tau)$.
+
+In pure degree seven the row span is $\ell(\xi,\eta)H_5$. It has
+dimension $27$, since $(\xi,\eta)H_5$ consists of all degree-six
+monomials except $\tau^6$. As $\dim H_7=36$, this gives nine independent
+kernel jets with all lower derivatives zero.
+
+Next use the pure-transverse covector and the two spatial projective roots of
+the curl symbol, choosing $\tau=-b^1\xi-b^2\eta$ for the latter two.
+Their sixth powers are three independent derivative tensors, and each
+annihilates $p_1,p_2$. They extend to seventh jets. Indeed, the only
+syzygies between $\xi\ell$ and $\eta\ell$, with degree-five multipliers,
+are $(\eta R,-\xi R)$, $R\in H_4$. Their compatibility conditions for
+the seventh derivatives are the degree-six principal parts of
+$D^R(\partial_yP_1-\partial_xP_2)v$. These vanish at the selected
+covectors. This argument includes transverse derivatives of the coefficients;
+they may change the seventh-order extensions but do not prevent them.
+
+Finally, write $c_1,c_2$ for the zeroth-order coefficients at the base
+point $(x_0,y_0,t_0)$. The seventh Taylor jet of
+\[
+ \frac{(t-t_0)^5}{5!}
+ -\big[c_1(x-x_0)+c_2(y-y_0)\big]
+       \frac{(t-t_0)^6}{6!}
+\]
+solves all required equations: its mixed transverse derivatives cancel the
+degree-five zeroth-order terms, and every other residual has degree at
+least six. This supplies a thirteenth jet, independent by its fifth
+pure-transverse derivative. The thirteen constructed jets have zero value.
+The jet of a nonzero-valued actual solution is independent of them, so
+the full kernel has dimension at least fourteen and the rank is at most
+$120-14=106$.
+\end{proof}
+
+This is a rank bound on necessary jets. None of the thirteen auxiliary
+jets is asserted to be the jet of a smooth solution.
+
+\begin{lemma}[Separation of transverse jets]\label{lem:separation}
+Suppose the equations have the form
+\[
+ P_i v=\partial_i\partial_t v+
+ Q(x,y)\,\mathcal L_i(\boldsymbol p(t);x,y,\partial_x,\partial_y)v=0,
+\]
+where the spatial coefficients are polynomial in $(x,y)$ and affine in
+the transverse parameters $\boldsymbol p$, and logarithmic derivatives of
+$Q$ are polynomial. In the seventh-jet matrix, multiply the column for
+$v_{ijk}$ by $Q^k$ and divide the row
+$\partial_x^I\partial_y^J\partial_t^K P_i$ by $Q^{K+1}$. The resulting
+matrix has the same coefficient formula with the \emph{value} of $Q$ set
+to one, its prescribed logarithmic derivatives retained, and replacements
+\[
+ \boldsymbol p^{(r)}\longmapsto Q^{-r}\boldsymbol p^{(r)},\qquad r\ge1.
+\]
+If $Q=e^{-x}$ or $Q=e^{-\sigma(x^2+y^2)}$, $\sigma=\pm1$, vanishing
+of a minor on a nonempty spatial open set implies vanishing of each of
+its weighted homogeneous parts, where $\boldsymbol p^{(r)}$ has weight $r$.
+\end{lemma}
+
+\begin{proof}
+A coefficient with $r$ transverse derivatives multiplies a jet with time
+index $K-r$. The spatial term contributes one factor $Q$, hence the
+scaled factor is $Q^{1+K-r-(K+1)}=Q^{-r}$. Spatial derivatives of $Q$
+give the prescribed polynomial logarithmic derivatives.
+
+At a fixed transverse parameter every scaled minor is a finite sum
+$\sum_d P_d(x,y)Q^{-d}$ with polynomial coefficients. It is real
+analytic in the spatial variables. Its vanishing on an open set extends
+as an identity of these coefficients to the plane. Finite exponential
+polynomials with distinct weights are linearly independent over the
+polynomials: fix $y$, let $x$ tend to infinity, and compare the fastest
+growing, or slowest decaying, exponential. Removing that term and
+repeating proves $P_d=0$ for every $d$. Only the coefficient identity is
+continued; no physical field is extended beyond its original domain.
+\end{proof}
+
+The weight-zero consequence tests the instantaneous, frozen parameters.
+When that test leaves a rank-deficient locus, the weight-one consequence
+tests its tangent directions. At a matrix $\boldsymbol M_0$ of rank $r$,
+the first variations of all $(r+1)$-minors vanish exactly when
+\[
+ \boldsymbol L\,\dot{\boldsymbol M}\,\boldsymbol N=0,
+\]
+where the rows of $\boldsymbol L$ and columns of $\boldsymbol N$ span
+the left and right kernels. This is the tangent-space description of a
+determinantal variety at a matrix of the indicated rank. In the planar
+application a single physical vector from the right kernel already
+detects both prohibited motions.
+
+\subsection*{Case 1.3.1 --- Parallel pressure directions}\label{case:parallel}\addcontentsline{toc}{subsection}{Case 1.3.1 --- Parallel pressure directions}
+
+Keep two points with the same grid coordinates on neighboring leaves and compare them with the endpoints of a normal step. In the parallel case the directions in the label plane are fixed but the grid can still translate or rotate between leaves. In the radial case the square-root chart halves angles. Figure~\ref{fig:unwind} keeps these operations separate. The first measures how the coordinate grid is carried. The second changes coordinates within a leaf. Use $\zeta_*$ only as a temporary name for the square-root coordinate centered at $h_0$.
+\readmark{fig:unwind}\plate{unwind}{Left, parallel sheets illustrate how drift corrects a fixed-label step. Right, corresponding rays in the auxiliary pressure plane and its square-root chart. Circular arcs are angular guides. Their radii are independent drawing scales.}
+
+\readmark{road:D_parallel}\localguide{D_parallel}{Case 1.3.1 --- Moving the parallel grid}
+\subsection{The moving planar center is forced to be fixed}\label{app:planar}
+
+On the constant-phase pressure type, a fixed choice of pressure axes and
+normalization gives
+\[
+ \zeta=e^{x/2},\qquad \rho=e^x,\qquad
+ \Phi=ik(t)h+d(t),\qquad k(t)\in\mathbb R.
+\]
+The case $k=0$ on an open interval will be treated in \sref{translation}. On $k\ne0$ write $\Phi=ik(t)(h-c(t))$, where
+$c=a+ib$, and use an auxiliary transverse parameter $s$ with $ds/dt=k$.
+This reparametrizes the equations; it makes no change to the material phase.
+Put
+\[
+ X=\partial_x,\quad Y=\partial_y,\quad Q=e^{-x},\qquad
+ U=(x-a)X+(y-b)Y,\quad V=-(y-b)X+(x-a)Y.
+\]
+The letters $U,V$ here denote differential operators on the pressure plane,
+not the physical directors $\boldsymbol u,\boldsymbol v$.
+
+For $v=1/L>0$ and $w=\mathcal D_t v$, complex Codazzi is
+$\rho v w_{\bar h}=-(\Phi v^2)_h$. Its real and imaginary parts give
+\[
+ \frac{w_x}{k}=-2Q Vv,\qquad
+ \frac{w_y}{k}=-2Q(U+1)v,\qquad
+ \frac wk=v_s+QVv.
+\]
+Thus the complete two-equation Codazzi subsystem is
+\begin{equation}\tag{D.8a}\label{eq:planarE}
+ E_1v=Xv_s+Q(X+1)Vv=0,\qquad
+ E_2v=Yv_s+Q(YV+2U+2)v=0.
+\end{equation}
+The center remains an arbitrary function in these equations. In particular,
+all its derivatives must be retained when they are prolonged.
+
+\begin{theorem}[Constancy of the pressure rotation center]\label{fixedCenter}
+Every positive smooth solution of \eqref{eq:planarE} on an open set off the
+center has $a_s=b_s=0$.
+\end{theorem}
+
+\begin{proof}
+The principal symbols of \eqref{eq:planarE} are $\xi\ell,\eta\ell$, with
+$\ell=\tau+Q[-(y-b)\xi+(x-a)\eta]$. The exact spatial identity is
+\[
+ YE_1-XE_2=-2Q\big[(X-1)(U+1)-YV\big].
+\]
+Its quadratic symbol, after removal of the nonzero factor, is
+\[
+ (x-a)(\xi^2-\eta^2)+2(y-b)\xi\eta.
+\]
+It has two distinct real projective roots off the center. By
+Lemma~\ref{lem:thirteen}, all $107$-minors of the seventh-jet matrix vanish
+for any positive solution, with no restriction on the transverse derivatives
+of $a,b$.
+
+Apply Lemma~\ref{lem:separation} at a fixed $s$. After shifting the spatial
+origin to the instantaneous center, each scaled minor is a finite sum
+$\sum_d P_d(x-a,y-b)e^{d(x-a)}$. Assign weight $r$ to
+$a_r=d_s^r a$ and $b_r=d_s^r b$. Each weighted part vanishes separately.
+The weight-one part is the first variation of the fixed-center matrix in
+the direction $a_1\boldsymbol M_a+b_1\boldsymbol M_b$, apart from a common
+nonzero factor $e^a$.
+
+At the test point $x-a=2$, $y-b=3$, with the value of $Q$ normalized to one,
+the fixed-center matrix $\boldsymbol M_0$ has exact rank $106$. Let
+$\boldsymbol k$ be the seventh jet of
+$[(x-a)^2+(y-b)^2]^{-1/2}$, divided by its value at the test point.
+It is a right-kernel vector of $\boldsymbol M_0$ with value one. An exact
+rational left-kernel basis $\boldsymbol L$ gives the following first two
+rows of $\boldsymbol L[\boldsymbol M_a\boldsymbol k,
+\boldsymbol M_b\boldsymbol k]$:
+\[
+ \begin{pmatrix}
+ 760369540/1307836751&-478728888/1307836751\\[2pt]
+ -916431336/586271647&-1147831792/586271647
+ \end{pmatrix}.
+\]
+Their determinant is
+\[
+ -\frac{29081195392}{17001877763}\ne0.
+\]
+Vanishing of all first $107$-minor variations at a rank-$106$ matrix
+requires $\boldsymbol L(a_1\boldsymbol M_a+b_1\boldsymbol M_b)
+\boldsymbol k=0$. The displayed nonsingular two-column certificate
+therefore gives $a_1=b_1=0$.
+
+Two separate implementations construct the prolonged operators, including
+all coefficient derivatives. One uses the explicit multivariable product
+rule, the other Taylor polynomials of the differential-operator
+coefficients. They agree at arbitrary rational tests and reproduce the
+same characteristic-zero tangent certificate.
+\end{proof}
+
+\paragraph{The fixed-center contradiction, recalled with its rank argument.}
+Move the fixed center to zero and set $r=\sqrt{x^2+y^2}$. The positive
+function $v_*=1/r$ solves the two Codazzi equations. The same nonzero
+$106$-minor is a real analytic function of $(x,y)$, so its nonvanishing
+set is dense. On that set the formal kernel has dimension fourteen,
+and thirteen independent elements have zero first jet. The projected
+first-jet kernel is therefore spanned by $j^1v_*$. Every actual solution
+satisfies $d(v/v_*)=0$ there, and then everywhere by continuity.
+Consequently $v=A/r$ with a positive constant $A$ on a connected patch.
+
+For this lapse, $w=0$ and the intrinsic Gauss curvature of
+$g_\Sigma=e^xv|dh|^2$ is zero, since
+$\Delta_h\log(e^xv)=\Delta_h(x-\log r)=0$. The ambient Gauss equation,
+however, reads
+\[
+ \Gamma=\frac{w^2}{4}-v^2|b_{\bar h}|^2
+        =-v^2|b_{\bar h}|^2<0,
+\]
+because $b=\Phi e^{-x}$ and $b_{\bar h}=-\Phi e^{-x}/2\ne0$.
+This is a contradiction. It remains to exclude translations on an open interval. Continuity then handles the boundary of the zero set of $k$.
+
+The proof has not assumed spatial symmetry of the lapse. The center's
+constancy is the geometric conclusion extracted from a determinantal
+tangent calculation.
+
+Use $D=\partial_t+b\partial_h+\bar b\partial_{\bar h}$ and $v=1/L$. Subscripts denote partial derivatives at fixed coordinates. The following tests use the pulled-back Euclidean metric throughout. A constant rotation and translation of the pressure plane absorb the direction and density factor of an exponential profile. In particular one may arrange $\zeta=e^{x/2}$ by also rotating the pair through half the pressure angle, up to a constant sign.
+\subsection{Translations of the exponential pressure grid}\label{s:translation}
+\subsubsection{The parallel direction}
+
+\begin{theorem}\label{drift:axial}
+On a pressure-coordinate patch there is no flat member with
+\[
+\zeta=e^{x/2},\qquad \Phi=p(t)\in\mathbb R\setminus\{0\},\qquad x=\Re h,\quad y=\Im h .
+\]
+There is no symmetry assumption on the lapse, and \(p\) is any smooth nowhere-zero real function. These leaf and shift data solve continuity exactly. The theorem also rules out a nonzero real constant factor in \(\zeta\), by translating \(x\) by a constant.
+\end{theorem}
+
+Write \(v=1/L,\ b=p(t)e^{-x},\ w=v_t+bv_x\). In these expressions \(v\) is a scalar. Codazzi gives \(w_x=-2b v_x,\ w_y=2b v_y\). Equality of mixed derivatives gives \(2v_{xy}=v_y\), hence \(v_{ty}=3b v_y/2\). Differentiating the first equation in \(t\) and the second in \(x\) gives \(3b_x v_y=0\). Since \(b_x=-b\ne0\), this proves \(v_y=0\). One could instead obtain \(v_xv_y=0\) from the general curl/normal compatibility, then use Codazzi on the open set \(v_y\ne0\).
+
+The reconstructed coframe is
+\[
+\sqrt{e^x v}\,(dx-bdt),\qquad \sqrt{e^x v}\,dy,\qquad dt/v .
+\]
+All three forms have zero Lie derivative along \(Z=\partial_y\). Thus \(Z\) is a nowhere-zero Euclidean Killing field preserving the frame, and \(Z^\flat=e^x v\,dy\) is hypersurface-orthogonal. The physical second director \(V\) is \(Z/|Z|\). In Euclidean coordinates every local Killing field has form \(a+\omega\times X\). This follows by differentiating the Killing equation cyclically, which gives zero second derivatives. Frobenius requires \(Z\cdot\operatorname{curl} Z=2a\cdot\omega=0\). When \(\omega=0\), \(Z\) is a translation. Otherwise a shift of origin removes \(a\) since \(a\perp\omega\), and \(Z\) is a pure rotation. We examine these two possibilities on orbit coordinate patches. No axis point occurs since \(Z\) is nowhere zero.
+
+\textbf{Translation.} Use Euclidean arclength \(\ell\) along \(V\). Then \(dy=k\,d\ell,\ k=1/|Z|>0\), because \(Z^\flat=|Z|^2dy\). The first physical director \(U\) is a unit field in the perpendicular plane, independent of \(\ell\). Use an oriented Cartesian basis in this plane and write \(U=(\cos\theta,\sin\theta), N=(-\sin\theta,\cos\theta)\). Put \(P=U\theta\). The mixed stress divergence is \(V\,\operatorname{div}U=kV\), since its pressure is \(y\); thus \(N\theta=k\). Also
+\[
+[U,N]=-P U-k N,\qquad \big(\operatorname{div}(U\otimes U)\big)^\flat=k U^\flat+P N^\flat .
+\]
+Closedness on \((U,N)\) gives \(U P=-2kP\); applying the bracket to \(\theta\) gives \(N P=P^2+k^2\). Applying it to \(P\) gives \(3k(k^2-P^2)=0\). This forces \(P^2=k^2\), incompatible with \(N P=2k^2\) on an open set.
+
+\textbf{Rotation.} Choose cylindrical coordinates \(R,\varphi,z\) so \(Z=\lambda\partial_\varphi\), \(\lambda>0\), and \(V=e_\varphi\). Since \(Z^\flat=|Z|^2dy\), \(dy=k\,d\varphi,\ k=1/\lambda\). The first director has meridional components \(U=c e_R+j e_z,\ c=\cos\theta,\ j=\sin\theta\), independent of \(\varphi\). Set \(N=-j e_R+c e_z,\ p_m=U\theta\). Then
+\[
+\operatorname{div}U=N\theta+c/R,\quad \nabla_U V=0,\quad
+\nabla_V U=(c/R)V,\quad\operatorname{div}V=0 .
+\]
+The mixed force equals \((k/R)V\), giving \(N\theta=f/R,\ f=k-2c\), and \(\operatorname{div}U=(k-c)/R\). The first director force is \((\operatorname{div}U)U+p_m N\). Its closedness and the bracket identity on \(\theta\) give, respectively,
+\[
+U p_m=N(\operatorname{div}U)-p_m\operatorname{div}U-p_mN\theta,\quad
+N p_m=U(N\theta)+p_m^2+(N\theta)^2.
+\]
+For \(P=R p_m,\ X=R U,\ Y=R N\) these become
+\[
+X\theta=P,\quad Y\theta=f,\quad
+XP=(4c-2k)P+(2k-3c)j,\quad
+YP=P^2+jP+(k-2c)(k-3c).
+\]
+The meridional bracket gives \([X,Y]=(j-P)X+(3c-k)Y\). Its defect \(Q=X(YP)-Y(XP)-(j-P)XP-(3c-k)YP\) and \(XQ\) vanish. The ordinary polynomial resultant in \(P\), reduced using \(c^2+j^2=1\), is
+\[
+\operatorname{Res}_P(Q,XQ)=972(2c-k)^5 H(c,k),
+\]
+where
+\[
+\begin{aligned}
+H={}&9k^2c^4+(-216k^3+48k)c^3+(206k^4+450k^2+64)c^2\\
+&+(-52k^5-388k^3-400k)c+4k^6+51k^4+233k^2.
+\end{aligned}
+\]
+The supplied verifier computes the pushforward from the meridian conservation equations, \(Q\), \(XQ\), and this resultant over the integers. Because \(k\ne0\), the displayed polynomial in \(c\) has a nonzero leading coefficient. Its zero set at fixed \(k\) is finite. Continuity makes \(c\), and hence \(\theta\), constant on a connected patch. Then \(Y\theta=0\) gives \(k=2c\). Substituting \(P=XP=0\) gives \(cj=0\), so \(j=0\). The first director is radial, the second azimuthal, and their normal is axial. It has zero shape, whereas reconstruction gives \(K=p(t)e^{-x}/L\ne0\). This rules out the rotation case.
+
+\subsubsection{All other fixed-direction translations on the exponential leaves}
+
+\begin{theorem}\label{drift:oblique}
+Fix any real \(m\) and any smooth nowhere-zero real \(p(t)\). The data \(\zeta=e^{x/2}\), \(\Phi=p(t)(m+i)\) admit no positive flat lapse. Together with the parallel-translation theorem this covers every fixed direction for a nonvanishing complex translation with variable magnitude on these leaves.
+\end{theorem}
+
+Use \(v=1/L,\ w=Dv,\ X=\partial_x,\ Y=\partial_y,\ U=X-mY,\ V=mX+Y,\ g_0=1+m^2,\ q=p(t)e^{-x}\). The shift vector is \(q(m,1)\), and \(w=v_t+q Vv\). Codazzi is \(Xw=-2q Vv,\ Yw=-2q Uv\). Taking its spatial curl and writing out the time derivatives gives
+\[
+\begin{gathered}Cv=0,\qquad C=U(U-1)-g_0Y^2,\\
+Xv_t=-q A v,\quad Yv_t=-q B v,\quad
+A=(X+1)V,\quad B=2U+YV .\end{gathered}
+\]
+Indeed \(C=(X-1)U-YV\). All four displayed operators have constant coefficients. Since \(m\) is constant, \(C Xv_t=C Yv_t=0\). Commuting through \(q\) replaces \(X\) by \(X-1\), giving \(C(X-1,Y)=C(X,Y)-2(U-1)\). Hence
+\[
+A W=B W=0,\quad W=(U-1)v .
+\]
+In particular \((X+1)VW=0\); using \((X+1)B-YA=2(X+1)U\) gives \((X+1)UW=0\). Since \(U,V\) span the leaf, \((X+1)W\) is constant on it. Thus \(W=a(t)+e^{-x}f(y,t)\). The equation \(BW=0\) gives \(f_{yy}-3m f_y-2f=0\). Its two real roots \(\lambda_\pm\) are distinct. The numbers \(-2-m\lambda_\pm\) are nonzero, because \(m\lambda=-2\) in the quadratic would give \(\lambda^2=-4\). Integrating \((U-1)v=W\) therefore gives
+\[
+v=A_0(t)+e^{-x}F(y,t)+e^x H(y+mx,t),\qquad F_{yy}-3mF_y-2F=0.
+\]
+The operator \(C\) already annihilates the first two summands. Its action on the last summand is \(-g_0 e^x H_{ss}\), where \(s=y+mx\); so \(H(s,t)\) is affine in \(s\). This argument works on an arbitrarily small product neighborhood. All integration coefficients are smooth in \(t\) by linear inversion at fixed local initial values.
+
+Gauss gives
+\[
+-2(v\Delta v-|\nabla v|^2)=e^x v^3 w^2-p(t)^2g_0 e^{-x}v^5 .
+\]
+At fixed \(y,t\) this is an identity of finite sums of exponentials in \(x\) with polynomial coefficients. They are linearly independent on every interval, as follows by applying the annihilators of all other exponents. The smallest possible exponent on the left is \(-2\), whereas on the right it is \(-6\). In \(w=v_t+q Vv\) the coefficient of \(e^{-2x}\) is \(p(F_y-mF)\). Comparing \(e^{-6x}\) therefore yields
+\[
+F^3[(F_y-mF)^2-g_0F^2]=0 .
+\]
+On an open interval with \(F\ne0\), the real logarithmic derivative \(F_y/F\) lies in the fixed two-point set \(m\pm\sqrt{g_0}\), and hence equals a constant \(\lambda\). It would solve both
+\[
+\lambda^2-2m\lambda-1=0,\qquad \lambda^2-3m\lambda-2=0.
+\]
+Subtracting gives \(m\lambda=-1\), and then \(\lambda^2=-1\). Thus \(F=0\).
+
+Write \(H(s,t)=d(t)s+e(t)\). Substitution in \(Yv_t=-q Bv\) gives
+\[
+e^x d'(t)=-p(t)[2H(y+mx,t)+m d(t)] .
+\]
+The left is independent of \(y\), so \(d=0\); the equation then gives \(e=0\). Thus \(v=A_0(t)>0\). Gauss now requires \((A_0')^2=p(t)^2g_0 e^{-2x}A_0^2\), impossible on an open interval of \(x\).
+
+\subsubsection{Translation shifts with changing direction}
+
+\begin{theorem}\label{drift:variable}
+For \(\zeta=e^{x/2}\), flatness forces \(\Phi=0\) if the holomorphic function \(\Phi\) is constant on each pressure leaf. Both its amplitude and phase may vary with \(t\).
+\end{theorem}
+
+It suffices to exclude a nonzero shift on an open patch. Where \(p(t)=\Im\Phi(t)\ne0\), write \(\Phi=p(m+i)\) with \(m(t)\) real. Retain the operators and symbols from the preceding subsection, now allowing \(m\) to vary. On each fixed leaf the same Codazzi and prolongation identities hold:
+\[
+\begin{gathered}Cv=0,\qquad Xv_t=-q A v,\quad Yv_t=-q B v,\\
+C=X^2-X-2mXY+mY-Y^2,\quad C_t=m'(1-2X)Y .\end{gathered}
+\]
+Let \(W=(U-1)v\) and suppose \(m'\ne0\) on an open interval. Using \([X,\partial_t]=0\) and \(C(X-1,Y)=C-2(U-1)\),
+\[
+2q A W=C X v_t=-m'X(1-2X)Yv,\qquad
+2q B W=-m'Y(1-2X)Yv .
+\]
+Consequently \(AW=\frac{m'}{2p} e^x X(2X-1)Y v\). Apply \(C\) to this equation. The left vanishes since \(CW=0\); on the right \(C(X+1,Y)=C+2U\). Division by \(m'/(2p)\ne0\) gives
+\[
+TXv=0,\qquad T=U(2X-1)Y .
+\]
+The characteristic symbols of \(C\) and \(TX\) are polynomials in the commuting leaf derivatives. Their resultant in \(Y\) is
+\[
+\operatorname{Res}_Y(C,TX)=-(1+m^2)X^5(X-1)(2X-1)^2 .
+\]
+A possible degree drop of \(TX\) in \(Y\) at \(m=0\) is harmless: specialize the polynomial Bézout identity for the generic resultant. The right side never vanishes identically in \(X\) and annihilates every solution. Thus a constant-coefficient ordinary differential operator in \(x\), independent of \(t\) after division by \(1+m^2\), annihilates \(v\). Its general solution is
+\[
+v=P_4(x,y,t)+e^x H(y,t)+e^{x/2}\big(J(y,t)+xK(y,t)\big),
+\]
+where \(P_4\) is a polynomial in \(x\) of degree at most four. The coefficients are smooth by inversion of the ordinary fundamental matrix at a fixed \(x\).
+
+In both evolution equations for \(Xv_t,Yv_t\) the left sides have exponents \(0,1/2,1\) in \(x\). On the right the factor \(q=p e^{-x}\) shifts the exponents of the polynomial and half-exponent summands to \(-1,-1/2\). They are linearly independent from the left side and from each other. Thus \(A\) and \(B\) separately kill each of those summands. For any such summand \(G\), \((X+1)VG=0\) and \((X+1)UG=0\) by \((X+1)B-YA=2(X+1)U\). Hence \((X+1)G\) is leafwise constant. Comparing polynomial coefficients leaves only a leafwise constant polynomial summand and makes the half-exponent summand zero.
+
+For the surviving \(e^x H\) term, \(Cv=0\) gives \(H_{yy}+mH_y=0\). The equation \(TXv=0\) likewise gives \(H_y-mH_{yy}=0\). Thus \((1+m^2)H_y=0\). Now \(Yv_t=-q Bv\) gives \(0=-2pH\), so \(v=A_0(t)\). As in the fixed-direction case, Gauss demands
+\[
+(A_0')^2=e^{-2x}|\Phi(t)|^2 A_0^2 ,
+\]
+impossible for \(\Phi\ne0,\ A_0>0\).
+
+There can therefore be no point with \(m'\ne0\) on any open patch with \(p\ne0\). On every such connected patch \(m\) is constant, excluded by the preceding subsection. This leaves \(\Im\Phi=0\) on any prospective nonzero patch; the parallel translation argument excludes that possibility. This closes the full spatially constant \(\Phi\) subcase on the stated exponential leaves. The affine rotation shift and the other pressure-coordinate leaf shapes remain outside this proof.
+
+\subsection*{Case 1.3.2 --- Radial pressure directions}\label{case:radial}\addcontentsline{toc}{subsection}{Case 1.3.2 --- Radial pressure directions}
+
+Return to the right panel of Figure~\ref{fig:unwind}. Work off the pole so that a smooth local square root is available. Parallelism in the earlier argument fixed a direction throughout each grid. Here it is the center and the opening of the grid that are relevant. In particular the translational and angular parts of the new drift require separate tests. The first operation below retains both.
+
+\readmark{road:D_radial}\localguide{D_radial}{Case 1.3.2 --- Moving the radial grid}
+\subsection{Removing the drift of the radial grid}\label{app:radial}
+
+The following argument retains arbitrary transverse derivatives of the
+drift.  Its algebraic step consists of four polynomial minors and three
+integer determinants.  Its geometric step is the observation that the
+remaining instantaneous drift must be a rotation about the pressure center.
+
+\begin{proposition}
+Let $\sigma\in\{1,-1\}$, $\boldsymbol w=(x,y)^T$,
+$Q=\exp[-\sigma(x^2+y^2)]$, and
+\[
+ \boldsymbol V=\boldsymbol p(t)+\omega(t)(-y,x)^T,
+ \qquad \boldsymbol d=\boldsymbol p(t)+2\omega(t)(-y,x)^T,
+\]
+\[
+ \boldsymbol A=\boldsymbol w\boldsymbol V^T+
+ \boldsymbol V\boldsymbol w^T
+ -(\boldsymbol w\cdot\boldsymbol V)\boldsymbol I.
+\]
+Suppose a smooth positive scalar $v$ satisfies, on an open pressure chart,
+\[
+ W=v_t+Q\boldsymbol V\cdot\nabla v,
+ \qquad \nabla W=-4\sigma Q(\boldsymbol A\nabla v+v\boldsymbol d),
+ \tag{D.9}\label{e:rad1}
+\]
+where the gradient is in $x,y$.  Then $\boldsymbol p(t)=0$ on the
+transverse interval of that chart.
+\end{proposition}
+
+\subsubsection{The ordinary Codazzi matrix}
+Write \eqref{e:rad1} as two scalar operators $P_1v=P_2v=0$.  For a static
+instantaneous drift $\boldsymbol V=(1-\lambda y,\lambda x)^T$, they are
+\begin{align*}
+P_1v={}&v_{xt}+Q\bigl[(1-\lambda y)v_{xx}+\lambda xv_{xy}
+ +(2\sigma x-6\sigma\lambda xy)v_x\\
+ &\hspace{35mm}
+ +(\lambda+2\sigma\lambda x^2-4\sigma\lambda y^2+4\sigma y)v_y
+ +4\sigma(1-2\lambda y)v\bigr],\\
+P_2v={}&v_{yt}+Q\bigl[(1-\lambda y)v_{xy}+\lambda xv_{yy}
+ +(-\lambda+4\sigma\lambda x^2-2\sigma\lambda y^2+2\sigma y)v_x\\
+ &\hspace{35mm}
+ +(-4\sigma x+6\sigma\lambda xy)v_y+8\sigma\lambda xv\bigr].
+\end{align*}
+These coefficients are independently checked by expanding \eqref{e:rad1}.
+Let $\boldsymbol M_7$ contain both equations and all ordinary derivatives through
+order five, acting on the ordinary jet of $v$ through order seven.
+Its size is $112\times120$.
+
+\subsubsection{A uniform high-order kernel}
+The principal symbols are $\alpha\ell,\beta\ell$, with
+\[
+ \ell=\gamma+Q(V^x\alpha+V^y\beta).
+\]
+As in the moving-center argument, nine independent kernel elements have
+only degree-seven entries: the principal image
+$\ell(\alpha,\beta)H_5$ has dimension 27 inside $H_7$, whose dimension
+is 36.
+
+The exact operator $\partial_yP_1-\partial_xP_2$ has order two.  Its
+quadratic symbol is
+\[
+ -4\sigma Q\,[A_{12}(\alpha^2-\beta^2)-2A_{11}\alpha\beta].
+ \tag{D.10}\label{e:rad2}
+\]
+Moreover $A_{11}^2+A_{12}^2=|\boldsymbol w|^2|\boldsymbol V|^2$.
+Away from the pressure center and a zero of the drift, \eqref{e:rad2} has two
+distinct real projective tangential roots.  Together with the pure transverse
+covector, these give three independent sixth powers annihilating both
+original principal equations and \eqref{e:rad2}.  Each extends to a degree-seven
+kernel jet.  The only left syzygies of the order-seven principal map
+are $(\beta R,-\alpha R)$, $R\in H_4$, and their compatibility is
+exactly the degree-six part of $R(\partial_yP_1-\partial_xP_2)$.
+No derivatives of $\boldsymbol p$ or $\omega$ were removed: the exact
+spatial syzygy accounts for all coefficient derivatives in this extension.
+
+A thirteenth kernel jet, independent by its fifth transverse derivative, is
+the seventh Taylor jet at $(\boldsymbol w_0,t_0)$ of
+\[
+ f=\frac{(t-t_0)^5}{5!}
+  -4\sigma Q(\boldsymbol w_0)
+       \boldsymbol d(\boldsymbol w_0,t_0)\cdot
+       (\boldsymbol w-\boldsymbol w_0)
+       \frac{(t-t_0)^6}{6!}.
+\]
+The mixed transverse derivative cancels the sole degree-five contribution
+from the zeroth-order term in each equation.  Every other contribution
+has degree at least six.  This remains true for arbitrary transverse jets of
+the drift coefficients.
+
+These thirteen kernel jets all have value zero.  A positive solution
+supplies an independent fourteenth jet, so every 107-minor of $\boldsymbol M_7$
+vanishes on its leaf patch, apart from the two possible isolated spatial
+points excluded in constructing the high-order kernel.  An open patch
+avoiding them always exists whenever the instantaneous drift is nonzero.
+
+\subsubsection{Gaussian weight separation retains the static equations}
+At fixed $t$ multiply column $(i,j,k)$ by $Q^k$ and row $(I,J,K)$ by
+$Q^{-(K+1)}$.  These are invertible pointwise scalings.  A coefficient
+differentiated $r$ times in $t$ becomes a linear combination of
+\[
+ \boldsymbol p^{(r)}(t)Q^{-r},\qquad\omega^{(r)}(t)Q^{-r}.
+\]
+All other coefficients are polynomials in $x,y$; spatial differentiation
+of $Q$ only supplies the corresponding Hermite polynomials.  Every
+scaled 107-minor is therefore a finite sum
+\[
+ \sum_{d\ge0} P_d(x,y)\exp[d\sigma(x^2+y^2)].
+ \tag{D.11}\label{e:rad3}
+\]
+Its vanishing on an open leaf patch makes it an identity on the plane,
+by real-analytic continuation of this coefficient expression.  Distinct
+Gaussian exponential-polynomial terms are independent: fix $y$, let
+$|x|$ tend to infinity, and remove the term of maximal growth
+successively.  Thus every $P_d$ vanishes.  No physical field is continued.
+
+The weight-zero coefficient $P_0$ is exactly the corresponding static
+107-minor, with all positive transverse derivatives of the drift set to zero
+and its instantaneous values retained.  Consequently every static
+107-minor must vanish identically in $x,y$ for the instantaneous drift
+of any positive solution of \eqref{e:rad1}.
+
+\subsubsection{Four polynomial minors exclude every nonzero translation}
+If $\boldsymbol p(t)\ne0$, a constant spatial rotation at the chosen
+instant makes it $(a,0)^T$ with $a>0$.  A constant rescaling of the time
+coordinate and the equations then gives the displayed normalized drift
+with $\lambda=\omega/a$.  Both changes induce invertible changes of
+ordinary jets and prolonged equations.  They do not discard time
+derivatives before the preceding weight argument is applied.
+
+The verifier selects actual 107-minors of the static normalized matrix
+at $(x,y)=(0,1)$ and $(0,2)$.  Their entries belong to
+$\mathbb Z[\lambda]$.  Reflection in $(x,t)$ splits each selected
+minor into blocks of sizes 54 and 53, which makes its exact determinant
+calculation short.  Denote the primitive polynomial parts by
+$F_{\sigma,1},F_{\sigma,2}$.  Exact calculation gives Table~\ref{tab:calcD890}.
+\readmark{tab:calcD890}\begin{dataresult}{calcD890}{Degrees and common factors of the primitive polynomials, for each sign.}
+\[
+\begin{array}{c|cc|c}
+\sigma&\deg F_{\sigma,1}&\deg F_{\sigma,2}
+ &\gcd(F_{\sigma,1},F_{\sigma,2})\\ \hline
++1&77&79&2\lambda-1\\
+-1&79&79&(2\lambda-1)^4(4\lambda-1).
+\end{array}
+\tag{D.12}\label{e:rad4}
+\]
+\end{dataresult}
+The row and column choices, complete coefficient lists, integer
+contents, permutation signs, and factorizations are stored with the
+reproducer.  Thus \eqref{e:rad4} is a calculation over $\mathbb Z[\lambda]$,
+not an assertion based on sampling real values of $\lambda$.
+
+Only the rational values in \eqref{e:rad4} remain.  At $(x,y)=(0,3)$ write
+$\lambda=p/q$ in lowest terms and multiply the matrix by $q$.
+Selected 107-minors of this integer matrix have the exact determinants in Table~\ref{tab:calcD907}.
+\readmark{tab:calcD907}\begin{dataresult}{calcD907}{Integer determinants at the remaining rational parameters.}
+\[
+\begin{array}{c|c|r}
+\sigma&\lambda&\det\widehat{\boldsymbol M}\\ \hline
++1&1/2&
+-846861679339040734001987279919242171642180480067964259920773120000\\
+-1&1/4&
+372817355783389131302187316890928801509746101301474438820046846379950080\\
+-1&1/2&
+-2508435521327672266565134729823450945050667614640937046722478080000000.
+\end{array}
+\tag{D.13}\label{e:rad5}
+\]
+\end{dataresult}
+All three are nonzero.  The rational-matrix minors are these integers
+divided by $q^{107}$.  Therefore no finite complex value of $\lambda$
+can make all static 107-minors vanish identically in space.  In
+particular no real instantaneous drift with $a>0$ can occur in \eqref{e:rad1}.
+This proves $\boldsymbol p(t)=0$.
+\subsection{The angular shift on radial harmonic-phase leaves}
+
+\begin{theorem}\label{drift:rotation}
+Take the radial leaves of \S\ref{app:harmonic}, with stationary center \(h_0\), radius \(r=|h-h_0|>0\), angle \(y=\arg(h-h_0)\), \(\rho=C_0 e^{\epsilon r}/r\), and \(\bar\zeta/\zeta=\epsilon e^{iy}\). If \(\Phi=i k(t)\) is purely imaginary and leafwise constant, flatness forces \(k=0\).
+\end{theorem}
+
+Work on a hypothetical subpatch \(k\ne0\), write \(v=1/L\) and \(w=Dv\). Here \(\rho b=\epsilon i k e^{iy}\) and \(M=\Phi(\bar\zeta/\zeta)^2=i k e^{2iy}\). Polar conversion of general Codazzi gives
+\[
+w_r=-\frac{2k}{\rho r}v_y,\qquad w_y=-\frac{2kr}{\rho}(v_r+v/r).
+\]
+For example \(M_h=i k e^{iy}/r\) and \(2e^{-iy}w_{\bar h}=w_r+i w_y/r\). Let \(R=\epsilon r,\ X=\partial_R,\ Y=\partial_y,\ q=e^{-R},\ \lambda=Y^2\). With auxiliary time \(ds/dt=\epsilon k/C_0\), \(w=s_t(v_s+qYv)\). The Codazzi system and its spatial curl become
+\[
+Xv_s=-q(X+1)Yv,\quad Yv_s=-q Bv,\quad
+B=2R^2X+2R+\lambda.\]\[
+\mathcal C v=0,\quad \mathcal C=R^2 X^2+(3R-R^2)X+1-R-\lambda.
+\]
+Indeed the curl imposes \(\lambda v=(X-1)R(RX+1)v\).
+
+Since \(\mathcal C\) commutes with \(\partial_s,Y\), \(\mathcal C(q Bv)=0\). Commuting past \(q\) replaces \(X\) by \(X-1\). In this computation \(\lambda\) commutes with \(R\) and \(X\). Use \(\mathcal C v=0\) to remove every \(v_{RR}\), the only division being by \(R^2\ne0\). The result and its radial derivative reduce to two equations in \(v,Xv\). Their first row is
+\[
+P_0=-R(2\lambda R-\lambda+2R-2),\qquad P_1=-2R^2(\lambda+R-1).
+\]
+The determinant \(F\) of the two rows, in order, is
+\[
+F=\lambda R^2\big[-4\lambda^2+8\lambda R^2-30\lambda R+17\lambda
+                  +4R^3-14R^2+12R-4\big].
+\]
+The exact row recurrence is supplied in \path{verify_radial_rotation.py}. Thus \(Fv=0\); differentiating in \(R\) and using the first row gives \(P_1 F_Rv=0\). The polynomial gcd in \(\mathbb Q(R)[\lambda]\) of \(F\) and \(P_1F_R\) is \(\lambda\). The verifier constructs the extended Euclidean identity, so \(\lambda v=0\) off at most finitely many radii where the rational coefficients have poles. By continuity \(Y^2v=0\) at every radius of the patch.
+
+The first row with \(\lambda v=0\) simplifies to \(R(R-1)(1+RX)v=0\). Again continuity handles \(R=1\). Thus \(v=(a(s)+d(s)y)/R\). Then \(Bv=0\), so the second evolution gives \(d'=0\). The first gives \(a'=d q(R-1)\), which cannot hold on a radius interval unless \(d=0,\ a'=0\). Consequently \(v=A/r\) with \(A>0\) constant. This implies \(w=0\). Since \(\Delta_h\log(\rho v)=\epsilon/r\), Gauss becomes
+\[
+k(t)^2=\frac{2\epsilon C_0}{A^3}\,r e^{\epsilon r},
+\]
+impossible on any open radius interval. This proves the assertion for either sign.
+
+\endgroup
+
+\par\lead{Returning to the specimen.} In the last equation we varied a radius at one fixed value of the leaf label $t$. The left member could not respond to this variation. This is the contradiction we needed on a single open pressure chart. The radius in that test belongs to the drawing of the pressures. Interpreting it as the distance to a line in the specimen would have assumed part of the classification.
+
+Consider a point on the boundary of such a chart. The potentials used as coordinates may cease to be independent there. The vector $\nabla_n n$ still makes sense in the original frame, with no divisions. Were it nonzero, it would remain so in a neighborhood, and we could repeat the open-case tests in that neighborhood. Thus the datum carried back to Appendix~\ref{app:A} is defined on a whole neighborhood. No continuation of an angular coordinate through its center is involved.
+
+\deliver{Neither pattern admits a positive Euclidean lapse. Cases 1.1 and 1.2 now give straightness on a dense open set and hence throughout the integrable region. Appendix~\ref{app:A} applies.}

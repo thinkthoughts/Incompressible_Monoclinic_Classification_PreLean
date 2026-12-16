@@ -1,0 +1,4 @@
+Cone motion. The mixed dilation and second angular equations agree including the constant shift.
+Angular motion. Both axial rows, determinant and nonconstant speed ratio agree.
+Radial motion. Axial and angular force coefficients and extreme norm powers agree.
+Fixed-axis center derivatives and the 45 degree example agree.

@@ -1,0 +1,25 @@
+% Each row has one logical role. These arrows are implications, not flow lines.
+\begin{tikzpicture}[x=1cm,y=1cm,
+ cell/.style={road branch,text width=4.52cm,inner xsep=3pt,inner ysep=4pt,minimum height=1.23cm},
+ obs/.style={cell,draw=blue!48!teal,fill=blue!4},
+ cone/.style={cell,draw=teal,fill=teal!7},
+ geom/.style={cell,draw=violet!55!teal,fill=violet!6},
+ alg/.style={cell,draw=amber,fill=amber!7}]
+\node[road return,text width=14.55cm] (root) at (0,0){\textbf{Record the frame and recover its derivatives}};
+\foreach \x/\id/\name in {-5/b/Bai,0/i/Isotropic cone,5/m/Monoclinic}{
+\node[font=\small\bfseries,text=navy] at(\x,-.98){\name};
+\draw[road arrow] ({\x},0|-root.south)--(\x,-.73);}
+\node[obs] (b1) at(-5,-1.94){\textbf{Normalized image}\\17 entries reduce to 11.\\Close the actual image.};
+\node[cone] (i1) at(0,-1.94){\textbf{Compatibility cone}\\All 17 entries at fixed spectrum. Retain scale.};
+\node[obs] (m1) at(5,-1.94){\textbf{Augmented image}\\23 entries. Include scale and constant phase.};
+\node[alg,minimum height=1.63cm] (b2) at(-5,-3.8){\textbf{Two twist ratios}\\Compactify over the ratio space. Properness brings the boundary into reach.};
+\node[geom,minimum height=1.63cm] (i2) at(0,-3.8){\textbf{Projective geometry}\\Use positivity on a smallest invariant family to force cylinder incidence.};
+\node[geom,minimum height=1.63cm] (m2) at(5,-3.8){\textbf{Projective geometry}\\Restore regularity. Mark the shear and force a stationary state.};
+\node[alg,minimum height=1.65cm] (b3) at(-5,-5.87){\textbf{Generic fibres}\\Local equations and tests on formal arcs bound the fibres over the ratios.};
+\node[alg,minimum height=1.65cm] (i3) at(0,-5.87){\textbf{Local attachment}\\Initial forms exclude large components along the moving cylinder family.};
+\node[geom,minimum height=1.65cm] (m3) at(5,-5.87){\textbf{Dynamics on states}\\Follow invariant curves. Compare successive contacts at their ends.};
+\foreach \x/\id/\dimn/\state/\res in {-5/b/2/{Scale removed}/{Fibres give common similarities},0/i/3/{Scale retained}/{Four variations give a common similarity},5/m/3/{Scale and phase retained}/{Five variations give two independent velocities}}{
+\node[cell,fill=wash,minimum height=1cm] (\id4) at(\x,-7.6){$\dim_{\mathbb C}\le\dimn$\\\state};
+\node[cell,draw=teal,fill=teal!12,minimum height=1.12cm] (\id5) at(\x,-9.13){\bfseries\res};
+\foreach \f/\t in {1/2,2/3,3/4,4/5}{\draw[road arrow] (\id\f.south)--(\id\t.north);}}
+\end{tikzpicture}

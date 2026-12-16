@@ -1,0 +1,16 @@
+R python -Bu verify.py
+Slice brackets through weight four verified
+Four-parameter comparison invariant and matched through weight five
+Bracket rows, including the radial correction, verified
+Riccati residues verified
+linear determinant primitive in the constant H, degree 6
+differentiated numerator primitive in the constant H, degree 14
+Constant k polynomials 2*k*(k - 1)*(k**2 - k + 3) -288*k*(k - 1)*(42*k**10 - 138*k**9 + 338*k**8 - 359*k**7 + 231*k**6 + 303*k**5 - 1390*k**4 + 1878*k**3 - 1277*k**2 + 577*k - 183) monic gcd k(k-1)
+Nonzero T excluded at pressure zero
+At l=1 and S=-3/8 numerator -405/64
+S nonzero, l zero, quartic checked
+l=1, S=0, both J cases checked
+k=1 translation checked
+Final relative equations and cubic coefficient checked
+All exact checks passed.
+Exit 0 seconds 14.91

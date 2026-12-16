@@ -1,0 +1,10 @@
+/build/
+/docs/contact/
+/verification/replays/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.synctex.gz
+*.fls
+*.fdb_latexmk

@@ -1,0 +1,7 @@
+atlas python -Bu assessor_fibre.py
+Both stress divergences, six closedness equations, first-order compatibility and unit Hessian pivots checked.
+Bidegrees (2,3) and (4,2) preserved at R=1/2.
+Eliminate P degrees in T and z: (16, 16) coefficient gcd over QQ[z] is a unit.
+Eliminate T degrees in P and z: (16, 6) coefficient gcd over QQ[z] is a unit.
+C=0 commutator and incompatible endpoint evaluations checked.
+Exit 0 seconds 1.74

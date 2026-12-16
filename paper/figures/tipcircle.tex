@@ -1,0 +1,22 @@
+% Example |a1|=1, a2=(sqrt(2),1).  The eigenlines of S0 have slope +/-1.
+% Inverse images under diag(2,1) have slopes +/-2.  Independent right panel.
+\begin{tikzpicture}[x=1.19cm,y=1.19cm,>=Stealth,font=\small]
+\foreach \x/\titletext in {0/{If $\nabla I_5\ne0$},4.45/{Once $I_5$ is constant}}{
+ \begin{scope}[shift={(\x,0)}]
+ \node[text=navy] at (0,1.52) {\titletext};
+ \draw[->,navy!65] (-1.48,0)--(1.49,0) node[right,text=navy]{$u$};
+ \draw[->,navy!65] (0,-1.22)--(0,1.22) node[right,text=navy]{$v$};
+ \draw[water,line width=1.05pt] (0,0) circle (1);
+ \fill[navy] (0,0) circle (1.25pt);
+ \end{scope}}
+\foreach \d in {-1,1}{
+ \draw[clay,thick] (-.57,{-1.14*\d})--(.57,{1.14*\d});
+ \draw[clay,thick] ({4.45+.6*\d},-1.13)--({4.45+.6*\d},1.13);}
+\draw[->,navy,line width=.95pt](0,0)--({1/sqrt(5)},{2/sqrt(5)}) node[midway,right,inner sep=1pt]{$z$};
+\node[clay,left] at(3.85,-1.03){$-c$};
+\node[clay,right] at(5.05,-1.03){$+c$};
+\draw[->,navy,line width=.95pt] (4.45,0)--(5.05,.8) node[midway,left,inner sep=1pt]{$z$};
+\foreach \d in {-1,1}{\foreach \e in {-1,1}{
+ \filldraw[draw=white,fill=clay,line width=.55pt] ({\d/sqrt(5)},{2*\e/sqrt(5)}) circle (2.55pt);
+ \filldraw[draw=white,fill=clay,line width=.55pt] ({4.45+.6*\d},{.8*\e}) circle (2.55pt);}}
+\end{tikzpicture}

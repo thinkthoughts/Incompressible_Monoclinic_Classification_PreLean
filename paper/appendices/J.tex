@@ -1,0 +1,2097 @@
+\clearpage
+\paperappendix{Case 2.2 --- Twist with shear: Dimension at the contracting contact}\label{app:J}\crumb{Appendix J / Case 2.2 / Contracting contact}
+\smallmap{J}{One cone follows a whole curve. A second is based at a single lift. Only the latter has the contracting grading used to cut by pressure.}
+\proofentry{How many parameters can enter a contracting lift?}{A positive lift at $A_0(-2)$ on the component of Appendix~\ref{app:I}.}{The sliced dimension is at most one.}{If $n\ge2$, \appFull{I} forces a full lift at $A_0(0)$ on the same component.}{$P$ denotes the leading pressure in the positive grading. We use the signed slots on p.~\pageref{guide:contact}.}
+\dependencies{The incidence and multiplicity tests of Appendix~\ref{app:I}, normal transport, and a hypersurface cut.}
+
+\subsection*{Forcing the equilibrium curve}\label{unit:N}\addcontentsline{toc}{subsection}{Forcing the equilibrium curve}
+
+A contracting lift supplies a grading on the completed slice. It does not yet supply a curve through it. The first issue is to recover enough of the normal motion to compare a single returning line with a family of lines. The degree argument at the end of this calculation is used only after the alternatives for that line have been established.
+
+
+Two bases for taking leading terms occur in this appendix. At the positive lift every nonconstant generator has positive weight. Later, along a curve with ideal $I$, the degree-zero part of the normal cone is the coordinate ring of the curve. Its degree-$k$ part is $I^k/I^{k+1}$ \cite[Tag~062Z]{StacksLocal}. In particular a changing pressure on the curve can survive in degree zero there. Collapsing the curve first would remove the very derivative that we need.
+
+At the contracting end of the family, a line can run straight back to $B$. Could it be the only line we see?
+
+We follow the contracting alternative of \hyperref[unit:M]{\S\S\ref*{s:M18}--\ref*{s:N19}}, retaining the branch upstairs. At a positive lift of $A_0(-2)$ a nonconstant equilibrium curve passes through the mark. The curve is where the leading pressure calculation of \hyperref[unit:O]{\S\S\ref*{s:Q3}--\ref*{s:P19}} will be made.
+
+\noindent\emph{In this calculation.} $D$ is the projected negative normal motion, $P$ is the weight-one pressure. The comparison models retain the unknown last normal derivative. The component of p.~\pageref{guide:contact} has sliced dimension $n\ge2$.
+\par\noindent\emph{Inputs.} {\hyperref[unit:M]{\S\S\ref*{s:M18}--\ref*{s:N19}}, the two comparison families, and the exclusion of both $D$ contacts in \hyperref[unit:L]{\S\S\ref*{s:T11}--\ref*{s:T27}}.}
+
+\begingroup
+\subsection{The normalized positive lift}\label{s:O2}
+Keep the signed record with entry numbers starting at zero, $H,G,T$ as in \sref{M2}, and $w$ as the last entry. The sixteen residuals hold. The velocity of $T$ is prescribed on the first 23 entries. We must recover its action on $w$.
+\sub{The positive lift}
+Slice by $x_0=1/2,\ x_8=1$. Write $D=-\ol T$ and project $H,G$ along $E,Z$ as well. Use the equilibrium array
+\[
+ \eqn(y,w)=((1/2,-1/2,0,-1/2,-1/2,0,0,0,1),
+ (0,-1,0,-1,1,0,0,0,y),(0,2-y,2-y,0,0),w).
+\]
+We work at a full stationary lift over $\eqn(-2,-8)$ with all cotangent rates of $D$ strictly positive rational. \hyperref[unit:M]{\S\S\ref*{s:M18}--\ref*{s:N19}} shows why this is the remaining nonzero parameter to study if $A_0(0)$ is absent.
+
+\subsubsection{What has to be recovered}\label{s:O3}
+By \sref{N19}--\sref{N21} the normalized completed slice is a domain, the completion of a positive graded algebra with finite weight spaces. We have $D=\Eu+N$ with $\Eu$ the weight derivation and $N$ a commuting derivation nilpotent on each weight space. The twenty deviations from $\eqn(S_{17},S_{23})$ start in weight one. Set
+\[
+       \alpha=S_{17}+2,\qquad \beta=S_{23}+8 .
+\]
+Use the following order of the deviation slots, denoted $O$ and $I$:
+\[
+\begin{aligned}
+ O&=(2,5,6,7,11,14,15,16,21,22),\\
+ I&=(1,3,4,9,10,12,13,18,19,20).
+\end{aligned}
+\]
+For $p=2x_5-x_7+2x_2-x_6$ write $P=[p]_1$, $a=[x_2]_1$, where brackets select a weight. By \hyperref[unit:M]{\S\S\ref*{s:M18}--\ref*{s:N19}}, $P\ne0$ in the domain. The weight-one deviations are zero on $I$, and on $O$ equal
+\[
+ v(a,P)=(a,a+P,b_*,b_*,a,-a-P,b_*,-b_*,-3b_*,-3b_*),
+ \qquad b_*=2a+P/2.
+\]
+Both $a,P$ are killed by $N$. Also $[t_*]_2\ne0$. The first horizontal terms are of degree at least one and
+\[
+              G_1=P D,\qquad H_1P=2[t_*]_2-6aP-P^2 .
+\]
+
+\sub{A one-weight delay}
+Write the full local column as $(O,I,\alpha,\beta)$, now using $O,I$ also for the corresponding vectors. The projected velocities have common unit denominator $1-I_0-I_1$ (zero-based slots). The numerator for $D$ on the twenty deviations and all $h$ vanish on the whole array. The base row is
+\[
+                      D\alpha=8\alpha-\beta+\text{terms of order at least two}.
+\]
+Thus data of weight $r-1$ on the base first affect the deviation equations at weight $r$.
+
+\subsection{The delayed linear equations}\label{s:O4}
+Let $F_O,F_I$ denote the linear deviation blocks of $D$, and $R_O,R_I$ the corresponding columns of $h'$. The equations split by parity under reversal of the ten $O$ coordinates. $D$ preserves parity, $H,G$ reverse it, and each row of $h$ has definite parity. For $r>1$ put $q=r+N$. The new base data satisfy
+\[
+           \beta_{r-1}=(9-q)\alpha_{r-1}+\text{known terms}.
+\]
+Here known means computed from lower deviation weights and base weights below $r-1$. For $j=\alpha,\beta$ let $F_j^*,R_j^*$ be the two columns obtained by differentiating $F_O,R_O$ along base entry $j$ and applying to $v_a,v_P$, the columns of $v$. Equivalently use the mixed quadratic terms at the mark. The unit denominator is base independent.
+
+The even block is $\binom{q\,\id-F_I}{R_I}$. The odd block on the new odd deviations $X$ and the two products $a\alpha_{r-1},P\alpha_{r-1}$ is
+\[
+ B_{\rm full}(q)=
+ \begin{pmatrix}
+ q\,\id-F_O & -F_\alpha^*-(9-q)F_\beta^*\\
+ R_O & R_\alpha^*+(9-q)R_\beta^*
+ \end{pmatrix}.
+\]
+Retain all sixteen rows of $h$ in each block, keeping the forcing of matching parity. For the first nonintegral weight there is no forcing.
+
+\sub{Removing a dependent column}
+In ten slots write $e_i$ for the zero-based unit columns. Direct multiplication gives
+\[
+ B_{\rm full}(q)\begin{pmatrix}g(q)\\1\\0\end{pmatrix}=0,\qquad
+ g(q)=2(e_8+e_9)-\frac{v_a}{2(q-1)} .
+\]
+The inverse exists since $r>1$ and $N$ is nilpotent there. Use $X-g(q)a\alpha_{r-1}$ and $P\alpha_{r-1}$ as unknowns, deleting the penultimate column to form $B(q)$. Once the last unknown is known, the base coefficient is determined by injectivity of multiplication by $P$.
+
+\subsubsection{Four resonances and no later ones}\label{s:O5}
+For the even pencil restrict $F_I$ to the largest invariant subspace in $\ker R_I$, computed by adjoining the rows $R_I F_I^j$ until the rank stabilizes. The characteristic polynomial there is
+\[
+                     (q-2)^3(q-4)^2 .
+\]
+For $B(q)$, the determinants on rows $0$ to $10$ and $1$ to $11$ are
+\[
+ \tfrac12(q-11)(q-5)^3(q-3)^4(q-1)^3,\qquad
+ 8(q-5)^2(q-3)^4(q-1)^2(q^2-38q+117).
+\]
+With $r>1$ only $3,5$ are possible losses in the odd block. These tests apply at rational weights. Induct in a common discrete weight lattice. The first fractional weight would have zero right side and full column rank in both blocks, hence zero coefficients, including on the delayed base. At integral weights the opposite parity is likewise unforced and injective. Consequently the base is even and the deviations respect the indicated parity.
+
+\sub{Generalized terms at resonance}
+Write $A(q)$ for the active pencil and $K$ for a basis of $\ker A(r)$. At $r=2,3,4,5$ its respective nullities are $3,4,2,2$. In each case $A'(r)K$ is independent modulo $\operatorname{im} A(r)$. If
+\[
+                       A(r+N)X=f,\qquad Nf=0 ,
+\]
+then $A(r+N)NX=0$. A solution $Y$ of the homogeneous equation satisfies $NY=0$. Indeed if $N^jY\ne0$ were its last nonzero iterate with $j\ge1$, applying $N^j$ and $N^{j-1}$ would contradict the independence just stated. Thus $NX=K\lambda$ and
+\[
+                    A(r)X+A'(r)K\lambda=f .
+\]
+The coefficient $\lambda$ is unique when this equation is consistent. Its vanishing must be checked, especially at weight five.
+
+\subsubsection{The finite calculation}\label{s:O6}
+Localize at $P$ and divide each coefficient by $P$ to its weight. Use $P=1$ for the normalized formulas. The letters here denote readings, including deviations where indicated. They are unrelated to the parameters on the comparison families. See Table~\ref{tab:calcJ112}.
+\readmark{tab:calcJ112}\begin{dataresult}{calcJ112}{Deviation and base slots and residual ranks by weight.}
+\[
+\begin{array}{c|l|l|c}
+ r &\text{deviation slots at }r&\text{base slot at }r-1&\text{residual rank}\\\hline
+ 2& 1,3,9\quad(t,k,v)& &0\\
+ 3& 2,5,6\quad(b,c,d)&\alpha_2=y&0\\
+ 4& 1,9\quad(e,m)& &0\\
+ 5& 2\quad(n)&\alpha_4=z&1\\
+ 6& & &1\\
+ 7& & &2
+\end{array}
+\]
+\end{dataresult}
+The weight-two twist is $t+k$. The calculation uses the actual slots after undoing the shift in \sref{O4}. The linear change from shifted free readings is triangular with diagonal one, since the base reading is retained.
+
+\sub{How to reproduce the ranks}
+Insert the previous columns in the numerator of $D$ and subtract the denominator times the weight derivative of those columns. Take coefficient $r$ and append the coefficient of $-h$. For an odd step first get the known part of $\beta_{r-1}$ from the base equation. For the active block delete from $A(r)$ the columns corresponding to the chosen free readings and append $A'(r)K$. Solve on independent rows. The ranks in the table are dimensions of the rational spans of the residual polynomials, using prior substitutions.
+
+All entries of $\lambda$ in \sref{O5} are in that residual span. This is checked by row reduction of the polynomial coefficients. The weight-five residual solves for $e$ and the weight-six one for $n$, each with nonzero constant coefficient on this chart. Weight seven gives two necessary equations $f_6,f_7$ of weighted degrees six and seven. The programs \texttt{linear.py} and \texttt{graded.py} specify the matrices and the recursion, without stored input tables.
+
+\subsection{Exact scaling and the first motion}\label{s:O7}
+The forcing at each step is killed by $N$ by induction. The check on $\lambda$ proves that $N$ kills each solved column, including $P\alpha_{r-1}$. Since $NP=0$, undoing the shift preserves this conclusion. After weight five both pencils are injective and the induction continues indefinitely. No higher compatibility hypothesis was used.
+
+Thus $N$ kills the recorded functions and their completed subalgebra by continuity. The full completed slice is finite over the image of the completed first 23 readings. This follows from finite normalization locally, taking the factor at our lift. In characteristic zero a derivation vanishing on the smaller domain vanishes on the algebraic extension of fraction fields. Hence
+\[
+                              \boxed{D=\Eu.}
+\]
+The records have integral weights. The proof allows fractional weights on a finite cover.
+
+\sub{Which formulas reach the boundary}
+The free readings left after the two substitutions are
+\[
+ (P,a\,;\ t,k,v,y\,;\ b,c,d\,;\ m,z),\qquad
+ \text{weights }(1,1\,;\ 2,2,2,2\,;\ 3,3,3\,;\ 4,4).
+\]
+Here we mean the undivided homogeneous readings. Through weight five every entry in the normalized record has polynomial degree at most its weight, with these weights assigned to the normalized variables. Homogenization using $P$ gives identities valid everywhere by the domain property. This also applies to $f_6,f_7$ with their indicated degrees. No such assertion for the entire infinite series is needed.
+
+For a field $L=H,G$ set $\rho_i=(L_iP)/P^{i+1}$ and $U_i=P^{-i}L_i$ on degree-zero functions. With $Z_j$ a normalized record column, the coefficient of $L$ applied to the local coordinates at weight $\ell$, divided by $P^\ell$, is
+\[
+                   \sum_{i+j=\ell}(U_i Z_j+j\rho_i Z_j).
+\]
+Only positive $i$ enter. In the rows of opposite parity to $\ell$, only odd $i$ enter. The spatial fields reverse parity in the recorded formula.
+
+\subsubsection{A forced projective direction}\label{s:O8}
+Apply the preceding identity for $\ell=2,\ldots,5$. The new unknowns are velocities of the variables of weight $j$ under the normalized motion of degree $\ell-j$, and the scale rate when $j=1$. At each step use all odd degrees that enter, including the higher ones. The respective pivot counts are $2,4,5,6$. After constant row inversion the pivot matrix is $\id$ plus a nilpotent polynomial matrix. Thus this solve has no exceptional determinant.
+
+Put $U=U_1$ for $H$ and $\rho=\rho_1$. For example,
+\[
+ \rho=2(t+k)-6a-1,\qquad
+ Ua=2(a^2-a(k+t)+a-k-t-v).
+\]
+For $G$ the first motion is radial. The next candidate $W=U_3$ satisfies
+\[
+\begin{split}
+ 16Wa={}&96a^3+72a^2+32av-8ay+24a-16b-16c\\
+        &+12k^2+4ky-6k-4t^2+4ty-10t+8v-6y+3 .
+\end{split}
+\]
+The recurrence in \texttt{motion.py} recovers all $H_1$ velocities, tabulated in \texttt{equations.txt}. For a variable $X$ of weight $j$, $UX+j\rho X$ has degree at most $j+1$. Homogenize it and $\rho$ to obtain the global velocity formulas for the undivided readings.
+
+\sub{Existence before calculation}
+On the actual graded cone there is a nonvertex point with $H_1=\lambda\Eu$. Use the positive scale line bundle argument of \sref{L24}. Briefly, on a minimal projective invariant subset the punctured cone is smooth by invariance of the singular locus. The rank of $\Eu,H_1$ is constant by their bracket. Rank two would give a regular line foliation with a flat partial connection on the positive scale bundle, contrary to the top curvature power. This uses the earlier finite stabilizer version after clearing rational weights.
+
+A nonvertex ray cannot have every recorded coefficient zero. Otherwise the finite map to the completed recorded image sends the whole formal ray into a finite fiber. The displayed finite set of readings alone may all be zero.
+
+\subsubsection{Solving the stationary equations}\label{s:O9}
+At the forced point impose $H_1X=j\lambda X$ for every homogeneous reading $X$ of weight $j$. A scalar $\lambda$ scales with weight one. In both charts eliminate $k,v,b,d,c,m$ using respectively the rows for $P,a,k,t,v,b$. At $P=1$ also eliminate $z$ using the $m$ row. All these pivots are nonzero constants.
+
+\sub{Nonzero pressure}
+Scale to $P=1$. The $y$ equation reduces to
+\[
+       (2\lambda+1)(8a^2-4a\lambda+10a-\lambda+4t+2y+2)=0.
+\]
+Append $f_6,f_7$. At $\lambda=-1/2$ the residual ideal is the unit ideal. Solving the other factor for $y$ gives the lexicographic last polynomial proportional to $(2\lambda-1)^3(4\lambda-5)$ in order $t,a,\lambda$. Substitution gives just the two triples in Table~\ref{tab:stationaryP}, with $t=k=y=b=c=d=m=z=0$.
+\readmark{tab:stationaryP}\begin{dataresult}{stationaryP}{The two stationary triples at $P=1$.}
+\[
+\begin{array}{c|cc}
+ \lambda&a&v\\\hline
+ 1/2&-1/4&-3/16\\
+ 5/4&-3/8&-15/64
+\end{array}
+\]
+\end{dataresult}
+
+\sub{Zero pressure}
+Use the top weighted parts of the velocity formulas and $f_6$. For $\lambda\ne0$ set $\lambda=1$. The last polynomial in order $t,y,z,a$ is $a(a-1/2)$. Both roots have $t=y=z=0$. Either all readings vanish or $a=1/2$, $v=-3/4$ with the others zero.
+
+For $\lambda=0$ the $c$ row gives $t(6a^2+t)=0$. The choice $a=1,t=-6$ gives the unit ideal after including $f_6$. Hence
+\[
+ t=k=0,\quad v=-2a^2,\quad b=c=a^3-ay/4,\quad d=2b,\quad m=-4ab .
+\]
+Here $y,z$ are left unrestricted by this test. All the ideal computations in this step are over $\mathbb Q$, reducing to ordinary points over $\CC$. No real sign condition is used.
+
+\subsection{The two comparison families}\label{s:O10}
+Hereafter use $y,w$ for actual entries 17 and 23 again. Work on $c_*=1$. With parameters $(A,s,\zb,y,w)$ and $b_0=s+\zb/4$, $v_0=2s^2+s\zb-y$, the family $\TT$ of \sref{M3}, is
+\[
+\begin{aligned}
+ X&=(1/2,-1/2,A/2,-1/2,-1/2,A/2,A,A,s),\\
+ q&=((\zb-6A^2)/8,-b_0,As/2,-b_0,b_0,-As/2,As,-As,y),\\
+ r&=(s(\zb-6A^2)/4,v_0,v_0,A(y-s^2),A(y-s^2)).
+\end{aligned}
+\]
+Allow arbitrary $w$. The residual scale $2E+Z$ has weights $1,2,2,4,6$. Here $G=0$ and $H=2AE+(A^2-\zb/2)\partial_A$. Removing length, $T$ on the first 23 entries has speeds
+\[
+ \left(-A(\zb+2s)/2,\ -(\zb s+4s^2+2y)/2,\ 
+      -\zb(\zb+2s),\ w-y(\zb+4s)\right)
+\]
+in order $A,s,\zb,y$. The coefficient of $E$ removed is $(\zb+4s)/2$.
+
+\sub{A translating family}
+The second model $\cM$ is \sref{M10}. We give just its section $R=s$. For $u=A/2-(A-D_m)s$, $v=A/2+(A-D_m)s$, put $k=(v-u)/2-(v-D_m)s$. Take $X$ as above with slots $2,5,6,7$ replaced by $u,v,D_m,D_m$, and take
+\[
+\begin{aligned}
+ q&=((2uv-AD_m-D_m^2)/2,-s,k,-s,s,(u-v)s-k,D_ms,-D_ms,-2s^2),\\
+ r&=(a_0,4s^2,4s^2,-3D_ms^2,-3D_ms^2),\qquad w=-8s^3,\\
+ 2a_0&=(1+2s)(uD_m-u^2)+(1-2s)(v^2-vD_m)-4D_m^2s .
+\end{aligned}
+\]
+Both families satisfy $h=0$. Their velocity identities are checked from the original fields in \texttt{station.py} and \texttt{compare.py}.
+
+\subsubsection{From a line to a contact}\label{s:O11}
+Use $x$ as weight parameter, allowing a root upstairs. The record on a forced ray satisfies the normal equation with $D=x\partial_x$. At $P=1$, in either row of the first table in \sref{O9}, the series agrees through weight five with the translating section
+\[
+            s=1,\qquad A=(2a+1)x,\qquad D_m=(2a+1/2)x .
+\]
+Indeed compare the columns from \sref{O6}--\sref{O7} with the formula in \sref{O10}. For $T$, first adding $(Tx_0)Z$ to retain the shear gives velocities $(0,0,2s^2)$ on $A,D_m,s$ on the first 23 entries. Subtracting $s(2E+Z)$ fixes $s$ and gives the required $D$ equation at $s=1$. Thus the model solves the same recorded equations exactly. Full column rank in the delayed solve after weight five proves equality in all weights.
+
+The similarly corrected $G$ translates $s$ at speed $4s^2(D_m-A)$, fixing $A,D_m$ on all entries. This is nonzero at the generic point. The full translating line belongs to the recorded closure. Indeed a polynomial vanishing on the component vanishes to all orders along that line by invariant differentiation, hence vanishes identically. This argument works over the formal parameter field.
+
+At $s=0$ scale to $A=1$. The two ratios $D_m/A$ are $0$ and $-1$. These are respectively $D_0,D_{-2}$ by \sref{M3}. Full stationarity holds there since $h_0$ recovers $w$ with coefficient $D_m-1$ in this scale and the corrected fields preserve the finite fiber. This proves the first alternative for every forced direction with $P\ne0$.
+
+\sub{Why this test does not remove the boundary}
+Although $P$ is nonzero in the graded domain, its zero divisor can contain all the forced directions. A ray there cannot be continued by dividing by $P$. We use the invariant equations of $\TT$ instead.
+
+\subsubsection{The zero-pressure directions}\label{s:O12}
+At $P=0$ substitute the rows of \sref{O9} into the homogeneous formulas through weight five. They agree with $\TT$ at $s=1$, using the actual series $A=2x_2$, $y=S_{17}$, and $w=S_{23}$, as follows:
+\[
+\begin{array}{c|c}
+ \lambda=1,\ a=1/2&\zb=0\\
+ \lambda=0\ \text{or all readings zero}&\zb=2A^2 .
+\end{array}
+\]
+These are direct coefficient comparisons, including the terms of weight five in $A$.
+
+To prove membership in $\TT$, subtract its graph with the same $A$, $\zb=4(S_{13}-1)$, $y,w$. Its defining differences vanish through order five. The ideal of differences is preserved by $D$ since the first 23 equations preserve the family for arbitrary $w$. At a first later departure the leading column modulo the two family tangents would solve the unshifted linear normal equation and $h'=0$ modulo those tangents. On the twenty deviations the largest $D'$-invariant kernel of $h'$ has polynomial
+\[
+             (q-1)^2(q-2)^3(q-3)^3(q-4)^2(q-5).
+\]
+The family tangents are invariant and killed by $h'$. Taking the quotient cannot add rates. Indeed a representative of a quotient eigenvector lies in that same invariant kernel by repeated application of $D'$. Thus membership holds in every weight.
+
+On $\TT$ at $s=1$ the projected equations are
+\[
+               DA=(\zb/4-y/2)A,\qquad
+               D\zb=2(\zb/4-y/2)\zb .
+\]
+The rates at the mark are one and two. The specified relations for $\zb$ hold identically since their differences solve the scalar rate-two equation. If $a=0$ then $A=0$ identically. The recorded ray is nonconstant, hence gives the second alternative by finiteness over $y$ on the equilibrium locus.
+
+\subsection{The two remaining geometries}\label{s:O13}
+For $\zb=0$ and $a\ne0$, $H$ with length removed varies $A$ alone at speed $A^2$. Keeping $s=1$ therefore gives the full $A$-line at the recorded $y,w$. If $y$ varies, taking $A=0$ gives the second alternative. If $y$ is constant then $w$ is constant as well, by the normal equation for $y$. Thus the third alternative occurs. In fact the fixed line is also obtained just by specializing $y,w$ to the original mark after the translation in $A$. Scaling $A$ to one and letting it tend to infinity gives $B$ in that scale.
+
+\sub{The curved case}
+Suppose $\zb=2A^2$ with $a\ne0$. These equations in $\TT$ define a horizontal equilibrium locus after removing length. Denote its section $A=1$ by
+\[
+                     \mc(s,y,w)=\TT(1,s,2,y,w).
+\]
+The full inverse image of the locus on the finite normalization is invariant under the corrected fields. For $T$ this follows from its first 23 rows alone. In the section $A=1$ the normal motion $T+E+(1+s)Z$ has
+\[
+                         \dot s=s-y,\qquad \dot y=w+2y .          \tag{J.1}\label{e:N1}
+\]
+The third speed is not specified. On our incoming ray, rescaling to this section gives an end with
+\[
+               s\longrightarrow\infty,\qquad y/s^2\to-2,\qquad
+                   w/s^3\to-8
+\]
+in the formal valuation. In particular $s$ varies.
+
+Choose an irreducible component of the reduced equilibrium locus upstairs containing the generic ray after scaling. Its section is a curve or a surface since it is finite over the $(s,y)$ plane. We prove that its presence forces $C_0(0)$, hence both $D$ contacts by \sref{M13}--\sref{M16}. The proof uses the motion on the entire locus. In particular we cannot simply infer that a critical point of $s$ must be a zero of the lifted field.
+
+\subsubsection{Horizontal motion near the curved locus}\label{s:O14}
+We give the details since this is where the transverse dynamics constrain the geometry of the base. Work on $c_*=1$ but retain the residual scale. Project along $E$ alone, denoting the fields of $H,G$ by $\mathcal F,\mathcal G$. Both vanish on the curved equilibrium locus. At a point $S=\mc(s,y,w)$ put
+\[
+ l=\dd c_*,\quad Q=\id-(ES)l,\quad F=H'-2E,\quad f=QF,\quad
+ g=G',\quad R=h'.
+\]
+For the linear field $E$ we use the same letter for its matrix. The derivative of $\mathcal G$ on the slice is $Qg$. Its omitted length direction lies in the kernel of $R,f,g$. Thus the row kernel tests can use $g$. Define
+\[
+ L_0=R,\qquad L_{i+1}=\begin{pmatrix}L_i\\L_i f\\L_i g\end{pmatrix}.
+\]
+The tangent to the actual reduced recorded image is killed by $L_3$ because both projected fields vanish here and preserve that image. Retain the ambient length direction for the matrix computation.
+
+\sub{Two elementary tests at $s=0$}
+At $s=0$ the rank of $L_3$ is at least 16 except possibly at $y=w=0$. Six explicit minors are listed by their row and column indices in \texttt{curve.py}. After removing the powers of $y$ from each, the gcd of five pairwise resultants in $w$ is $y^{36}$ up to a constant. At $y=0$ the last original minor is $-18014083153920 w^{10}$.
+
+At the origin let $L=L_3(0,0,0)$ and $L_w=\partial_wL_3(0,0,0)$. Then
+\[
+                  \rk L=9,\qquad \rk[\,L\ \ L_w\ker L\,]=16 .
+\]
+The second block means columns obtained on a basis of the kernel. Thus if $w$ dominates $s,y$ in a curve valuation at the origin, the rank is generically at least 16. Use nine independent columns and seven kernel combinations divided by $w$, then take the limit.
+
+\subsubsection{Finiteness over spin}\label{s:O15}
+Assume for contradiction that the component has no full $C_0(0)$ contact. On a surface the image in $(s,y)$ is the entire affine plane by finiteness. The first minor test then gives generic rank at least 16. For a curve we need an additional argument.
+
+\sub{There are no poles of $y$ over finite $s$}
+Take a place of the curve over finite $s$ where $y$ has a pole. Before fixing $A=1$, restore residual scale with weights $(1,2,4,6)$ on $(A,s,y,w)$. Rescale into $y=1$, adjoining a fourth root if necessary. The new $A$ and $s$ tend to zero. The first 23 entries stay finite and the lift has a center by finiteness. In the closure of the scaled curve, $A=0$ is invariant under $T$ with length removed. Its intersection with $y=1$ is finite, since it is a proper boundary of the two-dimensional scaled component and the residual action moves $y$ there. The field corrected to stay in $y=1$ must vanish on that finite set. But the $s$ velocity at $A=s=0$ is $-y=-1$, unchanged by the correction. This is impossible.
+
+It follows that $y$, and then $w$, are integral over $\CC[s]$. Equivalently take the normalized projective curve over the spin line and use regularity at every finite place. In particular the chosen curve reaches $s=0$.
+
+\sub{The ramification check}
+If the rank were generically below 16, every point above $s=0$ would have $y=w=0$. On the normalized curve the regular field \eqref{e:N1} cannot vanish there under our assumption. A zero would map to a zero upstairs and both horizontal fields already vanish, giving $C_0(0)$. Choose a parameter in which the field is ordinary differentiation. If $s$ has order $k$ then \eqref{e:N1} gives orders $k-1,k-2$ for $y,w$, with $k\ge3$. The last test in \sref{O14} contradicts generic rank loss. Thus both curves and surfaces reach the same generic rank bound.
+
+\subsection{A required negative direction}\label{s:O16}
+Put $\Delta=60s^2-158s+58y+525$. It is generically nonzero on a surface and on our curve, since $\Delta/s^2\to-56$ at the chosen end. In the ambient 24 slots the following eight independent columns belong to $\ker L_3$:
+\begin{itemize}[nosep]
+ \item The six tangents of $\TT$ including length. Five are the tangents of the curved equilibrium family including length, denoted by the matrix $K$. On them $f,g$ vanish. For the remaining column $z'=\partial_{\zb}\TT$ one has $gz'=0$, $fz'=2z'-K_A/2$, where $K_A$ varies $A$ with $\zb=2A^2$.
+ \item The two columns of $V$ solving
+ \[
+       (f+3\id)V=RV=lV=0,\qquad
+       \binom{\dd p}{\dd j}V=-60\Delta\,\id_2,\quad
+       j=2x_5-x_7-2x_2+x_6 .
+ \]
+ The indicated square solve has determinant $-2799360\Delta$ before normalization. All remaining rows hold identically. Moreover $gV=K B$ for a matrix $B$.
+\end{itemize}
+The rank bound gives equality with this eight-dimensional space. In particular the statement holds on a dense open set of the equilibrium component.
+
+\sub{Why an actual direction is needed}
+Work in the reduced completed recorded image at a general such point, on the length slice. The ideal of $\TT$ there is nonzero since the incoming component meets $t_*\ne0$. On minimal generators the only possible $\mathcal F$ rate is $-3$. Indeed straighten $\TT$ in ambient coordinates and take its defining differences modulo the maximal ideal times their ideal. The dual column modulo $T\TT$ is killed by $R$, and remains so after $f,g$, since the defining equations vanish on $\TT$ and the fields preserve it. This puts the dual in $\ker L_3/T\TT$ as in \sref{L4}.
+
+\subsubsection{From a transverse arc to a base velocity}\label{s:O17}
+By Artin--Rees \cite[Tag~00IN]{StacksRings} the minimal-generator quotient in \sref{O16} is visible in some finite ordinary truncation. If all cotangent rates were nonnegative, every rate there would be nonnegative by products. Thus a negative rate occurs. The only possible cotangent rates are $0,2,-3$, by the same kernel bound with length removed. The sign lemma of \sref{L5} gives an actual formal arc of $\mathcal F$ with leading term of rate $-3$. On the negative quotient all weights are multiples of three. Reparametrizing, we can write
+\[
+            S(u)=S+u v+u^2 b+\cdots,\qquad
+            \mathcal F(S(u))=-3uS'(u),\qquad v=V\binom{\xi}{\eta}\ne0 .
+\]
+This is a necessary arc on the recorded image. No assertion of convergence is required.
+
+\sub{Tangency, including a nonreduced center}
+Let $I$ be the ideal of the curved equilibrium family in the recorded image on the length slice. Both fields preserve $I$. In fact
+\[
+                \mathcal G(\cO)\subset I,\qquad \mathcal G I\subset I^2
+\]
+near general points of the chosen locus. To see the second inclusion, take defining differences modulo $I^2$. The relative linear system on those differences is killed by $L_3$ modulo equilibrium tangents, as in \sref{O16}. The kernel calculation works over the possibly nonreduced base $\cO/I$. A nonzero maximal minor is inverted, the eight displayed columns are polynomial identities on the ambient family, and their independent subminor is a unit locally. The map $Qg$ from this kernel has image in the equilibrium tangent space. This gives the asserted zero map on the defining differences. The same reasoning applies after restoring residual scale by equivariance.
+
+Consequently $\mathcal G$ induces a degree-one derivation on $\operatorname{gr}_I$. It preserves the nilradical and reduced components in characteristic zero. The arc gives a point of the reduced cone over the base point, since a product of $j$ differences vanishes to order at least $j$. Evaluating the derivation on base coordinates shows that the velocity $Qgv$ must be tangent to the reduced equilibrium locus.
+
+\subsubsection{Two quadratic tests}\label{s:O18}
+At a general point we use the recorded image of the chosen equilibrium component. There is no ambiguity from passage to the recorded image in the preceding argument. The preimage of the family is defined by recorded conditions and the map is finite and surjective onto its image. A smaller image contained in a larger equilibrium component can be treated using the larger one. In particular, we exclude the surface case first. Distinct curve images then intersect at most in a proper closed subset after fixing scale.
+
+For a polynomial vector $b_0$ write $b_0[2](v)$ for its coefficient at $u^2$ on $S+uv$. Define the matrix and column
+\[
+ \mathcal Q=\begin{pmatrix} f+6\id\\R\\l\\Rg\end{pmatrix},\qquad
+ B_2(v)=\begin{pmatrix}
+ -Q\{H[2](v)-(lFv)Ev\}\\
+ -h[2](v)\\0\\
+ -R\,G[2](v)-h[2](v+gv)+h[2](v)+h[2](gv)
+ \end{pmatrix}.
+\]
+Then $\mathcal Q b=B_2(v)$. These are respectively the quadratic coefficients in the arc equation, $h=0$, the slice, and $G(h)=0$ before projecting $G$. The last row uses $G(S)=0$. The first uses $l v=0$ and the length correction $\mathcal F=H-(lH)ES/(lES)$ at a variable state $S$.
+
+Form the three columns of $B_2$ for $\xi^2,\eta^2,\xi\eta$. Solve on rows $0,\ldots,18,21,22,23,24,25$ of $\mathcal Q$ by the adjugate, retaining the determinant. In the full residual take rows $27,41$, starting at zero. Denote the resulting two-by-three matrix by $B_*$. Then
+\[
+                          B_*(\xi^2,\eta^2,\xi\eta)^\top=0 .       \tag{J.2}\label{e:N2}
+\]
+This implication holds also when the chosen square submatrix is singular. It is a polynomial row combination, with no division by its determinant.
+
+\subsection{Excluding a surface}\label{s:O19}
+Take the cross product $(d_1,d_2,d_3)$ of the two rows of $B_*$. By \eqref{e:N2},
+\[
+                         d_1d_2-d_3^2=0 .                         \tag{J.3}\label{e:N3}
+\]
+If the rank is less than two the cross product itself vanishes. Otherwise it is a multiple of the required column of quadratic monomials. The formula therefore loses no rank stratum.
+
+On a surface, $w$ is integral over $\CC[s,y]$. Its irreducible monic polynomial would divide \eqref{e:N3}, which is a polynomial with rational coefficients. In particular on setting $y=1$ the specialized polynomial would have a nonconstant monic factor in $w$ over $\CC[s]$. The degree in $w$ of a monic factor cannot disappear under this substitution.
+
+The calculation in \texttt{curve.py} gives the following rational factorization data at $y=1$ in Table~\ref{tab:calcJ383}.
+\readmark{tab:calcJ383}\begin{dataresult}{calcJ383}{Factorization data over the rationals on the indicated slice.}
+\[
+\begin{array}{c|c|c}
+ (\deg_w,\deg_s)&\text{multiplicity}&\text{leading coefficient in }w\\\hline
+ (0,2)&4&\text{nonconstant}\\
+ (1,5)&2&\text{nonconstant}\\
+ (8,28)&1&\text{nonconstant}
+\end{array}
+\]
+\end{dataresult}
+In particular the specialization is nonzero.
+
+\sub{Why rational factorization suffices}
+For a polynomial over $\mathbb Q$ the absolute factors may be taken over $\overline{\mathbb Q}$. This follows for example by expressing factorization with normalized leading coefficients as a finite polynomial system, or by extension of algebraically closed fields. If an absolute factor of positive $w$ degree has constant leading coefficient in $w$, normalize it to be monic and take the product of its distinct Galois conjugates. This is a rational monic divisor of positive $w$ degree. Conversely a monic product over $\CC[s]$ has only constant leading coefficients in its factors, since these multiply to a unit. This contradicts the table. The same argument will exclude one cubic in the curve case.
+
+\subsubsection{Two motions of one curve}\label{s:O20}
+Order the columns of $K$ as length, variation in $A$ along $\zb=2A^2$, and variations of $s,y,w$. With $B$ from $gV=KB$ in \sref{O16} put
+\[
+ J=B_{s,y,w}-(2s,4y,6w)^\top B_A,\qquad
+ L=(s-y)J_y-(w+2y)J_s .
+\]
+Here subscripts of $B,J$ select rows. The subtraction restores $A=1$. By \sref{O17}, $J(\xi,\eta)^\top$ is a velocity on the recorded equilibrium curve. By \eqref{e:N1}, $(s-y,w+2y)$ is also a tangent velocity on its plane projection. Thus
+\[
+                           L_1\xi+L_2\eta=0.                      \tag{J.4}\label{e:N4}
+\]
+Only this proportionality is used. The second velocity is generically nonzero at our end. The first may vanish.
+
+Direct calculation gives
+\[
+\begin{aligned}
+ L_1&=60(sw+2y^2)\big((2s-21)w+72s^3-68s^2\\
+    &\hspace{39mm}{}+116sy-42s+4y^2-42y\big),\\
+ \operatorname{Res}_w(L_1,L_2)&=216000s(y-s)(y+2s^2)\Delta\,C(s,y).
+\end{aligned}
+\]
+The row $L_2$ is linear in $w$. The cubic $C$ is irreducible over $\mathbb Q$ and has leading coefficient $32s+1848$ in $y$. Its coefficients are in \texttt{verification.txt}. By integrality over spin in \sref{O15} and the argument in \sref{O19} the curve cannot lie on this cubic. Nor can it lie on $\Delta=0$ or $y=s$, by its end. The graph $y=-2s^2$ is dealt with in \sref{O22}.
+
+If the row $L$ is generically zero these arguments already suffice. Otherwise substitute $(\xi,\eta)=(L_2,-L_1)$ in \eqref{e:N2}. Divide the two resulting polynomials by $\Delta^2$ and remove rational constants to obtain $p_0,p_1$. These have degrees $(17,11,5),(18,12,6)$ in $(s,y,w)$.
+
+\subsubsection{A test at a single spin}\label{s:O21}
+The equations $p_0=p_1=0$ hold on the entire recorded curve by closure. Put
+\[
+ \partial=(s-y)\partial_s+(w+2y)\partial_y,\qquad
+ p_2=(\partial p_0)\partial_w p_1-(\partial p_1)\partial_w p_0 .
+\]
+Differentiating along \eqref{e:N1} eliminates $\dot w$ and gives $p_2=0$, including by closure at exceptional points. Form $R_*=\operatorname{Res}_w(p_0,p_1)$ and put
+\[
+     F=(y-s)(y+2s^2)C(s,y),\qquad B_0=y+2s^2+s .
+\]
+We have the polynomial divisibility $F^4 B_0\mid R_*$.
+
+\sub{Accounting for the repeated factors}
+At the generic point of each prime factor $f$ of $F$, the leading coefficient of $L_2$ in $w$ is a unit, by a gcd test. Translate $w$ so that $L_2$ vanishes at the new origin. There $L_1$ vanishes modulo $f$ by the resultant in \sref{O20}. Both $p_i$ for $i=0,1$ therefore belong to $(f,w_{\rm new})^2$ locally, since \eqref{e:N2} is quadratic and $\Delta$ is a unit there. In the Sylvester matrix with ascending powers, the constant column costs at least two powers of $f$, the next at least one. If only one is spent in the next column, both unshifted rows are used and the third column costs at least one more. This gives four. For $B_0$, direct substitution of $y=-2s^2-s$, $w=(s-y)y'-2y$ annihilates both polynomials.
+
+\sub{What remains after division}
+At $s=1$ the $w$ degrees persist and $R_*(1,y)$ has degree 66. Divide by the displayed factors at this spin. The degree-45 quotient is coprime to each of $F(1,y)B_0(1,y)$ and $\operatorname{Res}_w(p_0(1),p_2(1))$. A curve off the listed factors would lie on the polynomial quotient everywhere, yet must reach $s=1$ at finite $y,w$. The second gcd makes that impossible.
+
+\subsubsection{Two possible graphs}\label{s:O22}
+We are left with $y=-2s^2$ or $y=-2s^2-s$. On each graph \eqref{e:N1} forces
+\[
+                         w=(s-y)y'-2y
+\]
+on the entire recorded curve. At $s=-1/2$ for the first graph and $s=-1$ for the second, we have $s=y$ and $w=-2s$. The corrected normal field preserves the finite fiber there since its spin speed is zero and the graph formulas hold on the whole invariant curve. On a finite reduced set this field vanishes. The corrected horizontal fields vanish as well. These are the full $C_0(-1/2)$ and $C_0(-1)$ contacts excluded by \hyperref[unit:J]{\S\S\ref*{s:L2}--\ref*{s:L19}}.
+
+Thus the absence of $C_0(0)$ was impossible on the curved route. \hyperref[unit:K]{\S\S\ref*{s:L21}--\ref*{s:M16}} then forces both $D$ contacts. Together with \sref{O11}--\sref{O13} this leaves the following two alternatives in the absence of the $D$ contacts. A nonconstant curve of horizontal equilibria passes through the mark, or the whole straight return line is present.
+\endgroup
+
+\begingroup
+\subsection{The positive cone and its coordinate algebra}\label{s:P3}
+We prove that the straight line alone is insufficient. Retain the normalization of \sref{O2} and suppose that no curve of equilibria passes through the lift.
+Fix this positive lift. We recall the inputs of \sref{O3}--\sref{O8} and \sref{N19}--\sref{N20}. The completed normalized slice is the completion at the vertex of a finitely generated positively graded domain $C$ over $\CC$, with $C_0=\CC$. Its dimension is $n+1\ge2$. We allow rational weights in one discrete lattice. On this algebra
+\[
+                  D=\Eu,\qquad [\Eu,U]=U ,
+\]
+where $\Eu$ is the weight derivation and $U$ the homogeneous degree-one part of projected $H$. These are exact identities. The record has integral weights. Its base deviations from $(-2,-8)$ have even weights.
+
+\sub{Eleven homogeneous functions}
+The readings of \sref{O6}--\sref{O7}, before division by pressure, are in Table~\ref{tab:calcJ459}.
+\readmark{tab:calcJ459}\begin{dataresult}{calcJ459}{Weights of the readings before the pressure cut.}
+\[
+\begin{array}{c|rrrrrrrrrrr}
+  &P&a&t&k&v&y&b&c&d&m&z\\ \hline
+ \text{weight}&1&1&2&2&2&2&3&3&3&4&4
+\end{array}
+\]
+\end{dataresult}
+Here $y,z$ denote weights two and four of the base deviation in slot 17. In the degree calculation the letter $y$ in a polynomial has this meaning. We have
+\[
+\begin{aligned}
+ P&=[2x_5-x_7+2x_2-x_6]_1\ne0,\qquad a=[x_2]_1,\\
+ t+k&=[x_0+x_4]_2,\qquad UP=2(t+k)-6aP-P^2,\\
+ Ua&=-4a^2+aP-2k-2t-2v .
+\end{aligned}
+\]
+In particular pressure is nonzero as a function. We allow its zero set.
+
+The subalgebra $R$ generated by these eleven functions is stable under $U$. The two homogeneous equations $f_6,f_7$ of \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} hold there. Their coefficients and the entire field are specified over $\mathbb Q$ in \texttt{field.json}. The map to $X=\Spec R$ is initially only dominant. Finiteness requires an argument.
+
+\subsubsection{When the eleven readings suffice}\label{s:P4}
+Assume neither $D$ contact occurs and no equilibrium curve passes through the chosen lift. The second assumption concerns this lift alone. A point of $\Spec C$ defines a formal ray by multiplying a homogeneous function of weight $j$ by $x^j$ in its evaluation. Use a common root of $x$ if needed. At a nonvertex point the record is nonconstant on the ray. Otherwise the completed first 23 readings map the ray to the closed point, and finiteness of the completed extension would make the ray constant.
+
+\sub{The fiber of zero}
+If the eleven readings vanish, all twenty deviations from the equilibrium array with matching base vanish through weight five by the homogeneous comparison in \sref{O7},12. They then vanish identically. For clarity, the normal velocity of those deviations and the sixteen equations vanish along the entire array, with arbitrary base. A first departure of weight $j>5$ therefore satisfies the linear relative equations at the mark. The characteristic polynomial of the normal action on the largest invariant kernel of the linear constraints is, by \sref{O12},
+\[
+               (u-1)^2(u-2)^3(u-3)^3(u-4)^2(u-5).
+\]
+This is impossible. The argument leaves later base coefficients free.
+
+A nonconstant ray of this kind gives a nonconstant formal arc in the inverse image of the equilibrium array through our lift. A zero-dimensional local algebra cannot carry such an arc. The reduced locus is finite over the base line in entry 17, so a curve passes through the lift, contrary to assumption.
+
+\sub{Finiteness}
+It follows that $C/R_+ C$ is finite dimensional by the Nullstellensatz. Lift a finite homogeneous vector-space basis of that quotient. Induction in the positive weight lattice shows that these lifts generate $C$ over $R$. Consequently
+\[
+          \Spec C\longrightarrow X\quad\text{is finite and onto},
+          \qquad\dim X=n+1.
+\]
+In particular no point introduced by taking the closed homogeneous image escapes the ray comparisons.
+
+\subsubsection{Only one direction could remain}\label{s:P5}
+Call a nonvertex point radial if $U=\lambda\Eu$ there. Each radial point of $X$ lifts to such a point on $\Spec C$. Indeed $U-\lambda\Eu$ preserves the fiber ideal. It preserves the radical in characteristic zero, and a derivation of a finite reduced complex algebra vanishes. Its value is zero at every lift.
+
+\sub{Stationary equations}
+Here are the inputs from \sref{O9}--\sref{O13} and \sref{O22}. We use only the following finite list of readings. Set $UX_j=j\lambda X_j$ on a reading of weight $j$. Solve the rows $P,a,k,t,v,b$ for $k,v,b,d,c,m$ with constant pivots. At $P=1$ also use the $m$ row for $z$. With the homogeneous constraints the possibilities are as follows.
+\begin{itemize}[nosep]
+\item At $P=1$ the two triples $(\lambda,a,v)$ are
+$(1/2,-1/4,-3/16)$ and $(5/4,-3/8,-15/64)$, all other readings zero. The translating-family calculation in \sref{O10} gives $D_0$ and $D_{-2}$ respectively.
+\item At $P=\lambda=0$, one has $t=k=0$, $v=-2a^2$, $b=c=a^3-ay/4$, $d=2b$, $m=-4ab$. If $a=0$ the ray stays in the equilibrium array. If $a\ne0$ the curved comparison in \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} forces both $D$ contacts.
+\item At $P=0,\ \lambda\ne0$, scale to $\lambda=1$. The unique nonzero possibility, in the order of \sref{P3}, is
+\[
+             q_*=(0,1/2,0,0,-3/4,0,0,0,0,0,0).
+\]
+It gives the straight family $\TT(A,1,0,-2,-8)$ joining the recorded mark to $B$.
+\end{itemize}
+
+Thus $U$ has no nonvertex zero, and $V=U-\Eu$ has only the vertex and possibly $q_*$ as zeros. The latter point has trivial scale stabilizer. One can already obtain its existence by \sref{O8}. The degree argument below gives it independently.
+
+\subsection{Angular motion on the returning line}\label{s:P6}
+Suppose $q_*\in X$. On the chart $r=2a\ne0$ write each original coordinate of weight $j$ as $r^j$ times its value on $Y=X\cap\{2a=1\}$. This identifies the chart with $\CC^*\times Y$. On $Y$ set
+\[
+ \xi=(P,t,k,v,y,b,c,d,m,z),\qquad
+ \lambda=(Ur)|_{r=1},\qquad W=(U-\lambda\Eu)|_{r=1}.
+\]
+Then $\lambda(q_*)=1,\ W(q_*)=0$, and on the product
+\[
+                 V=r(r\lambda-1)\partial_r+r W .
+\]
+The radial eigenvalue is $+1$. Write $Q$ for the ambient angular Jacobian $W'(q_*)$.
+
+\sub{Three exact calculations}
+First, $Q$ is diagonalizable with characteristic polynomial
+\[
+                    u(u-2)(u+2)^3(u+4)^3(u+6)^2.
+\]
+Second, for the two nonnegative rates take the eigenvectors
+\[
+\begin{aligned}
+ v_2&=(-8/3,-16/3,-8/3,22/3,40/3,-1/3,-1/3,-2/3,1,0),\\
+ v_0&=(-1/4,-1/4,-1/4,7/16,1,0,0,0,0,0).
+\end{aligned}
+\]
+On $r=1$ the equation $f_6$ has zero value and differential at $q_*$. Its quadratic term $F$ satisfies
+\[
+                        F(v_2)=-10240/3,\qquad F(v_0)=-2.
+\]
+Third, projection of $\ker(Q+2\id)$ onto the first five coordinates of $\xi$ has rank three. Those five have global degrees at most two. All ten have degrees at most four.
+
+The program computes $Q$ both by differentiation on the section and by conjugating the full derivative of $V$. It checks the quadratic coefficients by the Hessian and by substitution on the two lines.
+
+\subsubsection{Why every angular rate is negative}\label{s:P7}
+Let $A=\cO_{Y,q_*}$, with maximal ideal $\ma$, and let $T_*=\gr_{\ma}A$ be the ring of the ordinary tangent cone. The derivation of this ring induced by $W$ is the linear action of $Q$. Its finite-degree pieces are semisimple. We use the convention that a coordinate $x$ with $Wx=-2x$ has rate $-2$.
+
+\sub{First the support}
+The support is an invariant cone in the ambient angular vector space and lies in $F=0$. If some vector in it has a nonnegative rate component, apply $\exp(sQ)$ and rescale by $\exp(-s\mu)$ for its largest rate $\mu$. As real $s\to+\infty$ the nonzero limit is a multiple of $v_2$ or $v_0$. Both contradict \sref{P6}.
+
+\sub{Then the full cotangent space}
+Degree-one eigenfunctions of rates zero and two therefore vanish on the support and are nilpotent in $T_*$. Since this ring is generated in ordinary degree one, there is a constant $K$ such that the largest rate in ordinary degree $h$ is at most $K-2h$. Indeed only bounded powers of the finitely many nilpotent generators can enter.
+
+Suppose $\ma/\ma^2$ has a nonzero eigenclass of rate $\mu\ge0$. Lift it through the generalized $\mu$-spaces of the finite quotients $A/\ma^j$. These maps are onto on the indicated spaces by spectral projection. The compatible lift is a nonzero function $g$ in the completion. That completion is reduced since $Y$ is reduced of finite type over $\CC$ and its local rings are excellent.
+
+Thus $g^k\ne0$ for every $k$. Its first nonzero ordinary class has degree at least $k$ and rate $k\mu$ by the product rule on finite quotients. This contradicts the bound for large $k$. We conclude that the \emph{entire} ring $T_*$ has a positive grading by negative rate, with generator weights among $2,4,6$. The argument permits nilpotents in $T_*$ itself.
+
+\subsubsection{Two weighted degrees}\label{s:P8}
+Put $d_X=n+1$. The first degree below belongs to $X$, and the second to the tangent cone on the angular section. Write subscripts in parentheses for the grading by negative rate on $T_*$. Use the full rings in
+\[
+ \delta=\lim_{s\uparrow1}(1-s)^{n+1}\sum_{j\ge0}\dim R_j\,s^j,\qquad
+ \epsilon=\lim_{s\uparrow1}(1-s)^n\sum_{j\ge0}\dim (T_*)_{(j)}\,s^j .
+\]
+When $q_*$ is absent only $\delta$ is needed. We will obtain
+\[
+       \epsilon=\delta \quad\text{by localization},\qquad
+       \epsilon\le (1-2^{-n})\delta \quad\text{by pressure}.
+\]
+
+\sub{The elementary degree formula}
+For a positive graded algebra of dimension $l>0$ choose $l$ homogeneous parameters of the same degree $N_0$. One can equalize the degrees of generators by powers and take general linear combinations, cutting dimension at each step. The resulting finite map to $\CC^l$ has generic rank $b>0$ including generic lengths. The weighted degree as above equals $b/N_0^l$, and the dimension summed through weight $m$ equals
+\[
+                     \frac{b}{N_0^l}\frac{m^l}{l!}+O(m^{l-1}).
+\]
+Indeed, lift a homogeneous basis over the parameter fraction field to get a graded free submodule of rank $b$. The quotient is torsion killed by a nonzero homogeneous polynomial and contributes at most order $m^{l-1}$ to the sum. The free summands give the formula by counting monomials. This also shows why the top components carry their generic lengths.
+
+\sub{The single-degree count}
+When $q_*$ is present, $r=2a$ is a nonzero divisor of degree one. Apply the cumulative formula to $R/rR$, whose Hilbert series is $(1-s)\Hilb_R(s)$. Hence
+\[
+         h_m:=\dim R_m=\frac{\delta m^n}{n!}+O(m^{n-1}).
+\]
+No periodic factor enters this estimate.
+
+\subsection{A residue on a possibly singular cone}\label{s:P9}
+This residue has a different role from the coefficient of a meromorphic one-form in Appendix~\ref{app:I}. We compare a local contribution of a vector field with contributions on a cone. Bott's formula \cite{Bott67} motivates the comparison. The cycle and its limiting multiplicities require the argument here, since the cone need not be smooth.
+
+Here are details of the localization argument. For an ambient holomorphic field $V$ tangent to a complex algebraic variety of pure dimension $l$, take an ambient smooth $(1,0)$ form $\theta$ with $\theta(V)=1$ away from the zeros, for instance the Hermitian dual divided by the squared norm. On the regular part set
+\[
+           \Omega(\theta)=\theta\wedge(\bar\partial\theta)^{l-1}.
+\]
+It is closed. All holomorphic slots of $\bar\partial\theta$ annihilate $V$, leaving only $l-1$ dimensions for them. The $\partial$ term vanishes by type.
+
+For a smooth cutoff $\chi$, equal to one near an isolated zero and supported in a small neighborhood, set
+\[
+       \Res(V)=c_l\int_{\rm reg}\dd\chi\wedge\Omega(\theta).
+\]
+Normalize $c_l$ to give one for ordinary Euler motion on $\CC^l$. This integral is nonzero there. On the unit sphere the dual restricts to $\sum\bar z_i\,\dd z_i$ and the boundary integral is a nonzero multiple of ball volume by Stokes.
+
+\sub{Independence and addition}
+One may choose the form just near the shell supporting $\dd\chi$. Interpolate linearly between choices. For $l>1$ the variation of $\Omega$ is
+\[
+ l\dot\theta\wedge(\bar\partial\theta)^{l-1}
+ -(l-1)\bar\partial\big(\theta\wedge\dot\theta
+                         \wedge(\bar\partial\theta)^{l-2}\big).
+\]
+The first term vanishes by the same annihilator argument, also proving independence for $l=1$. The second is exact on the regular part by type. Stokes gives independence of the form and, by closedness, of the cutoff. It also equates an enclosing shell integral to the sum of the enclosed residues.
+
+Stokes here only concerns restrictions of smooth ambient forms supported away from the zeros. We justify it and the cycle limit used at $q_*$ on the following calculation.
+
+\subsubsection{Why multiplicities survive localization}\label{s:P10}
+Passing from the support of a degeneration to its cycle requires the generic lengths \cite{Fulton,StacksLength}. For example the equations $x=0$ and $x^2=0$ define the same support on a plane but contribute different generic lengths. A set-theoretic limit by itself would therefore be insufficient for the preceding localization.
+
+\sub{Stokes across the singular set}
+The regular volume of a complex algebraic $l$-fold in a ball of radius $b$ is $O(b^{2l})$. Expand its Euclidean volume form as a sum of coordinate projection volumes. Each projection has almost everywhere at most the degree many sheets, or its pullback contributes zero. The singular set has real dimension at most $2l-2$. On compact sets cover it by finitely many balls with $\sum b^{2l-1}$ arbitrarily small. Cutting off on these balls with derivatives bounded by a constant times $1/b$ per ball makes the error tend to zero. Ordinary Stokes on the regular part suffices.
+
+\sub{Ordinary dilation at a singular point}
+The dilates $(X-q_*)/s$, $s\to0^+$, converge for integration of compactly supported smooth top forms to the ordinary tangent cone with its top generic lengths. We give the ingredients to make clear which multiplicity is used.
+
+The family is flat over the parameter by the extended Rees algebra of the point ideal, a subring of the Laurent polynomial ring. Its special ring is the associated graded. Test first a scalar times the pullback of volume by a general linear projection to $\CC^{d_X}$. Integrate by summing that scalar on fibers. A general central fiber of the projection meets the smooth parts of the top supports transversely, away from smaller strata. The central lengths there are the generic lengths, by generic freeness and separability.
+
+At each such intersection the projection coordinates minus their values form a regular sequence on the special local ring by finite flatness over a general base open. Thus the slice of the family remains flat in the parameter there, by the regular sequence criterion. An isolated intersection gives a finite map germ to the parameter disk by Weierstrass finiteness. Nearby lengths therefore sum to that central length. Points escaping compact sets contribute zero.
+
+Along any sequence of dilations one can discard the null sets of critical values on all its fibers. The common affine degree bounds the counts, giving convergence by dominated convergence. These test forms span all top forms. Indeed the products of maximal minors of a projection matrix with conjugate minors span the coefficient space, by complexifying the two matrices independently and using linear independence of the minors.
+
+\subsubsection{Localization at the two zeros}\label{s:P11}
+On $\CC^l$ a diagonal linear field of nonzero speeds $\nu_i$ has residue $1/\prod\nu_i$. Use
+\[
+               \theta=\frac{\sum_i\bar z_i\,\dd z_i/\nu_i}
+                                  {\sum_i |z_i|^2}.
+\]
+Compared with the Euler integrand each holomorphic differential is scaled by $1/\nu_i$. Under a finite holomorphic projection intertwining the fields, pull back this form and the cutoff. Integration multiplies the answer by the generic degree, using the covering away from a proper algebraic subset.
+
+\sub{The vertex and infinity}
+Pull back $V=U-\Eu$ by weighted dilation of factor $s>0$. On a fixed shell the result is $sU-\Eu$. As $s\downarrow0$ it tends to $-\Eu$, with its normalized dual converging smoothly there. The homogeneous parameters in \sref{P8} give speeds $-N_0$ in all $n+1$ coordinates. Thus the vertex contributes $(-1)^{n+1}\delta$. As $s\to\infty$, $U$ has no zero on the shell, so the dual is $O(s^{-1})$ there in $C^1$. The outer integral tends to zero. This already forces $q_*\in X$.
+
+\sub{The returning direction}
+Ordinary dilation about $q_*$ gives the derivative of $V$ in the limit. The tangent cone is the radial line times $\Spec T_*$ by the product chart. The derivative acts as $(u,\xi)\mapsto(u+\dd\lambda\,\xi,Q\xi)$ on tangent vectors. A linear change of radial coordinate removes the shear since $1$ is absent from the angular spectrum. The limiting field has no zero on the limiting shell. Its dual is smooth on a neighborhood of that support, and the scaled dual converges there in $C^1$. \sref{P10} therefore applies, also for the varying integrands by the uniform volume bound.
+
+Use radial and angular parameters as above, of speeds $1,-N_0,\ldots,-N_0$. Adding the components with their lengths gives $(-1)^n\epsilon$. The zero sum gives $\boxed{\epsilon=\delta}$.
+
+\subsubsection{The pressure deficit}\label{s:P12}
+Take $J_m=A/\ma^{m+1}$. Project it onto its generalized $W$-spaces of rates $-j$ for $0\le j\le m$. The projection respects ordinary order. On the graded pieces it is projection onto the indicated weights. Since weight is at least twice ordinary degree, the dimension retained is
+\[
+        L_m=\sum_{j=0}^m\dim(T_*)_{(j)}
+                 =\epsilon m^n/n!+O(m^{n-1}).
+\]
+
+\sub{Why global sections span this quotient}
+Restrict $R_m$ to $r=1$, take its jet, and apply the projection. We show surjectivity. A centered coordinate of global degree $j$ costs $j$ since one subtracts its value times $r^j$. Powers of $r$ raise any cost to a desired larger degree without changing the restriction.
+
+In ordinary degree one, weight-two forms are spanned modulo larger weights by centered coordinates of cost at most two. This follows by duality from the rank-three projection in \sref{P6}, also on every invariant tangent subspace. For weights four and six, arbitrary eigenforms lift as linear combinations of cost at most four. Here we use the full cotangent conclusion of \sref{P7}.
+
+In ordinary degree $h$ take monomials in these eigenforms of weight $j\le m$. Products of the chosen lifts cost at most $j$. Their degree-$h$ terms give the desired monomials plus terms of strictly larger weight. Homogenize to $m$ and project. Descending in $j$ spans the projected degree-$h$ piece, since products generate $T_*$. Lifting successively through the ordinary filtration gives the assertion even for nonsemisimple finite jets.
+
+\sub{A kernel of positive asymptotic size}
+The nonzero function $P$ has degree one and vanishes at $q_*$. Set $k=\lfloor m/2\rfloor+1$. Every element of $P^k R_{m-k}$ vanishes to order at least $k$, so its projection is zero since $2k>m$. Multiplication is injective in $R$. Hence
+\[
+        L_m\le h_m-h_{m-k},\qquad
+        \epsilon\le(1-2^{-n})\delta<\delta .
+\]
+This contradicts \sref{P11} and proves the existence of the equilibrium curve.
+\endgroup
+
+
+\readmark{road:J_dims}\localguide{J_dims}{Which dimension is bounded?}
+
+\subsection*{Two different cones and two pressure estimates}\label{unit:O}\addcontentsline{toc}{subsection}{Two different cones and two pressure estimates}
+
+We now have a curve. Taking first transverse terms freezes its parameter, whereas taking homogeneous terms at the positive lift moves every parameter toward the lift. In the latter grading $P$ is the first pressure mode and $t,k$ are the two weight-two entries used below. Figure~\ref{fig:orders} shows the distinct locations of the two calculations. The statement about $t,k$ is the goal of the divisor calculation, \eqref{e:O11}.
+\readmark{fig:orders}\begin{figure}[tb]\recordfloat{fig:orders}\centering\input{figures/orders}\caption{Normal order along the retained curve and a schematic pressure cut on a section of the positive cone. The selected readings $t$ and $k$ vanish on the divisor $P=0$. The sketch supplies no dimension estimate.}\label{fig:orders}\end{figure}
+
+
+There are two ways of setting pressure to zero. We can look in directions normal to the curve of equilibria, or cut the entire positive cone. They give different information.
+
+The curve of \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} is now fixed. The first variation transverse to it still carries the pressures. The sliced dimension is at most three. Equality forces a surface of straight lines with common endpoint $B$. The surface will give a single order of departure at its generic direction.
+
+\noindent\emph{In this calculation.} Use $p,j$ on the normal cone and $P$ on the positive cone. The two cones have different gradings. $T=t+k$ in the second calculation is a scalar. The component of p.~\pageref{guide:contact} has sliced dimension $n\ge2$.
+\par\noindent\emph{Inputs.} {Appendices~\ref{app:I}--\ref{app:J}, relative differentiation, and the dimension theorem for a single homogeneous equation.}
+
+\begingroup
+\providecommand{\kk}{\mathsf{k}}
+\subsection{The equilibrium array and transverse readings}\label{s:Q3}
+Work in the signed coordinates of \sref{N2}. Denote the projected motions by $H,G,M$ on this slice. Let $\cJ$ be the ideal of the following equilibrium array, pulled back before taking radicals. At the generic point of any equilibrium curve we calculate the support of the normal cone of this ideal.
+Write $y$ for slot 17. The array of interest is
+\[
+\begin{aligned}
+ \eqn(y,w)=\big(& (1/2,-1/2,0,-1/2,-1/2,0,0,0,1),\\
+      & (0,-1,0,-1,1,0,0,0,y),\ (0,2-y,2-y,0,0),\ w\big).
+\end{aligned}
+\]
+Let $z$ be the twenty deviations from this array with matching $y,w$, in the slot order
+\[
+ (2,5,6,7,11,14,15,16,21,22,\ 1,3,4,9,10,12,13,18,19,20).
+\]
+They generate $\cJ$. Use the same letter on the recorded image and for its extension upstairs, specifying the ring when necessary. All three fields preserve this ideal upstairs. The horizontal fields vanish on the array. On the reduced locus
+\[
+                          My=V:=w+2y^2.
+\]
+
+\sub{The seven linear readings}
+For a deviation in original slot $i$ write $X'_i$. Put
+\[
+\begin{aligned}
+ a&=X'_2,& u&=X'_5-X'_2,& v&=X'_{13},\\
+ L&=(X'_1+X'_3)/2,& K&=(X'_3-X'_1)/2,\\
+ p&=2X'_5-X'_7+2X'_2-X'_6,&
+ j&=2X'_5-X'_7-2X'_2+X'_6 .
+\end{aligned}
+\]
+These are local letters for the state calculation. In particular $u,v$ here are scalars. We use the same names for degree-one classes when taking the cone.
+
+By \sref{M18}--\sref{M22} and \sref{N3} the locus is finite over the affine $y$-line. Each curve has $y$ nonconstant and $V$ generically nonzero. On the smooth compactification of its normalization, $M$ is regular at every affine point. At a pole of $y$ of order $e$, the pole order of $w$ is at most $3e/2$. This follows from the earlier homogeneous monic relation and is the global bound used below.
+
+\subsubsection{Which cone carries the calculation?}\label{s:Q4}
+Fix a curve $C$ of the reduced equilibrium locus. We use
+\[
+      \NN=\Spec\gr_{\cJ}\cO,\qquad
+      \gr_{\cJ}\cO=\bigoplus_{h\ge0}\cJ^h/\cJ^{h+1}.
+\]
+The cone is taken before reduction, so a polynomial identity obtained modulo $\cJ^{h+1}$ holds even with nilpotents. At the generic point of $C$ one may localize on the base. For identities on a component we then take the reduced support and its function field. Derivations that preserve $\cJ$ act in degree zero. In characteristic zero they preserve the nilradical and the reduced components. These facts also follow by taking the formal flow.
+
+\sub{The two rings}
+Write $A$ for the local recorded ring with all 24 readings and $\widetilde A$ for the finite extension on the normalization. The map of Rees algebras for $\cJ$ and $\cJ\widetilde A$ is finite and injective. Indeed module generators of $\widetilde A$ over $A$ suffice in every degree. The induced map on blowups is finite and onto. The inverse image of the exceptional scheme downstairs is the exceptional scheme upstairs, by extension of the defining ideal. The corresponding statement for the affine cones follows from the extended Rees algebras by setting the deformation parameter to zero.
+
+Thus a component dominating a curve can be studied on the recorded support for the two horizontal motions, and upstairs for $M$. At a general point all components of the exceptional locus have the dimension of divisors, by the principal ideal theorem on blowup charts. Under finite projection a dominating component maps onto one of the same dimension. Alternatively, one may take all components above any given recorded component.
+
+We will divide $G$ on a blowup chart of $A$. This choice avoids any assumption that division of a derivation commutes with normalization. No regularity of a divided field on an unspecified cover is needed.
+
+\subsection{The relative linear solve}\label{s:Q5}
+Adjoin the two base coordinates $y+2,w+8$ after $z$. The projected fields for $H,G,-M$ have denominator $1-2L$ near the array. Work with their numerators, with the last row omitted for $-M$. Let $R$ be the sixteen constraints and $h,g,r$ the ambient differentials of the first two numerators and $R$ on the array. Use the 48 equations formed by $R$ and its derivatives by the two horizontal numerators. Their differential is
+\[
+                  Q=\operatorname{stack}(r,rh,rg).
+\]
+Write $F$ for the seven reading rows in \sref{Q3} and $F_*$ for these followed by the two base selectors. Put
+\[
+ \begin{aligned}
+ I&=(0,1,2,3,4,5,6,8,9,16,17,19,32),\\
+ C_*&=\operatorname{stack}(Q[I,:],F_*),\\
+ m&=4y-1,\qquad W=w+y^2-2y .
+ \end{aligned}
+\]
+The square matrix has determinant
+\[
+         -188743680\,yV(y-2)(y+2)m W^3(w+y^2+2y).
+\]
+All factors are nonzero generically by \sref{Q3}. This assertion concerns a whole curve. It does not invert the determinant at the marked end.
+
+\sub{Reading the linear column}
+The first column of the transverse expansion is the vector
+\[
+    X=C_*^{-1}(0^{13},a,u,L,K,v,p,j,0,0)^\top .
+\]
+Direct substitution gives $QX=0$ and $X_{12}=0$ in deviation order. Thus all first-order readings are determined and $t\in\cJ^2$ generically. This solve is valid over the possibly nonreduced base since the pivot is a unit there. The calculation uses all original horizontal equations required for this step, regardless of dependencies between the rows.
+
+\subsubsection{The needed quadratic coefficients}\label{s:Q6}
+Let $B(X)$ be the coefficient of $\epsilon^2$ in the 48 equations evaluated on the array plus $\epsilon X$. The correction with zero free readings is
+\[
+ X_2=-C_*^{-1}(B(X)[I],0^9)^\top,\qquad
+              \mathcal R=B(X)+QX_2 .
+\]
+Indeed the actual column differs from $X$ by order two. Subtracting the selected equations gives $X_2$ modulo order three. Consequently $\mathcal R=0$ in degree two and the class $t_2$ of $t$ equals $(X_2)_{12}$. The coefficients in these formulas use the actual $y,w$ as base variables throughout.
+
+\sub{Two restrictions, with the order of reduction specified}
+Rows 7 and 20 of $\mathcal R$ are $L B_0(p,j)^\top$ with
+\[
+\begin{aligned}
+ \det B_0={}&\frac{2V}{m(w+y^2+2y)}\left[(13y+14)w^2\right.\\
+  &\quad +(33y^3+200y^2-44y)w\\
+  &\quad \left.{}+6y^5+184y^4+256y^3-176y^2\right] .
+\end{aligned}
+\]
+At any pole of $y$ the unique dominant term in brackets is $6y^5$. Thus in the graded ring itself
+\[
+                             Lp=Lj=0.                           \tag{J.5}\label{e:O1}
+\]
+This is the quadratic pressure condition of \hyperref[unit:M]{\S\S\ref*{s:M18}--\ref*{s:N19}}. Two further evaluations are important here. When $p=j=0$, row 18 equals $3L^2/2$. When also $L=0$,
+\[
+                         t_2=\frac{8(y-4)}{W}\,u^2.             \tag{J.6}\label{e:O2}
+\]
+In particular we can remove $L$ on a reduced component where both pressures vanish. We retain the distinction between $L^2=0$ and $L=0$ in the full ring.
+
+\subsection{Normal transport and the straight graph}\label{s:Q7}
+On the cone, put
+\[
+   \kk=\frac{Vp+(y+2)j}{m}.
+\]
+Reading the linear fields on $X$ as in \hyperref[unit:M]{\S\S\ref*{s:M18}--\ref*{s:N19}} gives
+\[
+ \begin{aligned}
+ Mp&=3yp/2+j-2\kk,& Mj&=(3y/2+2)j+\kk,\\
+ HL&=\kk,& Hp&=Hj=0,\\
+ G(a,u,L,K,v,p,j)&=(L/2,0,0,-\kk,\kk/2,0,0).
+ \end{aligned}                                                 \tag{J.7}\label{e:O3}
+\]
+The normal twist equation also gives $Mt_2=yt_2$. Indeed the full derivative $Mt$ is a regular multiple of $t$, with multiplier $y$ on the array. This follows from the $Tt$ identity in \hyperref[unit:K]{\S\S\ref*{s:L21}--\ref*{s:M16}} and orbit projection, or the normal numerator through degree two.
+
+\sub{If a pressure survives}
+Work on one reduced component dominating a curve. If $p$ or $j$ is nonzero then $L=0$ by \eqref{e:O1}, whence $\kk=0$ by $H$. It follows that $p\ne0$. The ratio $J=j/p$ belongs to the base field by
+\[
+                    V=-(y+2)J,\qquad MJ=2J-J^2 .
+\]
+Thus $(J-2)/(y+2)$ is constant. Since $w=V-2y^2$ has pole growth at most $3/2$ that of $y$, this constant equals $-2$. We have recovered the whole exceptional graph
+\[
+                w=6y+4,\quad V=2(y+1)(y+2),\quad J=-2(y+1).
+\]
+On this graph $W=(y+2)^2$ and the remaining relevant rates are
+\[
+             Mu=3yu/2-2(y+1)p,\qquad Mp=-(y+4)p/2 .
+\]
+The argument so far leaves $u/p$ free. The two remaining motions will test the same ratio.
+
+\subsubsection{The first test of the slope}\label{s:Q8}
+On the component just obtained, define the degree-zero function
+\[
+                          c=\frac{u/p-1}{y+2}.
+\]
+The last two velocities in \sref{Q7} give $Mc=0$. This gives a first integral of the motion in the function field of the cone.
+
+\sub{The quadratic twist}
+Substituting $L=0,\ j=-2(y+1)p,\ w=6y+4$ into the solve in \sref{Q6} gives
+\[
+\begin{aligned}
+ 4(y+2)^2 t_2={}&(23y^3-68y^2-192y-120)p^2\\
+              &+(54y^2-172y-176)pu+32(y-4)u^2 .
+\end{aligned}
+\]
+We can differentiate this identity along the reduced component. All fields here are the degree-zero actions, including the velocity of the base variable $y$. With $u=p(1+c(y+2))$ the result is
+\[
+             Mt_2-yt_2=\frac{p^2(y+2)}2(160c^2+270c+129).
+\]
+The left side is zero by the normal twist equation. In particular
+\[
+                         \boxed{160c^2+270c+129=0.}              \tag{J.8}\label{e:O4}
+\]
+On each irreducible component this makes $c$ a complex constant. Both roots must be considered since the component is complex.
+
+\sub{The next motion}
+The ordinary action of $G$ in \eqref{e:O3} is zero on the seven transverse coordinates of this component. Its next action must also preserve the selected slope. Passing to that action needs some care. In general a field that vanishes on a reduced cone could still act on the nonreduced structure at the same order.
+
+\subsubsection{Dividing the horizontal motion}\label{s:Q9}
+On the recorded blowup use the chart $\B=A[\cJ/p]$. Its exceptional ideal is $(p)$ and its exceptional ring is the degree-zero part of the graded cone localized at the initial $p$. Here $p$ in a denominator denotes the actual linear reading. We continue to localize generically along the base curve. Both horizontal fields act on $\B$ by the quotient rule since they preserve $\cJ$.
+
+\sub{An identity before reduction}
+Equation \eqref{e:O1} gives $L/p=0$ modulo $p$ on this chart, including on the nonreduced structure. Applying $H$ gives $\kk/p=0$ there. Formula \eqref{e:O3} then shows $G$ has zero linear transverse action on all seven readings modulo the exceptional ideal after division by $p$. This holds for all twenty deviations. Indeed they are recovered by $X$ of \sref{Q5}, and the derivatives of its base coefficients contribute nothing to degree one because $G$ vanishes on the array.
+
+For a deviation $z_i$ this proves $Gz_i\in p^2\B$. In addition $GA\subset\cJ$ because the field on the full recorded image has regular ambient formulas vanishing on the entire array. Consequently
+\[
+               \mathcal G=\frac{1}{p}G
+\]
+is a derivation of $\B$. On $z_i/p$ it has value
+\[
+                   \frac{Gz_i}{p^2}-\frac{z_i}{p}\frac{Gp}{p^2}.
+\]
+Since $\mathcal Gp\in(p)$, this field descends to the exceptional ring and preserves its reduced components.
+
+By \sref{Q4} the restriction \eqref{e:O4} descends to the corresponding recorded component. It is an identity of recorded ratios and base functions. Thus $\mathcal Gc=0$ there. In particular this use of the divided field does not require the last normal velocity, or any extension of $\mathcal G$ across a ramification point upstairs.
+
+\subsubsection{The two polynomials disagree}\label{s:Q10}
+On the reduced component write $b=u/p=1+c(y+2)$. The first-order base velocity and the second-order transverse velocities give, modulo the exceptional ideal,
+\[
+ \begin{aligned}
+ \mathcal G y&=-2(y+1)(y+2),\\
+ Gp/p^2&=-(5y+2+6b)/2,\\
+ Gu/p^2&=-\big(33y^2+52y+20+(90y+76)b+52b^2\big)/4 .
+ \end{aligned}                                               \tag{J.9}\label{e:O5}
+\]
+For the last two expressions take the corresponding reading of $gX_2+G^{[2]}(X)$, where $G^{[2]}$ is the quadratic coefficient of the horizontal numerator. The degree-one rows on $X$ vanish identically for these two readings. This is why neither a correction for the denominator $1-2L$ nor a higher variation of the base enters \eqref{e:O5}.
+
+By direct differentiation on the chart,
+\[
+ \begin{aligned}
+  \mathcal G c
+   &=\frac{Gu/p^2-b\,Gp/p^2-c\,\mathcal G y}{y+2}\\
+   &=-\frac{y+2}{4}(40c^2+72c+33).
+ \end{aligned}
+\]
+The two necessary quadratics have resultant
+\[
+       \operatorname{Res}_c(160c^2+270c+129,40c^2+72c+33)
+                            =286560 .
+\]
+One can also subtract four times the second from the first. A common root would be $-1/6$, which fails the second equation.
+
+\sub{Consequence}
+On every reduced component over a moving equilibrium curve we now have $p=j=0$. In particular the straight graph is still a possible base with vanishing transverse pressures. The calculation excludes the extra pressure mode that previously distinguished that graph.
+
+\subsection{When both pressures vanish}\label{s:Q11}
+By the other residual in \sref{Q6}, $L=0$ on the reduced component. Read \eqref{e:O3} and the remaining normal rows there. We find
+\[
+ \begin{aligned}
+ Mu&=3yu/2,\quad Ma=ya/2+(3-y)u/2,\\
+ MK&=yK,\quad Mv=yv,\quad t_2=8(y-4)u^2/W .
+ \end{aligned}
+\]
+Suppose $u\ne0$ in its field. The numerator and denominator in \eqref{e:O2} are generically nonzero by the pole bound. The equality $Mt_2=yt_2$ therefore forces the following identity entirely on the base curve
+\[
+                   N=\frac{w+y^2-2y}{y-4},\qquad MN=2yN .       \tag{J.10}\label{e:O6}
+\]
+Here $N$ is a meromorphic scalar on the normalized curve. Its poles include every pole of $y$, where $N/y\to1$. In particular it is nonconstant.
+
+\sub{An obstruction at a zero of the motion}
+If \eqref{e:O6} holds, then at an affine zero of $M$ with $Y=y$ different from $0,-2,4$, one has $w=-2Y^2$ and $N=-Y(Y+2)/(Y-4)$ finite and nonzero. This contradicts \eqref{e:O6}.
+
+For example, the straight graph has a zero at $Y=-1$, giving $N=-1/5$. This test persists under finite covers. In a parameter $\xi$ with base parameter $\xi^e$, the linear rate at a simple zero is divided by $e$. We must still consider curves on which all zeros have exceptional values.
+
+\subsubsection{Two singularities of the scalar equation}\label{s:Q12}
+Together with $My=V$, \eqref{e:O6} gives
+\[
+        My=(y-4)N+y(y+2),\qquad
+        2yN\,\frac{\dd y}{\dd N}=(y-4)N+y(y+2).                \tag{J.11}\label{e:O7}
+\]
+In the function field $\dd/\dd N$ is well defined since $N$ is nonconstant. We use convergent Puiseux expansions of meromorphic functions on algebraic curves at a point with a ramified coordinate. This entails no analyticity assumption on the original Euclidean frame.
+
+\sub{A pole of $N$ at finite $y$}
+The formula for $N$ and integrality of $w$ over $y$ force $y=4$ at such a pole. Put $Z=-1/N,\ y=4+A$ so $A\to0$. Equation \eqref{e:O7} becomes
+\[
+      A=24Z+10ZA+ZA^2+8Z^2A'+2Z^2AA',                        \tag{J.12}\label{e:O8}
+\]
+where the prime is $\dd/\dd Z$. Comparison of lowest orders forces $A$ to start with $24Z$. Every later coefficient uses only smaller exponents, so induction on the Puiseux lattice kills every fractional exponent. For the remaining coefficients $A=\sum_{k\ge1}a_k Z^k$, all terms on the right contribute nonnegatively by induction. Thus
+\[
+                    a_1=24,\qquad a_k\ge8(k-1)a_{k-1}.
+\]
+The series cannot converge. No such pole exists.
+
+\sub{A zero of $N$}
+At a zero of $N$ the value of $y$ is finite by $N/y\to1$ at infinity. The constant term of \eqref{e:O7} forces $y=0$ or $-2$. At $y=0$, comparison of the lowest power of $N$ forces $y\sim2N$. Indeed for order below one the term $2y$ dominates, and above one the term $-4N$ dominates. Both are impossible.
+
+\subsubsection{Residues exclude the remaining possibility}\label{s:Q13}
+At the proposed common zero write $y=N(2+A)$, $A\to0$. Equation \eqref{e:O7} now becomes
+\[
+                 A=(1+A/2)\big(N(1+A)+2N^2 A'\big),            \tag{J.13}\label{e:O9}
+\]
+with prime $\dd/\dd N$. Again the first coefficient is forced and the right side determines each coefficient from earlier ones. Fractional exponents vanish. The ordinary coefficients satisfy
+\[
+                    a_1=1,\qquad a_k\ge2(k-1)a_{k-1}.
+\]
+This is a second contradiction to convergence. Consequently every zero of $N$ has $y=-2$.
+
+\sub{Closing on the compactified curve}
+Consider the meromorphic differential
+\[
+                 \omega=\frac{\dd y}{w+2y^2}
+                         =\frac{\dd N}{2yN}.
+\]
+At a pole of $y$ the first expression is regular, using the pole bound on $w$. At a finite point where $y=0$, we have $N\ne0,\infty$, so $w+2y^2=-4N\ne0$ and the first expression again is regular. At every other finite point use the second expression. There are no poles of $N$ there by \eqref{e:O8}. The only poles of $\omega$ are therefore zeros of $N$, each giving
+\[
+                  \operatorname{res}_P\omega=-\ord_P(N)/4.
+\]
+There is at least one, since $N$ is nonconstant. The sum is strictly negative, contrary to the residue theorem. This proves $u=0$ on every reduced component under consideration. Formula \eqref{e:O2} gives $t_2=0$ there as well.
+
+We have used compactness of the completed algebraic curve, which is available for every branch in the problem. No compactness of the physical body or any material leaf is involved.
+
+\subsubsection{The bound at a generic point of the curve}\label{s:Q14}
+In the deviation order in \sref{Q3}, the full leading column on the reduced support is
+\[
+\begin{aligned}
+ ( &a,a,2a,2a,a,-a,2a,-2a,2(y-1)a,2(y-1)a,\\
+   &-K,K,0,(K+v)/2,-v,-v,v,K+v,4v,4v).
+\end{aligned}
+\]
+The linear motion on its coordinates is
+\[
+\begin{array}{c|ccc}
+ &a&K&v\\ \hline
+ H&-K-v&0&0\\
+ G&0&0&0\\
+ M&ya/2&yK&yv
+\end{array}                                                  \tag{J.14}\label{e:O10}
+\]
+
+The support therefore has at most three dimensions over the generic point. Indeed the transverse entries are recovered from these three by the linear solve, and passage to the finite lift does not increase dimension. Equivalently, the relative cone is finite over the recorded cone by the module-finite filtration argument in \sref{Q4}. A component of dimension $n$ has transverse dimension $n-1$ at the generic point of a curve. Hence $n\le4$.
+\endgroup
+
+\begingroup
+\providecommand{\kk}{\mathsf{k}}
+\providecommand{\RRR}{\mathfrak r}
+\subsection{The second cone and the pressure cut}\label{s:R3}
+Return to the positive cone at $-2$. The preceding bound lets us cut by the entire divisor of the weight-one pressure. A further choice of scale then leaves at most a surface. We will show that the divisor agrees with the translating comparison family in every weight.
+At the identity let $u,v$ be the orthonormalized fixed-angle material directors. The three tensors $uu^\top,vv^\top,uv^\top+vu^\top$ satisfy $\operatorname{curl}\Div=0$. We use the complex state and the slice of \sref{O2}--\sref{O7}. Its two removed directions are change of length and constant material phase. The projected fields of $e_1+\ii e_2,e_1-\ii e_2,-\ii e_3$ are denoted by $H,G,D$.
+
+At a positive lift the completed normalized slice is the completion of a finitely generated positively graded complex domain at the vertex. We denote its spectrum by $C$. The grading derivation is $D$. The weights on the normalization can be rational in one discrete lattice. The recorded functions have integral weights. Here the local letters revert to \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}}, including its scalar $v$ and its two base readings $y,z$. See Table~\ref{tab:calcJ984}.
+\readmark{tab:calcJ984}\begin{dataresult}{calcJ984}{Weights in the positive grading at the vertex.}
+\[
+\begin{array}{c|rrrrrrrrrrr}
+       &P&a&t&k&v&y&b&c&d&m&z\\ \hline
+ \text{weight}&1&1&2&2&2&2&3&3&3&4&4
+\end{array}
+\]
+\end{dataresult}
+With the signed slots of \sref{O2}, $P=[2x_5-x_7+2x_2-x_6]_1$ and $a=[x_2]_1$. Here $y,z$ are the two parts of weights two and four of the deviation of slot 17 from $-2$. Neither $P$ nor $T=t+k$ is identically zero, by \sref{N19}--\sref{N20}. The twist convention for the recorded state is $x_0+x_4=-\tau$.
+
+\sub{The four-parameter family to be proved}
+On $P=0$ we will show
+\[
+\boxed{\begin{aligned}
+ t=k&=0,\qquad b=c=3a^3+av-ay/4,\qquad d=2c,\\
+ m&=6a^2v+2v^2-yv/2.
+\end{aligned}}\tag{J.15}\label{e:O11}
+\]
+The free coordinates of the comparison graph are $a,v,y,z$. Further relations can hold on an actual image. We never assume that the map from $C$ to the eleven readings is finite. The finite map used at the end is the earlier map on the \emph{completed full record}.
+
+\subsubsection{The pressure-preserving motion}\label{s:R4}
+A homogeneous part of a derivation shifts weights by its degree. \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} gives
+\[
+      H_1=U,\qquad G_1=P D,\qquad G_3=V,\qquad
+      UP=2T-6aP-P^2 .
+\]
+The fields have no terms below one. The degree-two parts vanish. Indeed in the two brackets with $D$ the constant horizontal matrix is $\left(\begin{smallmatrix}1&1\\0&3\end{smallmatrix}\right)$, the corrections begin in degree two, and the radial coefficients have no degree-two part. Thus the degree-two equations are invertible. These assertions follow also from the signed rows in \sref{R5}.
+
+The degree-three velocities through the $b,c,d$ rows are determined in \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} by the weight-six horizontal solve. In the undivided variables,
+\[
+\begin{aligned}
+ VP&=P R,\\
+ R&=-\tfrac32P^3-6P^2a-12Pa^2+Pk-2Pt-4Pv-2Py+3b-3c.
+\end{aligned}
+\]
+The identity obtained on the chart $P=1$ extends by homogeneity and the domain property. Define
+\[
+                    W=V-RD,\qquad WP=0 .
+\]
+The following two exact identities will drive the argument.
+\[
+       WT=P\,B_*,\qquad
+       [U,W]=-6a W+ Q D,\qquad Q=6Wa-2B_* .                  \tag{J.16}\label{e:O12}
+\]
+For the first one direct substitution gives
+\[
+\begin{aligned}
+4 B_*={}&-9P^2 k-7P^2t+2P^2 y-16Pb+8Pd\\
+        &+6k^2+8kt+2ky+2t^2+2ty .
+\end{aligned}
+\]
+All these are regular identities on $C$. In particular $W$ preserves the reduced components of $P=0$, and there it fixes $T$. The motion $W$ has degree three. It is used below after normalizing a nonzero homogeneous constant of its motion.
+
+\subsubsection{The bracket before taking the section}\label{s:R5}
+For the projected bracket write $[H,G]=\alpha H+\beta G$ modulo multiples of $D$, and put $[D,H]=\gamma H+\delta G$ modulo $D$. The needed coefficients are
+\[
+\begin{aligned}
+ &\alpha_1=-P,\quad\beta_1=-P-6a,\quad
+   \gamma_0=\delta_0=1,\\
+ &\gamma_2=\tfrac34P^2+3Pa+6a^2+2v-y/2,\qquad
+   \alpha_3+P\gamma_2+R=0 .
+\end{aligned}
+\]
+Here subscripts on scalar coefficients are their weights. The two brackets give, modulo radial fields,
+\[
+      2H_3\equiv V+\gamma_2 U,\qquad
+      [U,V]-3P H_3\equiv -P H_3+\alpha_3 U+\beta_1V .
+\]
+The second equation uses $[H_3,PD]\equiv-3PH_3$. Substitution and $[U,RD]\equiv-RU$ give $[U,W]\equiv-6aW$. Apply the identity to $P$ before restricting to its zero set. Since $-W(UP)=P(6Wa-2B_*)$, cancellation in the domain gives \eqref{e:O12}.
+
+\sub{Recovering the signs}
+Write $F^{\rm raw}=F+\lambda_F E+\mu_F Z$ for the unprojected horizontal fields, with $E$ length and $Z$ the constant phase of \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}}. For the raw field $N=\ii e_3$ use $N=-D+\lambda_N E+\mu_N Z$. Correct slots $0,8$ of the record to zero. If $C_{ij}^k$ are the unprojected bracket coefficients in the basis $(H^{\rm raw},G^{\rm raw},N)$, numbered from zero, then
+\[
+\begin{aligned}
+ \alpha&=C_{01}^0+\lambda_G-\mu_G,\quad
+ \beta=C_{01}^1-\lambda_H-\mu_H,\\
+ \gamma&=C_{02}^0+\lambda_N-\mu_N .
+\end{aligned}
+\]
+These follow from the length and phase characters in \sref{M2}. The program recomputes them from the frame cross products and the recorded columns, keeping both phase corrections.
+
+\subsection{A closed system on the divisor}\label{s:R6}
+Work in the function field of any reduced component of $P=0$. The derivation $W$ descends there. Put
+\[
+ S=b-c,\qquad J=y+2k+T,\qquad \ell=UT .
+\]
+The letters are local to this proof. In particular $J$ does not denote the pressure of the original frame. On the divisor we have
+\[
+\begin{aligned}
+ \ell&=2(-5S+4Ta-12a^3-4ak-4av+ay+2d),\\
+ WT&=0,\qquad W(2k-3T)=-4S(2k-3T),\qquad WJ=-6SJ,\\
+ Wa&=(JT+2k^2-2T^2)/4,\qquad W\ell=6T(T^2-k^2),\\
+ 2WS&=T^2J-8S^2-3S\ell+6Tk^2-6T^2k-2T^3 .
+\end{aligned}                                                     \tag{J.17}\label{e:O13}
+\]
+To derive these rows use \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} velocities for $U,W$ through $d$. For the $S$ row subtract $f_6/16$ from $Wb-Wc$, where $f_6,f_7$ are the two \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} equations. For $\ell$ one can also use \eqref{e:O12} on $T$. All coefficients are checked directly in the accompanying program.
+
+\sub{Other identities used below}
+We use four polynomial identities in the following order.
+\[
+ F_0=f_6,\quad F_1=f_7,\quad F_2=U f_6,\quad
+ F_3= U(W(c-b))-W(U(c-b))+6aW(c-b)-3Q(c-b).
+\]
+All vanish on the entire cone. The last is \eqref{e:O12}. The $m$ terms in $U(c-b)$ cancel and $z$ is absent, so this test needs neither $Wm$ nor $Wz$. When a derivative by $U$ of a relation is used, we take it on the whole cone \emph{before} substituting values on the divisor.
+
+First we exclude $T\ne0$. Then \eqref{e:O13} will give a second reduction even on $T=0$.
+
+\subsubsection{The moving scale}\label{s:R7}
+Where $T\ne0$, normalize $T=1$ using a finite choice of scale. The resulting algebraic set has dimension at most $n-2\le2$. Indeed $P$ is nonzero in the domain and scaling acts nontrivially on $T$. The section is preserved by $W$ since $WT=0$ on the divisor. Work on a reduced irreducible component. Write a prime for $W$.
+
+Let $I=2k-3$. If $I,J$ are both nonzero then $J^2/I^3$ is a first integral. When either $I$ or $J$ is nonzero and $S\ne0$, take a finite extension and write
+\[
+           I=i q^2,\qquad J=j q^3,\qquad q'=-2Sq .
+\]
+For example take $q^2=I$ when possible and otherwise take $q^3=J$. The elements $i,j$ are constants of the derivation. Equation \eqref{e:O13} gives
+\[
+\begin{aligned}
+ S'&=-4S^2-\tfrac32 S\ell+\tfrac12(J+6k^2-6k-2),\\
+ \ell'&=6(1-k^2),\qquad k=(3+i q^2)/2 .
+\end{aligned}                                                       \tag{J.18}\label{e:O14}
+\]
+We show that the three entries $q,S,\ell$ must be algebraically independent over the constants. This is impossible in the available dimension.
+
+\sub{The field of constants}
+Take the algebraic closure of the constants in an algebraic closure of the ambient function field. In characteristic zero the derivation extends uniquely over algebraic extensions and kills this coefficient field. This permits $i,j$ to vary between trajectories. The transcendence degree over that field is at most two and $q$ is transcendental over it since $q'\ne0$.
+
+We prove the needed independence using the same slice $q=0$. This argument uses a divisor in the auxiliary polynomial system. It does not require the physical solution to reach that divisor.
+
+\subsubsection{Why no algebraic curve can carry the scale}\label{s:R8}
+Suppose first that $S,\ell$ are algebraic over the field of rational functions in $q$. Take a place above $q=0$ and use Puiseux orders in $q$. Formal Laurent expansions after adjoining a root of $q$ suffice. Denote $q\,\dd/\dd q$ by $\partial$. The equations give
+\[
+ \partial S=2S+\tfrac34\ell-\frac{J+6k^2-6k-2}{4S},
+ \qquad
+ \partial\ell=-\frac{3(1-k^2)}{S}.
+\]
+The constant terms of $J+6k^2-6k-2$ and $-3(1-k^2)$ are $5/2$ and $15/4$, respectively.
+
+\sub{Three possible orders}
+If $S$ has a pole, the second equation makes $\ell$ regular. Dividing the first by $S$ gives $\ordd_q S=2$, impossible for a pole.
+
+If $S$ is a unit, the second equation gives a nonzero constant term in $\partial\ell$. An Euler derivative on Puiseux series has zero constant term.
+
+If $S$ has a zero, the second equation forces $\ell$ to have a pole of the same order. Multiply the first equation by $S$ and take constant terms. It gives
+\[
+                 (S\ell)(0)=5/6 .
+\]
+Dividing the second equation by $\ell$ now yields
+\[
+                   \ordd_q\ell=(15/4)/(5/6)=9/2 ,
+\]
+again impossible for a pole. Thus a one-dimensional algebraic image is excluded.
+
+\sub{The surface problem}
+The same computation cannot be applied by choosing an arbitrary curve in a surface. Such a curve need not be invariant. We instead use the defining polynomial of the entire surface and the Riccati motion induced on $q=0$.
+
+\subsection{The Riccati motion excludes surfaces}\label{s:R9}
+Suppose the image of $q,S,\ell$ has dimension two over the constants. Its prime ideal is generated by one irreducible polynomial $F$. Let $D_*$ be the polynomial derivation of \eqref{e:O14}, including $q'=-2Sq$. Then $D_* F=K F$ for a polynomial $K$ of degree at most one in $(S,\ell)$, by comparing degrees. Since $q$ moves, $F$ is not a multiple of $q$.
+
+\sub{No invariant curve in the plane at zero}
+The specialized field is
+\[
+ D_0=\left(-4S^2-\tfrac32 S\ell+\tfrac54\right)\partial_S
+                            -\tfrac{15}{2}\partial_\ell .
+\]
+An invariant irreducible plane curve would give an algebraic solution of
+\[
+              \frac{\dd S}{\dd\ell}=\frac8{15}S^2+\frac15\ell S-\frac16 .
+\]
+There is no such solution. At each finite pole, leading orders give a simple pole in $\ell-\ell_0$ with coefficient $-15/8$. At infinity the only two balances are
+\[
+ S=\frac{5}{6\ell}+o(\ell^{-1})\quad\text{or}\quad
+ S=-\frac38\ell+\frac{25}{24\ell}+o(\ell^{-1}).
+\]
+Indeed growth faster than linear is excluded by the square. For linear growth cancel the quadratic terms and substitute $S=-3\ell/8+B$. The equation for $B=o(\ell)$ forces the stated term of order $-1$. For sublinear growth the constant must balance $\ell S/5$.
+
+On the completed algebraic curve every residue of $S\,\dd\ell$ at a pole is negative rational, with ramification multiplying the displayed values. At infinity the linear term is exact and the reciprocal term contributes with a minus sign. There is at least one such pole. This contradicts the residue theorem. Equivalently the calculation can be made over a finitely generated field of definition embedded in $\CC$.
+
+Thus $F(0,S,\ell)$ is a nonzero constant. Otherwise one of its irreducible factors would give an invariant curve.
+
+\subsubsection{A surface cannot avoid the plane either}\label{s:R10}
+A hypersurface might have no affine points at $q=0$. This is precisely the possibility $F(0,S,\ell)=\mathrm{constant}\ne0$ left in \sref{R9}. Divide $F$ by the unit $F(q,0,0)$ in formal series in $q$. Its new cofactor is still at most linear in $S,\ell$, since $D_*q=-2Sq$. Its constant coefficient in $q$ is zero.
+
+If the normalized series has a first nonconstant term, write it as $1+q^r B(S,\ell)+\cdots$, $r>0$, with $B$ of positive degree $h$. Then
+\[
+                         (D_0-2rS)B=K_r
+\]
+where $K_r$ has degree at most one. In degree $h+1$ the equation requires
+\[
+             \left((4S+\tfrac32\ell)\partial_S+2r\right)B_h=0 .
+\]
+In coordinates $S+3\ell/8,\ell$ the eigenvalues are $4j+2r>0$. This is impossible. So $F$ depends on $q$ alone, contradicting the motion of $q$.
+
+\sub{The resulting reduction}
+This proves the independence in \eqref{e:O14}. In particular the three variables of the moving system cannot fit onto \emph{any} invariant algebraic curve or surface. We are left with only
+\[
+ \begin{array}{ll}
+ I=J=0 &\text{with }k=3/2,\\
+ S=0   &\text{with }J=-6k^2+6k+2 .
+ \end{array}
+\]
+There is no assumption on the value of the first integral $J^2/I^3$, and the cases with just one nonzero rate variable were included.
+
+These remaining loci have no moving $q$. The next calculations use the other readings to show that even there $T=1$ is impossible.
+
+\subsection{\texorpdfstring{The constant scales when $T=1$}{The constant scales when T=1}}\label{s:R11}
+We give the finite reductions with their row choices. This also specifies the calculation without printing the full \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} fields. Use the order of $F_i$ in \sref{R6}. In all rows set $P=0$, $t=1-k$, $y=J-2k-1$, $b=S+c$ and solve the first equation of \eqref{e:O13} for $d$ with coefficient four. The equations remain polynomial. Then solve $F_0=0$ for $z$ with coefficient $8/3$, and introduce
+\[
+                       x=Wv,\qquad q_0=m-2v^2 .
+\]
+The coefficient of $c$ in $Wv$ is four. Write $c=c_*(x,\ldots)$ for this solve. Let $F,G_*,B$ denote the substituted $F_1,F_2,F_3$ respectively. For $Wx$ use
+\[
+             Wx=4\left(Wc-\sum_{u\ne x}
+                       \frac{\partial c_*}{\partial u}\,Wu\right).      \tag{J.19}\label{e:O15}
+\]
+The sum uses $a,k,v,J,S,\ell$. The coefficient of $q_0$ in \eqref{e:O15} is $2(J-8)$. The factor four restores the change of coordinate from $c$ to $x$.
+
+\sub{The first locus, $I=J=0$}
+Here $k=3/2$ and
+\[
+    W\ell=-15/2,\quad WS=-4S^2-3S\ell/2+5/4,\quad
+    \alpha=a+\ell/12,\quad W\alpha=0 .
+\]
+The Riccati argument of \sref{R9} proves that $S,\ell$ are algebraically independent over the constants. In particular $S\ne0$. Substitute $a=\alpha-\ell/12$.
+
+The combination $p_1=-(G_*+16B)/(384S)$ is monic linear in $q_0$. Adding $16p_1$ to \eqref{e:O15} removes $q_0$ and leaves an affine function of $v,x$. Also $u$, the reduced numerator of $F-F_{q_0}p_1$, is affine in $v,x$. We may thus test $u=Wu=0$ as two linear equations.
+
+\subsubsection{Two linear rows and a translation}\label{s:R12}
+For the preceding two rows let $\delta$ be their determinant and $N_v,N_x$ their Cramer numerators. In forming $Wu$ clear its denominator, a constant times a power of $S$. Treating the following polynomials as polynomials in $S,\ell$ with coefficients in $\mathbb Q[\alpha]$, the checks give Table~\ref{tab:calcJ1210}.
+\readmark{tab:calcJ1210}\begin{dataresult}{calcJ1210}{Degrees and coefficient gcds over the stated polynomial ring.}
+\[
+\begin{array}{c|cc}
+ &\text{total degree}&\text{coefficient gcd up to units}\\ \hline
+ \delta&6&1\\
+ (W N_v)\delta-N_v W\delta-N_x\delta&14&1 .
+\end{array}
+\]
+\end{dataresult}
+The first row is nonzero for every constant $\alpha$ by independence of $S,\ell$. The second must vanish because $Wv=x$, contradicting the same independence. This excludes the first locus.
+
+\sub{The second locus, $S=0$}
+Now $k$ is constant for $W$ and $J=-6k^2+6k+2$. One gets
+\[
+\begin{aligned}
+  Wa&=-k(2k-3)/2,\qquad W\ell=6(1-k^2),\\
+  G_*+16B&=96(x-X_*),\quad X_*=3a(k^2-k-1)-3k\ell/4 .
+\end{aligned}
+\]
+Substitute $x=X_*$. Put $g=(Wx)-W X_*$ using \eqref{e:O15}, and $\Delta=k^2-k+1$. The $q_0$ coefficient of $g$ is $-12\Delta$.
+
+Eliminate $q_0$ from $F$ using $f=F-F_{q_0}g/g_{q_0}$. This is valid even at $\Delta=0$, since $F_{q_0}=4(12a+\ell)\Delta$ and the multiplier is polynomial. In particular
+\[
+                 Wf=2k(k-1)(k^2-k+3)=0 .
+\]
+This already rules out $\Delta=0$. Hence one can use $h=G_*-(G_*)_{q_0}g/g_{q_0}$ with no exceptional root lost.
+
+\subsubsection{Only two constant values need testing}\label{s:R13}
+The expression $\Delta h$ is cubic or lower along the motion with $Wv=X_*$. Direct evaluation gives
+\[
+ W^3(\Delta h)=-288k(k-1)B_{10}(k),
+\]
+where
+\[
+\begin{aligned}
+ B_{10}={}&42k^{10}-138k^9+338k^8-359k^7+231k^6+303k^5\\
+          &-1390k^4+1878k^3-1277k^2+577k-183 .
+\end{aligned}
+\]
+The monic gcd with $Wf$ is $k(k-1)$.
+
+\sub{At $k=0$}
+Now $f=10a$, so $a=0$. We have $W\ell=6$ and $h=64\ell(13v+9)/3$. Thus $v=-9/13$. The equation $g=0$ and the previous solves give
+\[
+        b=c=0,\quad d=\ell/4,\quad m=571/338,\quad z=1/2.
+\]
+The whole-cone identity $U f_7=0$ takes the value $-(39\ell^2+1478)/13$. This is impossible since $W\ell=6$.
+
+\sub{At $k=1$}
+Now $f=-3\ell$ and $Wa=1/2$, so $\ell=0$ and $a$ is nonconstant. Write $\alpha=v+3a^2$. Then $W\alpha=0$ and $h=-64a(2\alpha-1)$. Thus $\alpha=1/2$. Substitution into $U f_7$ gives $-98$, again impossible.
+
+This closes the constant scales. We have proved
+\[
+                           P=0\quad\Longrightarrow\quad T=0 .
+\]
+Only a set-theoretic implication has been used. In particular the weight-one pressure may have zeros of order greater than one, and no application of $U$ to the reduced divisor has yet been justified.
+
+\subsection{A repeated pressure zero}\label{s:R14}
+Return to $P=T=0$. Set $t=-k,\ y=J-2k,\ b=S+c$ and eliminate $d$ by \eqref{e:O13}. Then
+\[
+\begin{aligned}
+ W\ell&=0,\quad WS=-S(8S+3\ell)/2,\quad Wk=-4Sk,\quad WJ=-6SJ,\\
+ Wa&=k^2/2,\qquad Wv=2Sk-J\ell/8 .
+\end{aligned}                                                        \tag{J.20}\label{e:O16}
+\]
+Retain the $F_i$ after only these substitutions. The combination
+\[
+\begin{aligned}
+ F&=(F_2+16F_3+12aF_0)/24\\
+  &=-8JSv+56S^2a+48Sa^2k+96Sa^2v+12Sa\ell\\
+  &\quad+8Sk^2+32Skv-16Sm+32Sv^2-3k^2\ell
+\end{aligned}
+\]
+has no $z$. Another useful identity is
+\[
+       F_1+3aF_0/4-3F/2
+                 =-\ell(J^2-2Jk+8Sa+8k^2+2z)/6 .                  \tag{J.21}\label{e:O17}
+\]
+These identities retain the extra bracket in \sref{R6}.
+
+\sub{Excluding $S\ne0$}
+If $S\ne0$ then $4S+\ell\ne0$. Otherwise \eqref{e:O16} would require $8S+3\ell=0$ too. Solve $F=0$ for $m$, with coefficient $-16S$, then $F_0=0$ for $c=c_*$ with coefficient $-16(4S+\ell)$. Use $Wc+F_0/32$ for the velocity of $c$, which removes $m$. Form the polynomial
+\[
+             B=96S(4S+\ell)^2\big(W(c_*)-(Wc)|_{c=c_*}\big),
+\]
+where the second velocity uses the indicated correction. Here $W(c_*)$ uses \eqref{e:O16} alone. Necessarily $B=0$.
+
+\subsubsection{The logarithm and the quartic}\label{s:R15}
+The polynomial $B$ is at most quadratic in $a$ and affine in $v$, with no $av$ or $a^2v$ term. The terms we need are
+\[
+\begin{aligned}
+ {}[a^2]B&=2304S^2 k^2(2S+\ell),\\
+ B|_{k=0}&=S^2(3072S^3-1344S^2\ell-1488S\ell^2-252\ell^3).
+\end{aligned}
+\]
+
+\sub{If $\ell\ne0$}
+Normalize $\ell=1$ by scaling. A constant nonzero $S$ would be $-3/8$ and would force $k=0$. The second row gives $-405/64$ there. Otherwise take $S$ as independent variable. Formula \eqref{e:O16} gives $k=i(8S+3)$ and $J=j(8S+3)^{3/2}$ for constants $i,j$ in a finite extension. If $k=0$, the second row again contradicts $B=0$.
+
+For $i\ne0$ we have $\dd a/\dd S=-i^2(8S+3)/S$. Hence $a$ is transcendental over the algebraic functions of $S$, since an exact algebraic differential cannot have a nonzero residue. But $\dd v/\dd S$ is algebraic by \eqref{e:O16}. This rules out $B=0$. Indeed if the $v$ coefficient vanishes we already have a quadratic contradiction. Otherwise $v=Aa^2+Ca+D_0$ with algebraic coefficients and $A\ne0$. Differentiate in $S$. The two top coefficients give $A'=0$ and $C'=-2A a'$, again impossible by the residue.
+
+\sub{If $\ell=0$}
+Write $S=r^2$. Now $Wr=-2r^3$, and \eqref{e:O16} integrates to
+\[
+          k=i r^2,\quad J=j r^3,\quad a=A-i^2r^2/8,\quad v=C-ir^2/2 .
+\]
+The letters $i,j,A,C$ are constants of motion. Substitution into $-192 B/(96S(4S)^2r^4)$ gives a polynomial in $r$ with fourth coefficient $27i^6$ and constant coefficient $-384$ when $i=0$. Since $r$ moves this is impossible. Thus $S=0$.
+
+\subsection{\texorpdfstring{Two translations at $S=0$}{Two translations at S=0}}\label{s:R16}
+Suppose $\ell\ne0$ and scale it to one. Now $F=-3k^2$ forces $k=0$. Thus $J$ and $a$ are constant under $W$ and $Wv=-J/8$. Solve $F_0=0$ for $c$ and \eqref{e:O17} for $z$ to obtain
+\[
+     6c=-J^2v+12Ja^2v-2Jm+4Jv^2+18a^3+6av,\qquad
+     z=-J^2/2.
+\]
+The velocity is $Wc=-Ja/8$ using $Wc+F_0/32$.
+
+\sub{If $J\ne0$}
+The quantity $q_0=c-av$ is constant. Solve the displayed equation for $m$ and insert in $F_2$. As a polynomial in the moving $v$ the result has derivative
+\[
+        (256J/3)\left(q_0-(-8Ja+96a^3+17)/32\right) .
+\]
+Hence $q_0$ is prescribed. For $C_0=23J^3+192J^2a^2-1092Ja+1173$ the two rows at this value are
+\[
+                 F_2=-C_0/(3J),\qquad U f_7=(2a C_0+9J^2)/(8J).
+\]
+They cannot both vanish.
+
+\sub{If $J=0$}
+The row $F_2=-8(48a^2v+3a-8m+16v^2)$ gives $m$. The next row $U^2 f_6$ becomes $80(99a^2+26v)/3$. Substituting the resulting $v$ gives $U^2 f_7=-3$. This rules out $\ell\ne0$.
+
+We still allow nonzero $k$ when $\ell=0$. Although $W$ then fixes $k$, the $a$ equation in \eqref{e:O16} will test the entire translation. No independent assumption on the order of $P$ enters either test.
+
+\subsubsection{The last moving entry and the free base}\label{s:R17}
+For $S=\ell=0$, suppose $k\ne0$ and scale $k=1$. Then $Wa=1/2,\ Wv=WJ=0$. Integration of the $c$ row gives
+\[
+                c=\alpha+3a^3+a(-J/4+v+3/2),\qquad W\alpha=0 .
+\]
+At $J=0$ we have $F_0=32(3a^2+v)$, impossible. Otherwise solve $F_0$ for $m$ with coefficient $-16J/3$. In $-3JF_2/32$ the coefficient of $a^3$ is $72J(J+4)$. At $J=-4$ the coefficient of $a$ is $-144$. Thus $k=0$ as well.
+
+\sub{The remaining two deviations}
+We have $P=t=k=0,\ b=c,\ d=6a^3+2av-ay/2$. Put
+\[
+     r=-yv+12a^2v-2m+4v^2,\qquad B=ya-12a^3-4av+4c.
+\]
+The rows $f_6$ and $U f_6$ are
+\[
+       8ry/3,\qquad
+       -\tfrac83\big(By(y-24a^2-8v)+16Br-24ary\big).
+\]
+If $r\ne0$, these give $y=B=0$. Then $U f_7=-8rz/3$ forces $z=0$, and $U^2 f_6=-1280r^2/3$ is impossible.
+
+If $r=0$ and $B\ne0$, use $U^2 f_6$ on the two alternatives for $y$. Its values are respectively
+\[
+     -1280B^2(3a^2+v)/3\quad(y=0),\qquad
+       256B^2(3a^2+v)\quad(y=24a^2+8v).
+\]
+Consequently $v=-3a^2,\ y=0$. Here $U^3 f_6=-768 B^3$, again impossible. This proves $r=B=0$ and hence \eqref{e:O11} with both base parameters free.
+
+\subsubsection{Division now becomes legitimate}\label{s:R18}
+Denote by $\mathcal B$ the graph of \eqref{e:O11} with $P=0$. The seven equations defining the graph vanish identically under $U$ after restriction to it, as checked by direct substitution. On $\mathcal B$,
+\[
+          Uy=Uz=0,\qquad Ua=-2(2a^2+v),\qquad
+          Uv=12a(2a^2+v).
+\]
+Thus $v+3a^2$ is conserved and
+\[
+                        Ua=2(a^2-(v+3a^2)).
+\]
+The inverse image of the graph has the same support as $P=0$ in $C$. Pull back its ideal. It is $U$-stable, so its radical and the minimal primes of the radical are $U$-stable in characteristic zero. This establishes the claimed invariance.
+
+\sub{A regular degree-one function}
+The cone is normal. Indeed its vertex completion is normal by the normal slice and excellence. Normality descends to the local ring by faithful flatness. A nonempty nonnormal locus would be closed and scaling invariant, hence would contain the vertex.
+
+At the generic point of any prime dividing $P$, write $P=u_0 s^e$ in its discrete valuation ring. The derivation $U$ preserves $(s)$ by the preceding invariance. Therefore $UP/P=Uu_0/u_0+e\,Us/s$ is regular even when $e>1$. At other primes regularity is immediate. Normality now gives a regular function on all of $C$,
+\[
+             \boxed{\chi=T/P=\tfrac12(UP/P+6a+P).}
+\]
+It has degree one and $W\chi=B_*$ by \eqref{e:O12}. This conclusion requires more than the set-theoretic implication $P=0\Rightarrow T=0$. The tangency supplies the multiplicities.
+
+The quotient need not be a linear polynomial in $a,P$. The positive graded algebra of $C$ can have further generators on the finite normalization.
+
+\subsection{From graded data to the recorded family}\label{s:R19}
+For a complex point of $C$ set each homogeneous function of weight $j$ equal to its value times $h^j$, allowing a common root of $h$. This defines a formal ray in the completed slice. Denote by $A=2x_2$, $Y=S_{17}$, and $w=S_{23}$ its actual series in the signed state of \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}}, and set $Z=4(S_{13}-1)$. Thus $Y$ begins at $-2$ and $w$ at $-8$. The letters $Y,Z$ here denote actual parameters, separate from the homogeneous base readings.
+
+The comparison family $\TT(A,1,Z,Y,w)$ of \sref{M3}, in the same slot conventions, is
+\[
+\begin{aligned}
+ X&=(1/2,-1/2,A/2,-1/2,-1/2,A/2,A,A,1),\\
+ q&=((Z-6A^2)/8,-b_0,A/2,-b_0,b_0,-A/2,A,-A,Y),\\
+ r&=((Z-6A^2)/4,2+Z-Y,2+Z-Y,A(Y-1),A(Y-1)),\\
+ b_0&=1+Z/4 .
+\end{aligned}
+\]
+Use $w$ freely. On every ray in $P=0$, \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} expansion agrees with this graph through weight five by substitution of \eqref{e:O11}. In particular
+\[
+                     [A]_1=2a,\qquad [Z]_2=8(v+3a^2).
+\]
+
+\sub{Why this is enough}
+Apply the relative uniqueness argument of \sref{O12}. The difference ideal from $\TT$ is preserved by $D$ with arbitrary base, and the sixteen constraints vanish on the graph. A first departure of weight $j>5$ would solve the homogeneous normal equation in the quotient by the family tangents, inside the invariant linear kernel. Its allowed rates are among $1,2,3,4,5$ by \sref{N8}. Indeed the two family tangents are invariant inside the kernel, so taking their quotient creates no new rate. This proves membership in every weight. In particular no convergence of a putative frame series is required.
+
+\subsubsection{The dimension drops}\label{s:R20}
+Suppose neither $D$ contact occurs. We claim $[Z]_2=0$ on the whole divisor. Otherwise take a ray with this coefficient nonzero. On the comparison family the horizontal field after removing length is
+\[
+                   (A^2-Z/2)\partial_A
+\]
+with $Y,w,Z$ fixed. If this field is nonzero at the formal generic point, the recorded component contains the entire $A$ line at these parameters. For any polynomial of the component its restriction and all horizontal derivatives vanish there. The nonzero coefficient successively gives every ordinary $A$ derivative. The identity holds over the parameter field.
+
+Now choose $A^2=Z/2$ on the line. If the motion was already zero the original ray has this property. In either case $A$ has order one and nonzero first coefficient. Rescale to $A=1$. The new spin $s=A_{\rm old}^{-2}$ tends to infinity and the two base ratios tend to $-2,-8$. These are exactly the curved-locus hypotheses of \sref{O13}--\sref{O22}. That comparison forces both $D$ contacts, contrary to assumption.
+
+Thus $v=-3a^2$ on $P=0$. On $\TT$ we have $DZ=2(Z/4-Y/2)Z$. Its coefficient has constant term two. The zero weight-two part therefore implies $Z=0$ identically.
+
+\sub{The free section}
+Consider the intersection of the recorded component with $\TT(A,1,0,Y,w)$. For $A\ne0$ the same horizontal translation gives the full $A$ line, in particular the equilibrium point at zero. The recorded equilibrium locus is finite over $Y$ by \sref{M18}--\sref{M22}. Hence this intersection has dimension at most two.
+
+The full completed record is finite on the normalized slice. Thus the inverse image of this intersection has dimension at most two there. It contains the completed pressure divisor. Indeed every homogeneous part of each graph difference vanishes on $P=0$ by the formal ray test, and the completed radical ideal is closed. The divisor has dimension $n-1$ since $P$ is a nonzero nonunit in a domain. It follows that $n\le3$.
+\endgroup
+
+\begingroup
+\subsection{A test of a moving family at its common endpoint}\label{s:P19}
+Use \emph{only on this calculation} the weights and letters of \sref{M5}--\sref{M7}. Here $a,b$ have weight one, $d,g$ weight two, $\ell$ weight three. In particular $a$ reads the weight-one part of $x_0+x_4$ at $B$. Work on one irreducible cone at $B$ where $a$ is generically nonzero.
+
+Put $b=1$ and $j=d/a$. Restoring the weights in the $a=1$ formulas of \hyperref[unit:K]{\S\S\ref*{s:L21}--\ref*{s:M16}} gives
+\[
+\begin{aligned}
+ 4g&=-(4+3a)j-2a-7a^2,\\
+ 4\ell&=-8j-4a-4j^2-16aj+2a^2-3aj^2-7a^2j+26a^3.
+\end{aligned}
+\]
+The first row extends $j$ regularly near $a=0$. In the second row the original term $-4bd^2$ in the $a=1$ chart contributes $-4j^2$ at $b=1$. It persists in the limit. Hence
+\[
+                  a=0\quad\Longrightarrow\quad \ell=2g-g^2 .
+\]
+At $g=-2$ this gives $\ell=-8$, in agreement with the returning line. These equations do not rule out first-order twist on the germ.
+
+\sub{A moving family would be different}
+On a straight line $\TT(A,1,0,y,w)$ of \sref{O10}, scale to $A=1$. Writing $s=A_{\rm old}^{-2}$ gives entries $s,ys^2,ws^3$ in slots $8,17,23$. They have these exact weights because the projected $D_b$ of \hyperref[unit:K]{\S\S\ref*{s:L21}--\ref*{s:M16}} acts on the line by $s\partial_s$, by the horizontal formula in \sref{M3}. Thus the direction has $b=1,a=0,g=y,\ell=w$.
+
+An algebraic curve of such directions with varying $y$ cannot lie on this one cone with $a$ generically nonzero. Taking $A=0$ gives equilibrium readings, so $w=2y-y^2$ would contradict the pole bound in \sref{M22}.
+\endgroup
+
+\begingroup
+\providecommand{\kk}{\mathsf{k}}
+\providecommand{\RRR}{\mathfrak r}
+\subsubsection{What three dimensions would force}\label{s:R21}
+Suppose $n=3$ and both $D$ contacts are absent. The pressure divisor has dimension two. Its image in the completed record also has dimension two, by finiteness. Thus a two-dimensional component of the straight intersection in \sref{R20} passes through the mark. Indeed completion preserves the local dimension, and the intersection has dimension at most two already before completion.
+
+On that component a general point has $A\ne0$, since the zero section has dimension at most one. The full $A$ line is present over each such point. Taking the closure gives
+\[
+     \boxed{\{\TT(A,1,0,Y,w): A\in\CC,\ (Y,w)\in\Gamma\}}
+\]
+in the recorded component for an irreducible equilibrium curve $\Gamma$ through $(-2,-8)$. Here $Y$ varies by finiteness. In particular an entire family returns to $B$.
+
+\sub{The twist at the other end}
+Use the chart of \hyperref[unit:K]{\S\S\ref*{s:L21}--\ref*{s:M16}} at $B$. Scaling to $A=1$ gives entries $s,Ys^2,ws^3$ in slots $8,17,23$ with $s=A_{\rm old}^{-2}$. As $s$ tends to zero these lines reach $B$. They belong as a family to at least one incoming formal branch. Indeed substitution of the generic pair on $\Gamma$ gives a map from the completed local ring to $\CC(\Gamma)[[s]]$. Its prime kernel contains a minimal prime. A branch of the finite normalization above it can be used.
+
+The projected $D_b$ acts on this family by $s\partial_s$ (\sref{M3} and \sref{P19}). Hence in the homogeneous readings $a_B,b_B,g_B,\ell_B$ of \sref{M5}--\sref{M7} the directions are
+\[
+                 a_B=0,\qquad b_B=1,\quad g_B=Y,\quad\ell_B=w.
+\]
+If the weight-one twist $a_B$ were nonzero in that branch, \sref{P19} gives $\ell_B=2g_B-g_B^2$ at $a_B=0,b_B=1$. This is impossible on $\Gamma$. At a pole of $Y$ of order $e$, it gives order $2e$ for $w$ whereas \sref{M22} bounds it by $3e/2$.
+
+Thus \emph{some incoming cone at $B$ has identically zero weight-one twist}. This leaves higher twist coefficients and other branches open.
+\endgroup
+
+
+
+\subsection*{The two residual dimensions}\label{unit:P}\addcontentsline{toc}{subsection}{The two residual dimensions}
+
+Return first to the end $B$ in Figure~\ref{fig:returnfan}. A moving surface supplies a curve of directions there. Its generic transverse order must work for both motions, even when a leading coefficient vanishes. Once this possibility is eliminated, return to the other end as in Figure~\ref{fig:proportional}. There the motions on a projective curve have only one direction in which to move.
+
+
+At the positive end we know the weights. At the other end of the straight returns we can see every member of the family at once. Which end should we use?
+
+The bound in \hyperref[unit:O]{\S\S\ref*{s:Q3}--\ref*{s:P19}} leaves sliced dimensions two and three to exclude. At a positive lift of $A_0(-2)$ the sliced dimension is at most one. The branch count then forces the last contact $A_0(0)$.
+
+\noindent\emph{In this calculation.} $g$ measures a direction at $B$. Back at the positive end $P=1$ is the pressure chart and $X$ denotes a curve derivation. The component of p.~\pageref{guide:contact} has sliced dimension $n\ge2$.
+\par\noindent\emph{Inputs.} {\hyperref[unit:O]{\S\S\ref*{s:Q3}--\ref*{s:P19}} and the two contractions of \appFull{I} and \appFull{J}.}
+
+\begingroup
+\providecommand{\kk}{\mathsf{k}}
+\providecommand{\RRR}{\mathfrak r}
+\providecommand{\tens}{\mathcal T}
+\subsection{Directions at the common endpoint}\label{s:S3}
+The dimension here is still the dimension of the incoming slice. A common endpoint of several comparison lines does not bound it. What matters is whether a transverse direction can satisfy both motions with the same order along the family of directions. Keep the parameter of that family throughout the transport.
+
+Suppose now that $n=3$. By \sref{R21} the component contains the entire surface of straight returns. Its lines all arrive at the same point. A general direction of this surface in the projective cone at that point has codimension one. On a normalized branch we may therefore use one order for both motions. Write $\Gamma$ for the curve of directions. The pole bound of \sref{M22} excludes $w=-2Y^2$ and $w=2Y-Y^2$ identically there.
+For the signed record divide slots $1,2,3,6,9,13,14,16,17,19,21$ by $\ii$ as in \hyperref[unit:K]{\S\S\ref*{s:L21}--\ref*{s:M16}}. The first block of nine slots is the connection matrix in row order before this change. The twist is $-(S_0+S_4)$. Use $S_0=S_2=1/2$ at $\bbt$ to slice out length $E$ and constant phase $Z$. Bars denote projection along them. By \sref{M4}--\sref{M6},
+\[
+ D_b=-\tfrac12\overline{(e_1+\ii e_2)}
+\]
+is the Euler field on a positive cone. Use $S^{[r]}$ for the weight-$r$ column. In \hyperref[unit:K]{\S\S\ref*{s:L21}--\ref*{s:M16}} notation the free entries are given in Table~\ref{tab:calcJ1500}.
+\readmark{tab:calcJ1500}\begin{dataresult}{calcJ1500}{Free readings in the graded columns.}
+\[
+\begin{array}{c|l|l}
+r&\text{readings}&\text{names}\\\hline
+1&t,s,q_1 &a,b,c\\
+2&j_*,p_*,s,y,q_1 &d,e,f,g,h\\
+3&t,j_*,s,w &i,j,k,\ell\\
+4&t,j_* &m,n_*\\
+5&t&o
+\end{array}
+\]
+\end{dataresult}
+Here $t=S_0+S_4$, $(s,y,w,q_1)=(S_8,S_{17},S_{23},S_{10})$, and
+\[
+                j_*,p_*=2S_5-S_7\mp(2S_2-S_6)
+\]
+with the minus sign first. The letter $i$ is a reading. We reserve $\ii$ for the imaginary unit. The letter $n_*$ labels a coefficient.
+
+\sub{Which branch?}
+Take the incoming branch supplied by \sref{R21}. Its cone has $a=0$ identically. Indeed if $a$ were generically nonzero, \sref{P19} would give $\ell=2g-g^2$ at $a=0,b=1$, impossible for our moving family. This conclusion concerns the weight-one part alone. The higher twist readings $i,m,o$ have to be tested.
+
+\subsubsection{A curve on a surface}\label{s:S4}
+Take $b=1$ in the normalized cone. This gives a normal surface, taking an irreducible component if necessary. One can split off scale on $b\ne0$ after an étale root of $b$ to clear the weights. The cone has dimension three, and its recorded image is generated in weights one through five by \hyperref[unit:K]{\S\S\ref*{s:L21}--\ref*{s:M16}}. The normalization is finite over that image. In particular no unrecorded curve can lie over a point of the chart.
+
+By the low relations of \sref{M7}, $d=0$ and $f=2(1+c)$. Set
+\[
+ x=1+c,\qquad \beta=h-2x(x-1),\qquad
+ F=2k-8x^2-4\beta+e,\qquad p=F+\tfrac45\beta x .
+\]
+These are local coordinates in the ambient list of readings. No independence in the actual ring is assumed. In particular $p$ differs from the $p_*$ in \sref{S3}.
+
+The returning directions have
+\[
+ x=\beta=F=e=i=j=m=n_*=o=0,\qquad
+                       (g,\ell)=(Y,w).
+\]
+Choose a curve above this family. At its generic point the local ring of the surface is a discrete valuation ring. Write $\nu$ for its order and use $+\infty$ for the order of zero. A subscript $0$ or a bar on a scalar ratio below denotes residue when the distinction is necessary. In the residue field $g$ is nonconstant and
+\[
+ K=g+2,\qquad V=2g^2+\ell,\qquad \Delta=g^2-2g+\ell
+\]
+are nonzero by the pole bound. We also use these letters for the corresponding units before restriction.
+
+The proof works on this one discrete valuation ring. Its residue field is a finite extension of $\CC(g)$. All vanishing orders refer to functions there, so no choice of a transverse coordinate in the original record is needed.
+
+\subsection{The first transport}\label{s:S5}
+Let $U$ be the homogeneous degree-one field constructed in \sref{M6} from $\overline{\ii e_3}$ and $\overline{e_1-\ii e_2}$. Let $M$ be its projection to $b=1$. Thus on the section
+\[
+                M=U-(Ub)D_b,\qquad Ub=-2x-g .
+\]
+The entries of $U$ needed below are determined on the first 23 slots. We never prescribe $M\ell$. The exact equations on the chart are
+\[
+\begin{aligned}
+ Mg&=V, & Mx&=gx+2x^2-6\beta,\\
+ M\beta&=2(g+x)\beta-\tfrac52p-\tfrac12i,
+   & Mi&=(3g+4x)i, 
+\end{aligned}
+\]
+\[
+\begin{aligned}
+ 15(2x-1)Mp&=252\beta^2+540\beta p+108\beta i+90pgx-45pg\\[-1pt]
+ &\quad{}+60px^2+120px+20gi-12ix^2+36ix+40i .
+\end{aligned}                                                        \tag{J.22}\label{e:P1}
+\]
+The finite calculation is specified in \sref{S7}--\sref{S9} and in the verifier.
+
+\sub{Why orders are preserved}
+At the straight directions in \sref{S4} every displayed zero reading has zero $M$ velocity. This follows from the same columns through weight six, including the velocity of $o$. Thus the ideal of those readings is stable upon taking its radical, as are the minimal primes in characteristic zero. The zero set has dimension at most one on this irreducible surface. Otherwise it would be the whole surface and the comparison of \sref{S10} would already give zero twist. Therefore the chosen curve is invariant.
+
+It follows that $\nu(Mq)\ge\nu(q)$ even on fractions. In the residue field $M$ differentiates with $Mg=V$. Its constants there are exactly $\CC$, since the field has transcendence degree one and $V\ne0$.
+
+\subsubsection{The second transport}\label{s:S6}
+Write $G=\overline{e_1-\ii e_2}$ at $\bbt$. Its parts below degree three vanish on our branch. To see this, use \sref{M6},
+\[
+ [D_b,G]=d'D_b+t\,\overline{\ii e_3}+f'G,\qquad
+ d'_0=0,\quad f'_0=3.
+\]
+Here $t$ starts at weight three, and the normal field is stationary at the origin. Equivalently use its expression through $U$ in \sref{M6}. Comparing the lowest degree first kills negative and zero degrees, then makes degrees one and two radial. Their actions on $b$ are zero, from the second and third projected columns in slot 8. Thus both vanish. In this comparison the normal field is a combination of $U,G,D_b$ with coefficients of nonnegative weight, so no negative degree of that field was presumed absent.
+
+Set $r_3=G_3 b$ on the chart. Our second transport is
+\[
+                          W=G_3-r_3D_b .
+\]
+It acts on the surface whether or not it is independent of $M$. At the straight directions $r_3=0$ and $Wg=0$.
+
+\sub{A twist term that must be kept}
+Write $R_r$ for the weight-$r$ part of the projected velocity $G S$. In slot 4, $S^{[1]}_4=S^{[2]}_4=0$ identically on the branch. Consequently
+\[
+            (R_4)_4=0,\qquad (R_6)_4=Wi+3r_3 i.                 \tag{J.23}\label{e:P2}
+\]
+In particular the second expression need not be zero. We will prove it is of strictly higher order than the terms used in our tests. This is where the geometry of a single normal order enters the algebra.
+
+\subsubsection{Reconstructing the finite calculation}\label{s:S7}
+We specify the polynomial checks from the earlier frame circuit. One can read the order argument starting in \sref{S10} and return here for the coefficients.
+
+Use \sref{M4}--\sref{M6}, the matrix $L_r$, and the two orbit corrections there. The nullity of $L_6$ is zero. In weights $1$ through $5$ take the same independent rows and the free entries of \sref{S3} as in \hyperref[unit:K]{\S\S\ref*{s:L21}--\ref*{s:M16}}. Insert the chart of \sref{S4} with $k=4x^2+F/2+2\beta-e/2$. In weight six solve on pivot rows and retain the compatibility equations. All of these are finite identities on the cone. Let $Q_5$ be the first reduced residual row at weight five and $Q_6$ the reduced row containing $o$ at weight six, normalized as in \texttt{rebuild.py}.
+
+For the $M$ velocities take, on the first 23 slots,
+\[
+                 M S^{[r]}=[U S]_{r+1}-r(Ub)S^{[r]} .
+\]
+Use the free entries to read all velocities except $M\ell$. At this stage take the following three rows:
+\[
+ Q_5,\quad M(S^{[4]}_1)-[US]_{5,1}+4(Ub)S^{[4]}_1,\quad (R_4)_4 .
+\]
+In the middle row differentiate the polynomial representative of the fourth column by the free velocities. That representative is independent of $\ell,o$. These three equations are linear in $m,n_*,e\ell$, with determinant
+\[
+                         -375(2x-1)/11767.
+\]
+Solve for $m,n_*$ and the product $e\ell$. Denote the first two expressions by $m_s,n_s$. Put $Q=3(e\ell-(e\ell)_s)/82$. After the solve $Q_6$ has coefficient one on $o$ and gives $o_s$. There is no division by $e$.
+
+\subsection{Keeping the weight-five correction}\label{s:S8}
+The degree-three field on the second column must account for the degree-four field on the first. More explicitly,
+\[
+\begin{aligned}
+ WS^{[1]}&=R_4-r_3 S^{[1]},\qquad r_3=(R_4)_8,\\
+ WS^{[2]}&=R_5-G_4S^{[1]}-2r_3 S^{[2]} .
+\end{aligned}
+\]
+The bracket in \sref{S6} gives
+\[
+           G_4S^{[1]}=d'_4 S^{[1]}+i\,U S^{[1]}+3xR_4 .
+\]
+Here the normal field in degree one is $U$ by the choice of radial correction of \hyperref[unit:K]{\S\S\ref*{s:L21}--\ref*{s:M16}}. Use slot 8 of the second-column formula, where $Wf=2Wx$, to determine $d'_4$. The independent orbit computation in \texttt{rebuild.py} checks this coefficient. Slots $10$ and $17$ now supply $W\beta,Wg$, using $W\beta=Wh-(4x-2)Wx$.
+
+\sub{Four useful combinations}
+After the substitutions let
+\[
+ N=M n_s-(Mn_*)_{\rm slots},\quad
+ O=M o_s-(Mo)_{\rm slots},\quad T=(R_6)_4.
+\]
+Neither solved expression being differentiated uses $\ell$. We have $N=Q=O=0$ and \eqref{e:P2}. Set
+\[
+\begin{aligned}
+ H={}&O-\frac{21g^2+276g-32\ell+212}{960K}N\\
+    &+\frac{41K}{960}Q+\frac{11g^2-12g+11\ell+20}{40K}T .
+\end{aligned}                                                     \tag{J.24}\label{e:P3}
+\]
+The symbol $H$ now denotes a scalar. Its linear part in $x,\beta,F,e,j,i$ vanishes. Equation \eqref{e:P3} still contains the last transport in \eqref{e:P2}. The coefficients in \eqref{e:P3} are regular at the chosen generic point.
+
+\subsubsection{The small equations}\label{s:S9}
+For this calculation expand with $g,\ell$ held as coefficients. The linear equations for $i,e,j$ have an invertible matrix. In fact
+\[
+\begin{aligned}
+ N_{\rm lin}&=\Delta i,\\
+ T_{\rm lin}|_{i=0}&=K(Ke-4F)/176,\\
+ Q_{\rm lin}|_{i=0}&=3(8F(g+1)+e(\ell-6g-4)+Kj)/82 .
+\end{aligned}                                                     \tag{J.25}\label{e:P4}
+\]
+First consider the auxiliary solve $N=Q=T=0$. A superscript $*$ denotes this solve. It is a formal power series in $x,\beta,p$, since $2x-1,K,\Delta$ are units. The true solve uses the right side of \eqref{e:P2} for $T$ and differs by multiples of that right side. These statements can be evaluated in the completed valuation ring with the \emph{actual} $g,\ell$: the only denominators needed besides constants are powers of the indicated units.
+
+\sub{The first ideal}
+Set $\mfr=(x,\beta,p)$ and
+\[
+          \If=(p^2,\beta p,x^2p,\beta^3,\beta^2 x).
+\]
+The scalar $N$ is independent of $e,j$. It gives the same $i=i^*$ in either solve, with $i\in\If$. In particular $i$ is of higher order than $\min(\nu\beta,\nu p)$ if that minimum is finite. Direct expansion gives
+\[
+\begin{aligned}
+ \Delta i\equiv {}&\tfrac{135}{2}p^2
+ -(g-4)(27\beta p+15x^2p+\tfrac{126}{5}\beta^2 x)
+                      \pmod{(\beta^3)+\mfr\If}.
+\end{aligned}                                                       \tag{J.26}\label{e:P5}
+\]
+We never need the pure cubic coefficient. On \sref{S13} we explain the finite support checks in detail.
+
+\subsubsection{When there is no departure}\label{s:S10}
+We first dispose of the identically vanishing possibilities. If $\beta=p=0$ then $i=0$ by $N$. Thus $T=0$ by \eqref{e:P2} and the other two equations have the unique small solution $e=j=0$. This follows by substitution with arbitrary $x$ and \eqref{e:P4}. The solved $m,n_*,o$ also vanish. If $x=0$ identically then $\beta=0$ by $Mx$, and $5p+i=0$ by $M\beta$. Since $i$ is divisible by $p^2$ here, $p=0$ as well. In fact $\beta=0$ alone suffices, by $i\in(p^2,x^2p)$ in that case.
+
+\sub{Comparison in every weight}
+In the zero-departure case the entries agree through weight five with
+\[
+ \tens(1,s,-4xs,g s^2,\ell s^3),\qquad
+                   s=\frac{r}{1-2xr}.
+\]
+Here $r$ is the scale parameter. For clarity \hyperref[unit:K]{\S\S\ref*{s:L21}--\ref*{s:M16}} comparison array at $A=1$, with free $s,z,y,w$, is
+\[
+\begin{aligned}
+ X&=(1/2,-1/2,1/2,-1/2,-1/2,1/2,1,1,s),\\
+ q&=(u,-b_0,s/2,-b_0,b_0,-s/2,s,-s,y),\\
+ r_{\rm block}&=(2su,v_0,v_0,y-s^2,y-s^2),\\
+ u&=(z-6)/8,\quad b_0=s+z/4,\quad v_0=2s^2+sz-y .
+\end{aligned}
+\]
+Use $w$ in the last slot. \sref{M3} gives $D_bs=(1-z/2)s$ on this curve with the other ratios fixed. It therefore solves the exact scaling equation, as well as all sixteen constraint rows. The 120 coefficients are checked in the program. \sref{M5} gives uniqueness in every weight above five. Hence the full twist vanishes on this cone. The $b\ne0$ chart is dense and the completed branch of a generically twisting component cannot have identically zero twist. Indeed a nonzero function in the original local domain remains a nonzerodivisor under completion and so lies in no minimal prime.
+
+\subsection{The normal order forces a gain}\label{s:S11}
+Assume a departure remains. Write
+\[
+     \alpha=\nu x,\qquad \delta=\nu\beta,\qquad \rho=\nu p .
+\]
+Then $\alpha,\delta$ are finite and $0<\alpha\le\delta\le\rho$. Indeed $Mx$ gives the first inequality of orders. If $\rho<\delta$, equation \eqref{e:P1} for $M\beta$ has a unique lowest term, since $\nu i>\rho$, which is impossible. All further comparisons allow $p=0$.
+
+The field $W$ raises order. First $Wg$ has positive order. The formula for $Wx$ in \sref{S8} has linear part $4Ki$, and all other terms are divisible by a product of one of $x,\beta,F,i$ with a vanishing entry. Since $\nu F\ge\delta$ and $\nu i>\delta$, we have $\nu(Wx)>\alpha$.
+
+\sub{A useful valuation rule}
+At the generic point take a uniformizer $u$. The differentials $\dd u,\dd g$ give a basis of the localized differentials, by smoothness in codimension one and separability of the residue field over $\CC(g)$. For a vector field $W$ there put
+\[
+                    s=\min\{\nu(Wx/x),\nu(Wg)\}.
+\]
+Then $\nu(Wu/u)\ge s$. Indeed write $x=u^\alpha v$ for a unit $v$. In $Wx/x$ the coefficient of $Wu/u$ is $\alpha+u\,\partial_u v/v$, a unit, and the coefficient of $Wg$ is regular. This proves the assertion, including by direct substitution if both velocities are zero. In particular $s>0$, and
+\[
+ \nu(Wq)\ge\nu q+s,\qquad
+ \nu\left(\frac{W\beta}{\beta}-\frac{\delta}{\alpha}\frac{Wx}{x}\right)
+       \ge s .
+\]
+The second inequality improves to $>s$ for finite $s$ if $\beta^\alpha/x^\delta$ has constant nonzero residue. This follows by subtracting the constant before differentiating.
+
+There is a second strict case, used in \sref{S15}. If $\nu(Wg)>s$ then $\nu(Wu)\ge s+1$ and $\nu(Wv)>s$ for every unit $v$ by the differential basis above. Apply this to the unit $\beta^\alpha/x^\delta$. Thus the second inequality is strict even for a varying residue whenever $\nu(Wg)>s$.
+
+\subsubsection{The terms that decide the orders}\label{s:S12}
+Write $m_0=\nu(\If)$. Since $r_3$ vanishes on the curve, \eqref{e:P2} implies $\nu T>m_0$ when $m_0$ is finite. Consequently $H^*\equiv0$ up to terms of order strictly greater than $m_0$, by \eqref{e:P3}. For the velocity estimates below we also retain $\nu T>\nu i$ when $i\ne0$.
+
+The needed expansion of $H^*$ is
+\[
+ H^*\equiv A p^2+
+ \frac{3\Delta}{16K}\left(2\beta p+25x^2p+\frac{232}{5}\beta^2 x\right)
+                         \pmod{(\beta^3)+\mfr\If}.                 \tag{J.27}\label{e:P6}
+\]
+Here $A$ depends on $g,\ell$ and is regular, with $A|_{\ell=6g+4}=-3(28g+69)/32$.
+
+\sub{The second velocities}
+Use ordinary degree one in $x,\beta,F$ for the first test, and weights $(1,2,3)$ for the second. In ordinary degree $Wx,W\beta$ start at least in degree two, and $W\beta$ has quadratic term proportional to $\beta F$. In the weighted test $Wg$ starts at least at three and the first possible terms are
+\[
+\begin{aligned}
+ {}[Wx]_4={}&60\beta^2+24\beta x^2+(34-4V/K^2)Fx,\\
+ [W\beta]_5={}&\tfrac{256}{5}\beta^2 x+\tfrac{64}{3}\beta x^3
+              -4\beta F(g^2-12g+2\ell-12)/K^2+\tfrac{80}{3}Fx^2 .
+\end{aligned}                                                        \tag{J.28}\label{e:P7}
+\]
+These expansions refer first to the auxiliary solve. In particular $Wg$ vanishes on the comparison graph for every $x$, so in using the weight bound one can discard pure powers of $x$. For $Wx,W\beta$ the actual correction is in $\mfr(T)+(T^2)$ because the linear parts have no $e,j$ terms. For $Wg$ it is in $(T)$. In particular a motion that vanishes identically is allowed until a displayed coefficient forces it to move.
+
+\subsubsection{Why the support checks are finite}\label{s:S13}
+Here are details for reproducing \eqref{e:P5}--\eqref{e:P7}. For $x,\beta,F,e,j,i$ use weights $(1,2,3,3,3,5)$. The linear solve gives $e_3=4F/K$ and $j_3=-4VF/K^2$. For the degree-four corrections solve \eqref{e:P4} against the residual degree-four rows after that substitution. In weights through five the $N$ equation gives
+\[
+        \Delta i_5=-\tfrac{g-4}{5}
+        (234\beta^2x+60\beta x^3+135\beta F+75Fx^2).
+\]
+Through the same weights the auxiliary $H$ has first possible term
+\[
+      \tfrac{3\Delta}{16K}
+        (48\beta^2 x+20\beta x^3+2\beta F+25Fx^2).
+\]
+For ordinary quadratic order use weight two on $i$. This gives the $p^2$ coefficients after shifting $F=p-4\beta x/5$.
+
+\sub{An all-order linear check}
+No pure $x$ terms occur. To exclude \emph{all} terms $\beta x^k$ in $i^*,H^*$ at $p=0$, differentiate at $\beta=F=e=j=i=0$ keeping $x$ arbitrary. With variations $\delta\beta=1,\delta F=-4x/5,\delta i=0$ set
+\[
+\begin{aligned}
+ R&=K^2-12gx^2-16gx+3\ell x+24x^3-32x^2-8x,\\
+ \delta e&=-8x(49gx+2g+366x^3-146x^2+106x+4)/(5R),\\
+ \delta j&=-8x(-4g^2+366gx^2+350gx-61\ell x-2\ell\\
+          &\hspace{38mm}{}+684x^2+228x)/(5R).
+\end{aligned}
+\]
+This kills the differentials of $N,Q,T,H$ identically. Here $R(0)=K^2$. The remaining monomials outside $(\beta^3)+\mfr\If$ are covered by weight five or ordinary degree two. For example, $\beta^2$ and $x p$ have weight four in the first test, while $p^2$ has ordinary degree two. This proves the claimed ideal remainders even for arbitrarily large $\delta/\alpha$.
+
+\subsection{A test that forces the straight graph}\label{s:S14}
+Suppose
+\[
+             \phi=\nu F<\min(2\delta,\delta+2\alpha).           \tag{J.29}\label{e:P8}
+\]
+The auxiliary solve and \eqref{e:P1} give, to order $\phi$,
+\[
+ e\sim4F/K,\quad j\sim-4VF/K^2,\quad
+ MF\equiv3gF,\qquad Mj\equiv(3g+2)j.
+\]
+Here $\sim$ means equality of nonzero leading terms and congruences discard orders above $\phi$. To verify the truncation, use weights $(1,2,4,4,4,5)$ in the same six variables as in \sref{S13}. At weight four the only additional monomials in the four tests are $\beta^2,\beta x^2$. There are no pure $x$ terms, and the weight bound excludes $\beta$ and $\beta x$. Formula \eqref{e:P5} gives $\nu i>\phi$ under \eqref{e:P8}, also when $p$ cancels against $4\beta x/5$ since then $\phi=\delta+\alpha$. For clarity, the support assertion for $i$ also follows in the unshifted ideal $(F^2,\beta F,x^2F,\beta^3,\beta^2x,\beta x^3)$ by expanding $p=F+4\beta x/5$. Every generator has order above $\phi$ under \eqref{e:P8}. Thus \eqref{e:P2} does not change these tests.
+
+Consequently in the residue field $M(V/K^2)=2V/K^2$. Since $Mg=V$, we have $M(1/K)=-V/K^2$. Hence $V/K^2+2/K$ is constant. The pole bound fixes its value at two. We obtain
+\[
+         \boxed{\ell=6g+4,\quad V=2(g+1)K,\quad \Delta=K^2}   \tag{J.30}\label{e:P9}
+\]
+on the curve. We make no such substitution off the curve. The weight-four test also shows $Wg$ has no $\beta x$ term.
+
+\sub{A logarithmic obstruction}
+On this graph the rational function $f=(g-4)/K^2$ cannot satisfy $Mf=-2gf$. Indeed with $M=2(g+1)K\,\dd/\dd g$ the two sides disagree at $g=4$. This is a rational identity test. It does not require a particular physical solution to pass through a prescribed value.
+
+\subsubsection{Separating the orders}\label{s:S15}
+First suppose $\rho=\delta$. Then \eqref{e:P8} holds with $F$ and $p$ equal to leading order. If $\delta>2\alpha$ the unique lowest term in \eqref{e:P6} is $25x^2p$ inside the parenthesis, impossible. Otherwise take the order-$2\delta$ part of \eqref{e:P6}. With \eqref{e:P9} it gives, in the residue field,
+\[
+                 \frac{4\beta+50x^2}{p}=\frac{28g+69}{K}.
+\]
+The left side means the residue of the quotient. Here $Mp/p$ has residue $3g$ by \eqref{e:P1}, and
+\[
+            M(4\beta+50x^2)\equiv 2g(4\beta+50x^2)-10p
+\]
+to order $\delta$. Thus $R=(28g+69)/K$ must satisfy $MR=-gR-10$. The discrepancy is $(28g^2+53g-6)/K$, nonzero. We have proved $\rho>\delta$.
+
+\sub{Suppose $\delta<2\alpha$}
+Now $\rho\ge\delta+\alpha$. Otherwise $\beta p$ is the unique lowest term in \eqref{e:P6}, since $\delta\ge\alpha$ and $\rho>\delta$. Thus $\nu F\ge\delta+\alpha$. The velocity estimates imply
+\[
+ Wx\sim60\beta^2,\qquad
+       \nu(W\beta)\ge 2\delta+\alpha,\qquad \nu(Wg)\ge\delta+\alpha .
+\]
+For the middle bound use \eqref{e:P7} together with the ordinary quadratic test in \sref{S12}. With $\nu F\ge\delta+\alpha$ the order bound is linear in $\delta/\alpha\in[1,2]$ for each monomial. At the two ends the tests have weights $(1,1,2)$ and $(1,2,3)$ respectively. For $Wg$ we also use the absence of pure powers of $x$ and the weight-four test of \sref{S14}, which excludes $\beta x$. For $Wx$ these bounds leave only $\beta^2$ at the indicated order below the second endpoint. The errors from \eqref{e:P2} have higher order by \eqref{e:P5}.
+
+Now $s=2\delta-\alpha$ in the rule of \sref{S11}, yet $\nu(W\beta/\beta)\ge\delta+\alpha>s$. This contradicts the strict case $\nu(Wg)>s$ of that rule. In particular $\delta\ge2\alpha$.
+
+\subsection{\texorpdfstring{A high order of $\beta$ is impossible}{A high order of beta is impossible}}\label{s:S16}
+Suppose $\delta>2\alpha$. In \eqref{e:P6} the only competitors for least order are $x^2p$ and $\beta^2 x$. The term $\beta^3$ has strictly higher order than the latter. Thus
+\[
+           \rho=2\delta-\alpha,\qquad
+            \overline{\frac{p x}{\beta^2}}=-\frac{232}{125}.
+\]
+In particular $F\sim-4\beta x/5$. We have \eqref{e:P8}, hence \eqref{e:P9}. Reducing \eqref{e:P5} at order $2\delta+\alpha$ now gives
+\[
+ \overline{\frac{i}{\beta^2 x}}
+       =-\left(\frac{126}{5}-\frac{15\cdot232}{125}\right)
+                          \frac{g-4}{K^2}
+       =\frac{66}{25}\frac{g-4}{K^2}.
+\]
+By \eqref{e:P1} the logarithmic rates of $\beta,x$ have residues $2g,g$ respectively. The logarithmic rate of $i$ has residue $3g$. This contradicts the last test in \sref{S14}.
+
+\sub{The remaining balance}
+Thus $\delta=2\alpha$. In the residue field put
+\[
+                     c=\overline{\beta/x^2}.
+\]
+It is nonzero and $Mc=0$ by \eqref{e:P1} and $\rho>\delta$. Hence $c$ is an ordinary complex constant. This has a useful consequence even when $W$ has a large zero. With $s$ as in \sref{S11}, for any finite lower bound $s\ge s_0$,
+\[
+               \nu\left(W\beta/\beta-2Wx/x\right)>s_0.         \tag{J.31}\label{e:P10}
+\]
+Indeed apply the valuation rule to $\beta/x^2-c$. The statement holds as well when $W$ is identically zero.
+
+The next comparison uses both fields on precisely the same curve. Neither an unramified local parameter nor a nonzero transverse linear velocity is needed.
+
+\subsubsection{How the two motions disagree}\label{s:S17}
+For $\delta=2\alpha$ first suppose $2\alpha<\rho<3\alpha$. Again $F\sim p$ and \eqref{e:P9} holds. The first terms of \eqref{e:P6} force $2c+25=0$. Here $\nu(Wg)\ge\rho$ and $\nu(Wx/x)\ge\rho$. These estimates follow from \eqref{e:P7} by using $\nu F=\rho$. Terms quadratic in $F$ have order above $\rho+2\alpha$, and among terms linear in $F$ the only ones needed in $W\beta$ are $\beta F$ and $x^2F$. The errors involving $T$ have higher order.
+
+Take $s_0=\rho$ in \eqref{e:P10}, divide by $F$, and take residues. The coefficient of $F$ in the difference of logarithmic rates gives
+\[
+ -4\frac{g-2}{K}+\frac{80}{3c}-2\frac{26g+60}{K}
+                      =-56+\frac{80}{3c}=0 .
+\]
+This fails at $c=-25/2$.
+
+\sub{The last ratio}
+We have $\rho\ge3\alpha$. Put $h=\overline{F/x^3}$, possibly zero. Use $p=F+4\beta x/5$ in \eqref{e:P6} and reduce at order $5\alpha$. The result is
+\[
+             P_1=48c^2+20c+(2c+25)h=0 .                      \tag{J.32}\label{e:P11}
+\]
+As $c$ is constant and $2c+25=0$ fails \eqref{e:P11}, $h$ is constant too. If $h\ne0$, condition \eqref{e:P8} holds. If $h=0$, we keep the unrestricted base.
+
+Equation \eqref{e:P7} now gives $s\ge3\alpha$. Divide the difference in \eqref{e:P10} by $x^3$ and multiply its residue by $c$. In the terms containing $h$ one may use \eqref{e:P9}, since they vanish for $h=0$. The resulting equation is
+\[
+ P_3=-120c^3+\tfrac{16}{5}c^2+\tfrac{64}{3}c+
+                          (-56c+\tfrac{80}{3})h=0.             \tag{J.33}\label{e:P12}
+\]
+
+\subsubsection{End of the surface argument}\label{s:S18}
+If $h=0$, \eqref{e:P11} gives $c=-5/12$. Equation \eqref{e:P12} fails. Hence $h\ne0$ and the curve obeys \eqref{e:P9}. At order $5\alpha$, \eqref{e:P5} reads
+\[
+       \overline{i/x^5}=-\frac{g-4}{5K^2}\,P_2,\qquad
+        P_2=234c^2+60c+(135c+75)h .
+\]
+If $P_2$ is nonzero, the left side has logarithmic rate $3g-5g=-2g$, which contradicts \sref{S14}. Thus $P_2=0$.
+
+Eliminating $h$ between $P_1,P_2$ gives
+\[
+              \Res_h(P_1,P_2)=-6c^2(1002c+55).
+\]
+The nonzero root fails $P_3$ after the unique substitution from $P_1$. Equivalently the three rows generate an ideal containing $c^2$ over $\mathbb Q$. This contradicts $c\ne0$ and exhausts the orders.
+
+\sub{Conclusion}
+Every departure vanishes, as in the comparison in \sref{S10}. It identifies the full recorded branch with states of zero twist, which was impossible. This rules out the required moving family in dimension three. With \hyperref[unit:O]{\S\S\ref*{s:Q3}--\ref*{s:P19}} we obtain
+\[
+    \boxed{\text{positive }A_0(-2),\quad D_0,D_{-2}
+                      \text{ absent}\quad\Longrightarrow\quad n\le2.}
+\]
+The proof allows vanishing twist along the entire returning family. In particular the order comparison works if $W=0$ and also if $W$ is proportional to the other projected motion. The argument only uses ordinary valuation estimates after establishing an invariant algebraic curve on a normal surface.
+\endgroup
+
+\begingroup
+\providecommand{\RRR}{\mathsf R}
+\renewcommand{\LL}{\mathsf L}
+\subsection{Four rates on a projective curve}\label{s:T3}
+At this stage the remaining dimension permits a curve of directions. The order is taken on a branch of that curve. Several branches may have the same image, and a zero of a coordinate on one branch need not be simple. This is why the rate of a local parameter must be compared with the rate of each recorded function.
+
+The preceding exclusion leaves $n=2$. At the positive lift the graded cone of \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} is a surface with Euler field $D$. Its function field has a field of weight-zero fractions of transcendence degree one. Equivalently take the function field of the projective curve and its smooth complete model. This curve is a device in state space. Compactness of the body plays no role.
+
+The homogeneous readings of \sref{R3}, with weights on the second line, are in Table~\ref{tab:calcJ1879}.
+\readmark{tab:calcJ1879}\begin{dataresult}{calcJ1879}{Weights of the homogeneous coordinates in the second cone.}
+\[
+\begin{array}{c|rrrrrrrrrrr}
+ &P&a&t&k&v&y&b&c&d&m&z\\\hline
+ &1&1&2&2&2&2&3&3&3&4&4 .
+\end{array}
+\]
+\end{dataresult}
+Both $P$ and $T=t+k$ are nonzero as functions, by \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}}. Here $T$ measures the weight-two part of the signed twist.
+
+Let $U,W$ be the fields of \hyperref[unit:O]{\S\S\ref*{s:Q3}--\ref*{s:P19}}. They have degrees one and three, $WP=0$, and
+\[
+ \rho=UP/P=2T/P-6a-P,\qquad L=U-\rho D,\quad LP=0 .
+\]
+On the function field $L$ is nonzero. Otherwise the stationary equations on $P=1$ in \sref{O9} give $T=0$. The annihilator of $\dd P$ has dimension one over this field, so $W=fL$ with $Df=2f$. The bracket of \hyperref[unit:O]{\S\S\ref*{s:Q3}--\ref*{s:P19}} gives $Uf=-(6a+\rho)f$, also valid for $f=0$.
+
+\sub{Chart convention}
+Divide each reading by $P$ to its weight and reuse its letter on $P=1$. Put $S=b-c$, $r=f/P^2$, and $X=P^{-1}L$ acting on weight-zero functions. Then
+\[
+                  Xr=\sigma r,\qquad \sigma=3+12a-6T.             \tag{J.34}\label{e:P13}
+\]
+The derivation $X$ is nonzero, since $P$ and the weight-zero field generate up to algebraic extension. Its constants on the curve are precisely $\CC$.
+
+\subsubsection{Four quantities with one rate}\label{s:T4}
+Write $W_*$ for $P^{-3}W$ on weight-zero functions. The rows we use are
+\[
+  R_u=W_*u-rXu=0,\qquad u=a,T,k,v,y .
+\]
+Use \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} $P=1$ table for $X,W_*$, adding the $t,k$ rows to make the $T$ row. The data in \texttt{curve.json} use precisely this convention. Define
+\begin{align*}
+ G={}&-4S+4Tr+T+12a^2-8ar+6a-2k-2r+4v+2y+\tfrac32,\\
+ Q={}&-2S+T+6a^2-4ar+3a-r+2v+\tfrac32y+\tfrac34,\\
+ H={}&2S+4Tr+2T+12a^2-12ar+6a\\
+     &\hspace{20mm}{}+8c-4d-2k-2r+4v+y+\tfrac32 .
+\end{align*}
+The motivation is to look for the dilation rate and the pressure rates of a possible infinitesimal frame motion. Only the following polynomial identities are needed. Apply $X$ using \eqref{e:P13} before imposing any of the $R_u$ rows. Then
+\[
+ \begin{aligned}
+ (X-\sigma)G&=8R_a-4R_T,\\
+ (X-\sigma)Q&=4R_a,\\
+ (X-\sigma)H&=12R_a-4R_T .
+ \end{aligned}                                                     \tag{J.35}\label{e:P14}
+\]
+These identities are verified by direct polynomial expansion. They hold without a reality argument or a choice of phase.
+
+\sub{A common scale}
+If any of $r,G,Q,H$ is nonzero, choose one such function $s$. All four are constant multiples of $s$, since the derivative of any ratio is zero. In particular $Xs=\sigma s$. We can use a zero of $s$ even when $r$ vanishes identically. The simultaneous zero case needs a separate check.
+
+\par A way to remember this reduction is to set $V=(r,G,Q,H)$. Then $XV=\sigma V$. Wherever $V$ is nonzero, differentiation cannot change its projective direction. Figure~\ref{fig:rate-section} shows what can be lost in recording that direction. At a zero of the chosen scale, take orders in the function field before evaluating a ratio.
+\readmark{fig:rate-section}\begin{figure}[tb]\recordfloat{fig:rate-section}\centering\input{figures/rate-section}
+\caption{The common-rate identity on the curve with $P=1$. At left a projection of a line through the origin in the four readings. At right a separate model of two nonzero functions of order two. Neither the direction nor that order is prescribed by the identity.}\label{fig:rate-section}\end{figure}
+
+
+\subsubsection{A small algebraic system}\label{s:T5}
+For the calculation put $(G,Q,H)=(g,q,p)$, initially retaining all four parameters $r,g,q,p$. Eliminate $S,y,c,d,m,z$ in that order using
+\[
+           G-g,\quad Q-q,\quad R_a,\quad H-p,\quad R_v,\quad R_y .
+\]
+Each pivot after the preceding substitutions is a nonzero numerical constant. For example,
+\[
+ \begin{aligned}
+ y&=4Tr-T-g-2k+2q,\\
+ 8S&=24Tr-2T+24a^2-16ar+12a-6g-12k\\
+    &\hspace{20mm}{}+8q-4r+8v+3 .
+ \end{aligned}
+\]
+Thus the six eliminated readings are polynomials in $a,T,k,v$ and the four parameters.
+
+Let $A,B,F,H_7$ be the substituted rows $R_T,R_k,f_6,f_7$, where $f_6,f_7$ are \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} compatibility equations. All four vanish. Write $M_a,M_T,M_k,M_v$ for the substituted velocities of the four remaining readings under $X$.
+
+\sub{Degrees at a possible pole}
+For this test alone give $(a,T,k,v)$ degrees $(1,1,1,2)$, with the parameters of degree zero. Direct substitution gives Table~\ref{tab:calcJ1949}.
+\readmark{tab:calcJ1949}\begin{dataresult}{calcJ1949}{Degrees for the pole calculation with fixed parameters.}
+\[
+\begin{array}{c|rrrr|rrrr}
+ &A&B&F&H_7&M_a&M_T&M_k&M_v\\\hline
+ \deg&2&2&4&5&2&2&2&3 .
+\end{array}
+\]
+\end{dataresult}
+These degrees govern orders on the curve. They differ from the weights used to define the cone. We first treat a zero of $s$, including a simultaneous zero. We then treat constant $s\ne0$.
+
+\subsection{The equations at zero}\label{s:T6}
+Set $r=g=q=p=0$. Then $A=0$ gives
+\[
+                    v=-T-3a^2-3a/2+k-3/8.
+\]
+Use a subscript $0$ for the result of both substitutions. We have
+\[
+\begin{aligned}
+ -2 B_0&=4T^2-4Ta-12Tk-T+8ak+4k^2+2k,\\
+ 4 M_{a,0}&=-8Ta+32a^2+20a-8k+3,\\
+ M_{T,0}&=-2(3T^2-10Ta-4T+4ak-k^2+4k),\\
+ M_{k,0}&=4Ta-4Tk+3T+8ak-2k .
+\end{aligned}
+\]
+Denote the three-variable derivation in the last three rows by $M_0$.
+
+\sub{When all four functions vanish identically}
+Here the zero substitution is valid throughout the curve. Thus $M_0 B_0=0$. Over $\mathbb Q[T,k,a]$ one has the finite identity
+\[
+                 T^3\in(B_0,F_0,H_{7,0},M_0 B_0).
+\]
+For reproducibility, a monic graded reverse lexicographic basis in the indicated variable order can be written with $u=a+1/4$ as
+\[
+ u^2(T-2k),\qquad T^2+4u(T-2k),\qquad
+ Tk+2u(T-2k),\qquad k^2+u(T-2k).
+\]
+Indeed the last three rows give $T(T-2k)=0$, hence $T^3=0$. This contradicts the nonzero twist reading. The program checks membership in the original four rows over the rationals.
+
+When $s$ merely has a zero we will not differentiate the specialized system as if it were valid in a neighborhood.
+
+\subsubsection{A zero of the scale cannot hide a pole}\label{s:T7}
+Suppose $s$ is nonconstant. On the complete curve take any zero of $s$. Let $u$ be a local parameter, and $e=\ord_u s>0$. Since
+\[
+                   Xu/u=\sigma\big/(e+O(u)),
+\]
+the rate of any Laurent series is controlled by \eqref{e:P13}. This formula includes all ramification.
+
+Suppose some remaining reading has a pole. Use the maximum pole order divided by the auxiliary degree in \sref{T5}, calling it $b>0$. A root of the parameter can be taken to make $b$ integral. Denote the leading coefficients at orders $-b,-b,-b,-2b$ by $(a_*,T_*,k_*,v_*)$, inserting zeros where appropriate. The parameters $r,g,q,p$ all have positive order or vanish identically. Thus the leading equations of $A,B$ give, suppressing stars,
+\[
+              v=-3a^2,\qquad T^2-Ta-3Tk+2ak+k^2=0 .
+\]
+At least one of $a,T,k$ is nonzero. By the logarithmic rule above, the top three velocities must be proportional to $(a,T,k)$, allowing zero proportionality. They are
+\[
+ \left(2a(4a-T),\ -2(3T^2-10Ta+4ak-k^2),\ 4(Ta-Tk+2ak)\right).
+\]
+The quadratic and the three proportionality minors give the unit ideal on each of $T=1$ and $k=1$ (two-variable rational checks). Hence $T=k=0$ at this leading order.
+
+It follows that $a_*$ is nonzero. Restoring the actual functions, $Xa/a$ has leading term $8a$ and $Xs/s$ has leading term $12a$. Their quotient $(Xs/s)/(Xa/a)$ tends to $3/2$. It must also tend to $-e/b$, by the orders of $s$ and $a$. This contradiction excludes all poles over the chosen zero.
+
+\subsubsection{How a finite limit forces contact}\label{s:T8}
+All ten chart readings are now regular at that zero of $s$. The logarithmic rule gives $Xu\in(u)$, so $X$ kills their residues. Thus their values solve \hyperref[unit:N]{\S\S\ref*{s:O2}--\ref*{s:P9}} stationary equations on $P=1$, including both compatibility rows. \sref{O9} gives the two possibilities in Table~\ref{tab:limitP}, with the other chart readings zero. Here $UP/P$ is evaluated on $P=1$.
+\readmark{tab:limitP}\begin{dataresult}{limitP}{The possible residues at a finite limit on the pressure chart.}
+\[
+\begin{array}{c|rr}
+ UP/P&a&v\\\hline
+ 1/2&-1/4&-3/16\\
+ 5/4&-3/8&-15/64
+\end{array}
+\]
+\end{dataresult}
+
+\sub{Why the recorded component contains the limit}
+There is a point to check here. The finite list of readings by itself need not define a finite map on the whole cone. Instead consider each coefficient of the complete signed record, divided by $P$ to its weight. It is polynomial in the chart readings. Through weight five this is \sref{O6}--\sref{O7}. At each subsequent step \sref{O4}--\sref{O6} solve an injective constant matrix on a polynomial right side in earlier coefficients. The delayed base unknown occurs multiplied by $P$, which is one in this chart. Undoing the shift uses only the previously determined terms and numerical denominators. This proves the assertion inductively.
+
+Every polynomial equation of the recorded component holds coefficient by coefficient for the generic scaled ray. Each identity therefore specializes at our place, giving a formal ray on that same recorded component. The comparison in \sref{O10}--\sref{O11} identifies it with the translating section and takes its translation to $D_0$ or $D_{-2}$ respectively. At either mark the regular last entry and the finite stationary fiber give full contact as in \sref{M3}. Both are excluded in the curve argument.
+
+This proves that a nonconstant common scale is impossible. The argument needs no point with nonzero pressure in the original exceptional fiber of the normalization.
+
+\subsection{A nonzero constant scale}\label{s:T9}
+All four functions are now constant, with at least one nonzero. By \eqref{e:P13}--\eqref{e:P14}
+\[
+                          T=2a+1/2 .
+\]
+At least one of $a,k,v$ must vary. Otherwise all ten chart readings are constant, giving a stationary row of \sref{T8} with $T=0$ identically. Take a pole of these functions, using auxiliary degrees $1,1,2$ for $a,k,v$.
+
+The degree-two parts of $M_T-2M_a,A,B$ on this chart must vanish on the leading coefficients. Again writing $a,k,v$ for these coefficients gives
+\[
+\begin{aligned}
+ 0&=12a^2r+a^2-4ak+k^2+4rv-v,\\
+ 0&=-24a^2r^2+10a^2r-3a^2+8akr-2k^2r-8r^2v+6rv-v,\\
+ 0&=2a^2r-5a^2+4ak-k^2+2rv-v.
+\end{aligned}
+\]
+At $a=0$ these equations force $v=k=0$. Otherwise scale $a=1$. The ideal contains
+\[
+           v+8r-1,\qquad(k-2)^2,\qquad(4r-1)(2r-1).
+\]
+These inclusions and the two $a=0$ charts are checked directly. At $r=1/4$ the top part of $F$ equals $384$, impossible.
+
+\sub{The last constant}
+We are left with $r=1/2$ and a pole of $a$. In particular $a$ is nonconstant, so a polynomial in $a$ with constant coefficients vanishes only if every coefficient vanishes. This is where it is useful to do the pole test before dividing by any expression in the four constants.
+
+\subsubsection{The last two ratios}\label{s:T10}
+Use $G=g/2,\ Q=q/2,\ H=p/2$ in this paragraph, rescaling all three constants. Write $k=2a+l$. The equation $M_T-2M_a=0$ gives
+\[
+ v=-3a^2+ag/2-aq-a/2-3g/4-l^2+l+p/4-5/8 .
+\]
+Then
+\[
+         A=-(g+4l^2-8l+q+3)/4,\qquad Xl=g/2 .
+\]
+Thus $l$ is constant, $g=0$, and $q=-4l^2+8l-3$. The coefficient of $a$ in $M_v-v_aM_a=0$ gives
+\[
+                    p=-2(16l^4-64l^3+94l^2-64l+17).
+\]
+The remaining constant term, and the coefficient of $a^2$ in $F$, require
+\[
+\begin{aligned}
+ 0&=(4l^2-8l+5)(32l^4-128l^3+188l^2-124l+31),\\
+ 0&=4608l^4-15360l^3+20160l^2-12480l+3216 .
+\end{aligned}
+\]
+Their gcd over $\mathbb Q$ is one. This finishes the last case, including exceptional constants over $\CC$.
+
+\sub{Conclusion at the positive lift}
+The common rate produces a single test on a complete curve. We allowed any of the four quantities to provide the scale. Together with the surface exclusion this proves
+\[
+   \boxed{A_0(-2)\text{ positive},\quad D_0,D_{-2}
+                     \text{ absent}\quad\Longrightarrow\quad n\le1.}
+\]
+\endgroup
+
+
+
+\deliver{No positive lift at $A_0(-2)$ can carry sliced dimension two or more. Under the standing hypothesis $n\ge2$, \appFull{I} therefore forces a full stationary lift at $A_0(0)$ on the same component. \appFull{K} treats this lift.}

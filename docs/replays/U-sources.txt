@@ -1,0 +1,4 @@
+U python -Bu audit.py ../T ../M
+All signed input rows checked by translation.
+Independent expansion from the uncentered EB circuit checked.
+Exit 0 seconds 4.84

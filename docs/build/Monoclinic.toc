@@ -1,0 +1,536 @@
+\contentsline {section}{Preface from the Human Author}{i}{preface.section*.3}%
+\setcounter {tocdepth}{1}
+\contentsline {section}{\numberline {1}Introduction}{6}{section.3}%
+\contentsline {subsection}{\numberline {1.1}Universal deformations of monoclinic solids}{6}{subsection.4}%
+\contentsline {subsection}{\numberline {1.2}Geometry of the material layouts}{6}{subsection.5}%
+\contentsline {subsection}{\numberline {1.3}Structure of the proof}{7}{subsection.7}%
+\contentsline {subsection}{\numberline {1.4}How to read the paper}{9}{subsection.9}%
+\contentsline {section}{\numberline {2}Literature review}{10}{section.11}%
+\contentsline {subsection}{\numberline {2.1}Ericksen's problem and the classical families}{10}{subsection.12}%
+\contentsline {subsection}{\numberline {2.2}Universal deformations in anisotropic elasticity}{10}{subsection.13}%
+\contentsline {subsection}{\numberline {2.3}Mathematical context of the proof}{11}{subsection.14}%
+\contentsline {subsubsection}{\numberline {2.3.1}Parallel surfaces, angle fields, and the material plane}{12}{subsubsection.15}%
+\contentsline {subsubsection}{\numberline {2.3.2}Pressure coordinates and moving leaves}{12}{subsubsection.16}%
+\contentsline {subsubsection}{\numberline {2.3.3}From coframes to infinitesimal similarities}{12}{subsubsection.17}%
+\contentsline {subsubsection}{\numberline {2.3.4}The normalized graph and the scale direction}{13}{subsubsection.18}%
+\contentsline {subsubsection}{\numberline {2.3.5}Connecting curves, residues, and multiplicities}{13}{subsubsection.19}%
+\contentsline {subsubsection}{\numberline {2.3.6}Positive weights and residues on a singular cycle}{14}{subsubsection.20}%
+\contentsline {subsubsection}{\numberline {2.3.7}Filtration and simultaneous orders at nilpotent contact}{14}{subsubsection.21}%
+\setcounter {tocdepth}{2}
+\contentsline {part}{I\hspace {1em}Foundations of the monoclinic problem}{15}{part.22}%
+\contentsline {section}{\numberline {3}Material and current configurations}{15}{section.23}%
+\contentsline {subsection}{\numberline {3.1}Particles and line elements}{15}{subsection.24}%
+\contentsline {subsection}{\numberline {3.2}Components and changes of variable}{15}{subsection.26}%
+\contentsline {section}{\numberline {4}Deformation kinematics, strain, and incompressibility}{16}{section.27}%
+\contentsline {subsection}{\numberline {4.1}Line, area, and volume elements}{16}{subsection.28}%
+\contentsline {subsection}{\numberline {4.2}The two strain tensors and their axes}{16}{subsection.30}%
+\contentsline {subsection}{\numberline {4.3}Strain invariants}{17}{subsection.32}%
+\contentsline {section}{\numberline {5}Geometry of the material layout}{18}{section.34}%
+\contentsline {subsection}{\numberline {5.1}Two labelled lines and their plane}{18}{subsection.35}%
+\contentsline {subsection}{\numberline {5.2}Principal material planes}{18}{subsection.37}%
+\contentsline {subsection}{\numberline {5.3}The Gram frame}{19}{subsection.39}%
+\contentsline {section}{\numberline {6}Material invariants}{19}{section.41}%
+\contentsline {subsection}{\numberline {6.1}Lengths, coupling, and opening}{19}{subsection.42}%
+\contentsline {subsection}{\numberline {6.2}The arguments of a law}{20}{subsection.44}%
+\contentsline {section}{\numberline {7}Rigid and nonrigid placements}{21}{section.45}%
+\contentsline {subsection}{\numberline {7.1}Local preservation of length}{21}{subsection.46}%
+\contentsline {subsection}{\numberline {7.2}The information left by the strain}{21}{subsection.47}%
+\contentsline {section}{\numberline {8}Cartesian, cylindrical, and spherical frames}{22}{section.49}%
+\contentsline {subsection}{\numberline {8.1}Physical components}{22}{subsection.50}%
+\contentsline {subsection}{\numberline {8.2}Differentiation of the axes}{22}{subsection.52}%
+\contentsline {section}{\numberline {9}Geometric differentiation and surface geometry}{23}{section.54}%
+\contentsline {subsection}{\numberline {9.1}Directional derivatives and tensor divergence}{23}{subsection.55}%
+\contentsline {subsection}{\numberline {9.2}Circulation and potentials}{23}{subsection.56}%
+\contentsline {subsection}{\numberline {9.3}Motions of a field}{23}{subsection.57}%
+\contentsline {subsection}{\numberline {9.4}Bending of a surface}{24}{subsection.59}%
+\contentsline {subsection}{\numberline {9.5}Plane fields and signed distance}{25}{subsection.61}%
+\contentsline {section}{\numberline {10}Constitutive response and ordinary equilibrium}{25}{section.62}%
+\contentsline {subsection}{\numberline {10.1}The constitutive class}{25}{subsection.63}%
+\contentsline {subsection}{\numberline {10.2}Virtual work and the pressure reaction}{26}{subsection.64}%
+\contentsline {subsection}{\numberline {10.3}Contributions to the elastic stress}{26}{subsection.65}%
+\contentsline {subsection}{\numberline {10.4}Traction and force balance}{27}{subsection.67}%
+\contentsline {section}{\numberline {11}Universal equilibrium and constitutive tests}{28}{section.70}%
+\contentsline {subsection}{\numberline {11.1}The fixed body and its pressures}{28}{subsection.71}%
+\contentsline {subsection}{\numberline {11.2}A polynomial test for all eight arguments}{29}{subsection.73}%
+\contentsline {subsection}{\numberline {11.3}The six isotropic laws and the additional tests}{29}{subsection.75}%
+\contentsline {subsection}{\numberline {11.4}Two sources of information}{30}{subsection.76}%
+\contentsline {subsection}{\numberline {11.5}An experiment with 44 laws}{31}{subsection.77}%
+\contentsline {subsection}{\numberline {11.6}The direction of variation}{31}{subsection.80}%
+\contentsline {subsection}{\numberline {11.7}Reconstruction of the mixed strain column}{32}{subsection.84}%
+\contentsline {subsection}{\numberline {11.8}Force directions from the square tests}{34}{subsection.88}%
+\compactcontentspage 
+\contentsline {part}{II\hspace {1em}Classification at a glance}{35}{part.91}%
+\contentsline {section}{\numberline {12}The local classification for isotropic materials}{35}{section.92}%
+\contentsline {section}{\numberline {13}The local classification for nonrigid deformations of monoclinic materials}{36}{section.95}%
+\contentsline {subsection}{\numberline {13.1}Uniform pairs and three reference layouts}{36}{subsection.96}%
+\contentsline {subsection}{\numberline {13.2}The admissible pairs}{37}{subsection.101}%
+\contentsline {subsection}{\numberline {13.3}Family 0. The freedom of an affine strain}{38}{subsection.104}%
+\contentsline {subsection}{\numberline {13.4}Families 1 and 2. Bending and opening}{42}{subsection.109}%
+\contentsline {subsection}{\numberline {13.5}Family 3. Two cylindrical grids}{44}{subsection.112}%
+\contentsline {subsection}{\numberline {13.6}Family 4. The excluded spherical layout}{45}{subsection.114}%
+\contentsline {subsection}{\numberline {13.7}Family 5. A polar pair and a second choice}{46}{subsection.116}%
+\contentsline {section}{\numberline {14}The local classification for rigid deformations of monoclinic materials}{48}{section.119}%
+\contentsline {subsection}{\numberline {14.1}The two lines under one rigid motion}{48}{subsection.120}%
+\contentsline {subsection}{\numberline {14.2}The complete classification}{50}{subsection.123}%
+\contentsline {section}{\numberline {15}From the classification to its proof}{50}{section.126}%
+\contentsline {part}{III\hspace {1em}Material layouts supported by nonrigid deformations}{51}{part.127}%
+\contentsline {section}{\numberline {16}Additional constitutive tests for a prescribed placement}{51}{section.128}%
+\contentsline {subsection}{\numberline {16.1}One cubic energy at a marked particle}{51}{subsection.129}%
+\contentsline {subsection}{\numberline {16.2}The three stresses common to all principal patches}{52}{subsection.134}%
+\contentsline {subsection}{\numberline {16.3}The geometry of regular layers}{54}{subsection.137}%
+\contentsline {subsection}{\numberline {16.4}Nonprincipal planes}{54}{subsection.139}%
+\contentsline {section}{\numberline {17}Family 1. Bending the block}{56}{section.141}%
+\contentsline {section}{\numberline {18}Family 2. Opening a sector}{56}{section.142}%
+\contentsline {section}{\numberline {19}Family 3. Cylindrical shear and torsion}{57}{section.143}%
+\contentsline {section}{\numberline {20}Family 4. Why a curved sheet can be too curved}{58}{section.144}%
+\contentsline {section}{\numberline {21}Family 5. A cylinder with logarithmic shear}{58}{section.145}%
+\contentsline {subsection}{\numberline {21.1}Which part of a turning strain frame can the marks follow?}{59}{subsection.147}%
+\contentsline {subsection}{\numberline {21.2}The free angle when the simple axis is normal}{60}{subsection.148}%
+\contentsline {subsection}{\numberline {21.3}The free angle when the simple axis is tangent}{61}{subsection.149}%
+\contentsline {subsubsection}{\numberline {21.3.1}The azimuthal simple line}{61}{subsubsection.153}%
+\contentsline {subsubsection}{\numberline {21.3.2}Finitely many velocities at a given tilt}{62}{subsubsection.154}%
+\contentsline {subsubsection}{\numberline {21.3.3}What motions do those velocities allow?}{63}{subsubsection.158}%
+\contentsline {subsection}{\numberline {21.4}Pull the pair back}{65}{subsection.161}%
+\contentsline {section}{\numberline {22}Family 0. An affine stretch with fixed axes}{66}{section.163}%
+\contentsline {subsection}{\numberline {22.1}The fixed-axis calculation for a repeated stretch}{67}{subsection.166}%
+\contentsline {subsection}{\numberline {22.2}An entire plane of equal stretches}{68}{subsection.169}%
+\contentsline {subsection}{\numberline {22.3}The two drawings that coexist at equal lateral stretches}{69}{subsection.171}%
+\contentsline {section}{\numberline {23}The converse and a material test}{70}{section.172}%
+\contentsline {subsection}{\numberline {23.1}Constructing the pressures}{70}{subsection.173}%
+\contentsline {subsection}{\numberline {23.2}Reading the answer in reverse}{71}{subsection.175}%
+\setcounter {tocdepth}{1}
+\contentsline {part}{IV\hspace {1em}Rigid placements: The Euclidean geometry problem}{72}{part.176}%
+\contentsline {section}{\numberline {24}Reduction of rigid equilibrium to three Euclidean equations}{72}{section.177}%
+\contentsline {subsection}{\numberline {24.1}Removing the motion}{72}{subsection.178}%
+\contentsline {subsection}{\numberline {24.2}Three experiments at fixed opening}{72}{subsection.179}%
+\contentsline {subsection}{\numberline {24.3}An orthonormal pair in the same plane}{73}{subsection.183}%
+\contentsline {subsection}{\numberline {24.4}What survives a varying opening}{74}{subsection.184}%
+\contentsline {section}{\numberline {25}Geometry of two vector fields}{74}{section.186}%
+\contentsline {subsection}{\numberline {25.1}Spreading and bending}{74}{subsection.187}%
+\contentsline {subsection}{\numberline {25.2}Three pressures on a circular sector}{75}{subsection.188}%
+\contentsline {subsection}{\numberline {25.3}The plane and its marking}{75}{subsection.191}%
+\contentsline {section}{\numberline {26}Geometry of the plane field and its normal}{76}{section.193}%
+\contentsline {subsection}{\numberline {26.1}A circuit in the plane field}{76}{subsection.194}%
+\contentsline {subsection}{\numberline {26.2}Three measurements before assuming a surface}{77}{subsection.197}%
+\contentsline {subsection}{\numberline {26.3}Curvature within a leaf}{78}{subsection.200}%
+\contentsline {subsection}{\numberline {26.4}Curvature across the leaves}{79}{subsection.201}%
+\contentsline {section}{\numberline {27}Trace-free dyads and force components}{79}{section.203}%
+\contentsline {subsection}{\numberline {27.1}A sum and two differences}{79}{subsection.204}%
+\contentsline {subsection}{\numberline {27.2}Two perpendicular projections}{80}{subsection.205}%
+\contentsline {subsection}{\numberline {27.3}Two complex numbers and a pressure plane}{80}{subsection.207}%
+\contentsline {subsection}{\numberline {27.4}Connection coefficients}{81}{subsection.208}%
+\contentsline {section}{\numberline {28}The Euclidean frame theorem and roadmap}{82}{section.210}%
+\contentsline {subsection}{\numberline {28.1}Checking the three answers}{82}{subsection.213}%
+\contentsline {subsection}{\numberline {28.2}The first division is geometric}{83}{subsection.214}%
+\contentsline {subsection}{\numberline {28.3}Two spaces in Case 2.2}{84}{subsection.217}%
+\ordinarycontentspage 
+\setcounter {tocdepth}{2}
+\contentsline {part}{V\hspace {1em}Rigid placements: Geometric classification by case}{86}{part.218}%
+\contentsline {section}{\numberline {29}Case 1 --- Zero twist}{86}{section.219}%
+\contentsline {subsection}{\numberline {29.1}Conditional classification with straight normals}{86}{subsection.221}%
+\contentsline {subsection}{\numberline {29.2}Case 1.1 --- Zero shear}{87}{subsection.223}%
+\contentsline {subsection}{\numberline {29.3}Case 1.2 --- Nonzero shear and purely normal forces}{88}{subsection.225}%
+\contentsline {subsection}{\numberline {29.4}Case 1.3 --- Nonzero shear and tangential forces}{89}{subsection.226}%
+\setcounter {tocdepth}{3}
+\contentsline {subsubsection}{\numberline {29.4.1}Drawing a grid on a material leaf}{89}{subsubsection.227}%
+\contentsline {subsubsection}{\numberline {29.4.2}Compatibility and the meaning of flatness}{91}{subsubsection.231}%
+\contentsline {subsubsection}{\numberline {29.4.3}A derivative at a moving grid point}{92}{subsubsection.233}%
+\contentsline {subsubsection}{\numberline {29.4.4}Pressure coordinates and the induced metric}{93}{subsubsection.235}%
+\contentsline {subsubsection}{\numberline {29.4.5}Harmonic phase and stationary pressure profiles}{94}{subsubsection.237}%
+\contentsline {subsubsection}{\numberline {29.4.6}Spacing, drift, and Euclidean compatibility}{96}{subsubsection.239}%
+\contentsline {subsubsection}{\numberline {29.4.7}Case 1.3.1 --- Parallel pressure directions}{96}{subsubsection.241}%
+\contentsline {subsubsection}{\numberline {29.4.8}Case 1.3.2 --- Radial pressure directions}{97}{subsubsection.242}%
+\contentsline {subsubsection}{\numberline {29.4.9}Return to Case 1}{97}{subsubsection.243}%
+\setcounter {tocdepth}{2}
+\contentsline {section}{\numberline {30}Case 2 --- Nonzero twist}{97}{section.244}%
+\contentsline {subsection}{\numberline {30.1}Infinitesimal similarities and frame symmetry}{97}{subsection.245}%
+\contentsline {subsection}{\numberline {30.2}Case 2.1 --- Twist without shear}{98}{subsection.248}%
+\contentsline {subsection}{\numberline {30.3}Case 2.2 --- Twist with shear}{99}{subsection.250}%
+\setcounter {tocdepth}{1}
+\contentsline {part}{VI\hspace {1em}Rigid placements: Algebraic rigidity}{102}{part.252}%
+\contentsline {section}{\numberline {31}Case 2.2: Frame measurements and transport}{102}{section.253}%
+\contentsline {subsection}{\numberline {31.1}Frame measurements}{102}{subsection.254}%
+\contentsline {subsection}{\numberline {31.2}Two additional columns}{103}{subsection.255}%
+\contentsline {subsection}{\numberline {31.3}Transporting the two relations}{104}{subsection.259}%
+\contentsline {section}{\numberline {32}Algebraic closure and its projectivization}{106}{section.262}%
+\contentsline {subsection}{\numberline {32.1}A picture of the change of question}{106}{subsection.264}%
+\contentsline {subsection}{\numberline {32.2}A positive cone from two actions}{107}{subsection.266}%
+\contentsline {subsection}{\numberline {32.3}Positivity of the scale bundle}{110}{subsection.270}%
+\contentsline {subsection}{\numberline {32.4}Branches and normalization}{110}{subsection.271}%
+\setcounter {tocdepth}{2}
+\contentsline {section}{\numberline {33}Stationary orbits and boundary incidence}{111}{section.273}%
+\contentsline {subsection}{\numberline {33.1}A pole before a stationary orbit}{112}{subsection.274}%
+\contentsline {subsection}{\numberline {33.2}Stationarity modulo the group}{113}{subsection.276}%
+\contentsline {subsection}{\numberline {33.3}One ordinary orbit in two coordinate systems}{113}{subsection.277}%
+\contentsline {section}{\numberline {34}Stationary configurations and connecting curves}{115}{section.280}%
+\contentsline {subsection}{\numberline {34.1}A point of contact and a dimension through it}{115}{subsection.281}%
+\contentsline {subsection}{\numberline {34.2}Reading the stationary configurations}{115}{subsection.283}%
+\contentsline {subsection}{\numberline {34.3}Following a curve out of a stationary point}{116}{subsection.286}%
+\contentsline {subsection}{\numberline {34.4}Equilibrium curves and their stationary lifts}{117}{subsection.288}%
+\contentsline {subsection}{\numberline {34.5}Two counts of the same branches}{118}{subsection.290}%
+\contentsline {section}{\numberline {35}Dimension at the contracting contact}{119}{section.292}%
+\contentsline {subsection}{\numberline {35.1}Two cones with different base sets}{120}{subsection.293}%
+\contentsline {subsection}{\numberline {35.2}At the contracting lift}{120}{subsection.295}%
+\contentsline {subsection}{\numberline {35.3}Equality in the pressure estimate}{121}{subsection.297}%
+\contentsline {subsection}{\numberline {35.4}One tangent direction on a curve}{121}{subsection.299}%
+\contentsline {section}{\numberline {36}Dimension at the nilpotent contact}{123}{section.301}%
+\contentsline {subsection}{\numberline {36.1}At zero the grading must be built}{123}{subsection.302}%
+\contentsline {subsection}{\numberline {36.2}Invariant lines of the remaining comparison}{124}{subsection.305}%
+\contentsline {subsection}{\numberline {36.3}The whole-line test}{125}{subsection.307}%
+\contentsline {subsection}{\numberline {36.4}The stationary-plane test}{126}{subsection.309}%
+\newpage 
+\contentsline {part}{VII\hspace {1em}Assembly of the nonrigid and rigid classifications}{128}{part.311}%
+\contentsline {section}{\numberline {37}Returning to the physical body}{128}{section.312}%
+\contentsline {subsection}{\numberline {37.1}Completion of the Euclidean frame theorem}{128}{subsection.313}%
+\contentsline {subsection}{\numberline {37.2}Restoration of the material angle}{129}{subsection.314}%
+\contentsline {subsection}{\numberline {37.3}Completion of the material atlas}{130}{subsection.315}%
+\setcounter {tocdepth}{1}
+\contentsline {part}{VIII\hspace {1em}Detailed proofs for rigid placements and verification}{131}{part.316}%
+\contentsline {section}{Case 1 --- Zero twist}{132}{section*.318}%
+\contentsline {section}{Appendix A --- Case 1 --- Zero twist: Classification with straight normals}{133}{appendix.319}%
+\contentsline {subsection}{\numberline {A.1}No constant-angle monoclinic frame tangent to round spheres}{133}{subsection.320}%
+\contentsline {paragraph}{A near-example.}{135}{section*.323}%
+\contentsline {subsection}{\numberline {A.2}What the parallel leaves tell us}{135}{subsection.324}%
+\contentsline {subsection}{\numberline {A.3}The cylinder and the plane}{136}{subsection.325}%
+\contentsline {section}{Appendix B --- Case 1.1 --- Zero twist and zero shear}{137}{appendix.327}%
+\contentsline {subsection}{\numberline {B.1}Planar normal leaves force a constant normal}{137}{subsection.328}%
+\contentsline {subsubsection}{\numberline {B.1.1}The complementary umbilic case: Spherical leaves}{138}{subsubsection.329}%
+\contentsline {subsection}{\numberline {B.2}No constant-angle monoclinic frame in meridian halfplanes}{139}{subsection.330}%
+\contentsline {paragraph}{Geometric lesson.}{140}{section*.332}%
+\contentsline {subsection}{\numberline {B.3}Passing between the open cases}{140}{subsection.333}%
+\contentsline {section}{Appendix C --- Case 1.2 --- Zero twist, nonzero shear, and purely normal forces}{141}{appendix.334}%
+\contentsline {subsection}{\numberline {C.1}A purely normal force and straight normals}{141}{subsection.335}%
+\contentsline {subsubsection}{\numberline {C.1.1}An allowed phase rotation makes the normal shape diagonal}{141}{subsubsection.336}%
+\contentsline {subsubsection}{\numberline {C.1.2}The complete small first-order system}{142}{subsubsection.337}%
+\contentsline {subsubsection}{\numberline {C.1.3}The tangent twist must vanish}{142}{subsubsection.338}%
+\contentsline {subsubsection}{\numberline {C.1.4}A two-term sum of squares eliminates normal acceleration}{143}{subsubsection.339}%
+\contentsline {section}{Appendix D --- Case 1.3 --- Zero twist, nonzero shear, and tangential forces}{144}{appendix.340}%
+\contentsline {subsection}{\numberline {D.1}From the three force equations to the plane}{144}{subsection.341}%
+\contentsline {subsection}{\numberline {D.2}The Euclidean conclusion and its scope}{145}{subsection.342}%
+\contentsline {subsection}{\numberline {D.3}The joint problem on one leaf}{145}{subsection.343}%
+\contentsline {subsection}{\numberline {D.4}A primitive of continuity}{146}{subsection.345}%
+\contentsline {subsection}{\numberline {D.5}The relative algebraic system}{146}{subsection.349}%
+\contentsline {subsection}{\numberline {D.6}Finiteness over the phase}{147}{subsection.352}%
+\contentsline {subsection}{\numberline {D.7}The logarithm excludes the remaining curve}{148}{subsection.353}%
+\contentsline {subsection}{\numberline {D.8}Turning algebraicity into harmonic angle}{148}{subsection.354}%
+\contentsline {subsection}{\numberline {D.9}The constant holomorphic profile}{149}{subsection.355}%
+\contentsline {subsection}{\numberline {D.10}The geometry of the pressure plane}{150}{subsection.358}%
+\contentsline {subsection}{\numberline {D.11}Stationarity and normal forms on the harmonic-phase branch}{150}{subsection.359}%
+\contentsline {paragraph}{Leaf classification.}{151}{section*.362}%
+\contentsline {paragraph}{Continuity fixes the geometric parameters.}{151}{section*.363}%
+\contentsline {paragraph}{Transitions cause no additional class.}{152}{section*.364}%
+\contentsline {subsection}{\numberline {D.12}Ambient Gauss and Codazzi}{152}{subsection.365}%
+\contentsline {subsection}{\numberline {D.13}A reusable jet and coefficient argument}{152}{subsection.366}%
+\contentsline {subsection}{Case 1.3.1 --- Parallel pressure directions}{154}{section*.369}%
+\contentsline {subsection}{\numberline {D.14}The moving planar center is forced to be fixed}{154}{subsection.371}%
+\contentsline {paragraph}{The fixed-center contradiction, recalled with its rank argument.}{156}{section*.375}%
+\contentsline {subsection}{\numberline {D.15}Translations of the exponential pressure grid}{156}{subsection.376}%
+\contentsline {subsubsection}{\numberline {D.15.1}The parallel direction}{156}{subsubsection.377}%
+\contentsline {subsubsection}{\numberline {D.15.2}All other fixed-direction translations on the exponential leaves}{158}{subsubsection.379}%
+\contentsline {subsubsection}{\numberline {D.15.3}Translation shifts with changing direction}{159}{subsubsection.381}%
+\contentsline {subsection}{Case 1.3.2 --- Radial pressure directions}{160}{section*.383}%
+\contentsline {subsection}{\numberline {D.16}Removing the drift of the radial grid}{160}{subsection.384}%
+\contentsline {subsubsection}{\numberline {D.16.1}The ordinary Codazzi matrix}{160}{subsubsection.387}%
+\contentsline {subsubsection}{\numberline {D.16.2}A uniform high-order kernel}{161}{subsubsection.388}%
+\contentsline {subsubsection}{\numberline {D.16.3}Gaussian weight separation retains the static equations}{161}{subsubsection.390}%
+\contentsline {subsubsection}{\numberline {D.16.4}Four polynomial minors exclude every nonzero translation}{162}{subsubsection.392}%
+\contentsline {subsection}{\numberline {D.17}The angular shift on radial harmonic-phase leaves}{162}{subsection.397}%
+\contentsline {section}{Appendix E --- Case 2.1 --- Twist without shear: Shear-free normals and screw geometry}{164}{appendix.399}%
+\contentsline {subsection}{\numberline {E.1}Expansion and twist of a shear-free normal}{164}{subsection.400}%
+\contentsline {subsubsection}{\numberline {E.1.1}Acceleration-aligned gauge}{164}{subsubsection.402}%
+\contentsline {subsubsection}{\numberline {E.1.2}A determined six-scalar system}{165}{subsubsection.403}%
+\contentsline {subsubsection}{\numberline {E.1.3}A small algebraic contradiction on the expanding, twisting branch}{166}{subsubsection.404}%
+\contentsline {paragraph}{The branch $r=1$ on an open patch.}{166}{section*.406}%
+\contentsline {paragraph}{The branch $y=3/4$ on an open patch.}{167}{section*.407}%
+\contentsline {paragraph}{Why the two branches cover a smooth solution.}{167}{section*.408}%
+\contentsline {subsubsection}{\numberline {E.1.4}The zero-acceleration locus and case coverage}{167}{subsubsection.409}%
+\contentsline {subsection}{\numberline {E.2}Restoring the marked pair}{168}{subsection.410}%
+\contentsline {subsection}{\numberline {E.3}Excluding a screw-Killing normal, including unrestricted tangent phase}{168}{subsection.411}%
+\contentsline {subsubsection}{\numberline {E.3.1}Exact reduction to a complex first-order force}{169}{subsubsection.414}%
+\contentsline {subsubsection}{\numberline {E.3.2}Phase jets and the split into two open branches}{169}{subsubsection.416}%
+\contentsline {subsubsection}{\numberline {E.3.3}The branch $N\phi \ne 0$}{170}{subsubsection.417}%
+\contentsline {subsubsection}{\numberline {E.3.4}The branch $N\phi =0$}{170}{subsubsection.418}%
+\contentsline {subsubsection}{\numberline {E.3.5}Why a rational parameter field is sufficient}{171}{subsubsection.419}%
+\contentsline {section}{Case 2.2 --- Geometric rigidity and the algebra--geometry bridge}{172}{section*.421}%
+\contentsline {section}{Appendix F --- Case 2.2 --- Twist with shear: Frame compatibility and transport to two similarities}{173}{appendix.422}%
+\contentsline {subsection}{\numberline {F.1}The frame equations}{173}{subsection.423}%
+\contentsline {subsection}{\numberline {F.2}Reconstruction of the derivative state}{173}{subsection.426}%
+\contentsline {subsection}{\numberline {F.3}Closing under constant rotations}{174}{subsection.427}%
+\contentsline {subsection}{\numberline {F.4}The flat kernel}{175}{subsection.428}%
+\contentsline {section}{Appendix G --- Case 2.2 --- Twist with shear: Euclidean geometry of two similarities}{177}{appendix.430}%
+\contentsline {subsection}{\numberline {G.1}The generated similarity algebra}{177}{subsection.431}%
+\contentsline {subsection}{\numberline {G.2}The change in physical phase is a constant}{178}{subsection.433}%
+\contentsline {subsection}{\numberline {G.3}Two translations}{179}{subsection.434}%
+\contentsline {subsection}{\numberline {G.4}A translation and a change of scale}{180}{subsection.435}%
+\contentsline {subsection}{\numberline {G.5}Constant inclination}{180}{subsection.436}%
+\contentsline {subsection}{\numberline {G.6}Rotationally symmetric normals on parallel lines}{181}{subsection.437}%
+\contentsline {subsection}{\numberline {G.7}Normals tangent to the coaxial cylinders}{182}{subsection.440}%
+\contentsline {subsection}{\numberline {G.8}A rotation about a dilation center}{183}{subsection.442}%
+\contentsline {subsubsection}{\numberline {G.8.1}The angular normal and the tractions}{183}{subsubsection.443}%
+\contentsline {subsubsection}{\numberline {G.8.2}Continuing through the exceptional inclinations}{184}{subsubsection.447}%
+\contentsline {subsubsection}{\numberline {G.8.3}What a magnification at the axis can retain}{184}{subsubsection.448}%
+\contentsline {subsubsection}{\numberline {G.8.4}Axis limits and the angular character}{185}{subsubsection.449}%
+\contentsline {subsubsection}{\numberline {G.8.5}The zero angular character}{186}{subsubsection.450}%
+\contentsline {subsubsection}{\numberline {G.8.6}The twice-winding stress at the north pole}{186}{subsubsection.451}%
+\contentsline {subsubsection}{\numberline {G.8.7}Two orders of the regular pole equation suffice}{187}{subsubsection.454}%
+\contentsline {section}{Case 2.2 --- Algebraic rigidity and the dimension bound}{189}{section*.456}%
+\contentsline {section}{Appendix H --- Case 2.2 --- Twist with shear: Stationary orbits and boundary incidence}{190}{appendix.457}%
+\contentsline {subsection}{Restoring the normal motion}{190}{section*.458}%
+\contentsline {subsection}{\numberline {H.1}Recording the normal derivative}{190}{subsection.459}%
+\contentsline {subsection}{\numberline {H.2}The positive grading}{191}{subsection.461}%
+\contentsline {subsection}{\numberline {H.3}A valuation on the marked chart}{192}{subsection.463}%
+\contentsline {subsection}{\numberline {H.4}The two multipliers and translation in spin}{193}{subsection.464}%
+\contentsline {subsubsection}{\numberline {H.4.1}The single-pressure alternative}{193}{subsubsection.466}%
+\contentsline {subsubsection}{\numberline {H.4.2}Why the opposite pressure also vanishes}{194}{subsubsection.469}%
+\contentsline {subsection}{\numberline {H.5}A closed horizontal system on nine readings}{194}{subsection.470}%
+\contentsline {subsubsection}{\numberline {H.5.1}A finite rational pressure identity}{195}{subsubsection.472}%
+\contentsline {subsubsection}{\numberline {H.5.2}Three possible images before attachment}{196}{subsubsection.475}%
+\contentsline {subsection}{\numberline {H.6}Relative sections with the spin free}{196}{subsection.477}%
+\contentsline {subsubsection}{\numberline {H.6.1}The exceptional direction at the second mark}{197}{subsubsection.479}%
+\contentsline {subsubsection}{\numberline {H.6.2}What remains on the null family}{198}{subsubsection.480}%
+\contentsline {subsection}{\numberline {H.7}Relative equations on the marked slice}{198}{subsection.481}%
+\contentsline {subsubsection}{\numberline {H.7.1}The null family and translation}{199}{subsubsection.482}%
+\contentsline {subsection}{\numberline {H.8}Orders on the normalization}{199}{subsection.484}%
+\contentsline {subsubsection}{\numberline {H.8.1}A single choice across all poles}{200}{subsubsection.485}%
+\contentsline {subsubsection}{\numberline {H.8.2}The Riccati endpoint test}{200}{subsubsection.488}%
+\contentsline {subsection}{\numberline {H.9}Six normal readings}{201}{subsection.489}%
+\contentsline {subsubsection}{\numberline {H.9.1}Elimination on the whole moving image}{201}{subsubsection.493}%
+\contentsline {subsubsection}{\numberline {H.9.2}Deriving the relative equations}{202}{subsubsection.494}%
+\contentsline {subsection}{\numberline {H.10}A constant pivot over both motions}{203}{subsection.495}%
+\contentsline {subsubsection}{\numberline {H.10.1}Three stationary families together}{203}{subsubsection.496}%
+\contentsline {subsubsection}{\numberline {H.10.2}The intersection has no incoming pole}{204}{subsubsection.498}%
+\contentsline {subsection}{A stationary orbit on the boundary}{204}{section*.500}%
+\contentsline {subsection}{\numberline {H.11}The scale direction on a minimal family}{205}{subsection.501}%
+\contentsline {subsubsection}{\numberline {H.11.1}A pressure of negative weight}{206}{subsubsection.502}%
+\contentsline {subsubsection}{\numberline {H.11.2}The end of the moving-family argument}{206}{subsubsection.505}%
+\contentsline {subsection}{\numberline {H.12}An ordinary contact is Heisenberg}{207}{subsection.508}%
+\contentsline {subsection}{\numberline {H.13}Local dimension at the ordinary orbit}{208}{subsection.509}%
+\contentsline {subsubsection}{\numberline {H.13.1}One cut suffices in characteristic zero}{208}{subsubsection.511}%
+\contentsline {subsection}{\numberline {H.14}Stationarity at zero twist}{209}{subsection.513}%
+\contentsline {subsubsection}{\numberline {H.14.1}The full list of stationary marks}{210}{subsubsection.516}%
+\contentsline {section}{Appendix I --- Case 2.2 --- Twist with shear: Stationary configurations and their connecting curves}{212}{appendix.518}%
+\contentsline {subsection}{Conventions at the stationary marks}{212}{section*.520}%
+\contentsline {paragraph}{The coordinate order.}{212}{section*.521}%
+\contentsline {paragraph}{The three motions.}{212}{section*.522}%
+\contentsline {paragraph}{The dimension convention.}{212}{section*.523}%
+\contentsline {paragraph}{Reading the subscripts.}{212}{section*.524}%
+\contentsline {subsection}{The common null direction}{212}{section*.525}%
+\contentsline {subsection}{\numberline {I.1}Two comparison families with opposite shear}{213}{subsection.526}%
+\contentsline {subsubsection}{\numberline {I.1.1}Equations on the augmented graph}{214}{subsubsection.528}%
+\contentsline {subsubsection}{\numberline {I.1.2}A curve forced by a single rate}{215}{subsubsection.529}%
+\contentsline {subsection}{\numberline {I.2}Which rates can occur?}{215}{subsection.531}%
+\contentsline {subsubsection}{\numberline {I.2.1}Testing the forced curve}{216}{subsubsection.533}%
+\contentsline {subsubsection}{\numberline {I.2.2}The exceptional zero rate}{216}{subsubsection.535}%
+\contentsline {subsection}{\numberline {I.3}The two pressure readings}{217}{subsection.536}%
+\contentsline {subsubsection}{\numberline {I.3.1}One spin reading bounds dimension}{218}{subsubsection.537}%
+\contentsline {subsection}{\numberline {I.4}The common null line}{218}{subsection.538}%
+\contentsline {subsubsection}{\numberline {I.4.1}Use the whole null family}{219}{subsubsection.540}%
+\contentsline {subsubsection}{\numberline {I.4.2}The relative rank and five special spins}{219}{subsubsection.541}%
+\contentsline {subsection}{\numberline {I.5}Bringing the normal test to a curve}{220}{subsection.543}%
+\contentsline {subsubsection}{\numberline {I.5.1}What is left at the exceptional mark?}{221}{subsubsection.544}%
+\contentsline {subsubsection}{\numberline {I.5.2}A regular equation for the missing motion}{221}{subsubsection.545}%
+\contentsline {subsection}{The three spins on the null family}{222}{section*.546}%
+\contentsline {subsection}{\numberline {I.6}The affine chart along the null direction}{222}{subsection.547}%
+\contentsline {subsubsection}{\numberline {I.6.1}The comparison family}{223}{subsubsection.548}%
+\contentsline {subsubsection}{\numberline {I.6.2}Local rings and two kinds of linear test}{223}{subsubsection.549}%
+\contentsline {subsection}{\numberline {I.7}The sign lemma}{224}{subsection.550}%
+\contentsline {subsection}{\numberline {I.8}Spin $-1$ and the exceptional divisor}{224}{subsection.551}%
+\contentsline {subsubsection}{\numberline {I.8.1}The horizontal direction over a stationary point}{225}{subsubsection.552}%
+\contentsline {subsubsection}{\numberline {I.8.2}One scalar on the stationary set}{225}{subsubsection.553}%
+\contentsline {subsubsection}{\numberline {I.8.3}The two expanding rates fail}{226}{subsubsection.555}%
+\contentsline {subsection}{\numberline {I.9}Spin $-1/2$ and horizontal signs}{227}{subsection.556}%
+\contentsline {subsubsection}{\numberline {I.9.1}A stationary curve from the change in rank}{227}{subsubsection.559}%
+\contentsline {subsubsection}{\numberline {I.9.2}Recover the last reading}{228}{subsubsection.561}%
+\contentsline {subsection}{\numberline {I.10}Separate the rates by combining two fields}{229}{subsection.562}%
+\contentsline {subsubsection}{\numberline {I.10.1}How the combined curve tests $F$}{229}{subsubsection.563}%
+\contentsline {subsubsection}{\numberline {I.10.2}The half-spin contradiction}{230}{subsubsection.564}%
+\contentsline {subsection}{\numberline {I.11}Zero spin forces a comparison curve}{230}{subsection.566}%
+\contentsline {subsubsection}{\numberline {I.11.1}The resonant rate and the comparison family}{231}{subsubsection.568}%
+\contentsline {subsubsection}{\numberline {I.11.2}The two routes to the $B$ mark}{231}{subsubsection.569}%
+\contentsline {subsection}{\numberline {I.12}A trace obstruction on an algebraic curve}{232}{subsection.572}%
+\contentsline {subsubsection}{\numberline {I.12.1}Why the endpoint is stationary upstairs}{233}{subsubsection.574}%
+\contentsline {subsection}{Comparison curves from the outgoing mark}{234}{section*.575}%
+\contentsline {subsection}{\numberline {I.13}Contraction at the common mark}{234}{subsection.576}%
+\contentsline {subsubsection}{\numberline {I.13.1}A second cone at the contact itself}{235}{subsubsection.578}%
+\contentsline {subsection}{\numberline {I.14}Homogeneous spatial fields}{235}{subsection.580}%
+\contentsline {subsubsection}{\numberline {I.14.1}Why a common radial line occurs}{236}{subsubsection.581}%
+\contentsline {subsubsection}{\numberline {I.14.2}The resulting direction bound}{236}{subsubsection.582}%
+\contentsline {subsection}{\numberline {I.15}Two motions and two comparison families}{237}{subsection.585}%
+\contentsline {subsubsection}{\numberline {I.15.1}Two comparison families}{237}{subsubsection.586}%
+\contentsline {subsection}{\numberline {I.16}The local cone at B}{237}{subsection.587}%
+\contentsline {subsubsection}{\numberline {I.16.1}Why there is no nilpotent part}{238}{subsubsection.589}%
+\contentsline {subsubsection}{\numberline {I.16.2}A homogeneous second motion}{238}{subsubsection.591}%
+\contentsline {subsection}{\numberline {I.17}A line and its first two readings}{239}{subsection.592}%
+\contentsline {subsubsection}{\numberline {I.17.1}The finite projective calculation}{240}{subsubsection.593}%
+\contentsline {subsubsection}{\numberline {I.17.2}Five possible lines}{240}{subsubsection.596}%
+\contentsline {subsection}{\numberline {I.18}The family behind the exception}{241}{subsection.598}%
+\contentsline {subsubsection}{\numberline {I.18.1}From the lines to the whole families}{241}{subsubsection.599}%
+\contentsline {subsubsection}{\numberline {I.18.2}Where the comparison families lead}{242}{subsubsection.600}%
+\contentsline {subsection}{\numberline {I.19}The return through zero spin}{242}{subsection.601}%
+\contentsline {subsubsection}{\numberline {I.19.1}A moving spectral test}{243}{subsubsection.602}%
+\contentsline {subsubsection}{\numberline {I.19.2}The normal motion on the curve}{243}{subsubsection.604}%
+\contentsline {subsection}{\numberline {I.20}When the stationary curve is absent}{244}{subsection.605}%
+\contentsline {subsubsection}{\numberline {I.20.1}The horizontal test on that curve}{245}{subsubsection.606}%
+\contentsline {subsection}{Local dimension at the isolated marks}{245}{section*.607}%
+\contentsline {subsection}{\numberline {I.21}The contracting mark}{245}{subsection.608}%
+\contentsline {subsubsection}{\numberline {I.21.1}The linear calculation at the mark}{246}{subsubsection.609}%
+\contentsline {subsubsection}{\numberline {I.21.2}How to reproduce the recursion}{247}{subsubsection.612}%
+\contentsline {subsubsection}{\numberline {I.21.3}Both nilpotent terms disappear}{247}{subsubsection.613}%
+\contentsline {subsection}{\numberline {I.22}The two other motions}{248}{subsection.614}%
+\contentsline {subsubsection}{\numberline {I.22.1}A short differential system}{248}{subsubsection.615}%
+\contentsline {subsubsection}{\numberline {I.22.2}Eliminating the first factor}{249}{subsubsection.618}%
+\contentsline {subsection}{\numberline {I.23}The two pure powers}{250}{subsection.619}%
+\contentsline {subsubsection}{\numberline {I.23.1}The surviving transport}{250}{subsubsection.621}%
+\contentsline {subsubsection}{\numberline {I.23.2}The translating model closes the argument}{251}{subsubsection.623}%
+\contentsline {subsection}{\numberline {I.24}The mark with a zero rate}{251}{subsection.624}%
+\contentsline {subsubsection}{\numberline {I.24.1}Only one pure positive curve}{252}{subsubsection.625}%
+\contentsline {subsubsection}{\numberline {I.24.2}A linear form on moving orbits}{252}{subsubsection.626}%
+\contentsline {subsection}{\numberline {I.25}The three fields on the center}{253}{subsection.627}%
+\contentsline {subsubsection}{\numberline {I.25.1}A simultaneous calculation on the center}{253}{subsubsection.628}%
+\contentsline {subsubsection}{\numberline {I.25.2}The tangent cone of the center}{254}{subsubsection.629}%
+\contentsline {subsection}{\numberline {I.26}A plane and its formal curve}{254}{subsection.631}%
+\contentsline {subsubsection}{\numberline {I.26.1}The normal motion prevents departure}{255}{subsubsection.632}%
+\contentsline {subsubsection}{\numberline {I.26.2}From the plane to the second contact}{256}{subsubsection.633}%
+\contentsline {subsection}{The equilibrium parameter and its lifts}{256}{section*.634}%
+\contentsline {subsection}{\numberline {I.27}The equilibrium parameter and the incoming branches}{257}{subsection.635}%
+\contentsline {subsubsection}{\numberline {I.27.1}Twist vanishes to a higher order}{257}{subsubsection.637}%
+\contentsline {subsubsection}{\numberline {I.27.2}The rates transverse to the family}{258}{subsubsection.639}%
+\contentsline {subsubsection}{\numberline {I.27.3}A compulsory contracting branch}{258}{subsubsection.640}%
+\contentsline {subsubsection}{\numberline {I.27.4}A residue sum over the whole curve}{259}{subsubsection.641}%
+\contentsline {subsection}{\numberline {I.28}The transverse slice}{259}{subsection.642}%
+\contentsline {subsubsection}{\numberline {I.28.1}The curve of horizontal equilibria}{260}{subsubsection.643}%
+\contentsline {subsubsection}{\numberline {I.28.2}What can move transversely}{260}{subsubsection.644}%
+\contentsline {subsection}{\numberline {I.29}Two triangular motions}{261}{subsection.646}%
+\contentsline {subsubsection}{\numberline {I.29.1}How to reproduce the linear calculation}{262}{subsubsection.649}%
+\contentsline {subsubsection}{\numberline {I.29.2}The quadratic calculation}{262}{subsubsection.650}%
+\contentsline {subsection}{\numberline {I.30}The spectrum at minus two}{263}{subsection.651}%
+\contentsline {subsubsection}{\numberline {I.30.1}Regrading the local action}{263}{subsubsection.653}%
+\contentsline {subsubsection}{\numberline {I.30.2}Why a fixed branch is impossible}{264}{subsubsection.654}%
+\contentsline {subsubsection}{\numberline {I.30.3}The resulting sign alternatives}{264}{subsubsection.655}%
+\contentsline {subsection}{\numberline {I.31}A signed local multiplicity}{265}{subsection.656}%
+\contentsline {subsubsection}{\numberline {I.31.1}Passage to the normal cone}{266}{subsubsection.657}%
+\contentsline {subsubsection}{\numberline {I.31.2}The contribution of a single branch}{266}{subsubsection.659}%
+\contentsline {subsection}{\numberline {I.32}Comparing the different ends of a curve}{267}{subsection.662}%
+\contentsline {subsubsection}{\numberline {I.32.1}The maximal weights persist at a negative end}{268}{subsubsection.665}%
+\contentsline {subsubsection}{\numberline {I.32.2}The comparison of weight series}{268}{subsubsection.666}%
+\contentsline {subsubsection}{\numberline {I.32.3}The global contradiction}{269}{subsubsection.667}%
+\contentsline {subsection}{\numberline {I.33}The positive endpoint has a pressure mode}{270}{subsection.670}%
+\contentsline {subsubsection}{\numberline {I.33.1}The two horizontal fields}{270}{subsubsection.672}%
+\contentsline {subsubsection}{\numberline {I.33.2}The degree-zero chart}{271}{subsubsection.673}%
+\contentsline {section}{Appendix J --- Case 2.2 --- Twist with shear: Dimension at the contracting contact}{272}{appendix.674}%
+\contentsline {subsection}{Forcing the equilibrium curve}{272}{section*.675}%
+\contentsline {subsection}{\numberline {J.1}The normalized positive lift}{272}{subsection.676}%
+\contentsline {subsubsection}{\numberline {J.1.1}What has to be recovered}{273}{subsubsection.677}%
+\contentsline {subsection}{\numberline {J.2}The delayed linear equations}{274}{subsection.678}%
+\contentsline {subsubsection}{\numberline {J.2.1}Four resonances and no later ones}{274}{subsubsection.679}%
+\contentsline {subsubsection}{\numberline {J.2.2}The finite calculation}{275}{subsubsection.680}%
+\contentsline {subsection}{\numberline {J.3}Exact scaling and the first motion}{275}{subsection.682}%
+\contentsline {subsubsection}{\numberline {J.3.1}A forced projective direction}{276}{subsubsection.683}%
+\contentsline {subsubsection}{\numberline {J.3.2}Solving the stationary equations}{277}{subsubsection.684}%
+\contentsline {subsection}{\numberline {J.4}The two comparison families}{277}{subsection.686}%
+\contentsline {subsubsection}{\numberline {J.4.1}From a line to a contact}{278}{subsubsection.687}%
+\contentsline {subsubsection}{\numberline {J.4.2}The zero-pressure directions}{278}{subsubsection.688}%
+\contentsline {subsection}{\numberline {J.5}The two remaining geometries}{279}{subsection.689}%
+\contentsline {subsubsection}{\numberline {J.5.1}Horizontal motion near the curved locus}{279}{subsubsection.691}%
+\contentsline {subsubsection}{\numberline {J.5.2}Finiteness over spin}{280}{subsubsection.692}%
+\contentsline {subsection}{\numberline {J.6}A required negative direction}{280}{subsection.693}%
+\contentsline {subsubsection}{\numberline {J.6.1}From a transverse arc to a base velocity}{281}{subsubsection.694}%
+\contentsline {subsubsection}{\numberline {J.6.2}Two quadratic tests}{281}{subsubsection.695}%
+\contentsline {subsection}{\numberline {J.7}Excluding a surface}{282}{subsection.697}%
+\contentsline {subsubsection}{\numberline {J.7.1}Two motions of one curve}{282}{subsubsection.700}%
+\contentsline {subsubsection}{\numberline {J.7.2}A test at a single spin}{283}{subsubsection.702}%
+\contentsline {subsubsection}{\numberline {J.7.3}Two possible graphs}{283}{subsubsection.703}%
+\contentsline {subsection}{\numberline {J.8}The positive cone and its coordinate algebra}{284}{subsection.704}%
+\contentsline {subsubsection}{\numberline {J.8.1}When the eleven readings suffice}{284}{subsubsection.706}%
+\contentsline {subsubsection}{\numberline {J.8.2}Only one direction could remain}{285}{subsubsection.707}%
+\contentsline {subsection}{\numberline {J.9}Angular motion on the returning line}{285}{subsection.708}%
+\contentsline {subsubsection}{\numberline {J.9.1}Why every angular rate is negative}{286}{subsubsection.709}%
+\contentsline {subsubsection}{\numberline {J.9.2}Two weighted degrees}{286}{subsubsection.710}%
+\contentsline {subsection}{\numberline {J.10}A residue on a possibly singular cone}{287}{subsection.711}%
+\contentsline {subsubsection}{\numberline {J.10.1}Why multiplicities survive localization}{288}{subsubsection.712}%
+\contentsline {subsubsection}{\numberline {J.10.2}Localization at the two zeros}{288}{subsubsection.713}%
+\contentsline {subsubsection}{\numberline {J.10.3}The pressure deficit}{289}{subsubsection.714}%
+\contentsline {subsection}{Two different cones and two pressure estimates}{289}{section*.715}%
+\contentsline {subsection}{\numberline {J.11}The equilibrium array and transverse readings}{290}{subsection.717}%
+\contentsline {subsubsection}{\numberline {J.11.1}Which cone carries the calculation?}{291}{subsubsection.718}%
+\contentsline {subsection}{\numberline {J.12}The relative linear solve}{291}{subsection.719}%
+\contentsline {subsubsection}{\numberline {J.12.1}The needed quadratic coefficients}{292}{subsubsection.720}%
+\contentsline {subsection}{\numberline {J.13}Normal transport and the straight graph}{293}{subsection.723}%
+\contentsline {subsubsection}{\numberline {J.13.1}The first test of the slope}{293}{subsubsection.725}%
+\contentsline {subsubsection}{\numberline {J.13.2}Dividing the horizontal motion}{294}{subsubsection.727}%
+\contentsline {subsubsection}{\numberline {J.13.3}The two polynomials disagree}{294}{subsubsection.728}%
+\contentsline {subsection}{\numberline {J.14}When both pressures vanish}{295}{subsection.730}%
+\contentsline {subsubsection}{\numberline {J.14.1}Two singularities of the scalar equation}{295}{subsubsection.732}%
+\contentsline {subsubsection}{\numberline {J.14.2}Residues exclude the remaining possibility}{296}{subsubsection.735}%
+\contentsline {subsubsection}{\numberline {J.14.3}The bound at a generic point of the curve}{296}{subsubsection.737}%
+\contentsline {subsection}{\numberline {J.15}The second cone and the pressure cut}{297}{subsection.739}%
+\contentsline {subsubsection}{\numberline {J.15.1}The pressure-preserving motion}{297}{subsubsection.742}%
+\contentsline {subsubsection}{\numberline {J.15.2}The bracket before taking the section}{298}{subsubsection.744}%
+\contentsline {subsection}{\numberline {J.16}A closed system on the divisor}{299}{subsection.745}%
+\contentsline {subsubsection}{\numberline {J.16.1}The moving scale}{299}{subsubsection.747}%
+\contentsline {subsubsection}{\numberline {J.16.2}Why no algebraic curve can carry the scale}{300}{subsubsection.749}%
+\contentsline {subsection}{\numberline {J.17}The Riccati motion excludes surfaces}{300}{subsection.750}%
+\contentsline {subsubsection}{\numberline {J.17.1}A surface cannot avoid the plane either}{301}{subsubsection.751}%
+\contentsline {subsection}{\numberline {J.18}The constant scales when $T=1$}{301}{subsection.752}%
+\contentsline {subsubsection}{\numberline {J.18.1}Two linear rows and a translation}{302}{subsubsection.754}%
+\contentsline {subsubsection}{\numberline {J.18.2}Only two constant values need testing}{302}{subsubsection.756}%
+\contentsline {subsection}{\numberline {J.19}A repeated pressure zero}{303}{subsection.757}%
+\contentsline {subsubsection}{\numberline {J.19.1}The logarithm and the quartic}{303}{subsubsection.760}%
+\contentsline {subsection}{\numberline {J.20}Two translations at $S=0$}{304}{subsection.761}%
+\contentsline {subsubsection}{\numberline {J.20.1}The last moving entry and the free base}{304}{subsubsection.762}%
+\contentsline {subsubsection}{\numberline {J.20.2}Division now becomes legitimate}{305}{subsubsection.763}%
+\contentsline {subsection}{\numberline {J.21}From graded data to the recorded family}{305}{subsection.764}%
+\contentsline {subsubsection}{\numberline {J.21.1}The dimension drops}{306}{subsubsection.765}%
+\contentsline {subsection}{\numberline {J.22}A test of a moving family at its common endpoint}{306}{subsection.766}%
+\contentsline {subsubsection}{\numberline {J.22.1}What three dimensions would force}{307}{subsubsection.767}%
+\contentsline {subsection}{The two residual dimensions}{307}{section*.768}%
+\contentsline {subsection}{\numberline {J.23}Directions at the common endpoint}{308}{subsection.769}%
+\contentsline {subsubsection}{\numberline {J.23.1}A curve on a surface}{308}{subsubsection.771}%
+\contentsline {subsection}{\numberline {J.24}The first transport}{309}{subsection.772}%
+\contentsline {subsubsection}{\numberline {J.24.1}The second transport}{310}{subsubsection.774}%
+\contentsline {subsubsection}{\numberline {J.24.2}Reconstructing the finite calculation}{310}{subsubsection.776}%
+\contentsline {subsection}{\numberline {J.25}Keeping the weight-five correction}{311}{subsection.777}%
+\contentsline {subsubsection}{\numberline {J.25.1}The small equations}{311}{subsubsection.779}%
+\contentsline {subsubsection}{\numberline {J.25.2}When there is no departure}{312}{subsubsection.782}%
+\contentsline {subsection}{\numberline {J.26}The normal order forces a gain}{312}{subsection.783}%
+\contentsline {subsubsection}{\numberline {J.26.1}The terms that decide the orders}{313}{subsubsection.784}%
+\contentsline {subsubsection}{\numberline {J.26.2}Why the support checks are finite}{313}{subsubsection.787}%
+\contentsline {subsection}{\numberline {J.27}A test that forces the straight graph}{314}{subsection.788}%
+\contentsline {subsubsection}{\numberline {J.27.1}Separating the orders}{314}{subsubsection.791}%
+\contentsline {subsection}{\numberline {J.28}A high order of $\beta $ is impossible}{315}{subsection.792}%
+\contentsline {subsubsection}{\numberline {J.28.1}How the two motions disagree}{315}{subsubsection.794}%
+\contentsline {subsubsection}{\numberline {J.28.2}End of the surface argument}{316}{subsubsection.797}%
+\contentsline {subsection}{\numberline {J.29}Four rates on a projective curve}{316}{subsection.798}%
+\contentsline {subsubsection}{\numberline {J.29.1}Four quantities with one rate}{317}{subsubsection.801}%
+\contentsline {subsubsection}{\numberline {J.29.2}A small algebraic system}{318}{subsubsection.804}%
+\contentsline {subsection}{\numberline {J.30}The equations at zero}{318}{subsection.806}%
+\contentsline {subsubsection}{\numberline {J.30.1}A zero of the scale cannot hide a pole}{319}{subsubsection.807}%
+\contentsline {subsubsection}{\numberline {J.30.2}How a finite limit forces contact}{319}{subsubsection.808}%
+\contentsline {subsection}{\numberline {J.31}A nonzero constant scale}{320}{subsection.810}%
+\contentsline {subsubsection}{\numberline {J.31.1}The last two ratios}{320}{subsubsection.811}%
+\contentsline {section}{Appendix K --- Case 2.2 --- Twist with shear: Dimension at the nilpotent contact}{322}{appendix.812}%
+\contentsline {subsection}{\numberline {K.1}The last mark in signed coordinates}{322}{subsection.813}%
+\contentsline {subsection}{\numberline {K.2}A choice of weights}{322}{subsection.814}%
+\contentsline {subsubsection}{\numberline {K.2.1}Solving for the recorded state}{323}{subsubsection.816}%
+\contentsline {subsubsection}{\numberline {K.2.2}What survives on the cone}{324}{subsubsection.817}%
+\contentsline {subsection}{\numberline {K.3}Recovering a normal motion}{324}{subsection.818}%
+\contentsline {subsubsection}{\numberline {K.3.1}Two pressure tests}{325}{subsubsection.819}%
+\contentsline {subsubsection}{\numberline {K.3.2}Eliminating the translating case}{325}{subsubsection.820}%
+\contentsline {subsection}{\numberline {K.4}Two exact certificates}{326}{subsection.821}%
+\contentsline {subsubsection}{\numberline {K.4.1}Three shapes on the reduced cone}{326}{subsubsection.823}%
+\contentsline {subsection}{\numberline {K.5}Exact comparison families}{327}{subsection.824}%
+\contentsline {subsubsection}{\numberline {K.5.1}Which points can be stationary?}{328}{subsubsection.825}%
+\contentsline {subsection}{\numberline {K.6}The deformation to the cone}{328}{subsection.826}%
+\contentsline {subsubsection}{\numberline {K.6.1}Three stationary exclusions}{329}{subsubsection.828}%
+\contentsline {subsection}{\numberline {K.7}The surviving Riccati trajectories}{330}{subsection.829}%
+\contentsline {subsubsection}{\numberline {K.7.1}No first departure on a cylinder}{330}{subsubsection.830}%
+\contentsline {subsubsection}{\numberline {K.7.2}Infinity on the whole line}{331}{subsubsection.831}%
+\contentsline {subsection}{\numberline {K.8}Separating three stationary families}{331}{subsection.832}%
+\contentsline {subsubsection}{\numberline {K.8.1}The last coefficient is $-3$}{332}{subsubsection.834}%
+\contentsline {section}{Appendix L --- Verification, reproducibility, and proof provenance}{334}{appendix.835}%
+\contentsline {subsection}{\numberline {L.1}What a calculation has to decide}{334}{subsection.836}%
+\contentsline {subsection}{\numberline {L.2}Where a finite test applies}{334}{subsection.838}%
+\contentsline {subsection}{\numberline {L.3}Following a quantity through the proof}{335}{subsection.839}%
+\contentsline {subsection}{\numberline {L.4}What has been reproduced}{335}{subsection.841}%
+\contentsline {section}{Concluding Remarks from the Human Author}{337}{section*.842}%
+\contentsline {section}{References}{339}{section*.843}%

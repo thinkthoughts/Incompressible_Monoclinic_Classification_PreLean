@@ -1,0 +1,4 @@
+345 PDF pages. Printed numbers and PDF labels agree on 1–5, i–iii, 6–342.
+Outline, running titles and contents links locate both pieces, the Introduction and References.
+preface.tex agrees with the supplied source after reversing the layout and reference markup. Theorem 28.1 links to 82
+concluding-remarks.tex agrees with the supplied source after reversing the layout and reference markup. Figure 66 links to 109

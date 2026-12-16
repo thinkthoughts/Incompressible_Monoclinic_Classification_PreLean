@@ -1,0 +1,129 @@
+\clearpage\part{Material layouts supported by nonrigid deformations}\label{part:II}
+\section{Additional constitutive tests for a prescribed placement}\label{sec:additional}\crumb{Additional constitutive tests}
+\subsection{One cubic energy at a marked particle}
+
+\par\lead{What can one particle tell us?} Theorem~\ref{fortyfour} allows us to use any law on the specimen. We can now repeat the centred experiment of Section~\ref{sec:centres} with \emph{every} linear combination of the readings. This gives a useful distinction. To recover all the readings with the short list we followed a vector on a circle over a neighbourhood. With all cubics available we can draw a conclusion about their gradients at a single particle and determine the stress space there.
+
+Choose real constants $c_j$, $j\in\mathcal J$, and let $s=\sum c_j I_j$, $g=\nabla s$, and $T=\sum c_j T_j$. For the single law $W(y)=(\sum_j c_j y_j-s_*)^3/6$, where $s_*$ is the value at the mark, only one term of the curl survives at that mark,
+\begin{equation}\label{pencil}
+                    g\times Tg=0 .
+\end{equation}
+Indeed the stress is $\tfrac12(s-s_*)^2 T$. Its force is $\tfrac12(s-s_*)^2\Div T+(s-s_*)Tg$. A scalar multiple of the identity added to $T$ makes no difference in \eqref{pencil}. We may include a free pressure coefficient with zero contribution to $g$. This enlarges the list of coefficients while keeping exactly eight readings.
+
+Recall that the particle is principal if $Bn\parallel n$, as in \eqref{principal}. Otherwise $Bn$ is oblique to $n$ since $n\cdot Bn>0$. By the stress span in the space $\Sym(3)$ of real symmetric three-by-three matrices we mean all real linear combinations of the test tensors at that particle, allowing also a scalar multiple of $I$.
+
+\begin{lemma}[Stress span at a particle]\label{span}
+With pressure included, the stress span has dimension six if $Bn$ is oblique to $n$. Otherwise it consists of all symmetric matrices preserving $P$ and has dimension four.
+\end{lemma}
+\begin{proof}
+Here $Q$ denotes the reference orthonormal frame $Q=(N_1,(N_2-qN_1)/s_q,N)$. Write
+\[
+ M=Q\T CQ=\begin{pmatrix}H&w\\w\T&m\end{pmatrix},\qquad
+ \eta_1=(1,0)\T,\quad\eta_2=(q,s_q)\T .
+\]
+Here $H$ measures strain within the plane, $m=N\cdot CN$, and $w$ lists the two in-plane components of $CN$. Resolve the dimension count in these axes by the invertible congruence $T\mapsto LTL\T$, $L=(FQ)^{-1}$. The identity stress goes to $M^{-1}$, $T_1/2$ to $I$, and $T_2/2$ to $-M^{-2}$. Multiply the characteristic identity of $M$ by $M^{-2}$. Since $\det M=1$, Cayley--Hamilton gives $-M^{-2}=(\tr M)I-M-(\tr M^{-1})M^{-1}$. Thus $M$ too is available.
+
+A symmetric matrix has three entries within the plane, one normal entry, and two mixed entries. The images of $T_4,T_6,T_8$ span the first three by obliquity ($q s_q\ne0$). Subtract a tangent block from $I$ to isolate the fourth. We may now subtract both diagonal blocks from any test and inspect just its mixed column. For $M$ and the images of $T_5,T_7$ these columns, up to nonzero numerical factors, are
+\[
+ w,\quad (w\cdot\eta_1)\eta_1,\quad(w\cdot\eta_2)\eta_2 .
+\]
+If the two projections are nonzero they supply both directions. If just one is zero, $w$ and the surviving direction are independent since the two marks are oblique. If both vanish then $w=0$, exactly condition \eqref{principal}. In this case every original stress preserves $P$.
+\end{proof}
+
+\begin{lemma}[Where can a reading vary?]\label{variation}
+Assume universal equilibrium, or just \eqref{pencil} for every choice of coefficients at the particle. At a nonprincipal particle every reading gradient is zero. At a principal particle every such gradient is normal to $P$.
+\end{lemma}
+\begin{proof}
+Regard $T$ and $g$ as linear maps of the coefficients, including pressure. If $d\in\ker T$, compare the quadratic coefficient of $\epsilon$ in \eqref{pencil} for $c+\epsilon d$. Then $g(d)$ is an eigenvector of every $T(c)$ if nonzero. At a nonprincipal particle Lemma~\ref{span} gives the full symmetric space. It has no common eigenline. Thus $\ker T\subset\ker g$, so $L(T(c))=g(c)$ defines a linear map on $\Sym(3)$.
+
+Suppose $\rank L=r>0$. Apply \eqref{pencil} to $A+tD$ with $D\in\ker L$. The vector $L(A)$ stays fixed. By subtraction every nonzero vector in the image is an eigenvector of $D$. Two independent vectors and their sum must therefore have the same eigenvalue. By symmetry only the scalar on that image and a symmetric block on its orthogonal complement are free. Thus $\dim\ker L=6-r\le 1+(3-r)(4-r)/2$. For ranks $1,2,3$ this would bound $5,4,3$ by $4,2,1$, respectively.
+
+On the principal plane, project $g$ tangentially and take the tangent block of $T$. The projected vector has to be an eigenvector of the block whenever nonzero. Subtracting the two-dimensional trace part leaves the same test. The tangent blocks span by Lemma~\ref{span}. Their traceless parts have no common eigenline (take a diagonal matrix and one with just the two off-diagonal entries). Applying the same kernel comparison makes the projection a linear function of
+\[
+ A(a,b)=\begin{pmatrix}a&b\\b&-a\end{pmatrix}.
+\]
+Since $\det A(a,b)=-(a^2+b^2)$, Lemma~\ref{semicircle} makes this linear function zero. Figure~\ref{fig:halfturn} shows the semicircle argument for these particular matrices.
+\end{proof}
+
+\readmark{fig:halfturn}\begin{figure}[tb]\recordfloat{fig:halfturn}\centering\input{figures/halfturn}
+\caption{The positive eigenline of $A(\cos t,\sin t)$ turns through $t/2$. A nonzero linear image of the parameter must return to the same unoriented line at $t=\pi$. The eigenline has turned through a right angle.}\label{fig:halfturn}
+\end{figure}
+The arrow in Figure~\ref{fig:halfturn} records a point in the \emph{parameter} plane of matrices. The line records a direction in the \emph{material} plane. We use the same axes on paper to compare their turns.
+
+Cover the intermediate panels and compare the two ends. A nonzero linear image of the parameter would have to arrive on its original line, pointing the other way. The positive eigenline has turned through a right angle. Following the negative eigenline would give the same mismatch. Uncovering the intermediate panels explains why switching eigenvalues midway cannot help. They are separated throughout the trip.
+
+\readmark{road:constitutive}\localguide{constitutive}{What the force experiment locates}
+\subsection{The three stresses common to all principal patches}
+There is a difficulty in using Lemma~\ref{span} to test equilibrium. The coefficients which pick out a desired stress at one particle may change at the next. Divergence differentiates those coefficients. When can we change basis without introducing an extra force?
+
+On a principal neighbourhood use the current Gram frame $u,v,n$ and put
+\[
+ U=u\otimes u,\quad V=v\otimes v,\quad D=S(u,v).
+\]
+Write $a_1=r_1u$, $a_2=\ell u+r_2v$. Locally fix the sign of $q$ so $q=\pm\sqrt{I_9}$. Then $r_1=\sqrt{I_4}$, $\ell=I_8/(qr_1)$, and $r_2=\sqrt{I_6-\ell^2}$ are determined, with $r_1,r_2>0$. The columns of $T_4,T_6,T_8$ in the ordered basis $U,V,D$ give
+\[
+ \begin{pmatrix}
+ 2r_1^2&2\ell^2&2qr_1\ell\\
+ 0&2r_2^2&0\\
+ 0&2\ell r_2&qr_1r_2
+ \end{pmatrix},
+ \qquad \det=4q r_1^3 r_2^3\ne0 .
+\]
+The same measurements recover the strain. Put $A=\left(\begin{smallmatrix}r_1&\ell\\0&r_2\end{smallmatrix}\right)$. Since $a_i\cdot B^{-1}a_j=N_i\cdot N_j$, the tangent block of $B^{-1}$ in this frame is
+\begin{equation}\label{reconstruct}
+ A^{-\mathsf T}\begin{pmatrix}1&q\\q&1\end{pmatrix} A^{-1}.
+\end{equation}
+Principality kills the mixed column and $\det B=1$ fixes the normal entry as the reciprocal of the tangent determinant. All stress matrices in this frame are therefore functions of the readings.
+
+\begin{proposition}[The common frame problem]\label{common}
+On a principal patch universal equilibrium implies
+\[
+              \LL(U)=\LL(V)=\LL(D)=0 .
+\]
+Where one reading has nonzero differential the three forces are also normal to $P$. Conversely these conditions, together with normality of the reading gradients, suffice on a principal patch.
+\end{proposition}
+\begin{proof}
+The 44 laws already give the required force directions. By Lemma~\ref{normalforces}, $\Div T_4,\Div T_6,\Div T_8$ are normal wherever a reading has nonzero differential. These forces have zero curl everywhere by the linear laws. To pass to the Gram pair, write each $H=U,V,D$ as a sum of terms $bT_j$, $j=4,6,8$, using the inverse matrix above. Each coefficient $b$ is a smooth function of the readings. Its gradient is normal by Lemma~\ref{variation}, so $T_j\nabla b=0$. Thus
+\[
+ \Div(bT_j)=b\Div T_j,\qquad
+ \LL(bT_j)=\nabla b\times\Div T_j+b\LL(T_j)=0 .
+\]
+Indeed at a regular point both vectors in the cross product are normal, and elsewhere $\nabla b=0$. This proves necessity even across critical levels.
+
+Conversely decompose $T_W$ into an identity term and the three tangent terms with coefficients depending smoothly on the readings, by \eqref{reconstruct}. The divergence of the identity term is a gradient. Each tangent tensor annihilates its coefficient gradient. Where this gradient is nonzero the point is regular, so the gradient and force have zero cross product. The same product rule now gives zero curl throughout.
+\end{proof}
+
+\subsection{The geometry of regular layers}
+A regular reading gives a sheet with the material plane as its tangent plane. We now apply Section~\ref{sec:diff} with the material normal $n$. On a sheet a parallel orthonormal pair commutes, so its arc lengths give local Cartesian coordinates for intrinsic distances. We first establish parallelism, then ask how the neighbouring sheets fit together.
+\begin{proposition}[Regular layers]\label{regularlayer}Under universal equilibrium, wherever a reading has nonzero differential, the Gram pair is parallel on each layer, the normal trajectories are straight, and the layers are locally planes or coaxial circular cylinders.
+\end{proposition}
+\begin{proof}
+For a tangent vector field on a leaf, let the superscript $\Sigma$ indicate tangent projection of the derivative. Write $\nabla^\Sigma_u u=A v$, $\nabla^\Sigma_v u=B_0 v$, and $a_n=a_u u+a_v v$. Directly,
+\[
+ (\Div U)_P=(B_0-a_u)u+A v,\qquad
+ (\Div V)_P=-B_0u+(-A-a_v)v .
+\]
+For instance, $\Div U=\nabla_u u+u\Div u$, and the normal contribution to $\Div u$ is $-a_u$. Both displayed expressions vanish on a regular layer. Thus $A=B_0=0$ and $a_n=0$. The material frame is parallel in the surface, the normal lines are straight, and the intrinsic curvature vanishes.
+
+Let $n^\flat(X)=n\cdot X$. For tangent fields $X,Y$ their bracket stays tangent, so $\dd n^\flat(X,Y)=-n\cdot[X,Y]=0$. Also $\dd n^\flat(n,X)=a_n\cdot X=0$. Locally $n^\flat=\dd s_0$. Because $\nabla s_0=n$ is unit, $s_0$ measures signed distance along the normals from a chosen leaf. The original reading need not measure distance.
+
+Write $k_{ij}$ for the entries of $\mathrm{II}$ in the Gram pair. Taking normal components in the three divergences gives the work forms $k_{11}\,\dd s_0,k_{22}\,\dd s_0,2k_{12}\,\dd s_0$. Closedness of each says $\dd k_{ij}\wedge\dd s_0=0$, so every entry is constant along the leaf. Their determinant is zero by Gauss.
+
+If all vanish the leaf is planar. Otherwise rotate the parallel pair by one angle constant on the leaf to obtain entries $\kappa,0$ on the diagonal. The zero-curvature direction has zero ambient derivative in both tangent directions, hence is fixed in space. The perpendicular unit field $e$ satisfies $\nabla_e e=\kappa n$, $\nabla_e n=-\kappa e$. Thus $x+n/\kappa$ is fixed along its circles and runs along one straight axis in the other direction. Following the straight normals gives parallel planes or cylinders about that same axis.
+\end{proof}
+\subsection{Nonprincipal planes}\label{sec:off}
+Under universal equilibrium take a connected component of the open nonprincipal set. All readings are constant there by Lemma~\ref{variation}. The notation of Lemma~\ref{span} gives constant $H$ from the three pairings $\eta_i\T H\eta_j$ and constant $m$ from the trace. Also
+\[
+ w_1^2=I_5-|H\eta_1|^2,\qquad (w\cdot\eta_2)^2=I_7-|H\eta_2|^2 .
+\]
+Both signed projections are constant by continuity, including when one vanishes. Since the $\eta_i$ are independent, $w$ and hence $M$ are constant. Write $FQ=O M^{1/2}$ using the positive square root. Here $O$ is a rotation since $(FQ)\T FQ=M$ and both determinants are positive. In particular $B=OMO^\top$.
+
+Each test now has the form $O S_j O^\top$ with \emph{constant components} $S_j$ by substitution in the stress formulas. The spatial tensor can turn. Lemma~\ref{span} supplies a constant linear combination of the $S_j$ and $I$ for each fixed symmetric matrix $S$. Consequently $\LL(O S O^\top)=0$ for every such $S$. We shall call this the full stress test.
+
+Finally $|w|$ is a positive constant on the component. Its relative boundary cannot contain a principal point. A nonprincipal limit has a connected neighbourhood meeting the component and hence belongs to it. Thus on a connected patch this alternative fills the patch or is absent. On a principal constant-reading interior we have just the symmetric plane block and pressure from Proposition~\ref{common}.
+
+\par\lead{Where to pass to the limit.} For a finite list of smooth readings, the region where at least one differential is nonzero together with the interior where all are zero is dense. Every open set missing the first region is in the second. A continuous identity checked on both passes to the entire body. For a single nonconstant rational trace of radius, its regular radii alone are dense.
+
+Figure~\ref{fig:bending} compares the normal sections. A regular reading requires at least one zero principal curvature by Proposition~\ref{regularlayer}. Only the first two layers in the figure can pass that test.
+\readmark{fig:bending}\begin{figure}[tb]\recordfloat{fig:bending}\centering\input{figures/bending}\caption{The two principal sections at a point. A plane has two straight sections, a cylinder one, and a sphere none.}\label{fig:bending}\end{figure}
+\readmark{road:family}\localguide{family}{Reading a prescribed deformation}

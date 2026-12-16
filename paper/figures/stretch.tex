@@ -1,0 +1,17 @@
+\begin{tikzpicture}[font=\small,>=Stealth,text=navy]
+\foreach \x/\name in {0/{Distinct transverse stretches},7.6/{Equal transverse stretches}}{
+\begin{scope}[shift={(\x,0)}]
+\node[font=\bfseries] at (0,1.72){\name};
+\ifdim\x pt=0pt
+\draw[water,fill=wash] (0,0) ellipse (1.75 and 1.12);
+\draw[clay,very thick](-1.75,0)--(1.75,0) (0,-1.12)--(0,1.12);
+\node at (0,-1.89){Semiaxes $1.25,\ 0.8$};
+\else
+\draw[water,fill=wash] (0,0)circle(1.4);
+\draw[clay,very thick](16:1.4)--(196:1.4) (75:1.4)--(255:1.4);
+\draw[navy,fill=white] (0,0)circle(.12);\fill[navy](0,0)circle(1.35pt);
+\draw[navy!50](.14,-.1)--(1.48,-.64)node[navy,right,align=left]{simple\\axis};
+\node at (0,-1.89){After rescaling, radius $1$};
+\fi
+\end{scope}}
+\end{tikzpicture}

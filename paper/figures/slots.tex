@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,draw=navy,text=navy]
+\draw[navy!28] (7.6,.05)--(7.6,3.9);
+\node[anchor=west,font=\bfseries\small] at (0,3.72){Three orders of measurement};
+\node[anchor=west,font=\bfseries\small] at (7.9,3.72){Transport the vanishing combination};
+
+\foreach \n/\y/\t in {9/2.85/1,9/2/2,5/1.15/3}{
+\foreach \j in {1,...,\n}\fill[teal](.48*\j,\y)circle(2.5pt);
+\node[anchor=west] at(4.9,\y){weight $\t$};}
+\draw[clay,dashed](2.9,1.15)circle(.115);
+\node at(3.5,.34){omitted slot $n q_8=B_*/t$};
+
+\begin{scope}[xshift=7.9cm]
+
+\draw[thick,teal,->] (.7,1.55)to[bend left=28](6.2,1.55);
+\draw[thick,teal,->] (.7,1.55)to[bend right=28](6.2,1.55);
+\fill[clay](.7,1.55)circle(2pt) (6.2,1.55)circle(2pt);
+\node at(3.45,2.88){$e_i(Mf)=M(F_i f)$};
+\node at(3.45,.28){$M c_{ij}^{k}=0$ on a relation};
+
+\end{scope}
+\end{tikzpicture}

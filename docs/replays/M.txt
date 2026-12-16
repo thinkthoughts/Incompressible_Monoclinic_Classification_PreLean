@@ -1,0 +1,37 @@
+M python -Bu verify.py
+Frame brackets in hatted coordinates and orders 1,2 at B checked
+Both D endpoints have the required velocities and recover w
+B weight 1 nullity 3 relations 0 no nilpotent term
+B weight 2 nullity 5 relations 0 no nilpotent term
+B weight 3 nullity 4 relations 2 no nilpotent term
+B weight 4 nullity 2 relations 5 no nilpotent term
+B weight 5 nullity 1 relations 2 no nilpotent term
+B reduced relation, three first velocities and the a=1 projective field verified
+B chart 1 basis length 1 conclusions verified
+B chart 4 basis length 1 conclusions verified
+B chart 3 basis length 9 conclusions verified
+B chart 5 basis length 7 conclusions verified
+B chart 2 basis length 13 conclusions verified
+Null family and C0 motion verified
+Comparison family on c=1 verified including both horizontal w rows and 23 normal rows
+B family 5 higher horizontal equations through 10 kill the remaining coefficients
+family 5 A-d 1/2 R-s 0
+B family 3 higher horizontal equations through 7 kill the remaining coefficients
+family 3 A-d e/2 R-s -1
+B family 2 higher horizontal equations through 6 kill the remaining coefficients
+B family 6 higher horizontal equations through 6 kill the remaining coefficients
+family 6 A-d e/2 R-s -1/2
+B family 7 higher horizontal equations through 6 kill the remaining coefficients
+C rate 1 ambient cluster size 2 conormal derivative rank 4, normal action verified
+C rate 2 ambient cluster size 4 conormal derivative rank 4, normal action verified
+C stationary curve, normal polynomial motion verified
+A rank 14 off five candidate parameters by two minors
+A special parameter 2 relative dimension 4
+A special parameter -8 relative dimension 4
+A special parameter 5/2 relative dimension 5
+A relative normal spectrum verified
+t-test denominator 96*y**3*(y + 2)**3*(361*y**2 - 137*y - 162)
+t-test denominator -11520*y**4*(y - 2)*(y + 2)**3
+A uniform twist identity and normal equation verified
+All stated symbolic checks passed.
+Exit 0 seconds 117.61

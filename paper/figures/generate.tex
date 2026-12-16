@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,draw=navy,text=navy]
+\draw[navy!28] (7.6,.05)--(7.6,3.9);
+\node[anchor=west,font=\bfseries\small] at (0,3.72){A bracket can add a direction};
+\node[anchor=west,font=\bfseries\small] at (7.9,3.72){A translation along the axis};
+
+\draw[teal!55] (2.4,1.8)circle(1.1);
+\draw[teal,thick,->](3.5,1.8)arc(0:65:1.1);
+\draw[clay,thick,->](2.4,1.8)--(4.52,1.8)node[right]{$e_x$};
+\draw[navy,thick,->](2.4,1.8)--(2.4,.52)node[right]{$-e_y$};
+\node at(3.4,.11){$[e_z\times x,e_x]=-e_y$};
+
+\begin{scope}[xshift=7.9cm]
+
+\draw[navy,thick,->](3.5,.62)--(3.5,3.23)node[right]{$e_z$};
+\foreach \y in {1.16,2.28}{
+\draw[teal!60](3.5,\y)ellipse(1.98 and .42);
+\draw[teal,thick,->](5.48,\y)arc(0:100:1.98 and .42);}
+\node at(3.5,.14){$[e_z\times x,e_z]=0$};
+
+\end{scope}
+\end{tikzpicture}

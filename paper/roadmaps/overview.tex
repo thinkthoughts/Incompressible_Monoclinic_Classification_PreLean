@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+\node[road return,text width=13.88cm] (a) {\textbf{Universal equilibrium of a prescribed placement and layout}\\
+An equivalent experiment uses 44 fixed constitutive laws.};
+\node[road branch,text width=13.88cm,below=12pt of a] (b) {\textbf{Six isotropic families}\\
+The isotropic laws are included. Fix the constants and resolve overlaps.};
+\node[road branch,text width=6.45cm,anchor=north west] (l) at ([yshift=-18pt]b.south west)
+{\textbf{Nonrigid placement}\\Fix the map. Use the strain to locate the material plane and determine the admissible markings.\\Construct their pressures.};
+\node[road branch,text width=6.45cm,draw=clay!85,fill=clay!5,anchor=north east] (r) at ([yshift=-18pt]b.south east)
+{\textbf{\color{clay}Rigid placement}\\Remove the motion. Derive three Euclidean equations. Classify by geometry and algebra.\\Restore the opening and pressures.};
+\node[fit=(l)(r),inner sep=0pt] (floor) {};
+\node[road return,text width=13.88cm,below=18pt of floor] (c)
+{\textbf{Complete local material atlas}\\The admissible pairs and the converse for every law.};
+\draw[road arrow] (a)--(b);
+\coordinate (s) at ([yshift=-8pt]b.south);
+\draw[road rule] (b.south)--(s);
+\foreach \k in {l,r}\draw[road arrow] (s)-|(\k.north);
+\coordinate (j) at ([yshift=10pt]c.north);
+\draw[road rule] (l.south)|-(j)-|(r.south);
+\draw[road arrow] (j)--(c.north);
+\end{tikzpicture}

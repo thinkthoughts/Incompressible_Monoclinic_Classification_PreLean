@@ -1,0 +1,22 @@
+\begin{tikzpicture}[font=\small,>=Stealth,text=navy]
+\node[font=\bfseries] at(2.9,3.91){Two orders of walking};
+\node[font=\bfseries] at(12.54,3.91){A spatial velocity};
+\draw[teal!45,fill=wash](0,.59)--(4.77,.59)--(6.18,3.21)--(1.41,3.21)--cycle;
+\draw[teal,thick,->](.65,.94)--(4.18,.94)node[midway,below]{$e_1$};
+\draw[teal,thick,->](4.18,.94)--(5.27,2.87);
+\draw[clay,thick,->](.65,.94)--(1.75,2.87)node[midway,left]{$e_2$};
+\draw[clay,thick,->](1.75,2.87)--(4.54,2.87);
+\draw[navy,very thick,->](4.54,2.87)--(5.27,2.87);
+\draw[navy!80](4.91,2.75)--(4.32,2.19);
+\node[align=center] at (3.01,1.97){Bracket\\correction};
+\foreach \x/\y in {.65/.94,4.54/2.87,5.27/2.87}{\fill[navy](\x,\y)circle(1.75pt);}
+\node at(2.89,.06){One kernel relation};
+\draw[->,thick,navy](6.66,2.12)--(10.05,2.12) node[midway,above]{$(y,\gamma,\eta)$}node[midway,below]{$Y=y^i e_i$};
+\begin{scope}[shift={(12.63,1.94)}]
+\foreach \a in {15,75,...,315}{
+\draw[teal!35](0,0)--(\a:1.2);
+\draw[teal,thick,->](\a:1.2)--++({\a+65}:.63);}
+\draw[teal!60](0,0)circle(1.2);
+\node at(0,-1.88){$Y=\gamma x+\omega\times x$};
+\end{scope}
+\end{tikzpicture}

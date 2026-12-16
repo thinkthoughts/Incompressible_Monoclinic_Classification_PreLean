@@ -1,0 +1,17 @@
+\begin{tikzpicture}[font=\small,>=Stealth,text=navy]
+\fill[wash] (0,0)circle(1.42);
+\draw[water!40](0,0)circle(1.42);
+\draw[->,navy](-1.7,0)--(1.75,0) node[right]{$d$};
+\draw[->,navy](0,-1.48)--(0,1.67)node[above]{$Z$};
+\draw[->,water,very thick](0,0)--(32:1.42)node[above right]{$k$};
+\draw[->,clay,very thick](0,0)--(122:1.42)node[above left]{$n$};
+\draw[->](.75,0)arc(0:32:.75)node[midway,right]{$\psi$};
+\draw[fill=white,navy](0,0)circle(.105);\fill[navy](0,0)circle(1.2pt);
+\node[below left] at (-.06,-.06){$a$};
+\node[anchor=west,font=\bfseries] at (3,1.26){What can turn about the simple line?};
+\draw[navy!35] (3,.97)--(11.7,.97);
+\node[anchor=west] at (3,.54){$a$ points out of the page and lies in the material plane.};
+\node[anchor=west,water] at (3,-.05){$k$ traces that plane on the page.};
+\node[anchor=west,clay] at (3,-.64){$n$ turns with $k$ and stays normal to the plane.};
+\node[anchor=west] at (3,-1.23){At $\psi=0$ the material plane is horizontal.};
+\end{tikzpicture}

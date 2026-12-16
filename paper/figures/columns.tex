@@ -1,0 +1,34 @@
+% Current configuration. Normal traction arrows illustrate positive T33.
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,text=navy,font=\small]
+\node[font=\bfseries] at (0,2.13) {Pressure balance in a flat stack};
+\node[font=\small\bfseries] at (-5.35,1.53) {Current layers};
+\node[font=\small\bfseries] at (-1.26,1.53) {Opposite faces};
+\node[font=\small\bfseries] at (4.03,1.53) {Elastic traction columns};
+\foreach \y/\dy/\h in {-.96/0/{s_-},-.12/.15/s,.72/.31/{s_+}}{
+ \begin{scope}[shift={(-7.1,\y)}]
+ \draw[teal!65,fill=water!8] (0,-.23)--(2.56,-.23)--(3.22,.25)--(.66,.25)--cycle;
+ \foreach \x in {.77,1.57,2.37}{
+ \draw[water,line width=1.28pt,line cap=round] (\x-.26,-.5*\dy)--(\x+.26,.5*\dy);}
+ \node[anchor=west] at (3.24,0) {$\h$};
+ \end{scope}
+}
+\begin{scope}[shift={(-1.28,-.12)}]
+\filldraw[draw=teal!70,fill=wash] (-1,-.35) rectangle (1,.35);
+\draw[clay,thick] (-1,.35)--(1,.35) (-1,-.35)--(1,-.35);
+\foreach \s/\sign/\h in {1/+/{s_+},-1/-/{s_-}}{
+\draw[-Stealth,teal,thick] (-.78,\s*.35)--(-.78,\s*1.08);
+\node[anchor=east,font=\footnotesize] at (-.8,\s*.79) {$\sign m$};
+\draw[-Stealth,clay,very thick] (.03,\s*.35)--(.03,\s*1.08);
+\node[anchor=west,font=\footnotesize] at (.05,\s*.84) {$\sign T(\h)m$};}
+\node at (0,0) {$m=e_3$};
+\end{scope}
+\foreach \x/\name in {1.95/{Te_1},3.33/{Te_2},4.71/{Tm}}{\node at (\x,.93) {$\name$};}
+\foreach \x/\col/\a/\b/\c in {1.95/wash/T_{11}/T_{21}/0,3.33/wash/T_{12}/T_{22}/0,4.71/clay!12/0/0/T_{33}}{
+ \fill[\col] (\x-.645,-1.12) rectangle (\x+.645,.6);
+ \node at (\x,.29) {$\a$}; \node at (\x,-.26) {$\b$}; \node at (\x,-.81) {$\c$};}
+\draw[-Stealth,thick,clay] (5.46,-.27)--(5.95,-.27);
+\node[align=center,text=clay] at (6.79,-.27) {$\partial_s(Tm)$\\[2pt]$=T'_{33}m$};
+\node at (-5.29,-1.81) {one mark illustrated};
+\node at (-1.24,-1.81) {$T_{33}>0$ shown};
+\node at (4.03,-1.81) {$\partial_1T=\partial_2T=0$ in fixed axes};
+\end{tikzpicture}

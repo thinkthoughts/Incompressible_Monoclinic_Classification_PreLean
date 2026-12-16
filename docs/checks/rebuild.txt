@@ -1,0 +1,2 @@
+36 vector files match in extracted text and 72 dpi RGB renders.
+345 manuscript pages match in extracted text and 72 dpi RGB renders in the independent build.

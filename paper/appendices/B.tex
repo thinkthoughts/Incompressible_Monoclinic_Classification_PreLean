@@ -1,0 +1,154 @@
+\clearpage
+\paperappendix{Case 1.1 --- Zero twist and zero shear}\label{app:B}\crumb{Appendix B / Case 1.1 / Zero twist and zero shear}
+\smallmap{B}{A moving family of flat leaves need not consist of parallel planes. We find the axis of any turning family and test the remaining marking there.}
+\proofentry{Can the normal turn from one umbilic leaf to the next?}{The three pressure equations on a patch with $\tau=K=0$.}{The normal is constant.}{Even a plane has a free material angle. The two trace-free forces must be used.}{$t$ labels leaves. The signed normal speed is $h$ for planes and $L$ for spheres.}
+\dependencies{Codazzi, the trace pressure, and only the concentric sphere test of \S\ref{sphere}.}
+\begingroup\providecommand{\tens}{\vct}
+If $\tau=K=0$ on an open patch, its leaves are umbilic. Codazzi makes the repeated curvature constant on each leaf. The normal is constant along a flat leaf, and otherwise the center obtained by offsetting by the reciprocal curvature is constant there. We first reduce these two possibilities and then apply the physical stresses. All tests are local away from a coordinate axis.
+\subsection{Planar normal leaves force a constant normal}
+The normal $n$ need not initially be geodesic in this section.
+Suppose $n^\perp$ is integrable and its leaves are totally geodesic,
+equivalently $\nabla_Xn=0$ whenever $X\perp n$. If the normal varies,
+work on an open patch where its rank is one. The leaves are planes,
+which can be written
+\[
+ n(t)\cdot x=c(t),\qquad |n(t)|=1.
+\]
+Put $h(t,x)=c'(t)-n'(t)\cdot x$. The implicit-function condition is
+$h\ne0$, and differentiation gives
+\[
+ \nabla t=\frac{n}{h},\qquad
+ a:=\nabla_n n=\frac{n'}h,\qquad \operatorname{div}n=0.
+\]
+The normal-projector force is therefore $a$. As a one-form it is
+\[
+ a^\flat=-d\log|h|+\frac{h_t}{h}\,dt,
+\]
+where $h_t=c''-n''\cdot x$ is the partial derivative holding $x$ fixed.
+Conservativity is equivalent to $h_t/h=k(t)$ on each connected plane
+patch. Comparing affine functions on the plane gives
+\[
+ (n'')^\top=k n',\qquad
+ c''+c|n'|^2=k c'.
+\]
+Here the tangent projection is relative to $n(t)^\perp$. Since
+$n''\cdot n=-|n'|^2$, the first equation is
+\[
+ n''=k n'-|n'|^2 n.
+\]
+Let $s=|n'|>0$. Taking the scalar product with $n'$ gives $k=s'/s$.
+Reparameterize by the arc length $\theta$ of the spherical normal
+curve, so $d\theta/dt=s$. The preceding two equations become
+\[
+ n_{\theta\theta}+n=0,\qquad c_{\theta\theta}+c=0.
+\]
+Thus, for fixed orthonormal vectors $N_1,N_2$ and constants $a,b$,
+\[
+ n=N_1\cos\theta+N_2\sin\theta,\qquad
+ c=a\cos\theta+b\sin\theta.
+\]
+All the leaf planes pass through the fixed axis
+\[
+ x_*+\mathbb R(N_1\times N_2),\qquad x_*=aN_1+bN_2.
+\]
+The unit normal is consequently, up to orientation, the azimuthal
+field $e_\varphi$ around that axis. The following azimuthal-normal
+exclusion proves that no unit tangent frame on this patch can have
+both tracefree plane-stress divergences conservative.
+
+Therefore the three plane-stress conditions admit no nonconstant
+normal with totally geodesic normal leaves. On this geometric stratum
+the normal must be constant, and the constant-normal phase
+classification applies. This conclusion uses no initial assumption
+that $\nabla_n n=0$.
+
+\subsubsection{The complementary umbilic case: Spherical leaves}
+Suppose instead that the normal leaves are spheres. Locally write
+\[
+ x=c(t)+R(t)n,
+\]
+where $R$ may be signed to include either normal orientation. Put
+$L=R'+c'\cdot n\ne0$. Then
+\[
+ \nabla_n n=-\frac{(c')^\top}{RL},\qquad
+ \operatorname{div}n=2/R.
+\]
+Let $s$ denote minus the normal-projector pressure, so
+$\nabla s=-\operatorname{div}(n^{\otimes2})$. Its tangential equation
+integrates to $s=\log|L|+f(t)$, while its normal equation is $ns=-2/R$.
+Substituting the preceding expressions yields, on each spherical leaf,
+\begin{align*}
+ 0={}&3(c'\cdot n)^2
+ +[R c''+R f'c'+4R'c']\cdot n\\
+ &+R R''-|c'|^2+R f'R'+2(R')^2.
+\end{align*}
+The identity holds on an open subset of the unit sphere. Its quadratic
+part therefore has zero tracefree part. A rank-one tensor $c'\otimes c'$
+cannot be a nonzero multiple of the identity, so $c'=0$. The spheres are
+concentric and $n$ is geodesic. The independent obstruction of \S\ref{sphere} then
+excludes this spherical case for the full plane-stress problem.
+\subsection{No constant-angle monoclinic frame in meridian halfplanes}\label{meridian}
+The preceding argument explains how such planes might arise from moving a plane. For this test we can begin directly with the azimuthal normal and the three closed forces. It is this shorter implication that Part~\ref{part:II} uses. No conclusion about general zero-twist frames enters the test.
+
+
+\begin{theorem}\label{meridianTest}
+There is no smooth orthonormal frame $u,v,n$ on an open three-dimensional region avoiding the cylindrical axis, with $n=\pm e_\theta$, such that the divergences of $u^2,v^2$, and $u\otimes v+v\otimes u$ are local gradients.
+\end{theorem}
+This is a prescribed-normal exclusion. The normal is integrable, since its perpendicular planes are the meridian halfplanes, but it is not geodesic: $\nabla_n n=-e_r/r$.
+
+\begin{proof}
+Use the tangent basis $e_r,e_z$ and combine the two real tracefree stresses into
+\[
+ T=W(e_r+ie_z)^2,\qquad |W|=1.
+\]
+The function $W$ may depend on all three cylindrical coordinates. Direct Euclidean differentiation gives
+\[
+ \divg T=\left(DW+\frac Wr\right)(e_r+ie_z),
+ \qquad D=\partial_r+i\partial_z.
+\]
+Closedness on each meridian halfplane is therefore a necessary condition and reads
+\[
+ D^2W+\frac1rDW-\frac1{r^2}W=0.
+\]
+Fix $\theta$. Set $\zeta=r+iz$ and $t=\zeta+\bar\zeta=2r$. The equation becomes
+\[
+ W_{\bar\zeta\bar\zeta}+\frac1tW_{\bar\zeta}-\frac1{t^2}W=0.
+\]
+The general local solution is
+\[
+ W=a(\zeta)t+\frac{b(\zeta)}t,
+\]
+where $a,b$ are holomorphic. For example, substitution $W=tY$ gives $tY_{\bar\zeta\bar\zeta}+3Y_{\bar\zeta}=0$, which integrates to this form.
+
+Complexify the unimodularity identity. With
+\[
+ F(\zeta,w)=\frac{a(\zeta)(\zeta+w)^2+b(\zeta)}{\zeta+w},
+ \qquad h^*(w)=\overline{h(\bar w)},
+\]
+the identity is $F(\zeta,w)F^*(w,\zeta)=1$ on a product of small conjugate disks. For any fixed $w_0$, the reciprocal expression shows that $F(\zeta,w_0)$ is rational in $\zeta$. Choosing two distinct values $w_1,w_2$ and subtracting
+\[
+ (\zeta+w_j)F(\zeta,w_j)=a(\zeta)(\zeta+w_j)^2+b(\zeta)
+\]
+shows that both $a,b$ are rational. Write them over a common polynomial denominator $Q$, so
+\[
+ F(\zeta,w)=\frac{P(\zeta,w)}{Q(\zeta)(\zeta+w)},\qquad
+ P=A(\zeta)(\zeta+w)^2+B(\zeta).
+\]
+Clearing denominators in the norm identity gives the polynomial identity
+\[
+ P(\zeta,w)P^*(w,\zeta)
+       =Q(\zeta)Q^*(w)(\zeta+w)^2.
+\]
+The irreducible polynomial $\zeta+w$ does not divide either univariate factor $Q(\zeta)$ or $Q^*(w)$. Its multiplicity on the right is therefore exactly two. Its multiplicity in $P$ equals its multiplicity in $P^*$, so it must divide $P$ with multiplicity exactly one. But the form $P=A(\zeta)(\zeta+w)^2+B(\zeta)$ makes this impossible: evaluating at $w=-\zeta$ shows that divisibility would force $B=0$, and then the multiplicity is at least two. This contradiction proves the theorem.
+\end{proof}
+
+\paragraph{Geometric lesson.}
+The normal projector itself is conservative: $\divg(n^2)=-\nabla\log r$. The obstruction occurs only when the two independent tracefree stresses in the perpendicular plane are required to be conservative together. This is not merely the planar-leaf equation: the extra term $W/r$ in the ambient divergence records the acceleration of the normal field.
+
+
+\subsection{Passing between the open cases}
+Consider first a particle on a planar leaf. Its neighbouring leaves have not yet been shown planar. If a point of any of them had nonzero umbilic curvature, continuity would give an open spherical patch. The preceding spherical argument needs only that smaller patch. Once it has been excluded, one can label the planes smoothly by a short transversal and evaluate the normal on it. A nonconstant smooth map from this interval into the unit sphere has nonzero derivative somewhere. On a subinterval containing that point the meridian argument applies. No division by a turning speed at its zeros is needed.
+
+Thus the normal is constant across the transversal as well as along every plane. This is the fixed-normal input for the plane calculation in Appendix~\ref{app:A}.
+\endgroup
+\deliver{In Case 1.1 the normal is fixed. In particular its trajectories are straight.}

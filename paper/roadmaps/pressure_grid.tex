@@ -1,0 +1,33 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[road box,text width=14.55cm] (a) at (0,0) {
+  \textbf{Case 1.3: Pressure coordinates on the leaves}\\
+  The pressures give a square grid. Apply the three equations in \eqref{leaf}.};
+\node[road box,text width=14.55cm,below=10pt of a] (b) {
+  \textbf{Harmonic phase and stationary profile (\appShort{D})}\\
+  $\Delta\theta=0$, then $\zeta_t=0$ at fixed pressure coordinates.
+  The lapse remains unknown.};
+\node[road branch,text width=6.99cm,anchor=north west] (c) at ([yshift=-14pt]b.south west) {
+  \textbf{Case 1.3.1: Parallel directions}\\
+  $\rho=e^\xi$, \quad $\Phi=\ii k(t)z+d(t)$\\
+  \emph{Rotation or translation}};
+\node[road branch,text width=6.99cm,anchor=north east] (d) at ([yshift=-14pt]b.south east) {
+  \textbf{Case 1.3.2: Radial directions}\\
+  $\rho=C e^{\sigma r}/r$, \quad $\Phi=\ii k(t)+d(t)(z-z_c)^{-1/2}$\\
+  \emph{Rotation or translation after taking a root}};
+\node[fit=(c)(d),inner sep=0pt] (floor) {};
+\node[road box,text width=14.55cm,below=10pt of floor] (e) {
+  \textbf{Euclidean compatibility (\appShort{D})}\\
+  Test the common Gauss and Codazzi equations \eqref{gridtest} for
+  each allowed drift, retaining positive lapse and its derivatives.};
+\node[road return,text width=14.55cm,below=10pt of e] (f) {
+  \textbf{Both pressure patterns excluded}\\
+  No open patch of Case 1.3. Return to Proposition~\ref{zero}.};
+\draw[road arrow] (a)--(b);
+\coordinate (fork) at ([yshift=-6pt]b.south);
+\draw[road rule] (b.south)--(fork);
+\draw[road arrow] (fork)-|(c.north);
+\draw[road arrow] (fork)-|(d.north);
+\draw[road arrow] (c.south)--(c.south|-e.north);
+\draw[road arrow] (d.south)--(d.south|-e.north);
+\draw[road arrow] (e)--(f);
+\end{tikzpicture}

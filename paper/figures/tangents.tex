@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,text=navy,draw=navy]
+\draw[navy!25] (7.58,.1)--(7.58,3.99);
+\node[anchor=west,font=\bfseries] at (0,3.81){Two tangent directions};
+\node[anchor=west,font=\bfseries] at (7.89,3.81){Test the negative tangent};
+\draw[->,navy!55](.32,1.89)--(6.49,1.89)node[right]{$\xi$};
+\draw[->,navy!55](3.39,.31)--(3.39,3.18)node[right]{$\eta$};
+\draw[teal,thick,->](.58,.766)--(3.22,1.822);
+\draw[teal,thick,->](6.2,3.014)--(3.56,1.958);
+\foreach \s in {-1,1}\draw[clay,thick,dashed,->](3.39,1.89+.11*\s)--(3.39,1.89+1.09*\s);
+\fill[navy](3.39,1.89)circle(2pt);
+\node[clay] at(2.22,2.75){$+2$};
+\node[teal] at(5,1.19){$-3$};
+\begin{scope}[xshift=7.9cm]
+\draw[->,navy!50](.6,1.42)--(6.29,1.42)node[right]{$\xi$};
+\draw[->,navy!50](3.45,.68)--(3.45,2.10);
+\draw[teal,very thick,domain=-2.55:2.55,samples=65]plot({3.45+\x},{1.42-.111*\x*\x});
+\node at(3.47,3.01){$\eta'-\tfrac25\xi'=-\tfrac{12}{25}\xi^2$};
+\node at(3.49,2.4){speed across the line};
+\node at(3.43,.38){$\eta=\tfrac25\xi$};
+\end{scope}
+\end{tikzpicture}

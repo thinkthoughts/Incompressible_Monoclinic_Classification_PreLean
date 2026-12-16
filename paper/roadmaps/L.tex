@@ -1,0 +1,22 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries Mathematical claim}\\[-.5pt]Record exact assumptions, conclusion, dependency, and chart.};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (-3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r1c0) at ([yshift=-13pt]floor0.south -| c10) {{\bfseries Finite certificate}\\[-.5pt]Record field, localization, variables, and code path.};
+\coordinate (c11) at (3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r1c1) at ([yshift=-13pt]floor0.south -| c11) {{\bfseries Analytic or geometric argument}\\[-.5pt]Record proof, scope, and open-set conditions.};
+\node[fit=(r1c0)(r1c1),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\draw[road arrow] (r1c1.north |- r0c0.south) -- (r1c1.north);
+\coordinate (c20) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r2c0) at ([yshift=-13pt]floor1.south -| c20) {{\bfseries Check the interface}\\[-.5pt]An exact computation does not establish its applicability.};
+\node[fit=(r2c0),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r1c0.south) -- (r1c0.south |- r2c0.north);
+\draw[road arrow] (r1c1.south) -- (r1c1.south |- r2c0.north);
+\coordinate (c30) at (0.000,0);
+\node[road return,anchor=north,text width=14.550cm] (r3c0) at ([yshift=-13pt]floor2.south -| c30) {{\bfseries Reproducible release}\\[-.5pt]Stable IDs, logs, crosswalk, unresolved review items, and PDF checks.};
+\node[fit=(r3c0),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r3c0.north |- r2c0.south) -- (r3c0.north);
+\end{tikzpicture}

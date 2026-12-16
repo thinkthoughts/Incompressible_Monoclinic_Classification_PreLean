@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,draw=navy,text=navy]
+\draw[navy!28] (7.6,.05)--(7.6,3.9);
+\node[anchor=west,font=\bfseries\small] at (0,3.72){Count by the mark};
+\node[anchor=west,font=\bfseries\small] at (7.9,3.72){Count by the curve};
+
+\draw[line width=1pt,teal] (.7,2.58)..controls(2,2.9)and(3,2.1)..(3.59,1.79)..controls(4.18,1.48)and(5.5,1)..(6.52,1.07);
+\draw[line width=1pt,clay,dashed] (.7,.99)..controls(2,.65)and(3,1.48)..(3.59,1.79)..controls(4.18,2.1)and(5.5,2.52)..(6.52,2.52);
+\fill[navy](3.59,1.79)circle(2.7pt);
+\node at(3.6,3.06){active local branches};
+\node at(3.6,.34){$\sum_i E_{C(i)}/\lambda_i<0$};
+
+\begin{scope}[xshift=7.9cm]
+
+\draw[teal,thick](.95,2.51)to[bend left=18](6.05,2.51);
+\draw[clay,thick,dashed](.95,1.51)to[bend left=18](6.05,1.51);
+\foreach \y in {2.9,1.9}\fill[navy](3.5,\y)circle(2pt);
+\node at(3.5,.61){$\sum_C E_C\deg_C(y)/2>0$};
+
+\end{scope}
+\end{tikzpicture}

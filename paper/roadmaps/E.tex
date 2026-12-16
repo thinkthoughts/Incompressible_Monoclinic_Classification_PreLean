@@ -1,0 +1,22 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries Twist without shear}\\[-.5pt]Use the normal projector equation and ambient curvature.};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r1c0) at ([yshift=-13pt]floor0.south -| c10) {{\bfseries Expansion times twist vanishes}\\[-.5pt]Zero expansion on the twisting neighborhood.};
+\node[fit=(r1c0),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\coordinate (c20) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r2c0) at ([yshift=-13pt]floor1.south -| c20) {{\bfseries Normalized Killing direction}\\[-.5pt]The remaining twisting geometry is a screw.};
+\node[fit=(r2c0),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r2c0.north |- r1c0.south) -- (r2c0.north);
+\coordinate (c30) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r3c0) at ([yshift=-13pt]floor2.south -| c30) {{\bfseries Restore the physical phase}\\[-.5pt]Do not assume phase symmetry. Apply both trace-free pressures.};
+\node[fit=(r3c0),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r3c0.north |- r2c0.south) -- (r3c0.north);
+\coordinate (c40) at (0.000,0);
+\node[road return,anchor=north,text width=14.550cm] (r4c0) at ([yshift=-13pt]floor3.south -| c40) {{\bfseries Exclude Case 2.1}\\[-.5pt]No admissible marked screw geometry.};
+\node[fit=(r4c0),inner sep=0pt] (floor4) {};
+\draw[road arrow] (r4c0.north |- r3c0.south) -- (r4c0.north);
+\end{tikzpicture}

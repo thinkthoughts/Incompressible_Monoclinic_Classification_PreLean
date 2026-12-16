@@ -1,0 +1,31 @@
+=== verification/atlas/check_radii.py
+F1-F3 stretch matrices, the determinant test and all exceptional-parameter identities agree.
+The Cartesian derivative gives r^2 |grad B|^2 = 2 A_r^4 ((1-K^2-M^2)^2 + 4 K^2).
+=== verification/atlas/check_forces.py
+Cartesian divergence gives the three cylindrical force components, including the angular factor 2.
+All seven elastic generators preserve the required block; the mixed radial-axial shear test agrees.
+Unit reference length and two directional readings recover the three squared eigencomponents at simple spectrum.
+=== verification/atlas/check_axis.py
+Fixed stretch det F = 1, its inverse and both strain powers verified on the unit sphere.
+Eight readings have degree <=2 and all reference stress generators degree <=4 in the constant axis.
+164 energy monomials, degree <=8 after composition, and 45 homogeneous ternary coefficients.
+One mixed energy detects every oblique probe axis on the rotating plane example.
+=== verification/atlas/assessor_fibre.py
+Both stress divergences, six closedness equations, first-order compatibility and unit Hessian pivots checked.
+Bidegrees (2,3) and (4,2) preserved at R=1/2.
+Eliminate P degrees in T and z: (16, 16) coefficient gcd over QQ[z] is a unit.
+Eliminate T degrees in P and z: (16, 6) coefficient gcd over QQ[z] is a unit.
+C=0 commutator and incompatible endpoint evaluations checked.
+=== scripts/check_common.py
+Plane basis and determinant checked with r m q nonzero.
+Eight regular-coordinate choices, 64 gradient polynomials agree through degree two.
+Only the displayed polynomial identities were tested.
+=== scripts/check_opening.py
+Bend: det F = 1
+Figure 6. F^{-T}N=e3; Bn=FN=(13/20,0,1)
+Mixed derivative: q S/2; at identity W=(I4−1)I6 gives T=2 N1⊗N1 for unit N2
+Degrees 1,2,3: [8, 36, 120] =164; subtract 3 pure angle and 9 isotropic =152 additional
+Repeated stretch: det F=1, a_i=lambda N_i, fixed angle and constant I4; T_j have constant normal column
+Flat layers. All eight readings constant for equal lateral stretch. General flat stack balanced by p=T33.
+Circular tension of unit magnitude: div(w tensor w) = grad(-log radius).
+Direct enumeration agrees with binomial counts.

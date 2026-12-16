@@ -1,0 +1,369 @@
+\clearpage\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
+\part{Rigid placements: Geometric classification by case}\label{part:IV}
+Start at the fork in Figure~\ref{fig:decisions}. When the planes fit into surfaces we can follow a normal from one surface to the next. Will it continue in a straight line? Case~1.1 gives a constant normal. Case~1.2 gives straight normal paths, although the normal can vary from path to path. Case~1.3 cannot occur. Together these conclusions will let us classify the markings.
+
+When the planes twist we have no such surfaces. In Case~2.1 the normal must follow a screw, and we shall find that no marking works. In Case~2.2 we prove a conditional obstruction. Two similarities with independent velocities cannot preserve the drawing in the required sense. Part~\ref{part:V} has to show why those two motions would have to exist.
+
+\par\lead{The assembly rule.} For a continuous scalar the union of its nonzero set and the interior of its zero set is dense and open. Apply this rule again within each open case. A continuous identity proved on the resulting dense set extends to the whole patch. At a single zero of a coefficient we have no right to set its derivatives to zero.
+
+\section{Case 1 --- Zero twist}\label{sec:untwisted}\crumb{Case 1 / A conditional classification}
+\begin{proposition}[Straightness on a material foliation]\label{zero}
+On a neighborhood satisfying the three frame equations with $\tau=0$ throughout, $\nabla_n n=0$.
+\end{proposition}
+\subsection{Conditional classification with straight normals}\label{sec:conditional}
+Suppose for a moment that both $\tau=0$ and $a_n=\nabla_n n=0$ throughout a small ball. We have still to prove the second assertion. The first alone gives leaves. What does the second give us?
+
+The component of $\curl n$ along $n$ is $\tau$, and $n\times\curl n=-a_n$. Thus $\curl n=0$ and we can write $n=\nabla s$. Since $|\nabla s|=1$, the function $s$ increases at unit rate on each straight normal path. With its zero chosen on one leaf, $s$ measures signed distance. A single displacement $h$ along each normal now takes us to the same neighbouring leaf.
+
+\par\lead{Two surface identities.} Write $\nabla^\Sigma$ for the derivative of a tangent field obtained by projecting its ordinary derivative back onto the surface $\Sigma$. Recall the shape operator $Sa=-\nabla_a n$ for a tangent vector $a$. The intrinsic curvature $\Gamma$ can be measured using lengths on the surface alone, for instance by the angle excess per unit area of shrinking geodesic triangles. The Gauss and Codazzi equations in Euclidean space are \cite[Ch.~4]{doCarmo}
+\[
+       \Gamma=\det S,\qquad
+       (\nabla^\Sigma_a S)b=(\nabla^\Sigma_b S)a .
+\]
+Gauss ties that intrinsic measurement to the product of the two signed principal curvatures. Codazzi compares the changes of bending in two tangent directions. To compute $(\nabla^\Sigma_a S)b$, differentiate $Sb$ tangentially and subtract $S(\nabla^\Sigma_a b)$. Both equations follow by resolving the commutation of Cartesian derivatives into tangent and normal parts.
+
+\par\lead{What the offsets tell us.} Since $U+V=I-n\otimes n$, the normal projector also has a conservative force. Under our extra hypothesis its work form is $(\Div n)\,\dd s$. Closedness makes $\Div n=-(\kappa_1+\kappa_2)$ constant along each leaf. Differentiate the offset $x\mapsto x+h n$ along a principal tangent. The step is multiplied by $1-h\kappa_i$ and the change in the normal is the same as before. Thus, for small $h$,
+\[
+                     \kappa_i(h)=\frac{\kappa_i}{1-h\kappa_i}.
+\]
+Figure~\ref{fig:offsets} shows both multipliers for a cylinder.
+\readmark{fig:offsets}\begin{figure}[tb]\recordfloat{fig:offsets}\centering\input{figures/offsets}
+\caption{Keep the angular separation fixed on a cylinder with outward normal. The circumferential tangent step grows by the factor $1+h/R$ since $\kappa=-1/R$. The axial step is unchanged. Every normal has unit length.}\label{fig:offsets}\end{figure}
+
+The sum on every offset is constant along it. Differentiation at $h=0$ gives a second constant on the initial leaf, $\kappa_1^2+\kappa_2^2$. We know the unordered pair. For distinct constant curvatures, apply Codazzi to the two principal unit vectors. The two sides point along different axes, with each turning rate multiplied by the nonzero curvature difference. Both rates vanish. The principal frame is parallel in the surface, so $\Gamma=0$. Gauss gives one zero curvature. Its principal vector is constant even in space, and the other principal curves are circles of a common radius. We have a cylinder. Equal constant curvatures give a plane or a sphere \cite{Cecil}.
+
+Normal offsets keep the direction of a plane, the axis of a cylinder, or the centre of a sphere. Theorem~\ref{sphereTest} independently excludes the concentric spherical stack. In stereographic coordinates on a sphere the two trace-free forces impose a factorization incompatible with a unit marking. That theorem uses the given spherical geometry and requires no appeal to Proposition~\ref{zero}.
+
+\par\lead{Drawing the marks.} On parallel planes, orient the axes so that $u+\ii v$ is a unit complex multiple of $e_x+\ii e_y$. If $u$ makes angle $\alpha$ with $e_x$, the multiplier is $e^{-\ii\alpha}$. The dyadic square reads the doubled angle through $w=e^{-2\ii\alpha}$. The remaining equations are
+\[
+ (\partial_x+\ii\partial_y)^2w=0,\quad
+ \partial_s(\partial_x+\ii\partial_y)w=0,\quad |w|=1 .
+\]
+The first gives $w=A(z)\bar z+B(z)$ at fixed $s$, with $z=x+\ii y$ and complex differentiable coefficients. Lemma~\ref{poly} uses unit modulus to leave either a constant on the plane or a single polar factor $\lambda(\bar z-\bar a)/(z-a)$ with $|\lambda|=1$. In the latter case the second equation fixes the centre $a$ and the unit phase factor $\lambda$ across planes. These are P and Q. On cylinders the remaining equations fix the angle along each shell and allow it to vary from shell to shell. This gives R. We have proved the conditional implication of \appFull{A}. We now return to the missing hypothesis.
+
+\subsection{Case 1.1 --- Zero shear}\label{sec:umbilics}\crumb{Case 1.1 / Umbilic leaves}
+Here $S=\kappa I$. Codazzi forces both tangential derivatives of $\kappa$ to vanish. If $\kappa\ne0$, the point $x+n/\kappa$ has zero tangential derivative and gives the centre of that sphere. If $\kappa=0$, the normal is constant on that plane. What prevents the centre from moving, or the plane from turning, as we pass to the next leaf?
+
+\par\lead{Moving spheres.} Recall Figure~\ref{fig:normal}. Choose the outward orientation locally. Write the centres and radii as $c(t)$ and $R(t)$, where $t$ labels the leaves in order. The normal speed per unit change of label is $L=R'+c'\cdot n>0$. The tangential part of the trace pressure equation gives $p_u+p_v=\log L+f(t)$. Its normal part now yields, on each open spherical patch,
+\[
+        3(c'\cdot n)^2+\text{terms affine in } n=0 .
+\]
+The trace-free part of $3c'\otimes c'$ must vanish. A nonzero rank-one matrix cannot be scalar in dimension three. Thus $c'=0$. The independent spherical test, Theorem~\ref{sphereTest}, now applies. Since a nonzero curvature would persist on an open piece, all leaves are planar.
+
+\par\lead{Turning planes.} Write $N(t)\cdot x=b(t)$ for their equations. The normal speed $b'-N'\cdot x$ is affine on each plane. Where $N'\ne0$, compare affine coefficients in the trace equation and use arc length $\alpha$ along the curve of unit normals. The calculation in \appFull{B} gives
+\[
+            N_{\alpha\alpha}+N=0,\qquad b_{\alpha\alpha}+b=0 .
+\]
+Thus $N$ runs along a great circle. If $N=P\cos\alpha+Q\sin\alpha$ and $b=a\cos\alpha+d\sin\alpha$, every plane passes through the line $P\cdot x=a$, $Q\cdot x=d$. In Figure~\ref{fig:plane_trials} the normal to the turning planes points in the azimuthal direction.
+\readmark{fig:plane_trials}\begin{figure}[tb]\recordfloat{fig:plane_trials}\centering\input{figures/plane_trials}
+\caption{Two candidate stacks of planes in transverse section. The short arrows are unit normal directions. The rust paths cross the leaves normally. Straight paths on the left and circular paths on the right are both consistent with zero shear.}\label{fig:plane_trials}\end{figure}
+
+The azimuthal normal itself passes the normal-projector test, with potential $-\log r$ off the common line. But differentiating a tangent dyad in three dimensions contributes an extra term proportional to $1/r$ to its divergence. For the two trace-free tests together, the squared phase would have to satisfy a polynomial identity with a factor of multiplicity exactly one where only zero or at least two are possible (Theorem~\ref{meridianTest}). This eliminates every open interval of turning. The normal is constant on the patch. With straightness established here, \appFull{A} gives P or Q.
+
+\subsection{Case 1.2 --- Nonzero shear and purely normal forces}\label{sec:normalforces}\crumb{Case 1.2 / Purely normal forces}
+Here $K\ne0$ records shear, and $J=0$ means that the two trace-free forces have zero tangential projection. The trace force can still have a tangential part. We have to show that this part, $-a_n$, vanishes.
+
+Let $t$ be a local leaf label. Both trace-free pressures are constant on a leaf, so $h=p_u-p_v+\ii p_{uv}$ depends only on $t$ and $\dd h=K n^\flat$. Thus $K=h'(t)\,nt$ has constant argument along each connected leaf since $nt$ is real and nonzero. We can choose a unit factor $W(t)$ to make $WK$ real. Why may we use a different rotation on each leaf this time?
+
+With $m=u+\ii v$, the two product rules give
+\[
+ \Div(Wm\otimes m)=W\Div(m\otimes m)+(mW)m,\qquad
+ \dd(W\,\dd h)=\dd W\wedge\dd h .
+\]
+The extra divergence term vanishes since $m$ is tangent. The alternating product vanishes since both differentials are multiples of $\dd t$. A local square root of $W$ thus rotates the pair into principal axes while preserving both tests. The trace tensor is unchanged. A general position-dependent rotation has no such justification.
+
+In these axes let $D,H$ be the signed principal curvatures, $\Delta=D-H\ne0$, and $C=\langle\nabla_n u,v\rangle$ the spin of the pair along a normal. This spin can be present even when the plane field has zero twist. Write $F=\langle\nabla_n u,n\rangle$ and $I=\langle\nabla_n v,n\rangle$, so $a_n=-Fu-Iv$. Compatibility in \appFull{C} gives $C\Delta=3FI$. On an open set with $C\ne0$ the brackets would give both $D+H=0$ and $u(D+H)=-2F\Delta\ne0$. Thus $C=0$ and consequently $FI=0$. Where $F\ne0$ we must have $I=0$, and the remaining equations give
+\[
+ P_1=D^2-6DH+H^2-2F^2=0,\qquad uP_1=-2F(F^2+4H^2).
+\]
+The derivative of the zero function cannot have this value for real $F\ne0$. Interchanging the two principal labels eliminates $I$ as well. Hence $a_n=0$. Only R in \appFull{A} has nonzero shear. Its radial normals are straight, yet two of them can point in different directions.
+
+
+\subsection{Case 1.3 --- Nonzero shear and tangential forces}\label{sec:grid}\crumb{Case 1.3 / A pressure grid}
+Here $J$ and $K$ are both nonzero. The two trace-free pressures vary independently along each leaf. A pair of pressure readings can therefore locate a point. We can lay one drawing of the pressures over another by matching equal readings. Would the two matching points lie on the same normal path?
+
+There are two questions to settle. First, which patterns in the plane of pressure values can persist from leaf to leaf? We shall find just two. Second, can either pattern be realized by actual surfaces with positive spacing in Euclidean space? The second test will eliminate both.
+\addtocontents{toc}{\protect\setcounter{tocdepth}{3}}
+% The printed contents expand here. The PDF outline stays at the full depth.
+
+\subsubsection{Drawing a grid on a material leaf}\label{sec:charts}
+Suppose $x=x(\xi,\eta)$ parametrizes a surface. The squared length of a short line is
+\[
+ d\ell^2=|x_\xi|^2\,d\xi^2+2x_\xi\cdot x_\eta\,d\xi\,d\eta
+                      +|x_\eta|^2\,d\eta^2.
+\]
+This rule for measuring lengths is the induced metric. Coordinates are \emph{isothermal} when $d\ell^2=\lambda^2(d\xi^2+d\eta^2)$ with $\lambda>0$. An infinitesimal square is carried to a square, with size allowed to change from point to point. Such a change preserves angles and is called conformal. Look at the tangent steps at the gold point in Figure~\ref{fig:coordinates}. On the right the common length scale increases outwards.
+\readmark{fig:coordinates}\plate{coordinates}{Two equal coordinate increments at one point. On the left the shear $(\xi+0.45\eta,\eta)$ changes their angle. On the right the map $(e^\xi\cos\eta,e^\xi\sin\eta)$ takes the middle grid to an annular sector. The two coordinate vectors are perpendicular and both have length $e^\xi$. The arrows show the differential at the dot. A whole curved cell need not be a square.}
+
+Every smooth surface admits local isothermal coordinates. Now ask more of the grid. Away from umbilics can we choose isothermal coordinates whose curves follow the two principal directions of curvature? If so, we call the surface patch \emph{isothermic} \cite{Burstall}. The first word describes the chart. The second describes the surface by the existence of a special chart.
+
+Here is a way to see the extra demand in a measurement. Take two equal perpendicular steps along the grid. Ask how far the normal turns towards the second step as we move along the first. With $a=x_\xi/\lambda$ and $b=x_\eta/\lambda$ the reading per unit length is $\langle\nabla_a n,b\rangle=-\langle Sa,b\rangle$. The square tells us nothing about this number. It vanishes for a principal grid. At any one point we can turn the square to make the reading zero, since $S$ is symmetric. Can we fit all the turned squares together into coordinates?
+
+\par\lead{Cut open a cylinder.} Let $s$ denote arc length around a unit cylinder and $z$ height. The metric is $\dd s^2+\dd z^2$. The circles and generators are principal curves. On the development draw a second grid using $(s+z)/\sqrt2$ and $(z-s)/\sqrt2$. The metric is unchanged by this rotation. Roll the sheet up again. Both new families are helices. We can now make the measurement above. In the circumferential and axial directions the derivative of the outward normal has matrix $\operatorname{diag}(1,0)$. Along the new first direction $(1,1)/\sqrt2$ its value is $(1,0)/\sqrt2$. The component along the other direction $(-1,1)/\sqrt2$ is $-1/2$. At the gold point of Figure~\ref{fig:cylinder_charts}, compare their tangents with the principal directions.
+\readmark{fig:cylinder_charts}\plate[.94]{cylinder_charts}{Two isothermal charts on one isothermic cylinder. Above, the same square of the development. Below, its image on the cylinder. The dark arrows at right retain the principal directions. Only the grid at left follows them. A projected angle on the page need not equal the angle on the surface.}
+
+\par\lead{Can we undo a varying turn?} Return to a general isothermal chart. Write $z=\xi+\ii\eta$ and let $\phi$ be a smooth local angle of one principal line from the $\xi$ direction. The selected line determines its angle modulo $\pi$. If we forget which of the two principal lines we selected, the ambiguity is a multiple of $\pi/2$. A function $Z(z)$ is \emph{holomorphic} if it is complex differentiable throughout its domain. For smooth functions this is the Cauchy--Riemann condition $Z_\eta=\ii Z_\xi$. Where $Z'\ne0$ the differential multiplies lengths in the coordinate plane by $|Z'|$ and adds $\arg Z'$ to the angle of a line.
+
+For the principal direction to become horizontal we must have $\arg Z'=-\phi$ modulo $\pi$. The scale of the little squares must adjust as they turn. Write $u_0=\log|Z'|$. The Cauchy--Riemann equations for the local logarithm of $Z'$ give
+\[
+                 (u_0)_\xi=-\phi_\eta,\qquad (u_0)_\eta=\phi_\xi.
+\]
+Compare the two mixed derivatives. We can make the chosen principal line horizontal precisely when $\phi$ is \emph{harmonic}, that is, $\Delta\phi=\phi_{\xi\xi}+\phi_{\eta\eta}=0$. Indeed, any orientation-preserving isothermal change is holomorphic. Conversely, when the two mixed derivatives agree we can integrate for $u_0$ on a small disk. Then $e^{u_0-\ii\phi}$ is holomorphic and never zero. Its integral gives the new coordinate $Z$. Reversing one coordinate first takes care of a change of orientation.
+
+\par\lead{A variable angle on a torus.} On a torus of revolution let $R>r>0$ be the major and minor radii, $\varphi$ the azimuth, and $\vartheta$ the angle around the generating circle measured from the outward radial direction. Meridians and parallels are principal. An azimuthal step has length $(R+r\cos\vartheta)|\dd\varphi|$, while a meridional step has length $r|\dd\vartheta|$. Keep the azimuthal scale and adjust the other by putting
+\[
+ \xi=\varphi,\qquad \dd\eta=\frac{r\,\dd\vartheta}{R+r\cos\vartheta},
+ \qquad \dd\ell^2=(R+r\cos\vartheta)^2(\dd\xi^2+\dd\eta^2).
+\]
+Now use $Z=\exp(kz)$ with $k>0$. In the $Z$ plane the angle of the original horizontal direction is $k\eta$ locally. It varies and is harmonic, as we can also see from $k\eta=\arg Z$. To straighten the grid we know the inverse coordinate explicitly. Take a local branch of $z=k^{-1}\log Z$. Its derivative $1/(kZ)$ removes exactly that angle and rescales the two steps equally. Trace one of the coloured curves in Figure~\ref{fig:torus_charts}. Its inclination to the principal frame changes along the curve. Both examples concern the geometry of charts alone.
+\readmark{fig:torus_charts}\plate[.94]{torus_charts}{One isothermic torus patch. Above, the principal parameter rectangle and, on the right, the preimages of a square grid in $Z$. Below, the corresponding curves on the same surface. Both charts are isothermal. Follow the coloured curves through the dot and compare their tangents with the principal arrows. No equilibrium is assumed.}
+
+\subsubsection{Compatibility and the meaning of flatness}\label{sec:flatgrid}
+In an isothermal chart the intrinsic curvature in the Gauss equation of \S\ref{sec:conditional} is
+\[
+                  \Gamma=-\lambda^{-2}\Delta\log\lambda .
+\]
+This number can be nonzero on a surface in flat three-dimensional space. How can we check the geometry of the space between successive surfaces?
+
+Label the leaves by $t$ and give each a grid. The label orders the leaves in a static body. At a fixed pair of grid coordinates resolve the change of position as
+\[
+                   x_t=L n-b^\xi x_\xi-b^\eta x_\eta .
+\]
+The positive normal distance per unit change of label is the \emph{lapse} $L$. The \emph{drift} $b=(b^\xi,b^\eta)$ tells us how to change the grid coordinates to walk normally. The resulting length rule is
+\begin{equation}\label{eq:stack}
+ g=\lambda^2\big[(d\xi-b^\xi dt)^2+(d\eta-b^\eta dt)^2\big]+L^2dt^2 .
+\end{equation}
+The derivative in the unit normal direction is $L^{-1}(\partial_t+b^\xi\partial_\xi+b^\eta\partial_\eta)$.
+
+Suppose we are given the three fields $\lambda,L,b$, the last vector valued. Do they describe a region of Euclidean space? Let $\nabla^g$ be the metric-preserving derivative with zero torsion, meaning $\nabla^g_X Y-\nabla^g_Y X=[X,Y]$. Its curvature operator is
+\[
+ R^g(X,Y)Z=\nabla^g_X\nabla^g_Y Z-\nabla^g_Y\nabla^g_X Z-\nabla^g_{[X,Y]}Z.
+\]
+The required local compatibility is $R^g=0$. Necessity follows in Cartesian coordinates. Conversely, on a small simply connected patch transport an orthonormal basis by this flat derivative. The transported fields have zero brackets by the torsion identity and hence give Euclidean coordinates. We are still at the identity placement. Flatness tests a description of the same body in unfamiliar coordinates.
+
+\subsubsection{A derivative at a moving grid point}\label{sec:gridwalk}
+Draw horizontal planes of height $t$ and put a grid on them by
+\[
+             x(\xi,\eta,t)=(\xi+a(t),\eta,t).
+\]
+The grid shifts to the right when $a'>0$. A particle walking straight upwards sees its grid coordinate \emph{decrease}. Here $L=\lambda=1$, $b^\xi=-a'$, $b^\eta=0$, and
+\[
+ \partial_t x+b^\xi\partial_\xi x+b^\eta\partial_\eta x=e_z .
+\]
+Follow the two arrows in Figure~\ref{fig:drift}. Even for planes, a derivative taken with both grid labels fixed can differ from the derivative along the normal.
+\readmark{fig:drift}\begin{figure}[tb]\recordfloat{fig:drift}\centering\input{figures/drift}
+\caption{The slanted rust arrow keeps the grid label fixed. The vertical navy arrow follows the normal. The dashed separation is the endpoint displacement $\Delta a=a(2)-a(0)$ of the painted grid. To follow the normal we compensate for that displacement at the rate $b^\xi=-a'$.}\label{fig:drift}\end{figure}
+
+\subsubsection{Pressure coordinates and the induced metric}\label{sec:pressuregrid}
+We now put the actual pressures on the axes of the drawing. Use the trace and the two differences of Section~\ref{forceparts}. Denote their complex combination $h$ by $z$ on this chart. Set
+\[
+ \log L=p_u+p_v,\qquad z=p_u-p_v+\ii p_{uv}=\xi+\ii\eta,\qquad
+ \nu=n^\flat .
+\]
+The trace equation is $\nabla\log L=-a_n-(\Div n)n$. Zero twist gives $\dd\nu=\nu\wedge a_n^\flat$. Substitution gives $\dd(\nu/L)=0$, so $\nu=L\,\dd t$ locally. Adding a constant to the trace pressure rescales $L$ and inversely rescales the leaf label. The two other pressures satisfy $\nabla z=Jm+Kn$. Since $J\ne0$, their gradients projected on a leaf are perpendicular and have the same nonzero length. Thus $\xi,\eta$ are isothermal coordinates there.
+
+Encode the two real components of the drift by $b=b^\xi+\ii b^\eta$. Since $Ln$ applied to $z$ gives $LK$, we have
+\[
+ b=LK,\qquad \zeta=\sqrt L/J,\qquad \rho=|\zeta|^2,\qquad \Phi=\zeta^2 b.
+\]
+Here $\zeta$ is nowhere zero and $K\ne0$ makes both $b$ and $\Phi$ nowhere zero. From $u^\flat+\ii v^\flat=J^{-1}(\dd z-b\,\dd t)$ we obtain the metric and its volume density,
+\[
+ g=\frac{\rho}{L}|dz-b\,dt|^2+L^2dt^2,\qquad
+ \dd V_g=\rho\,\dd\xi\,\dd\eta\,\dd t .
+\]
+Use $\partial_z=(\partial_\xi-\ii\partial_\eta)/2$ and $\partial_{\bar z}=(\partial_\xi+\ii\partial_\eta)/2$. The calculation in \appFull{D} gives
+\begin{equation}\label{leaf}
+ \zeta_{\bar z}=\bar\zeta/4,\qquad
+ \Phi_{\bar z}=0,\qquad
+ \rho_t+(\rho b)_z+(\rho\bar b)_{\bar z}=0 .
+\end{equation}
+The first is a real-linear generalized analytic-function equation. The conjugate couples the components of $\zeta$. Multiplication by $\ii$ alone does not preserve it. The second makes $\Phi$ holomorphic on each leaf. The last expresses $\Div(Ln)=0$ in the pressure grid. It balances the change in volume density at fixed labels against the flux due to drift.
+
+None of these equations determines the spacing $L$ on its own. The converse in \appFull{D} reconstructs the frame once the resulting positive metric is flat. We must still check that the data on one sheet fit those on the next in ordinary space.
+
+\subsubsection{Harmonic phase and stationary pressure profiles}\label{sec:profiles}
+Picture the unit complex number $\bar\zeta/\zeta=e^{\ii\theta}$ as an arrow in the plane of the two pressure values. What can we learn about its angle before we know the spacing? Put $\chi=\zeta_t$ at fixed pressure coordinates. Then $\chi_{\bar z}=\bar\chi/4$ and continuity becomes
+\[
+ \bar\zeta\chi+\zeta\bar\chi+
+ (\Phi e^{\ii\theta})_z+(\bar\Phi e^{-\ii\theta})_{\bar z}=0 .
+\]
+We have two solutions of the same real-linear equation on one plane, tied together by one scalar identity.
+
+\par\lead{A restriction from algebra.} The difficult implication in \appFull{D} is that $\Delta\theta=0$. Here is the reasoning behind the calculation in \S\S\ref{s:B2}--\ref{s:B7}. The leaf equation makes $\zeta$ and $\chi$ spatially analytic. Treat $z$ and $\bar z$ as independent variables in their local series. Keep as coefficients the field generated by series in either variable separately. The question is whether the phase ratio satisfies a polynomial over that field. This is the sense in which algebraicity is relative.
+
+For nonconstant $\Phi$, differentiating the joint identities leaves only finitely many possibilities for certain derivative readings over the phase ratio. If the ratio were transcendental, it could serve as the variable on an algebraic curve. The orders at a zero of that variable would then be incompatible with the identities for the logarithmic derivatives of $\zeta$ and its conjugate. This forces algebraicity. A second argument on complete curves rules out poles in the derivatives used to vary the separate coefficients. Regular functions on a complete curve are constant. The resulting identity is $\partial_z\partial_{\bar z}\log(\zeta/\bar\zeta)=0$. A constant holomorphic profile loses a derivative used in this argument and is treated by the undivided equations in \sref{B7}. The same conclusion follows. This argument uses no analyticity in the leaf label.
+
+\par\lead{From a harmonic angle to a pencil of lines.} Let $e=(\cos\theta,\sin\theta)$ and let $f$ be its positive quarter-turn. Write $R_+$ for that quarter-turn and $e\theta$ for the derivative along $e$. Substitute $\zeta=\sqrt\rho\,e^{-\ii\theta/2}$, up to sign, in \eqref{leaf}. Taking the planar curl of the first identity below gives the second,
+\[
+      \nabla\log\rho=e+R_+\nabla\theta,\qquad \Delta\theta+e\theta=0 .
+\]
+Harmonicity forces $e\theta=0$. Follow an arrow. Its angle stays fixed, so its path is straight. Why should these straight lines have a common centre or be parallel?
+
+Put $\beta=f\theta$. Since $[e,f]=-\beta f$, applying this bracket to $\theta$ gives $e\beta=-\beta^2$. Also $\nabla\theta=\beta f$ and $\Div f=-e\theta=0$, so harmonicity gives $f\beta=0$. A zero of $\beta$ propagates locally along both fields by uniqueness, giving parallel arrows. Otherwise form the point
+\[
+                          z_c=z-e/\beta .
+\]
+Identify the arrows with complex numbers. Along $e$, the derivative of $e/\beta$ is $e$. Along $f$, it is $f$, since $\nabla_f e=\beta f$. Thus both derivatives of $z_c$ vanish. Every line passes through the same centre, as in Figure~\ref{fig:directions}.
+\readmark{fig:directions}\plate[.93]{directions}{The auxiliary $(\xi,\eta)$ plane. On the right the arrows point away from the fixed pressure centre $z_c$. Reverse every arrow for $\sigma=-1$. These lines describe the pressure phase. Neither drawing prescribes the shape of a leaf in the body.}
+
+\par\lead{Back on a leaf.} In the sign convention of \S\ref{sec:conditional} the complex component of the second form is $\mathrm{II}_{zz}=\bar\Phi/(4L^2 e^{2\ii\theta})$. Diagonalizing gives the angle of one principal line as $\theta+\tfrac12\arg\Phi$ modulo $\pi$. Both terms are harmonic since $\Phi$ is holomorphic and nonzero. The test of \S\ref{sec:charts} makes the leaf isothermic. We have obtained a necessary property. We have yet to realize the stack.
+
+\par\lead{What stays fixed between leaves?} Integrating $\nabla\log\rho$ gives an exponential in one direction or a radial exponential divided by radius. Initially the direction, centre, and positive amplitude can depend on $t$. In \S\ref{app:harmonic} continuity removes that freedom. For a parallel profile with unit direction $\alpha(t)$ the flux term is $2\Re(\alpha\Phi_z)$, which is harmonic. Yet $\Delta\rho=\rho$ implies $\Delta\rho_t=\rho_t$. Hence $\rho_t=0$, fixing the direction and amplitude. In the radial case put $r=|z-z_c|$. Multiplication of continuity by $r$ again gives a harmonic flux term. Taking a Laplacian separates the constant angular mode from the sine and cosine modes on any open arc, fixing the amplitude and centre.
+
+Thus $\zeta_t=0$ at fixed pressure labels. Continuity extends this identity across transitions, so on a smaller product a single profile persists. In the parallel case a constant choice of axes and origin gives $\rho=e^\xi$, $\zeta=\pm e^{\xi/2}$. In the radial case $\rho=C e^{\sigma r}/r$ with constant $C>0$ and $\sigma=\pm1$. The remaining holomorphic equations require $\Re\Phi_z=0$ in the first case and $\Re(2(z-z_c)\Phi_z+\Phi)=0$ in the second. Each holomorphic expression with zero real part is a purely imaginary constant on the leaf. Integration gives $\Phi=\ii k(t)z+d(t)$ or $\Phi=\ii k(t)+d(t)(z-z_c)^{-1/2}$, respectively. Here $k(t)$ is real, $d(t)$ is complex, and a square root is chosen locally off $z_c$.
+\readmark{road:pressure_grid}\localguide{pressure_grid}{Case 1.3: What remains after the pressure equations?}
+Stationarity refers to $\zeta$ at fixed pressure coordinates. The drift $b=\Phi/\zeta^2$ may still vary, and the lapse is unknown. Along the normal even a stationary grid function can change.
+
+
+\subsubsection{Spacing, drift, and Euclidean compatibility}\label{sec:spacing}
+How much separation between leaves could produce the given changes of grid? Write $v_{\rm lap}=1/L$ for the reciprocal lapse. In \appFull{D} the same scalar is called $v$ locally. Here we keep $v$ for the second director. For the rest of Case~1.3 put
+\[
+ D=\partial_t+b\partial_z+\bar b\partial_{\bar z}=Ln,\qquad
+ w=Dv_{\rm lap},\qquad c=b_{\bar z},\qquad M=-2\rho c .
+\]
+Thus $D$ differentiates along the normal per unit change of leaf label. Continuity gives $\Div(Ln)=0$ and hence $\Div n=w$.
+
+To compare a little square with its neighbour, take the derivative of the normal itself. This reverses the sign of the shape operator in \S\ref{sec:conditional}. Its trace is now $w$ and its determinant is unchanged. The common change of lengths supplies the trace. The symmetric trace-free part of the derivative of the drift comes from the term $c\,\dd\bar z$ in the planar differential of $b$. In the orthonormal coordinate directions the matrix of the normal derivative is
+\[
+ \frac{w}{2}I+v_{\rm lap}
+ \begin{pmatrix}\Re c&\Im c\\ \Im c&-\Re c\end{pmatrix}.
+\]
+The metric factor on the leaf is $\lambda^2=\rho v_{\rm lap}$. Gauss and Codazzi now read
+\begin{equation}\label{gridtest}
+ -\frac{\Delta\log(\rho v_{\rm lap})}{2\rho v_{\rm lap}}
+   =\frac{w^2}{4}-v_{\rm lap}^2|c|^2,\qquad
+ w_{\bar z}=-\rho^{-1}\big(2M\partial_z v_{\rm lap}+M_z v_{\rm lap}\big).
+\end{equation}
+The Laplacian acts on pressure coordinates. The real and imaginary parts of Codazzi prescribe the two derivatives of one real $w$. Taking mixed derivatives in opposite orders gives a linear condition on $v_{\rm lap}$. Follow that condition with $D$, using $Dv_{\rm lap}=w$, and the neighbouring sheets contribute further restrictions. The linear equations can leave candidates. Gauss then tests the actual determinant. We follow this sequence for each pressure pattern.
+
+\subsubsection{Case 1.3.1 --- Parallel pressure directions}\label{sec:pressureparallel}
+Here $\zeta=\pm e^{\xi/2}$ and $b=e^{-\xi}\Phi$. The motion described as a rotation or translation is that of the affine factor $\Phi=\ii k(t)z+d(t)$. The exponential multiplying it matters.
+
+\par\lead{Rotation.} Where $k\ne0$, write $\Phi=\ii k(t)(z-z_*(t))$. The centre $z_*$ belongs to this affine field in the pressure plane. We have allowed it to move. Theorem~\ref{fixedCenter} tests the differentiated Codazzi equations and forces $z_*'=0$. With that centre fixed, the surviving first derivatives require $v_{\rm lap}=A/|z-z_*|$ with constant $A>0$. This is where we use the first equation of \eqref{gridtest}. The logarithm of $\rho v_{\rm lap}$ is harmonic and $w=0$ since the drift is along circles. But $c=-b/2\ne0$. The two sides give zero and a strictly negative number.
+
+\par\lead{Translation.} We are left with $\Phi=d(t)\ne0$. Separate the direction from the magnitude. If the direction changes, a ratio of its two real components has nonzero derivative on some interval in a suitable chart. The coefficient comparison in Theorem~\ref{drift:variable} forces that derivative to vanish. Two fixed-direction tests remain.
+
+For a fixed direction with a nonzero $\eta$ component the linear equations leave only $v_{\rm lap}=A(t)$ (Theorem~\ref{drift:oblique}). Gauss would require $(A')^2=|d|^2 e^{-2\xi}A^2$. Vary $\xi$ at fixed $t$ to obtain a contradiction. For a direction along $\xi$ the equations instead make $v_{\rm lap}$ independent of $\eta$. The entire coframe is then independent of $\eta$. Thus $\partial_\eta$ generates local Euclidean isometries. Such a velocity is called a \emph{Killing field}. Its symmetric gradient vanishes. We describe these velocities in \S\ref{sec:sim}. Here $\partial_\eta$ is perpendicular to the surfaces of constant $\eta$. It must generate a translation or a rotation. Theorem~\ref{drift:axial} tests both. For translation the force equations prescribe incompatible derivatives of the turning angle. For rotation the remaining directions force zero shear. This finishes the parallel case.
+
+\subsubsection{Case 1.3.2 --- Radial pressure directions}\label{sec:pressureradial}
+The pressure centre $z_c$ is fixed. Off that centre take a local square root $Z=\sqrt{z-z_c}$. It is a square root in the pressure plane. In these coordinates $r=|Z|^2$. Since $\bar\zeta/\zeta=\sigma(z-z_c)/r$, the drift becomes
+\[
+ b\,\frac{\dd Z}{\dd z}
+     =\frac{\sigma}{2C}\,e^{-\sigma |Z|^2}
+       \big(\ii k(t)Z+d(t)\big).
+\]
+The same two elementary motions reappear with a different spatial factor.
+
+\par\lead{Translation in the new grid.} Even if $k$ is nonzero, the term $d$ would move the origin of the affine motion away from the distinguished pressure centre. In \S\ref{app:radial} the differentiated Codazzi equations separate according to the powers of the exponential. Four polynomial minors in the resulting system exclude a nonzero translation while allowing the coefficients to vary from sheet to sheet. Thus $d=0$.
+
+\par\lead{Angular shift.} The remaining equations force $v_{\rm lap}=A/r$ with $A>0$ constant. Again $w=0$. Since $\Delta\log(\rho v_{\rm lap})=\sigma/r$, Gauss now requires
+\[
+                k(t)^2=\frac{2\sigma C}{A^3}\,r e^{\sigma r}.
+\]
+The right side cannot be constant on an open interval of radii for either sign. Thus the radial pressure profile also fails the positive-lapse flatness test. This excludes Case~1.3.
+
+\subsubsection{Return to Case 1}\label{sec:case1return}
+We can now prove Proposition~\ref{zero}. On the interior of $K=0$, \appFull{B} gives a constant normal. On $K\ne0$, the interior of $J=0$ gives $a_n=0$ by \appFull{C}, and \appFull{D} excludes $J\ne0$. The assembly rule gives $a_n=0$ on a dense open set and hence everywhere. The vector $\nabla_n n$ is defined even where the pressure grid breaks down. Only this continuous identity has to cross the transition. With both hypotheses in hand, \appFull{A} classifies the frame on a whole neighbourhood of each point.
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
+% Restore only the printed contents. Preserve the appendix bookmarks.
+
+\section{Case 2 --- Nonzero twist}\label{sec:twisted}\crumb{Case 2 / No material foliation}
+A small circuit in the marked plane now leaves a transverse gap. There is no material leaf on which to draw the pressure grid. Instead, ask whether a motion of the drawing itself can relate neighbouring measurements.
+
+\subsection{Infinitesimal similarities and frame symmetry}\label{sec:sim}
+A direct similarity $x\mapsto aQx+b$ has $a>0$ and $Q$ a proper orthogonal matrix. Differentiate a family through the identity. Its velocity is an \emph{infinitesimal similarity} \cite{Galaev},
+\[
+          Y(x)=b+\Omega x+\gamma x,\qquad
+          \Omega x=\omega\times x,\quad\Omega^\top=-\Omega .
+\]
+Here $b,\omega,\gamma$ are constant and $b$ now denotes the translation velocity. The relative rate of change of length is $\gamma$. When $\gamma=0$ the flow preserves distances and $Y$ is a Killing field. These motions compare points of a static drawing. The material placement remains fixed.
+
+To preserve the normal direction the similarity must carry $n(x)$ to $Qn(x)$ at the image point. The pair may also rotate in its plane relative to its transported image. We require this additional angular rate $\chi$ to be constant in space for each generator. In differential form the conditions are
+\begin{equation}\label{eq:carry}
+ \nabla_Y n=\Omega n,\qquad
+ \nabla_Y u=\Omega u+\chi v,\qquad
+ \nabla_Y v=\Omega v-\chi u .
+\end{equation}
+The scale factor cancels when we normalize a vector. The common phase rate $\chi$ preserves the right angle of the frame. The opening between the original material lines enters later.
+
+For example, translate the polar pattern Q along its axis or rotate the whole drawing about that axis. Each arrow arrives in agreement with the one already there. Off the axis the two velocities at the same point are independent. This example has zero twist. It illustrates the kind of comparison we seek on a twisting patch.
+
+If $\gamma=0$ and $\omega\ne0$, move the origin to remove the translation transverse to the axis. A residual axial translation gives a screw. If $\gamma\ne0$, $\gamma I+\Omega$ is invertible and we can remove the whole translation by shifting the origin. Figure~\ref{fig:orbits} shows four possible motions.
+\readmark{fig:orbits}\begin{figure}[tb]\recordfloat{fig:orbits}\centering\input{figures/orbits}
+\caption{Sample orbits of infinitesimal similarities. The screw retains an axial velocity. Suppress rotation in the last panel to get a pure dilation along rays. The curves indicate possible symmetries of a drawing. They carry no assertion of equilibrium.}\label{fig:orbits}\end{figure}
+
+\subsection{Case 2.1 --- Twist without shear}\label{sec:screw}\crumb{Case 2.1 / A screw direction}
+\par\lead{What the normal force determines.} Recall $U+V=I-n\otimes n$. The normal projector has a local potential $p=-(p_u+p_v)$, up to a constant. Shear-free change in the perpendicular plane consists of expansion and rotation. Theorem~\ref{thm:normal} shows that their product vanishes. In that theorem the coefficient of rotation is half the twist $\tau=n\cdot\curl n$ used here. Since $\tau\ne0$, the expansion vanishes. Thus
+\[
+       \Div n=0,\qquad \nabla p=a_n,\qquad np=0 .
+\]
+Consider $e^{-p}n$. For a tangent vector $X$ its derivative along $X$ has normal component $-e^{-p}Xp$. The derivative along $n$ has tangent component $e^{-p}a_n$. These cancel in the mixed symmetric entries. The perpendicular symmetric entries vanish by zero expansion and shear, and the last diagonal entry vanishes by $np=0$. Thus $e^{-p}n$ is Killing.
+
+Translations and rotations without pitch have untwisted direction fields. A screw remains. Up to axes and orientation, with $c\ne0$ and $s=\sqrt{r^2+c^2}$,
+\[
+ n=\frac{r e_\theta+c e_z}{s},\qquad
+ \Div(n\otimes n)=-\frac{r}{s^2}e_r=-\nabla\log s,\qquad
+ \tau=\frac{2c}{s^2}.
+\]
+Indeed the unnormalized field $(-y,x,c)$ has curl $2e_z$, and the derivative of its normalizing factor contributes nothing to the scalar triple product. The screw actually passes the normal-force test. Which markings can it carry?
+
+\par\lead{Three different planes in the drawing.} A helix crosses a fixed radial half-plane with an axial advance $2\pi c$ per turn. On the developed cylinder the helix becomes a straight line. One tangent direction there is perpendicular to the helix. Together with the radial direction it spans the marked plane at that point. Follow this construction in Figure~\ref{fig:helix}.
+\readmark{fig:helix}\begin{figure}[tb]\recordfloat{fig:helix}\centering
+\includegraphics[width=.92\linewidth]{figures/helix.pdf}\par\smallskip
+\input{figures/mark_screw}
+\caption{Above, the screw orbit and a transverse half-plane. Below left, the tangent plane of the cylinder in development, with $N$ along the orbit and $Y$ perpendicular to it. Below right, the marked plane spanned by $X=e_r$ and $Y$. The angle $\phi$ is free to vary. Only a short arc is needed. The numbered crossings impose no periodicity.}\label{fig:helix}\end{figure}
+
+\par\lead{Testing the marking.} Work away from the axis and put
+\[
+     X=e_r,\qquad Y=(c e_\theta-r e_z)/s,\qquad N=n.
+\]
+Then $X\times Y=N$. Write $u=\cos\phi\,X+\sin\phi\,Y$ and $v=N\times u$, retaining the entire function $\phi(r,\theta,z)$. In particular we do not prescribe its change along a helix.
+
+Here is how the two trace-free pressures detect that change. Write $m_*=X+\ii Y$ and $W=e^{-2\ii\phi}$. The complex dyad is $Wm_*\otimes m_*$. Its divergence is $V_*m_*$, with
+\[
+ a=\frac r{s^2},\qquad k=\frac{c^2}{rs^2},\qquad
+ V_*=m_*W+(a+2k)W .
+\]
+In $m_*W$ the vector acts by differentiation. Closedness of the complex work form gives exactly $NV_*=0$ and $m_*V_*+kV_*=0$ by \eqref{eq:force}. Constancy of the force coefficient along an orbit does not imply constancy of the angle.
+
+Theorem~\ref{screwTest} in \appFull{E} tests first an open patch where $N\phi\ne0$. Differentiating the two equations and commuting derivatives gives polynomial constraints on the phase derivatives. With the radial parameter $t=c^2/r^2$ the resulting ideal over $\mathbb Q(t)$ contains $1$. This means a polynomial combination of necessary equations gives $1$ wherever its denominators are defined. Clearing them leaves a nonzero polynomial in $t$ alone that would have to vanish on an interval of radii. Thus no such patch exists. Now $N\phi=0$ throughout, and the reduced equations yield the same unit-ideal contradiction by a separate calculation. Every open spatial patch contains an off-axis piece. Case~2.1 is excluded for every physical marking.
+
+
+\subsection{Case 2.2 --- Twist with shear}\label{sec:twoMotions}\crumb{Case 2.2 / Two similarities}
+Shear has removed the argument that made a multiple of the normal a Killing field. We ask a different question. If we could move the entire drawing in two independent ways, could it pass all three force tests?
+
+\begin{proposition}[Geometric obstruction to two similarities]\label{pair}
+Let $u,v,n=u\times v$ be a smooth oriented orthonormal frame on a connected Euclidean open set with $\tau K\ne0$ throughout. Suppose
+\[
+ \LL(u\otimes u)=\LL(v\otimes v)=\LL(S(u,v))=0 .
+\]
+There are no two infinitesimal similarities on a common open subpatch whose spatial values are linearly independent at a point and which each satisfy \eqref{eq:carry}, carrying the normal to its rotated image and turning the tangent pair relative to its transported image at a spatially constant rate.
+\end{proposition}
+
+\par\lead{Which translations are available?} Suppose such a pair exists. Keep all constant real linear combinations and all repeated brackets $[Y,Z]=\nabla_Y Z-\nabla_Z Y$ on their common patch. This gives the Lie algebra generated by the pair. Apply the bracket to the frame using \eqref{eq:carry}. The two constant extra turns commute, so the bracket has zero additional phase rate. Its linear part is a matrix commutator and has zero dilation rate as well. Thus the generated fields still satisfy the same type of comparison.
+
+The translations in this algebra are precisely its constant vector fields. Their dimension is what counts. Moving the origin can change the constant term of either generator without changing this dimension. For $Y=b+Ax$ and a constant field $p$,
+\[
+                         [Y,p]=-Ap .
+\]
+Take $Y=e_z\times x$. A horizontal translation $e_x$ supplies a second one, $-e_y$, whereas an axial translation commutes with $Y$. Figure~\ref{fig:generate} in \appFull{G} draws the two brackets. The guide sorts the possible geometries by the dimension of this translation subspace.
+\readmark{road:obstruction}\localguide{obstruction}{Case 2.2: Which motions does the pair generate?}
+
+\par\lead{At least two translations.} Choose two independent translation directions as the horizontal plane. The normal is then $n(z)$, where $z$ is Cartesian height. The marks may still turn under translation. Write $n=(n_1,n_2,c)$ in these fixed axes. The horizontal components of the normal force are $(c n_1)'$ and $(c n_2)'$. Closedness makes both components constant, so the two products are affine in height.
+
+On $0<|c|<1$ put $P=c n_1$ and $Q=c n_2$. Twist makes $PQ'-QP'\ne0$. Thus $P^2+Q^2=c^2(1-c^2)$ is a nonconstant quadratic. With zero translation phase the trace-free tests make $c^2$ polynomial and $1-c^4$ a sum of squares of real polynomials. The latter is nonnegative on the real line, forcing $c^2$ constant. With a nonzero rate the phase equation instead forces $P^2+Q^2$ to be a rational square, impossible at its two simple complex roots. These are polynomial and rational identities obtained on an interval. They require no extension of the drawing. The horizontal-normal case $c=0$ has its own phase equation in \appFull{G}, which contradicts nonzero twist. A vertical normal on an open piece already has zero twist.
+
+\par\lead{One translation.} Choose it vertical. Since $-Ae_z$ must be vertical, the rotation part of every generator is about the vertical direction. Shift the origin and subtract a vertical translation. An independent generator now gives an axial rotation, a dilation, or both.
+
+With rotation alone the cylindrical components of the normal depend only on radius. Where its radial component is nonzero, integration of the trace equation determines products of components. Their possible orders at a root are incompatible with the leading term in the phase equation. For a normal tangent to the cylinders the inclination still has to be found. The radial force equations and their derivatives exclude a varying inclination, and the constant-inclination test excludes the remainder. These reductions retain the phase rates in height and azimuth.
+
+With dilation rate $\gamma\ne0$ the bracket with the vertical translation equals $-\gamma e_z$. The vertical phase rate must therefore vanish. All three stresses are independent of height. Closedness now makes each axial force constant. The dilation divides the forces by scale, while a common phase only rotates the two trace-free components among themselves. A constant triple can obey this rule only if it vanishes. The test in \sref{compact} excludes variation of the inclination on a regular interval. The constant-inclination calculation then contradicts the pressure equations or gives zero twist. This rules out the one-dimensional translation space.
+
+\par\lead{No translations.} If a nonzero generator has no rotation part, it must be a dilation about some point. Put that point at the origin. The bracket of the dilation with any other generator extracts its constant term up to a nonzero factor. All those terms must therefore vanish. Subtract a multiple of the dilation from an independent generator to obtain a rotation about the same centre. The normal is fixed on rays and its spherical components depend only on colatitude. In \sref{E31} the pressure equations reduce to equations on a meridian. The possible limiting angular behaviours at a pole are incompatible with the force equations, including the exceptional twice-winding case tested in \sref{E38}. The continuation here concerns the reduced equations. The specimen need not contain the pole.
+
+Otherwise projection onto the rotation parts is injective. Two independent rotations and their bracket span the full rotation algebra. Since brackets have zero dilation rate, all the generators now have zero dilation rate. The calculation in \sref{pair} gives a common centre. At each point off it there is a rotation generator fixing the point. Equation~\eqref{eq:carry} forces the normal to lie on its axis. A radial normal has zero twist.
+
+This exhausts the translation subspaces and proves Proposition~\ref{pair}, with the detailed exclusions in \appFull{G}.
+
+\par\lead{What remains?} We have classified the zero-twist frames and excluded twist without shear. With both twist and shear, Proposition~\ref{pair} gives a conditional obstruction. Two compatible similarities with independent spatial values cannot coexist. What would force them to exist? Starting with the frame alone, Part~\ref{part:V} will reconstruct its measurements, bound the dimension of their actual augmented closure, and transport two independent relations back to spatial velocities on the same real patch.
+

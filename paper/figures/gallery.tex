@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,>=Stealth]
+\draw[navy!35] (7.9,0)--(7.9,4.25);
+\node[anchor=west,text=navy] at (0,4.13){\bfseries Signed projection in \appShort{I}};
+\node[anchor=west] at (0,2.35){$\begin{array}{c|rrrrr}
+ &a&g&s&y&w\\ \hline
+ C_0(s)&1&2&s&s&-2s\\ B&1&2&0&0&0\\
+ D_0&1&0&0&0&0\\ D_{-2}&1&-2&0&0&0\\ A_0(Y)&0&0&1&Y&-2Y^2
+\end{array}$};
+\node[anchor=west,text=navy] at (0,.48) {Read also $(b_+,a_+)$ in \appShort{H} at $C=1$};
+\node[anchor=west] at (0,.01) {$C_0(0)\colon (0,2)\quad B\colon (1,4)$};
+\node[anchor=west,text=navy] at (8.18,4.13){\bfseries Candidate spins of $C_0$};
+\draw[->,navy!65] (8.55,2.94)--(14.85,2.94)node[right]{$s$};
+\foreach \x/\val in {9/{-1},11.25/{-1/2},13.5/{0}}{
+\fill[teal] (\x,2.94)circle(2.5pt);\node[above=4pt] at (\x,2.94){$\val$};}
+\foreach \x in {9,11.25}{\draw[clay,thick](\x-.14,2.8)--(\x+.14,3.08) (\x-.14,3.08)--(\x+.14,2.8);}
+\draw[->,thick,teal] (13.5,2.78)--(13.5,2.11);
+\node[align=center,teal] at (11.54,1.58){$B$ with return data\\forces both isolated contacts};
+\node[align=center,navy] at (11.54,.4){$B$ alone also permits\\the equilibrium alternative};
+\end{tikzpicture}

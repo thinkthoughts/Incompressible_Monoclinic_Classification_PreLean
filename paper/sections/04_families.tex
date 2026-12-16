@@ -1,0 +1,423 @@
+\section{Family 1. Bending the block}\label{sec:fam1}\crumb{Nonrigid material layouts}
+In the first three families we can locate the sheets from one strain reading. We determine the reference pair by inverting the tangential map on a single sheet. The converse pressure calculation for all three is given together in Section~\ref{atlaspressure}. Consider the placement
+\[
+ r^2=2\alpha X+d,\qquad \theta=\beta Y,\qquad z=Z/(\alpha\beta)+\gamma Y .
+\]
+Here $\alpha\beta\ne0$. The face $X=\mathrm{constant}$ bends into a cylinder. Differentiating a circumferential displacement requires the factor $r$. In the orthonormal bases $(E_X,E_Y,E_Z)$ and $(e_r,e_\theta,e_z)$ the normal entry and tangent matrix of $F$ are
+\[
+         \alpha/r,\qquad
+         \begin{pmatrix}\beta r&0\\ \gamma&1/(\alpha\beta)\end{pmatrix}.
+\]
+The determinant is one. The trace $I_1$ is $\alpha^2/r^2+\beta^2 r^2+\gamma^2+(\alpha\beta)^{-2}$. Thus the regular levels of this reading are cylindrical. Its derivative can vanish at a particular radius. It cannot vanish on a radial interval.
+Our candidate is therefore a plane profile $\mathrm P$ with $m=E_X$. Figure~\ref{fig:atlas_F1} shows how to read the two slopes after bending.
+
+Take one small square from the face. Its horizontal stroke acquires both a circumferential and an axial component. Its vertical stroke remains axial. Cut the cylinder along a generator and carry the square into the lower drawing. One radian corresponds to length $r$. In particular a reference vector with components $(c,s)$ has developed components $(r\beta c,\gamma c+s/(\alpha\beta))$. The second divided by the first, when defined, is the pitch per unit circumferential length. The radius is held fixed during this measurement.
+
+At a regular radius Lemma~\ref{variation} makes the material plane tangent to the cylinder. Proposition~\ref{regularlayer} supplies a parallel Gram frame. Unroll the current cylinder. Both marks have constant components on that sheet, since their coefficients in this frame are given by the readings. Invert the tangent matrix, constant on that sheet. The reference pair therefore has arbitrary profiles in $(E_Y,E_Z)$ depending only on $X$. The vanishing of normal components and of derivatives of the tangential components along layers extends to critical radii by continuity.
+
+\section{Family 2. Opening a sector}\label{sec:fam2}\crumb{Nonrigid material layouts}
+This time the cylinder belongs to the reference body. We expect shell profiles $\mathrm R$ if the strain detects each shell. Take
+\[
+ x=\alpha R^2/2,\qquad y=\beta\Theta,\qquad
+ z=Z/(\alpha\beta)+\gamma\Theta .
+\]
+Again $\alpha\beta\ne0$. Now unit circumferential distance in the reference body corresponds to a change of $1/R$ in the angular label. From $(E_R,E_\Theta,E_Z)$ to $(e_x,e_y,e_z)$ the normal entry and tangent matrix are
+\[
+ \alpha R,\qquad \begin{pmatrix}\beta/R&0\\
+ \gamma/R&1/(\alpha\beta)\end{pmatrix}.
+\]
+The product of the normal entry and the tangent determinant is again one. This time $I_1=\alpha^2 R^2+(\beta^2+\gamma^2)/R^2+(\alpha\beta)^{-2}$.
+
+Place the ruler on the round face before opening it. The lower drawings measure $R\Theta$ on the left and $y$ on the right. For a direction making angle $\beta_i(R)$ on the shell the slope on the open face is
+\[
+ \frac{dz}{dy}=
+ \frac{(\gamma/R)\cos\beta_i+(\alpha\beta)^{-1}\sin\beta_i}
+      {(\beta/R)\cos\beta_i}.
+\]
+An axial mark stays axial when the denominator vanishes. A circumferential mark gives $\gamma/\beta$. Requiring the original angle again after opening would lose admissible cases.
+Follow either helix across Figure~\ref{fig:atlas_F2}. Its image lies entirely in the opened sheet.
+
+The derivative of this rational trace has only isolated zeros. On a regular plane $x=\mathrm{const}$ the Gram pair is parallel and the readings constant by Section~\ref{sec:additional}. Inverting the constant tangent matrix on that plane gives precisely \eqref{Rcase}. The values at exceptional levels follow by the same continuity of tangential derivatives. One can vary the pitches through the thickness. On a particular shell with $\cos\beta_i\ne0$ a lifted integral line has
+\[
+                 Z-Z_* = R\tan\beta_i(R)\,(\Theta-\Theta_*).
+\]
+This elementary formula explains why a preferred direction may wind around a reference cylinder and still have constant components in a fixed basis after opening.
+
+Take the plane pressure of Section~\ref{atlaspressure}.
+
+\section{Family 3. Cylindrical shear and torsion}\label{sec:fam3}\crumb{Nonrigid material layouts}
+Both bodies now have circular shells. A shell profile $\mathrm R$ is still a candidate. There is one parameter choice to watch for, when no stretch measurement can tell the shells apart. Let
+\[
+ r^2=AR^2+C_0,\qquad \theta=k\Theta+\delta Z,\qquad
+ z=a\Theta+b Z,\qquad A(kb-\delta a)=1 .
+\]
+In the orthonormal cylindrical bases the normal entry and tangent matrix are
+\[
+          AR/r,\qquad
+          \begin{pmatrix} kr/R&\delta r\\ a/R&b\end{pmatrix}.
+\]
+The grid in Figure~\ref{fig:atlas_F3} turns with the torsion. The marks turn with the grid while the shell itself remains circular.
+
+To distinguish torsion from a change of radius, follow a generator with $\Theta$ fixed for a short axial distance $\Delta Z$. In the developed image it advances by $(r\delta\,\Delta Z,b\,\Delta Z)$. Now follow a circle instead. Its axial advance is $a\,\Delta\Theta$. These trials separate the off-diagonal entries. The marks undergo the same map as the grid. What remains uncertain is whether the shells themselves are detectable by a scalar strain measurement.
+
+Put $s=R^2$. The sum of the squares of all gradient entries is
+\[
+ I_1=\frac{A^2s}{As+C_0}+k^2 A+b^2+\delta^2 C_0
+                         +A\delta^2 s+\frac{k^2 C_0+a^2}{s}.
+\]
+If $C_0\ne0$ the first summand has a pole at $-C_0/A$ and its residue is $-C_0$. Every other summand is regular there. A rational identity on any open physical interval would hold identically, so the argument requires no access to a negative radius. At $C_0=0$ we have $A>0$ and the coefficients of $s$ and $1/s$ force $\delta=a=0$ for constant trace.
+
+Except at this triple zero the regular radii are dense. Lemma~\ref{variation} and the regular-layer argument, followed by inversion of the displayed matrix, give exactly \eqref{Rcase}, with continuity across critical radii. At the triple zero put $A_r=\sqrt A$, $M=k$, $E=b$ in Family 5. This member has $K=0$ and is affine exactly when $k^2=1$. Looking only at the general formula for torsion would miss the extra material choices here. For the shell profile use the current cylinder pressure of Section~\ref{atlaspressure}.
+
+\section{Family 4. Why a curved sheet can be too curved}\label{sec:fam4}\crumb{Nonrigid material layouts}
+For a unit radial label $\omega$ and a fixed orthogonal matrix $Q$, take
+\[
+ \Xi(R\omega)=r(R)Q\omega,\qquad r^3=\varepsilon R^3+C_0,\qquad
+ \varepsilon=\det Q .
+\]
+The signed radial factor is $\varepsilon R^2/r^2$ relative to $Q$ and both tangent stretches are $r/R$. Write $t=(r/R)^2$. Then
+\[
+ I_1=t^{-2}+2t,\qquad \frac{d I_1}{dt}=2(1-t^{-3}).
+\]
+When $C_0\ne0$, $t$ varies with $R$ on any open radius interval. Thus a nonrigid member has regular spherical levels on an open set.
+Figure~\ref{fig:atlas_F4} illustrates the danger of testing just one tangent plane.
+
+Draw the two perpendicular sections by planes through the radius. Moving a unit distance along either section changes the inward unit normal shown by $1/r$ in magnitude to first order. Either single section could have come from a cylinder. Their combination is decisive. A cylinder has a second direction in which the normal is unchanged. The sphere has none.
+
+The material plane on a regular level would have to be tangent to the sphere. Both tangent marks of the Gram frame would have zero surface derivative there. Such a frame forces zero intrinsic curvature by Proposition~\ref{regularlayer}. But the sphere of radius $r$ has $\Gamma=1/r^2$. This is a local contradiction on an arbitrarily small open piece. No global obstruction about combing a sphere is needed.
+
+If $C_0=0$, positivity of both radii gives $\varepsilon=1$ and $r=R$. The map is rigid. This is the precise sense in which the spherical family contributes no additional placement. The rigid member goes to Part~\ref{part:III}.
+
+\FloatBarrier
+\section{Family 5. A cylinder with logarithmic shear}\label{sec:fam5}\crumb{Nonrigid material layouts}
+Here two quite different drawings can belong to the same map. Every nonaffine member admits the horizontal polar pair $\mathrm Q$. A cylinder-tangent profile $\mathrm R$ is also possible exactly at zero logarithmic shear. We will see why no tilted plane can interpolate between them. Use
+\[
+ r=A_r R,\quad\theta=M\Theta+K\log(R/R_*),\quad z=EZ,
+ \qquad A_r>0,\quad A_r^2ME=1 .
+\]
+Here $K$ is the logarithmic coefficient. In the two rotating orthonormal bases the gradient and current strain have matrices
+\[
+ F_{\rm cyl}=\begin{pmatrix}A_r&0&0\\A_rK&A_r M&0\\0&0&E\end{pmatrix},
+ \qquad B_{\rm cyl}=\begin{pmatrix}A_r^2&A_r^2K&0\\
+ A_r^2 K&A_r^2(K^2+M^2)&0\\0&0&E^2\end{pmatrix}.
+\]
+The subscript denotes components in cylindrical axes. The entries are constant, though these axes themselves turn in space.
+In Figure~\ref{fig:atlas_F5} it is the radial side of the polar grid that acquires a circumferential component.
+
+In the end view follow first a material radius and then a material circle. The first has current tangent components proportional to $(1,K)$, the second to $(0,M)$. These observations recover the horizontal columns, including the shear. A painted radius is therefore generally different from a principal line. 
+
+Can we locate a shell by observing how the strain turns? Both isotropic readings are constant. Differentiate $B$ in fixed Cartesian axes.
+ 
+Denote by $J_z$ the infinitesimal rotation $w\mapsto e_z\times w$. Differentiating the two rotating factors of the tensor gives the commutator $J_z B_{\rm cyl}-B_{\rm cyl}J_z$ per radian. Only the angular derivative contributes, and the squared norm is the sum of the squared Cartesian derivatives. Thus
+\begin{equation}\label{radius}
+ r^2|\nabla B|^2=|J_z B_{\rm cyl}-B_{\rm cyl}J_z|^2
+              =2 A_r^4\{(1-K^2-M^2)^2+4K^2\}.
+\end{equation}
+This vanishes precisely for $K=0$, $M^2=1$, when the angular map is a fixed orthogonal transformation of the transverse plane. These parameters go to $\F0$. In every other case the scalar $|\nabla B|^2$ recovers the radius itself.
+
+\readmark{road:family5}\localguide{family5}{Family 5 \quad How a turning strain locates the material plane}
+\subsection{Which part of a turning strain frame can the marks follow?}\label{sec:turning-frame}
+Equation~\eqref{radius} is a way of recognizing a cylinder from a spatial measurement of strain. It involves a derivative. It would be incorrect to use it as a ninth reading in Lemma~\ref{variation}. Instead, follow a simple principal line of the strain. The two horizontal eigenvalues are distinct on this entire nonaffine branch. Even if one coincides with $E^2$, there is a simple line
+\[
+ a=c e_r+s e_\theta,\qquad d=-s e_r+c e_\theta,\qquad Z=e_z,\qquad c^2+s^2=1.
+\]
+Here $Z$ denotes a current unit vector. Choose $a$ simple, with constant $c,s$. In this section put $A=s/r$, $C=c/r$ (scalars). Then $\nabla_X a=d\,X\theta$, $\nabla_X d=-a\,X\theta$ for any vector $X$.
+
+\par\lead{A regular reading.} By \eqref{reconstruct} the strain has constant entries in the parallel Gram frame along the leaf. Its simple line $a$ is normal or tangent. If normal, straightness requires $\nabla_a a=s d/r=0$, so $a$ is radial. If tangent, $a$ is parallel on the leaf. Unless $d$ is normal we have $X\theta=0$ for every tangent $X$. On any open set of such points the normal would therefore lie along $\nabla\theta=e_\theta/r$. Its trajectories are circles, with acceleration $-e_r/r$, contrary to Proposition~\ref{regularlayer}.
+
+Thus in the tangent case $d$ is normal. Now $\nabla_d d=-c a/r=0$, so $d$ is radial. Either way $e_r$ is a strain eigenvector and $A_r^2 K=0$. This gives $K=0$ and constant components of the marks on each unrolled cylinder. The stresses have recovered the same cylinders as \eqref{radius}.
+
+\par\lead{Constant readings and three distinct stretches.} In either the principal Gram frame or the nonprincipal frame $O$ of Section~\ref{sec:off} the strain matrix is constant. A simple eigenline therefore has constant components there. In the principal case the plane is horizontal or spanned by $Z$ and a horizontal eigenline $e$. In the latter case Proposition~\ref{common} supplies $S(e,Z)$ by a constant combination. Its force
+\[
+ \Div S(e,Z)=(e\cdot e_r)Z/r
+\]
+must be conservative. Its vertical component cannot vary with radius, so $e=\pm e_\theta$ and $K=0$. In the nonprincipal case all three simple axes are available in the full stress test. Their constant combinations include $e_r$ and $Z$, giving the impossible force $Z/r$ for $S(e_r,Z)$.
+
+\par\lead{Constant readings and two equal stretches.} Now only $a$ is pinned down. The plane perpendicular to $a$ has one stretch in every direction. With a principal marking, $a$ is normal or tangent. With the full stress test we can form a trial plane perpendicular to $a$ by completing it in $O$. We first test that plane in both situations.
+
+\subsection{The free angle when the simple axis is normal}\label{simpleNormal}
+Package the pair $d,Z$ as $\mathfrak m=d+\ii Z$, with $\ii^2=-1$. On a scalar it takes the $d$ derivative plus $\ii$ times the $Z$ derivative. Use the bilinear dot product, so $\mathfrak m\cdot\mathfrak m=0$. Rotating the axes by angle $\alpha$ multiplies this vector by $e^{-\ii\alpha}$. The difference of the two unit projectors and the mixed stress are the real and imaginary parts of $w\,\mathfrak m\otimes\mathfrak m$ with $w=e^{-2\ii\alpha}$. Both forces must be conservative. Their combined divergence is
+\[
+ G\mathfrak m-Cw a,\qquad G=\mathfrak m w-Aw.
+\]
+Indeed $\Div\mathfrak m=-A$ and $\nabla_{\mathfrak m}\mathfrak m=-Ca$. For the resulting work form $\omega$, $\omega(\mathfrak m)=0$, $\omega(a)=-Cw$, and $[\mathfrak m,a]=Aa+Cd$. Hence $\dd\omega(\mathfrak m,a)=0$ gives $C(2\mathfrak m w-Aw)=0$. If $c\ne0$, write $w=\exp(\ii\phi)$. Then $d\phi=0$, $Z\phi=-s/(2r)$, where $d\phi$ denotes a directional derivative. As $[d,Z]=0$ and $d(1/r)=s/r^2$, we obtain $s=0$. The axis $a$ is radial and $\phi$ depends only on $r$.
+
+If $c=0$ the trial plane is a meridian half-plane. Its trace stress $e_r\otimes e_r+Z\otimes Z$ has force $e_r/r=\nabla\log r$. Adding and subtracting the trace-free tests therefore gives all three hypotheses of Theorem~\ref{meridianTest} in Appendix~\ref{app:B}. That local result excludes this normal even when the angle depends on all three coordinates.
+
+For a principal marking this finishes the normal case. The full nonprincipal test demands more. In the radial alternative write the other two axes as $h(r)e_\theta+g(r)Z$ and its quarter turn. The force of the mixed stress with $e_r$ is
+\[
+ (h'+2h/r)e_\theta+(g'+g/r)Z.
+\]
+Closedness makes the first coefficient a constant divided by $r$ and the second constant. Thus $(r^2h)'=\mathrm{const}\,r$ and $(rg)'=\mathrm{const}\,r$. Using the quarter turn as well would put both $h,g$ in the intersection of $\operatorname{span}(1,r^{-2})$ and $\operatorname{span}(r,r^{-1})$. The intersection is zero. Thus the full span is impossible.
+
+\subsection{The free angle when the simple axis is tangent}\label{tilt}
+There remains a principal plane containing $a$. In the repeated eigenspace spanned by $d,Z$, choose the tangent $k$ and the normal $n$ by a signed angle $\psi$ as in Figure~\ref{fig:tilt}. Use $p,b,t$ for directional rates of tilt here, reserving $p_W$ for pressure. Write
+\[
+ k=h d+g Z,\quad n=-g d+hZ,\quad (h,g)=(\cos\psi,\sin\psi),\quad
+ (p,b,t)=(a\psi,k\psi,n\psi).
+\]
+\readmark{fig:tilt}\begin{figure}[b]\recordfloat{fig:tilt}\centering\input{figures/tilt}
+\caption{Look along the simple axis $a$ toward the repeated stretch plane. Its two perpendicular directions $k,n$ can turn together. The material plane contains $a$ and $k$, so the signed angle from $d$ to $k$ determines the plane.}\label{fig:tilt}\end{figure}
+Since $a$ has constant components in the Gram frame, so does its in-plane perpendicular $k$, with consistent local signs. We may take constant combinations of the three stresses. In $(a,k,n)$ components the forces of $S(a,k)$ and $k\otimes k$ are respectively
+\begin{equation}\label{twoforces}
+ f=(t-2Ah,C(1+h^2),p-Cgh),\qquad u_0=(-Ch^2,t-Ah,b).
+\end{equation}
+Indeed the connection matrix, with differentiated vectors as columns in direction $i$, is
+\[
+ \Omega_i=\begin{pmatrix}0&-h\kappa_i&g\kappa_i\\ h\kappa_i&0&-\psi_i\\
+ -g\kappa_i&\psi_i&0\end{pmatrix},
+ \quad \kappa=(A,hC,-gC),\quad \psi_i=(p,b,t)_i.
+\]
+Here $i$ runs over $a,k,n$, and $\kappa_i$ is the derivative of $\theta$ along that direction. For constant stress components $T$, sum column $i$ of the matrix commutator $\Omega_iT-T\Omega_i$ over $i$. To test closedness, write $D_i$ for the directional derivative of components. The ambient derivative of a force $v$ has columns $D_i v+\Omega_i v$. Antisymmetrize. In the $(k,n)$ equation for $f$ the second derivative comes from $D_k p$. In the $(a,n)$ equation for $u_0$ it comes from $D_a b$. Both contribute the same mixed Hessian entry. Subtracting the second equation from the first leaves
+\begin{equation}\label{Qtilt}
+ Q=ACg^3+2Ahp+Cb(1+h^2)+3Cgh t-pt=0 .
+\end{equation}
+At constant $\psi$ the axial components $Cg$ and $-Ahg$ must be constant by closedness and height independence. Both scale as $1/r$, so they vanish. Thus either $g=0$ or $c=h=0$. These are precisely the horizontal and cylinder-tangent alternatives. We show that no open interval of tilts can occur.
+
+\subsubsection{The azimuthal simple line}
+When $c=0$ choose $s=1$. Wherever $p\ne0$, \eqref{Qtilt} gives $t=2Ah$, so $f=pn$. But $n\cdot[a,k]=p$, whence $\dd(f^\flat)(a,k)=-p^2$. Thus $p=0$ everywhere. The tilt is independent of azimuth and the angular coefficient of the closed form $f^\flat$ is $rt-2h=\lambda$, constant. Set $\mathcal K=rk$, $\mathcal N=rn$, $\beta=rb$. Then
+\[
+ [\mathcal K,\mathcal N]=-(\beta+g)\mathcal K-(3h+\lambda)\mathcal N.
+\]
+Use closedness of $u_0$ on this pair and apply the bracket to $\psi$. Respectively these give
+\[
+ \mathcal K\beta=-(3h+2\lambda)g-(4h+2\lambda)\beta,\quad
+ \mathcal N\beta=(2h+\lambda)(3h+\lambda)-g\beta+\beta^2 .
+\]
+The bracket on $\beta$ now gives
+\[
+ (2h+\lambda)L=0,\qquad L=\beta^2+6\beta g+1-(3h+\lambda)^2 .
+\]
+On a varying arc we may avoid the first factor's zeros. Both $L$ and $\mathcal K L$ vanish. Their resultant in $\beta$ must vanish on an arc, hence on the entire unit circle by uniqueness for trigonometric polynomials. At $(h,g)=(\pm1,0)$ it is $4(\lambda\pm2)^2(\lambda\pm4)^2(2\lambda\pm1)^2$. The two values cannot both vanish. The two root sets are $\{-2,-4,-1/2\}$ and $\{2,4,1/2\}$. Only the trigonometric identity was evaluated at the endpoints. The specimen need never attain either tilt.
+
+\subsubsection{Finitely many velocities at a given tilt}
+Hold the simple line fixed relative to the polar axes. On one level of the unknown tilt $\psi$ many different rates of turning might seem possible. We shall show that, away from finitely many exceptional tilt values, the pressure equations leave a finite list of scaled rates. A continuous motion along that level must then keep the same entry of the list.
+
+\begin{lemma}\label{tiltfinite}
+Suppose $c\ne0$ and both forces in \eqref{twoforces} have closed work forms. Inside any open region where $\dd\psi\ne0$ there is a smaller open box on which $r\psi_r,\psi_\theta,r\psi_z$ are smooth functions of $\psi$ alone.
+\end{lemma}
+\begin{proof}
+First remove five second derivatives, then use the first-order compatibility to restrict the rates. No derivative of a scaled equation is needed. Let $H$ be the symmetric Cartesian Hessian of $\psi$ expressed in $(a,k,n)$. In differentiating the right sides of \eqref{twoforces} use
+\[
+ D_i(\psi_j)_j=H_{\cdot i}-\Omega_i(\psi_j)_j,\qquad
+ D_i(A,C)=-(C,-Ah,Ag)_i(A,C),\qquad D_i(h,g)=(-g,h)\psi_i .
+\]
+For a force $v$ form the columns $D_iv+\Omega_i v$ and subtract the transpose. Use the lower entries in order $21,31,32$ for $f$ and $21,32$ for $u_0$. The determinant for $H_{11},H_{12},H_{13},H_{22},H_{23}$ is $\pm1$. Only $H_{33}$ remains free. Substitute the solution into the three derivatives of \eqref{Qtilt}.
+
+Since $\psi$ varies over an interval we can restrict to a smaller interval with $gh\ne0$. Here $C=c/r\ne0$ and the inclination $\zeta=s/c$ is fixed. Only after differentiation put
+\[
+ \rho_\psi =h^2,\quad \zeta=A/C,\quad
+ P=p/(Cgh),\quad B'=b/(Cg),\quad T=t/(Ch),\quad U=H_{33}/(C^2gh).
+\]
+Use $g^2=1-h^2$. Divide $Q$ by $C^2g$ and the three differentiated rows, in order, by $C^3g,C^3gh,C^3$. The first equation becomes
+\[
+ (1+\rho_\psi )B'-P\rho_\psi T+2P\rho_\psi \zeta+3\rho_\psi T+(1-\rho_\psi )\zeta=0 .
+\]
+The middle differentiated row has coefficient $1+\rho_\psi$ on $U$. Solve successively for $B'$ and $U$, since $1+\rho_\psi>0$. Multiply the two remaining rows by $(1+\rho_\psi)^3$ to clear denominators. They are polynomials in $P,T$ with coefficients in $\mathbb Q[\rho_\psi,\zeta]$. To bound both rates we eliminate each variable in turn by taking the determinant of the corresponding Sylvester matrix. Table~\ref{tab:fibre} records both eliminations.
+\readmark{tab:fibre}\begin{dataresult}{fibre}{Resultant degrees at $\rho_\psi=1/2$. Each coefficient gcd is a unit.}
+\[
+\begin{array}{c|c|c|c}
+ \text{eliminate}&\text{variable}&
+ \text{degrees in variable and }\zeta &\text{coefficient gcd in }\mathbb Q[\zeta]\\\hline
+ P&T&(16,16)&1\\ T&P&(16,6)&1
+\end{array}
+\]
+\end{dataresult}
+The bidegrees in $(P,T)$ are $(2,3),(4,2)$ before and after setting $\rho_\psi=1/2$. Thus that specialization computes the same determinants at a sample parameter.
+To read Table~\ref{tab:fibre}, eliminate $P$ first. The resultant must vanish at every common zero. If all its coefficients as a polynomial in $T$ vanished, this would put no restriction on $T$. At the test value $\rho_\psi =1/2$ those coefficients generate the unit ideal in $\mathbb Q[\zeta]$. Thus for each fixed $\zeta$ at least one coefficient is nonzero there and, as a polynomial in $\rho_\psi $, has only finitely many roots. The second row performs the independent check that bounds $P$.
+
+\par\lead{How to reproduce the test.} In \path{verification/atlas/assessor_fibre.py} the symbols \texttt{R,z,B,zz} mean $\rho_\psi,\zeta,B',H_{33}$ respectively. The rates $P,T$ and remaining scaled entry $U$ keep their letters. The value $1/2$ certifies a polynomial identity test. There is no assumption that the body attains this value.
+
+Avoid the finite exceptional set of squared cosines on a smaller varying interval. Both rates now have finitely many choices at a given tilt, and $B'$ is uniquely recovered. Since $rC=c$, an orthogonal change of axes at that tilt recovers the three scaled coordinate derivatives from $rp,rb,rt$. On a connected piece of a level surface a continuous triple cannot move between finitely many values. Use $\psi$ as one coordinate of a product box and evaluate along a smooth transverse section to see that the three functions are smooth.
+\end{proof}
+Follow one connected piece of a tilt level in Figure~\ref{fig:rates}.
+\readmark{fig:rates}\begin{figure}[tb]\recordfloat{fig:rates}\centering\input{figures/rates}\caption{A fixed tilt permits only finitely many rate triples on the chosen interval. A continuous choice on one connected level patch stays at a single triple.}\label{fig:rates}\end{figure}
+\subsubsection{What motions do those velocities allow?}
+The useful feature of the three rates is that the directions used to measure them do not all commute. Put $X=r\partial_r$, $Y=\partial_\theta$, $Z_1=r\partial_z$. Write $X\psi=l$, $Y\psi=m$, $Z_1\psi=j$ as functions of $\psi$ on the box of Lemma~\ref{tiltfinite}. Apply the brackets to $\psi$, with primes denoting tilt derivatives. Since only $[X,Z_1]=Z_1$ is nonzero,
+\[
+ l m'-m l'=0,\qquad m j'-j m'=0,\qquad l j'-j l'=j .
+\]
+
+\par\lead{Axial variation.} Suppose $j\ne0$ somewhere and shrink there. If $m$ were nonzero on a smaller box, both $l/m$ and $j/m$ would be constant, contradicting the third equation. Hence $m=0$ and $(l/j)'=-1/j$. Applying $X,Y,Z_1$ to $z+r l/j$ now gives respectively $r(l/j)-rl/j$, $0$, $r-r$. Thus $z+r l/j=z_*$ is fixed. Since $(-l/j)'=1/j\ne0$, we have
+\[
+ \psi=\psi(u),\qquad u=(z-z_*)/r .
+\]
+These hypothetical \emph{levels of the tilt} are cones about one vertex, including a plane at $u=0$. We have deduced their shape without assuming any such geometry for the material plane.
+A meridian cut distinguishes the two kinds of level in Figure~\ref{fig:levels}.
+\readmark{fig:levels}\begin{figure}[tb]\recordfloat{fig:levels}\centering\input{figures/levels}\caption{Meridian views of candidate tilt levels. A common vertex gives cones, while fixed radii give cylinders. These are levels of the angle, with no assertion about material surfaces.}\label{fig:levels}\end{figure}
+
+Take the stresses $T=S(a,k)$ and $T=k\otimes k$. At fixed angle only the cylindrical basis contributes to the force. Call the scaled contribution $b_T$. Since $r\nabla u=Z-u e_r$, including the change of angle gives $r\Div T$ in cylindrical components as
+\[
+ b_T(\psi)+T_\psi(Z-u e_r)\psi'(u),\qquad
+ b_T=(T_{rr}-T_{\theta\theta},2T_{r\theta},T_{rz}).
+\]
+The work form $\omega=(\Div T)^\flat$ is closed and invariant under rotations around the axis and dilations about the vertex. Under dilation the inverse length in the force cancels the length in the displacement. For either generator $V$, Cartan's formula gives $\dd(\omega(V))=\mathcal L_V\omega-\iota_V\dd\omega=0$, with $\mathcal L_V$ denoting Lie differentiation. Evaluating on $r e_\theta$ and $r(e_r+u Z)$ gives two constants per stress.
+
+\par\lead{Why the scalar equation cannot break down.} Divide the dilation equations by $\sqrt{1+u^2}$. We have projected each force onto the orthonormal directions $e_\theta,(e_r+uZ)/\sqrt{1+u^2}$ perpendicular to $w_*=Z-u e_r$. Stack the four equations as $D\psi'=b_*$, with $D$ the projections of $T_\psi w_*$ and $b_*$ the scaled constants less the projections of $b_T$. The latter column is bounded.
+
+The two derivative matrices $S(a,n)$ and $S(k,n)$ have eigenlines along $k,a\pm n$ and $a,k\pm n$, respectively. The lists are disjoint. Vanishing of the stacked projections for a unit direction would give a common eigenline. By continuity on the unit sphere of directions times the circle of phases we have $|D|\ge\delta\sqrt{1+u^2}$ for some $\delta>0$.
+
+Thus $\psi'=D\cdot b_*/|D|^2$ is a real analytic scalar equation on the entire $(u,\psi)$ plane and $|\psi'|\le C_*/\sqrt{1+u^2}$. On every bounded $u$ interval this precludes escape to infinity. The solution continues to every finite real $u$. All four residuals are analytic along it and vanish on the original interval, hence vanish throughout. Only this scalar solution has been continued. The physical patch is unchanged.
+
+Figure~\ref{fig:continuation} separates the physical interval from the domain of the continued equation.
+\readmark{fig:continuation}\begin{figure}[tb]\recordfloat{fig:continuation}\centering\input{figures/continuation}\caption{The scalar equation continues along the entire real axis. Only the highlighted interval comes from the chosen physical patch.}\label{fig:continuation}\end{figure}
+Use primes now for $u$ derivatives. The dilation equation for the mixed stress divided by $c$ reads
+\[
+ 2su h'+(1-u^2)g'-4sh+ug=\mathrm{constant}.
+\]
+The derivative bound controls $uh'$ and $g'$. Thus $u(g-ug')$ is bounded, so $(g/u)'=O(|u|^{-3})$ at either end. Since $|g|\le1$, $g/u$ tends to zero. Integrating back separately from $+\infty$ and $-\infty$ gives $g=O(|u|^{-1})$. The angular equation for $k\otimes k$, divided by $c$, gives
+\[
+ (hg-su g^2)'=\mathrm{constant}-3sg^2 .
+\]
+The quantity inside the derivative tends to zero at both ends. Integrate on $[-L,L]$. The integral of $g^2$ stays bounded as $L\to\infty$, so the constant must vanish. Taking the limit gives $3s\int_{\R}g^2\,du=0$. For $s\ne0$ continuity gives $g=0$. For $s=0$ the product $hg$ is constant, allowing only finitely many phases on the unit circle. Either way the tilt is locally constant.
+
+\par\lead{Angular variation.} Thus $j=0$. If $m\ne0$ on a box, both axial forces are constant by closedness and have the form $f_*(\psi)/r$. Since $\psi_\theta=m\ne0$, we can change radius and adjust azimuth on a fixed tilt level, so both vanish. The axial equations read $ag=-Cg$ and $d(hg)=Ahg$. On a smaller varying interval $gh(2h^2-1)\ne0$. Substituting $r a\psi=cl+sm$ and $r d\psi=-sl+cm$ gives
+\[
+ m=\frac{cs g^3}{h(2h^2-1)},\qquad
+ \frac lm=-\frac{(1+c^2)h^2-c^2}{cs g^2}.
+\]
+The first excludes $s=0$. The second has derivative $-1/[cs(1-h^2)^2]$ with respect to $h^2$, whereas $[X,Y]=0$ requires $l/m$ constant.
+
+\par\lead{Radial variation.} Thus $\psi$ can depend only on $r$. The mixed axial force $c(g'+g/r)$ is constant, now with radial primes, so $g=P_0r+Q_0/r$. If $s\ne0$ the angular force of $k\otimes k$ has constant product with $r$, giving $h^2=U_0+V_0/r^2$. In $h^2+g^2=1$ the coefficient of $r^2$ gives $P_0=0$. The axial force $-sQ_0h'/r$ must be constant. For $Q_0\ne0$ this makes $h$ affine in $r^2$, whose square cannot supply the term $-Q_0^2/r^2$.
+
+If $s=0$ the mixed angular force gives $h=U_0+V_0/r^2$. The coefficients of $r^2$ and $r^{-4}$ in the norm identity give $P_0=V_0=0$, then $Q_0=0$. Thus no regular varying box survives. Any smooth nonconstant tilt would have supplied one.
+
+\subsection{Pull the pair back}
+Return to the actual marks. On regular layers and on constant-reading interiors we have found only the axial normal and, if $K=0$, the radial normal. Their union is closed and the tested regions are dense. The two lines stay separated, so one choice persists locally.
+
+For an axial normal the horizontal eigenvalues are distinct. Thus the components of the marks in cylindrical axes are constant on constant-reading interiors, and regular variation has already forced a radial normal. All component derivatives vanish by continuity. For a radial normal only the derivatives along the shells need vanish. They do so on both open regions and hence everywhere. Invert $F_{\rm cyl}$ to obtain exactly $\mathrm Q$ in \eqref{Qcase} and, when $K=0$, also $\mathrm R$ in \eqref{Rcase}.
+\par\lead{A check on the extra drawing.} On a reference cylinder the shell direction $E_\Theta$ goes to $A_rM e_\theta$ and $E_Z$ to $E e_z$. At an inclination $\beta_i(R)$ one reads the two signed coefficients $A_rM\cos\beta_i$ and $E\sin\beta_i$. Why does this work only for zero logarithmic coefficient? The image still lies in the shell when $K\ne0$, but then $F E_R$ has acquired the tangential component $A_rK e_\theta$. The shell is no longer a principal plane. A regular reading is then impossible by Lemma~\ref{variation}. Constant readings instead give the full stress test, excluded above for both spectra.
+Follow the radius and the normal to the cylinder separately in Figure~\ref{fig:carried}.
+\readmark{fig:carried}\begin{figure}[tb]\recordfloat{fig:carried}\centering\input{figures/carried}\caption{The carried radius and the face normal agree at zero logarithmic shear. The circumferential component of the carried radius breaks this agreement for nonzero shear.}\label{fig:carried}\end{figure}
+Compare Figures~\ref{fig:atlas_F5} and~\ref{fig:atlas_F5_zero}. The multipliers $M,E$ are the same.
+
+At $K=0$ the shell normal stays normal, even for $M^2\ne1$. On each new shell we can choose fresh inclinations. The horizontal alternative still requires two fixed polar angles. Section~\ref{atlaspressure} supplies both pressures.
+
+
+
+% The carried-radius diagram now follows the ordinary float policy.
+\section{Family 0. An affine stretch with fixed axes}\label{sec:fam0}\crumb{Nonrigid material layouts}
+In principal axes and with suitable origins write $x=FX$, $F=\diag(\lambda_1,\lambda_2,\lambda_3)$, $\lambda_i>0$, $\prod\lambda_i=1$. In these coordinates the reference and current principal subspaces correspond. A uniform pair in any plane gives spatially constant stress for each law. The plane need not be principal. We set aside the case when all three stretches are one.
+
+
+Figure~\ref{fig:atlas_F0} shows another possibility. A plane profile can change on passing to the next parallel plane. In the lower drawing a line of finite slope $m_0$ acquires slope $(\lambda_2/\lambda_1)m_0$. Whether we can also rotate the entire basis in which slopes are measured depends on the multiplicities of the stretches.
+
+For simple spectrum a nonprincipal pair is uniform. Indeed the rotation $O$ conjugating the fixed matrix $M$ to $B$ must match the three fixed eigenlines, leaving just a discrete choice of signs for normalized eigenvectors. Thus $O$, and with it $Q=F^{-1}O M^{1/2}$, are constant. On a principal patch the normal line is fixed, by the same discreteness. The readings are constant on each plane by Lemma~\ref{variation}. The entries of the tangent strain are therefore constant there in the Gram frame by \eqref{reconstruct}. Its two eigenvalues are distinct, so the marking is constant on the plane. Pulling back by $F^{-1}$ gives \eqref{Pcase} with reference normal $m$ an eigenvector of $C$.
+
+In Figure~\ref{fig:stretch} try to read off the material marking using the boundary of a stretched disk alone. Each diameter in the circular section has the same length. Can work around a circuit detect a rotation that this length measurement has missed?
+\readmark{fig:stretch}\begin{figure}[tb]\recordfloat{fig:stretch}\centering\input{figures/stretch}
+\caption{A transverse unit disk after affine stretch. An ellipse selects two perpendicular diameters. A circle, shown after division by the common stretch, distinguishes none. The two sample diameters on the right illustrate the freedom left by the length test.}\label{fig:stretch}\end{figure}
+
+\par\lead{Turning marks at equal stretch.}
+To see the freedom left by this circle, stretch a block horizontally by the same positive factor $\lambda\ne1$ in two perpendicular directions and vertically by $\lambda^{-2}$. Let $X,Y,Z$ and $x,y,z$ be the reference and current Cartesian coordinates, with the last coordinate vertical. At height $Z$ draw two horizontal unit arrows at angles $kZ$ and $kZ+\beta$ to the first axis. Here $k\ne0$ is a constant turn per unit height and $\beta$ is a fixed oblique angle. Extending each mark within its own layer gives a straight line. The placement is $x=\lambda X$, $y=\lambda Y$, $z=\lambda^{-2}Z$. Compare the rows $Z=0$ and $Z=h$ in Figure~\ref{fig:repeated}. For the turn shown choose $k>0$ and $h>0$ with $kh=30^\circ$.
+\readmark{fig:repeated}\begin{figure}[tb]\recordfloat{fig:repeated}\centering
+\input{figures/repeated}
+\caption{One stretch, two levels of the same drawing. Read from left to right to transport a mark, then from bottom to top to compare particles separated by a reference height $h$. Both arrows grow by a factor of $1.2$. The pair turns through $kh=30^\circ$ between levels and retains its opening of $50^\circ$. The plan views use one in-plane scale. The spacing between rows is schematic.}\label{fig:repeated}\end{figure}
+
+\par\lead{The force for an arbitrary law.} The strain is the same at both heights. In fact all eight readings in Section~\ref{sec:readings} are constant. The two horizontal directions have identical stretch, the vertical reference unit normal is carried into $\lambda^{-2}$ times the current unit normal, and the reference dot product stays fixed. The elastic stress in fixed axes has a horizontal block that can turn with height. There are no mixed vertical entries and the vertical entry is constant. Only the vertical column is differentiated in computing the force density, so that density is zero. A constant pressure suffices. In the convention of Section~\ref{sec:channels} only the two isotropic tensors contribute to that entry. Section~\ref{sec:balance} gives the column calculation, including the case of a variable vertical entry.
+
+A small vertical translation preserves the strain and turns the marks. Requiring the marking to inherit every symmetry of the strain would lose this solution.
+
+\subsection{The fixed-axis calculation for a repeated stretch}
+Let $Z$ denote the fixed current simple unit axis. Call its perpendicular plane horizontal. For a horizontal unit vector $k$ let $m=Z\times k$ be its quarter turn in that plane. We test whether these directions can turn as we move through the body.
+
+\begin{lemma}\label{fixedaxis}
+Suppose $k$ is a horizontal unit vector and the stresses $k\otimes k$ and $S(k,Z)$ have conservative forces. Then $k$ is constant or circumferential about a fixed line parallel to $Z$.
+\end{lemma}
+\begin{proof}
+Write $k=(\cos\theta,\sin\theta,0)$ in fixed axes with third axis $Z$. Put $p=k\theta$, $b=m\theta$, $h=Z\theta$. The forces are $bk+pm$ and $hm+bZ$. The first force has zero vertical component. By closedness its height derivative vanishes, so
+\[
+ mh-2hp=0,\qquad kh+2hb=0 .
+\]
+Closedness of the second gives $kh+hb=0$ and $k_{zz}=\nabla_{xy}b$. Subtraction gives $hb=0$. On an open set with $h\ne0$ we have $b=0$. Then $0=Zb=mh-hp$, whereas $mh=2hp$, so $p=0$. This would give $k_{zz}=0$ despite $k\cdot k_{zz}=-h^2$. Thus $h=0$ and $b$ is constant. Taking the planar curl of the first force and applying $[k,m]=-pk-bm$ to $\theta$ gives
+\[
+ kp=-2pb,\qquad mp=p^2+b^2.
+\]
+The bracket on $p$ gives $3b(b^2-p^2)=0$. A nonzero $b$ would make $p^2$ a positive constant despite $mp>0$. Thus $b=0$. The identity $\nabla p=p^2m$ propagates a zero along each path by ordinary uniqueness. A zero makes $k$ constant. Otherwise write $x_{xy}$ for horizontal position. In the derivative of $x_{xy}+m/p$ along $k$ the two terms give $k-k$, since $\nabla_k m=-pk$ and $kp=0$. Along $m$ they give $m-m$ by $mp=p^2$, and both height derivatives vanish. Thus the center is fixed, giving the asserted circles.
+\end{proof}
+Trace the signed step back to its endpoint in Figure~\ref{fig:center}.
+\readmark{fig:center}\begin{figure}[tb]\recordfloat{fig:center}\centering\input{figures/center}\caption{For nonzero turning rate the signed step to the center has zero endpoint derivative in both horizontal directions. The axis through this point is fixed.}\label{fig:center}\end{figure}
+On the nonprincipal component $O$ carries one fixed axis into $Z$ up to sign. Complete it by $k,m$ from the same rotation. The full span gives both tests first for $k$, then for $m$. For $k$ the lemma gives $b=h=0$. For $m$ its angle is $\theta+\pi/2$ and its quarter turn is $-k$, so the same conclusion gives $-p=0$. The rotation is constant, so $Q=F^{-1}OM^{1/2}$ and both marks are constant.
+
+On a principal patch the normal is parallel or perpendicular to $Z$, disjoint alternatives. In the perpendicular case the plane contains $Z$ and a horizontal $k$. On constant-reading interiors the simple axis has constant components in the Gram frame, so both tests of Lemma~\ref{fixedaxis} hold.
+
+On regular layers use Proposition~\ref{regularlayer} directly. The two tangent stretches are distinct and their matrix is constant along the leaf in its parallel Gram frame. Thus $Z,k$ are parallel there. Choose $m$ as normal. Straightness gives $\nabla_m m=-bk=0$. Since $Z$ is fixed, $\mathrm{II}(k,Z)=0$. Symmetry gives $h=\nabla_Z k\cdot m=0$. Constancy of $\mathrm{II}(k,k)=p$ along the layer gives $kp=0$, and applying $[k,m]$ to $\theta$ gives $mp=p^2$.
+
+Consequently $h=b=kp=0$, $mp=p^2$ hold on a dense open set and hence everywhere. The center argument applies across critical levels as well. The markings have constant components on each plane or shell by the distinct tangent stretches and \eqref{reconstruct}.
+
+\subsection{An entire plane of equal stretches}
+There is still the case $n$ parallel to $Z$. Use horizontal Cartesian coordinates $x,y$ and height $s$. Orient the Gram pair locally so that $u$ makes angle $\alpha$ to $e_x$ and $v$ is its positive quarter turn. A constant sign change of $v$ merely reverses the mixed test. With $\ii^2=-1$ and $w=\exp(-2\ii\alpha)$ the two trace-free stresses combine as $w(e_x+\ii e_y)^{\otimes2}$. The sum of the projectors is fixed. The complex force is $(w_x+\ii w_y)(e_x+\ii e_y)$. Vanishing of its horizontal circulation and of the two mixed circulations gives respectively
+\[
+ (\partial_x+\ii\partial_y)^2w=0,\qquad
+ \partial_s(\partial_x+\ii\partial_y)w=0 .
+\]
+Put $\xi=x+\ii y$. The Wirtinger derivative $\partial_{\bar\xi}=(\partial_x+\ii\partial_y)/2$ annihilates precisely the holomorphic functions, those satisfying the Cauchy--Riemann equations. Thus $A=\partial_{\bar\xi}w$ is holomorphic and independent of height. Subtracting $\bar\xi A$ leaves a holomorphic function on each plane.
+
+Apply the unit-modulus Lemma~\ref{poly} of Appendix~\ref{app:A} to $w=A(\xi)\bar\xi+B_*(\xi,s)$ at fixed height. In degree at most one the lemma writes $w$ as a constant phase times the conjugate of a nonvanishing linear or constant polynomial divided by that polynomial. Hence $w$ is constant on the plane or, with $a$ outside the patch,
+\[
+ w=\lambda(\bar\xi-\bar a)/(\xi-a),\qquad |\lambda|=1 .
+\]
+In the latter case $A=\lambda/(\xi-a)$ fixes both pole and phase at all heights by equality of the rational functions on a disk. Thus $\alpha=\arg(\xi-a)-\tfrac12\arg\lambda$ modulo $\pi$. This is a fixed inclination to the radius from $a$. A regular reading would require the Gram pair to be parallel in that horizontal sheet, impossible for this turning field. All readings are therefore constant, fixing the second inclination as well.
+
+If $A=0$ the first direction is constant on each plane. The relative angle is also constant within that plane by Lemma~\ref{variation}, but both angles may be chosen anew, smoothly, at another height. These are the profiles $\mathrm P$ of Section~\ref{sec:layouts}.
+
+Use the same circular arc for both markings in Figure~\ref{fig:inclination}.
+\readmark{fig:inclination}\begin{figure}[tb]\recordfloat{fig:inclination}\centering\input{figures/inclination}\caption{A fixed direction in a Cartesian frame and a fixed inclination in a polar frame give different markings. A polar center lies off the patch.}\label{fig:inclination}\end{figure}
+\noindent Follow the \inkword{firstline}{teal} mark once around either sample circle in the drawing. On the left it returns without turning. On the right it turns with the radius. This is the difference between a constant polynomial and a linear one in Lemma~\ref{poly}. The comparison can be read on any arc and requires no full circuit of the body.
+
+Inverting $F$ preserves these descriptions. Equal transverse stretches preserve polar angles and map cylinders to cylinders, changing the two pitches by fixed stretch factors. A constant translation of the transverse center is immaterial. Uniform pairs of any inclination, plane profiles with principal normal and, for repeated stretches, both cylindrical drawings about a line parallel to the simple axis exhaust the nonrigid affine possibilities.
+
+\subsection{The two drawings that coexist at equal lateral stretches}
+Take the diagonal map with stretches $\lambda,\lambda,\lambda^{-2}$ and choose $\lambda=1.22$. Every transverse line has the same stretch. In the first experiment mark a cylinder, in the second a transverse plane through the very same particle $(R,\Theta,Z)=(1.3,0.06,0)$. The simple axis lies in the first plane and is normal to the second. One may translate the axis in the transverse plane before drawing either pattern. Compare Figures~\ref{fig:atlas_F0_shell} and~\ref{fig:atlas_F0_polar}.
+
+In Figure~\ref{fig:atlas_F0_shell} read the rulers in circumferential distance and height. The pitch per unit circumferential distance changes by $\lambda^{-3}$. The next cylinder has its own two pitches.
+
+\par\lead{Try one pair.} For $\lambda=1.22$ the multiplier on the slope is about $0.55$. A reference line at $45^\circ$ to the circumference therefore comes out at about $29^\circ$. A second line that starts along the axis remains axial. This gives a direct test with two oblique markings.
+
+The experiments also differ in how a line continues \emph{within} one sheet. Let $\gamma$ be a polar inclination. The components of its tangent give $dR/dt=\cos\gamma$ and $R\,d\Theta/dt=\sin\gamma$ for reference arc length $t$. Thus where $\cos\gamma\ne0$,
+\[
+  \Theta-\Theta_*=\tan\gamma\,\log(R/R_*) .
+\]
+A radial mark follows a ray, a circumferential mark follows a circle, and intermediate inclinations give logarithmic spirals. These spirals describe the markings of the \emph{affine} specimen. The logarithmic shear in Family 5 described the image of a reference ray.
+
+In Figure~\ref{fig:atlas_F0_polar} the lower end views measure the angle from a local radius. Equal stretch in every horizontal direction preserves this angle. Test the marking at the same azimuth at two different heights. The angle must agree, even though the points are in different planes.
+
+
+\par\lead{Compare the same two particles.} Increase the reference radius at fixed height and azimuth. In Figure~\ref{fig:atlas_F0_shell} this takes us to another shell, so we may meet new inclinations. In Figure~\ref{fig:atlas_F0_polar} the same step changes neither inclination. Now move axially. The first pair stays on its shell, and the second pair must retain its polar angles even as we change horizontal planes. The placement alone cannot distinguish these materials. A horizontal plane profile also works for this map.
+
+\section{The converse and a material test}\label{sec:pressure}\crumb{Nonrigid material layouts}
+\subsection{Constructing the pressures}
+\label{atlaspressure}
+
+Fix the placement and the labelled pair, including all profile functions. Choose any smooth $W$ of Part~\ref{part:I} and abbreviate its elastic stress $T_W$ by $T$ and the balancing pressure $p_W$ by $p$. The actual Cauchy stress is $T-pI$.
+
+For the plane and cylinder profiles the matrices of $F$ preserve the splitting into the layer and its normal. Thus $B,B^{-1}$ are block diagonal, and $a_i$ and $Ba_i$ are tangent. Every test stress has zero mixed normal entries. The coefficients $W_j$ depend only on the transverse label, so the same conclusions hold for $T$. On a current plane with signed distance $s$, only the normal column contributes, and $p=T_{ss}$ works. On a current cylinder choose $r_*$ in the local radial interval and take
+\begin{equation}
+ p=T_{rr}(r)+\int_{r_*}^r\frac{T_{rr}(\rho)-T_{\theta\theta}(\rho)}{\rho}\,d\rho .
+\end{equation}
+Indeed the radial force is $T_{rr}'+(T_{rr}-T_{\theta\theta})/r$ and both tangential forces vanish. These formulas include variations of the angle between layers.
+
+For a horizontal polar pair all entries in cylindrical axes are constant, with $T_{rz}=T_{\theta z}=0$. Using $\partial_\theta e_r=e_\theta$, $\partial_\theta e_\theta=-e_r$ gives one angular contribution from each half of the symmetric mixed term. On a branch of $\theta$ we get
+\[
+ \Div T=\frac{T_{rr}-T_{\theta\theta}}r e_r+
+                       \frac{2 T_{r\theta}}r e_\theta,\qquad
+ p=(T_{rr}-T_{\theta\theta})\log(r/r_*)+2T_{r\theta}\theta .
+\]
+This is local. Around one positive turn the pressure increment would be $4\pi T_{r\theta}$. A nonzero period precludes a global pressure on that circuit.
+
+\par\lead{Reading Table~\ref{tab:fixed}.} For Families 1 and 3 insert the components of $T$ in the current cylinder formula. For Family 2 take $s=x$ in the plane formula. Family 4 has no nonrigid entry. For Family 5 use the logarithmic and angular pressure for the horizontal choice and the cylinder formula for the extra choice at $K=0$. The same rules apply to the corresponding three affine profiles after converting the transverse label to current distance. An affine uniform pair admits constant pressure.
+
+The freedom in the profiles belongs to the choice of material. Once chosen they must serve every law. Only the pressure and the associated tractions need be chosen anew.
+
+\begin{proof}[Proof of Theorem~\ref{nonrigid}]
+The isotropic input in Section~\ref{sec:maps} exhausts the placements. The six family arguments give the alternatives in Table~\ref{tab:fixed}, including the stated overlaps. The pressures just constructed give the converse for each alternative. At a smooth Cartesian extension the curl identities persist by continuity from the regular chart. On a small ball they give a pressure by Section~\ref{sec:universal}.
+\end{proof}
+
+\subsection{Reading the answer in reverse}
+A uniform pair works with every affine placement of determinant one. For a plane profile let $m$ be its normal. For either cylindrical drawing take the axis as $m$. Each admits the nonrigid stretch $L_m=2I-\tfrac74 m\otimes m$, with stretches $2,2,1/4$. To see this for the shell, write the image of a point with coordinates $(R,\Theta,Z)$ as $(2R,\Theta,Z/4)$ in cylindrical coordinates about the chosen axis. A unit step around a parallel becomes a step of length two and an axial step becomes one of length $1/4$. Thus the ratio of axial to circumferential components changes by the factor $1/8$ wherever the ratio is finite. Each new pitch is still a function of radius alone. A generator stays a generator. The cylinder formula above supplies a pressure for every such choice.
+
+For the polar drawing the same stretch sends $R$ to $2R$ and keeps $\Theta$ fixed. A step along the radius and an equally long step around the circle acquire the same length. Consequently both angles to the radius are unchanged. All readings are constant, even though each marked line turns as we walk around the axis. Here a pressure may involve a local angular coordinate, unlike the purely radial pressure just constructed for the shell.
+
+These two checks explain the direction of the converse. Starting with a drawing, we can exhibit at least one compatible nonrigid placement. Starting with a particular placement, the axis in these examples is selected by the simple stretch. We must check the actual constants and the actual axis before using a row of Table~\ref{tab:fixed}.
+
+The choice of axis matters. What restrictions survive when \emph{all} stretches are one?

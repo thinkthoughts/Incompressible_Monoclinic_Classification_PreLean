@@ -1,0 +1,33 @@
+item	file	Edition 21 source line	context	focus	editorial decision	Current source line	key	printed address	anchor page	current source line SHA-256
+1	sections/04_families.tex	119	04_families	Navigation and typography	Supply a nonprinting label for the distinct link to Section 21.1.	119	sec:turning-frame	21.1	59	286a695801e6df5e4c96829d9a9f52fdf8ddc35be60bf12c23ffd5e319434319
+2	appendices/J.tex	4	J	Navigation and typography	Make the alternative conditional on the same oversized component.	4	app:J	J	272	570992dd85293adcabaf2778bc58314bf9f383fcb9378eb33b7862d55477ca74
+3	roadmaps/J.tex	4	J	Navigation and typography	Identify the positive lift from Appendix I.	4	road:J	guide	273	19bf3cf5450594029ebdb52905e3095376666534dbbe59b933a62fc4b377937f
+4	roadmaps/J.tex	7	J	Navigation and typography	Link the equilibrium curve argument.	7	road:J	guide	273	755e13913ebcecd436b36f40a10719dcfa7d59d1287e8a62a6ade091513cb574
+5	roadmaps/J.tex	11	J	Navigation and typography	Link the bound from the normal cone.	11	road:J	guide	273	9c399f2ac6166992bf38ad54019bb3fbbfbf26e00de80c4d6678f7c673ab3ee6
+6	roadmaps/J.tex	15	J	Navigation and typography	Distinguish the divisor bound from the slice bound.	15	road:J	guide	273	fe5f9cd38b36eaccb8ab7f04d4000a4646ea390837a2961f09147eaad11a1615
+7	roadmaps/J.tex	19	J	Navigation and typography	Link the dimension-three exclusion.	19	road:J	guide	273	712c33633939a9335ea771dbfc0c1a23710d2f5f8e19be6c909976ab80ba869f
+8	roadmaps/J.tex	21	J	Navigation and typography	Link the dimension-two exclusion.	21	road:J	guide	273	e644fc09abe9c87a5b0dcc0468fcea8859bb2aa3df0211263c67884fe356936c
+9	roadmaps/J.tex	26	J	Navigation and typography	Return to I for the alternative treated in K.	26	road:J	guide	273	805c6120a70f323761c8cd1d4ef32e83db6c8bd07a96917908216d657cc6ff34
+10	roadmaps/J_dims.tex	10	J_dims	Navigation and typography	Name both branch dimensions as sliced dimensions.	10	road:J_dims	guide	290	14a09ccb0637e37b55fb5fd57ed269563a5ac0974b235282139e9e38a47764aa
+11	figures/orders.tex	9	orders	Navigation and typography	Use the associated graded notation from the opening.	9	fig:orders	93	290	b63668314c7e0b2e5e839823b2974c195ca0080a3d3f9012e6aa6fca84ab89a8
+12	figures/orders.tex	17	orders	Navigation and typography	Identify where the selected readings vanish.	17	fig:orders	93	290	86ac2485f75852d92b2151cec69ec5d44628807be5c2ed63dc39f523ea022736
+13	appendices/J.tex	678	J	Navigation and typography	Identify the schematic pressure cut.	678	fig:orders	93	290	3958b91fa30dda663541a90c578dde35c8071d63703fca48e83c95b39b95b34b
+14	figures/rate-section.tex	8	rate-section	Navigation and typography	Remove the point at zero from the ratio samples.	8	fig:rate-section	94	318	35ac6a9a0396a3446dff570abe7f6fbebaea71ff6ab2265ec6c7140ae96c07dd
+15	appendices/J.tex	2097	J	Navigation and typography	Link the conditional handoff to the full zero lift.	2097	app:J	J	272	b0bdd698342eff4e432e8c05cf7c56197f377e5b618452b2e9066ae731ba16c4
+16	appendices/K.tex	6	K	Navigation and typography	Identify the compulsory lift in the opening.	6	app:K	K	322	dc3fa6e614c46a561712542824a8d77735c89c5ab5f3fe422a7b5904934c3349
+17	roadmaps/K.tex	4	K	Navigation and typography	Link the two preceding appendices.	4	road:K	guide	323	b4f670b4ef9d63fb37cf67df427a53dd211aacb4dbb33cd0cfc60674b1e9b131
+18	roadmaps/K.tex	7	K	Navigation and typography	Link the leading data and motion.	7	road:K	guide	323	bc97434a837a3f69b464470aca8d09d58902fd8bf8779dca0da025828ec02a6d
+19	roadmaps/K.tex	11	K	Navigation and typography	Link the exact comparisons and deformation.	11	road:K	guide	323	fe64814347fa3afa44dfc6da59651a54f556124d3e7bd18467745fa64629675e
+20	appendices/K.tex	3	K	Navigation and typography	Separate the two departures and the use of K.7 in K.8.	3	road:K	guide	323	3de8ff032de784e68b749cc8bc298f898937da489a5f65a12f08aa62d56035be
+21	figures/deform.tex	6	deform	Navigation and typography	Center the rescaled axes at the vertex.	6	fig:deform	95	328	51681408e11cadda6c95a4041d908ce5a2e33db28ab34c5d94b758dcd8fdaa82
+22	figures/deform.tex	10	deform	Navigation and typography	Name the limiting parabola.	12	fig:deform	95	328	0775a21130a22aedc6d57b9b468cbc69e25c1dabf22b9ca6241969308370e8a3
+23	appendices/K.tex	228	K	Navigation and typography	Distinguish schematic curves, the stationary base, and moving arrow.	228	fig:deform	95	328	7187b8f042836393d191055e95fefbc0bf6125f5fde3eddacab9b0ab9894d32d
+24	appendices/K.tex	389	K	Navigation and typography	Place the full bound and return to F and G after the real-measurement paragraphs.	393	app:K	K	322	40bb33496ef2656de3475d0169fc9b7421323257fa889f3dad0664f1ef89362e
+25	preamble.tex	85	preamble	Navigation and typography	Use a verification title only on the last guide.	88	road:L	guide	335	bf91e25c7a8b45eb635b858814e261737b955f5d41d7ac0a0a23e5f01591d639
+26	appendices/L.tex	40	L	Navigation and typography	Identify verification directories. Retain the global number.	40	tab:drivers	13	336	1bfe36fe7ef0fe0dc5cbc6f2d6001166f7baecef8a022272bb2add798e7b508d
+27	appendices/L.tex	58	L	Navigation and typography	Distinguish the earlier replays from later checks.	58	app:L	L	334	2e2d05de4ad765d02a026faec87556f4469533403bf96f5b1bbaf32215bb5d16
+28	appendices/L.tex	61	L	Navigation and typography	Locate the review and four registers.	63	app:L	L	334	3d5054e697261f157b7ec851670a5050985abebf5ca17853d65389257c95cfb6
+29	appendices/L.tex	63	L	Navigation and typography	State review and formalization status.	65	app:L	L	334	e58a8fe881d1ed37dab05bd183d68f59c90e19aa785f81427d590e30db2a1aa2
+30	appendices/L.tex	63	L	Navigation and typography	Link the repeated eigenspace question.	66	app:L	L	334	47415130ff6bff9501abcdd887d9e3389239ad28e8e33cc452ea6e07180dbf0d
+31	appendices/L.tex	63	L	Navigation and typography	Link the drift and spacing question.	67	app:L	L	334	9087dd8ed9ee0b76d104967ee63723d21de1854f6c66f39d06a85ffa53519f63
+32	appendices/L.tex	63	L	Navigation and typography	Link the component question before the final conclusion.	68	app:L	L	334	98d2bc79aae4ae386db25e72f9242f8c95750c8554edd093eb2e9994cfbcdaeb

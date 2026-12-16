@@ -1,0 +1,8 @@
+Polar dyads including length squared three on the sum: both force components.
+Origin twist and shear. Weight one after applying 2E+Z to the indicated first reading.
+Ordinary mark: square zero, rank one, two complex orthogonal changes and the pair half-turn.
+Ratio tangent and its quadratic defect. Intersections of the conditional line with the projected stationary locus.
+Finite C projection, four weighted limits, reciprocal translation and cubic slot.
+Scope: checks of specified formulas only. No existence, incidence or dimension conclusion.
+Repeated transverse stretch, symmetric mixed derivative and product rule for a changing angle.
+Monomial counts, Gaussian prime specialization and post-cut length sum. No local dimension inference tested.

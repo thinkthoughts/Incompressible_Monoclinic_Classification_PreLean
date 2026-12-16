@@ -1,0 +1,331 @@
+\clearpage
+\paperappendix{Case 2.1 --- Twist without shear: Shear-free normals and screw geometry}\label{app:E}\crumb{Appendix E / Case 2.1 / Twist without shear}
+\smallmap{E}{First use the normal pressure. After obtaining a screw, let the physical marking vary in all three directions.}
+\proofentry{Could a turning normal without shear be the direction of a screw?}{The three conservative stresses with $\tau\ne0$, $K=0$.}{The screw direction is forced and is incompatible with any marking.}{All other twisting patches may then be studied at nonzero shear.}{In \S\ref{sec:E-expansion}, $\lambda=\tfrac12\operatorname{div}n$ and the local $\tau=\tfrac12 n\cdot\operatorname{curl}n$. In \S\ref{sec:E-restored}, $\tau$ again denotes the full twist.}
+\dependencies{The normal pressure and the Euclidean Killing equation.}
+\begingroup
+\providecommand{\tens}{\vct}
+\subsection{Expansion and twist of a shear-free normal}\label{sec:E-expansion}
+
+\begin{theorem}\label{thm:normal}
+Let $n$ be a smooth Euclidean unit vector field whose perpendicular derivative is shear-free:
+\[
+ \nabla_u n=\lambda u+\tau v,\qquad
+ \nabla_v n=-\tau u+\lambda v
+\]
+for any positively oriented orthonormal frame $u,v,n$. Suppose $\operatorname{div}(n^{\otimes2})$ is locally a gradient. Then
+\[
+ \boxed{\lambda\tau=0.}
+\]
+Thus a conservative shear-free unit normal cannot have both nonzero expansion and nonzero twist on an open patch. No assumptions about tangent-frame stresses, tangent Frobenius integrability, or a nonzero complex force are used.
+\end{theorem}
+
+\subsubsection{Acceleration-aligned gauge}
+Work first on a patch where $a=|\nabla_n n|>0$. Set
+\[
+ u=\nabla_n n/a,\qquad v=n\times u,
+\]
+and define the spin coefficients
+\[
+ A=\langle\nabla_u u,v\rangle,\quad
+ B=\langle\nabla_v u,v\rangle,\quad
+ C=\langle\nabla_n u,v\rangle.
+\]
+This is a moving frame chosen from the normal geometry; it need not coincide with any original material director frame. Its connection is
+\begin{align*}
+ \nabla_u u&=Av-\lambda n,& \nabla_u v&=-Au-\tau n,\\
+ \nabla_v u&=Bv+\tau n,& \nabla_v v&=-Bu-\lambda n,\\
+ \nabla_n u&=Cv-an,& \nabla_n v&=-Cu.
+\end{align*}
+Its brackets are
+\[
+ [u,v]=-Au-Bv-2\tau n,
+\quad [u,n]=\lambda u+(\tau-C)v+an,
+\quad [v,n]=(C-\tau)u+\lambda v.
+\]
+The normal projector force is
+\[
+ \operatorname{div}(n^2)=a u+2\lambda n.
+\]
+Thus its conservativity means $d(a\omega_u+2\lambda\omega_n)=0$.
+
+Combine this condition with Euclidean connection flatness. Their unique derivative-free relation at this stage is
+\[
+ Aa+2\lambda\tau=0.
+\]
+Set $w=u\lambda$. The first derivative equations reduce to
+\begin{align*}
+ u\lambda&=w,&v\lambda&=\tfrac12(C-\tau)a,
+ &n\lambda&=aB-\lambda^2+\tau^2,\\
+ u\tau&=\tfrac12(5\tau-C)a,&v\tau&=w,
+ &n\tau&=-4\lambda\tau,\\
+ ua&=a(B+a),&va&=2\lambda\tau,
+ &na&=2w-3\lambda a.
+\end{align*}
+These equations can also be derived directly from the normal Codazzi and Riccati identities. For example, flatness gives $aA=n\tau+2\lambda\tau$, while conservativity gives $n\tau=-4\lambda\tau$, yielding $A=-2\lambda\tau/a$.
+
+\subsubsection{A determined six-scalar system}
+Commuting the displayed derivatives of $\lambda,\tau,a$, together with the remaining connection-flatness equations, determines all derivatives of $B,C,w$:
+\begin{align*}
+ uB={}&-B^2-3C\tau-\lambda^2-2\lambda w/a,\\
+ vB={}&(-2B\lambda\tau-Ca\lambda-7a\lambda\tau+6\tau w)/a,\\
+ nB={}&(-Ba\lambda-2Bw+2a^2\lambda-2aw+16\lambda\tau^2)/a,\\[2pt]
+ uC={}&(-BCa^2-Ba^2\tau+Ca^3+a^3\tau+2a\lambda^2\tau
+                  -2a\tau^3+4\lambda\tau w)/a^2,\\
+ vC={}&(-2Bw-2C\lambda\tau+3a^2\lambda-2aw+18\lambda\tau^2)/a,\\
+ nC={}&(-2Ca\lambda-4Cw-18a\lambda\tau+20\tau w)/a,\\[2pt]
+ uw={}&-C\lambda\tau-\tfrac32a^2\lambda+\tfrac72aw+9\lambda\tau^2,\\
+ vw={}&\tfrac12BCa+\tfrac12Ba\tau+\tfrac54Ca^2-\tfrac54a^2\tau
+                   -\lambda^2\tau+\tau^3,\\
+ nw={}&\tfrac12C^2a-5Ca\tau+\tfrac92a\tau^2-5\lambda w.
+\end{align*}
+Consequently all first derivatives of $(\lambda,\tau,a,B,C,w)$ are rational functions of those six scalars, with denominators only powers of the already nonzero $a$. No division by $\lambda$, $\tau$, or an unknown derivative is used in determining this system.
+
+\subsubsection{A small algebraic contradiction on the expanding, twisting branch}
+Suppose $\lambda\tau\ne0$ on the acceleration-aligned patch. Introduce the dimensionless quantities
+\[
+ r=\frac C\tau,\qquad y=\frac{w}{a\lambda},\qquad
+ T=\frac{\tau^2}{a^2}>0,\qquad
+ L=\frac{\lambda^2}{a^2}>0,\qquad b=\frac Ba.
+\]
+Here $r$ is a dimensionless ratio, not a radial coordinate. All denominators are nonzero on the patch under consideration. In particular this change of variables does not assert that $a$ is spatially constant.
+
+Apply the frame commutators to the determined derivatives of $B,C,w$. Five of the resulting necessary conditions, after division by nonzero factors and rewriting in these variables, are
+\begin{align*}
+ R_1={}&-4b+r-3+2y+24T=0,\\
+ R_2={}&2b(y-2)+y-1+(14r+2-24y)T=0,\\
+ R_3={}&b(6-2r)-r+1+(24r-20)T+(56y-20)L=0,\\
+ R_4={}&-b+(-2r^2+4r-3)T+(1-12y+8y^2)L=0,\\
+ R_5={}&-2b-r+(2r-1)y+12T=0.
+\end{align*}
+They arise respectively from commuting $[u,v]$ on $B,C,w$, $[u,n]$ on $w$, and $[v,n]$ on $w$. The first gives
+\[
+ b=\frac{r-3+2y+24T}{4}.
+\]
+Substitution in the fifth gives the factorization
+\begin{equation}\label{eq:split}
+ (r-1)(4y-3)=0.
+\end{equation}
+Only two elementary branches remain.
+
+\paragraph{The branch $r=1$ on an open patch.}
+Here $C=\tau$ and $b=(y-1)/2+6T$. The combination $R_3+4R_4=0$ becomes
+\[
+ 8L(4y^2+y-2)=0.
+\]
+Since $L>0$, this implies $4y^2+y-2=0$. Differentiate the actual branch identity $C-\tau=0$ in the $u$ direction, using the dimensional first-order system before rewriting the result as a ratio. Division by $a\tau\ne0$ gives
+\[
+ 1-y-14T+(2+4y)L=0.
+\]
+On this branch $R_3/2=0$ reads
+\[
+ y-1+14T+(28y-10)L=0.
+\]
+Adding the last two equations gives $8L(4y-1)=0$, so $y=1/4$. But
+\[
+ 4(1/4)^2+1/4-2=-3/2\ne0.
+\]
+Thus this branch is impossible.
+
+\paragraph{The branch $y=3/4$ on an open patch.}
+Now $w=3a\lambda/4$ and $b=r/4-3/8+6T$. The equations $R_2,R_3,R_4$ give
+\begin{align*}
+ p_2={}&r(224T-10)-496T+11=0,\\
+ p_3={}&-r^2/2+5r/4-5/4+(16+12r)T+22L=0,\\
+ p_6={}&-r/4+3/8+(-2r^2+4r-9)T-7L/2=0.
+\end{align*}
+Differentiate the dimensional branch identity $w-3a\lambda/4=0$ in the $u$ direction, and then substitute the normalized ratios. The result is
+\[
+ p_u=(144-32r)T+3-6r=0.
+\]
+Eliminate $L$ by taking
+\[
+ p_L=7p_3+44p_6
+   =-\frac{352Tr^2-1040Tr+1136T+14r^2+9r-31}{4}=0.
+\]
+The remaining elimination is linear in $T$ and requires no division by an unknown expression. Define
+\[
+ P(r)=26r^2-85r+48,\qquad
+ Q(r)=104r^3-300r^2+178r+45.
+\]
+The explicit polynomial combinations
+\begin{align*}
+ (144-32r)p_2-(224r-496)p_u&=64P(r),\\
+ (-88r^2+260r-284)p_2-(224r-496)p_L&=16Q(r)
+\end{align*}
+show that $P(r)=Q(r)=0$. Yet
+\[
+ Q(r)=\left(4r+\frac{20}{13}\right)P(r)
+           +\frac{1518r-375}{13}.
+\]
+Thus $r=125/506$, whereas
+\[
+ P(125/506)=\frac{1829932}{64009}\ne0.
+\]
+This branch is impossible as well.
+
+\paragraph{Why the two branches cover a smooth solution.}
+If $r\ne1$ at any point, continuity gives a neighborhood where $r\ne1$, and \eqref{eq:split} makes $y=3/4$ identically there. That branch has just been excluded. Hence $r=1$ everywhere on the candidate patch, and the first branch excludes it. No analyticity or constant-rank assumption is required at the transition set.
+
+\subsubsection{The zero-acceleration locus and case coverage}
+Suppose $\lambda\tau\ne0$ at any point of a purported solution. By continuity there is an open neighborhood on which this remains true. The preceding algebra excludes every point of that neighborhood where $a>0$, so $a$ must vanish identically throughout the neighborhood. There the conservative force is $2\lambda n$, and
+\[
+ 0=d(2\lambda\omega_n)\wedge\omega_n
+   =2\lambda\,d\omega_n\wedge\omega_n.
+\]
+Since $d\omega_n(u,v)=2\tau$, this forces $\lambda\tau=0$, a contradiction. This covers the zero-acceleration locus without using an acceleration-aligned frame there and proves Theorem~\ref{thm:normal}.
+
+\subsection{Restoring the marked pair}\label{sec:E-restored}
+The shear-free condition concerns the change of a perpendicular disk under the normal flow, as in conformal foliations \cite{BairdWood96}. It leaves the marking of that disk undetermined. Once the direction of a Killing field has been identified, following its orbit transports a convenient pair of axes. The actual marks may still rotate relative to those axes. The force test must therefore retain a function of position for this angle.
+
+Return to $\tau=n\cdot\curl n$. A conservative normal projector follows from the sum of the two plane projectors. Where $\tau\ne0$ we have just proved that $\Div n=0$. Let $\nabla p=\Div(n\otimes n)=\nabla_n n$. Then $np=0$. The vector field $e^{-p}n$ is Killing. Its perpendicular symmetric derivative vanishes by zero expansion and shear, the mixed terms cancel by the pressure equation, and its normal derivative has zero normal component. A Euclidean Killing field with a twisting direction must be a screw. We test that direction below.
+\subsection{Excluding a screw-Killing normal, including unrestricted tangent phase}
+
+\begin{theorem}\label{screwTest}
+Fix $c\ne0$. On a Euclidean open set avoiding the cylindrical axis, let
+\[
+ s=\sqrt{r^2+c^2},\qquad
+ n=\frac{r e_\theta+c e_z}{s}.
+\]
+There is no smooth orthonormal pair $u,v$ perpendicular to $n$ for which the divergences of $u^2,v^2$, and $u\otimes v+v\otimes u$ are all local gradients. The phase of $u,v$ is allowed to depend on all three cylindrical coordinates.
+\end{theorem}
+
+The normal projector passes the necessary test by itself:
+\[
+ \divg(n^2)=-\frac{r}{r^2+c^2}e_r=-\nabla\log s.
+\]
+The obstruction is therefore to supporting both independent tracefree stresses in its perpendicular plane.
+
+Unroll the cylinder of radius $r$ using $r\theta,z$. One tangent step along $n$ has slope $c/r$. Take $m=(-c e_\theta+r e_z)/s$. The marked plane is spanned by $e_r,m$, with the sign of the second axis chosen to suit orientation. A rotation in that plane can depend on the position along each sloping line in Figure~\ref{fig:thread} as well as on the choice of line and cylinder. The next equation is for this unrestricted rotation.
+\readmark{fig:thread}\begin{figure}[tbp]\recordfloat{fig:thread}\centering\input{figures/thread}\caption{Developed screw trajectories at fixed radius for $c>0$. At right the second direction in the marked plane is perpendicular to the orbit. The radial direction is out of the developed surface.}\label{fig:thread}\end{figure}
+
+
+\subsubsection{Exact reduction to a complex first-order force}
+Use the orthonormal frame
+\[
+ X=e_r,\qquad Y=\frac{c e_\theta-r e_z}{s},\qquad N=n,
+\]
+and write the complex tracefree stress as
+\[
+ T=(u+iv)^2=W(X+iY)^2,\qquad W=e^{-2i\phi},\quad |W|=1.
+\]
+Introduce
+\[
+ a=\frac{r}{s^2}>0,\qquad k=\frac{c^2}{rs^2}>0,\qquad
+ \tau=\frac{c}{s^2}\ne0,
+ \qquad \tau^2=ak.
+\]
+The frame commutators and radial coefficient derivatives are
+\begin{gather*}
+ {}[X,Y]=-kY-2\tau N,\qquad [X,N]=-aN,\qquad [Y,N]=0,\\
+ Xa=a(k-a),\qquad Xk=-k(k+3a),\qquad X\tau=-2a\tau,
+\end{gather*}
+and $Y,N$ annihilate $a,k,\tau$. Direct differentiation yields
+\[
+ \divg T=(X+iY)V,\qquad
+ V=(X+iY)W+(a+2k)W.
+\]
+Here the first $(X+iY)$ in the displayed formula is a vector multiplying the scalar $V$; the second acts as a differential operator. Equivalently, writing $m=X+iY$ removes any ambiguity: $\divg T=mV$ and $V=m(W)+(a+2k)W$.
+
+Closedness of the complex force one-form is exactly
+\begin{equation}\label{eq:force}
+ NV=0,\qquad (X+iY)V+kV=0.
+\end{equation}
+All formulas in this reduction can be checked directly in cylindrical coordinates; the script \texttt{check\_screw\_nonbasic.py} performs an independent symbolic divergence calculation.
+
+\subsubsection{Phase jets and the split into two open branches}
+Put
+\[
+ x=X\phi,\qquad y=Y\phi,\qquad z=N\phi,
+ \qquad H=\tfrac12(Xx+Yy),
+\]
+and abbreviate
+\[
+ A=a+2k,\quad E=\tfrac12(a+3k),\quad C=\tfrac12(a+4k),
+ \quad D=-\tfrac14a(a+4k).
+\]
+Substituting $W=e^{-2i\phi}$ into \eqref{eq:force}, and using the commutators, gives
+\begin{align*}
+ Xx&=H-Ex-2xy, &Yy&=H+Ex+2xy,\\
+ Xy&=x^2-y^2-Cy-D-\tau z,
+ &Yx&=x^2-y^2-\tfrac12Ay-D+\tau z,\\
+ Nx&=-z(A+2y), &Ny&=2zx,\\
+ Xz&=-2z(k+a+y), &Yz&=2zx.
+\end{align*}
+Compatibility of the last two equations gives
+\[
+ Nz=-\frac{z(2H+kx)}\tau.
+\]
+The distinction is between the branch $z\ne0$ and the branch $z\equiv0$. If a solution has $z$ nonzero anywhere, it has a nonempty open set in the first branch. Excluding that branch first forces $z=0$ everywhere, so the second branch then covers all remaining possibilities.
+
+\subsubsection{\texorpdfstring{The branch $N\phi\ne0$}{The branch N phi unequal to 0}}
+On this branch, commute derivatives of $z$ and divide by $z$. This determines
+\begin{align*}
+ XH&=-\left(3a+\frac k2\right)H
+       +x\left(2\tau z+\frac{5k^2+ak}{4}+ky\right),\\
+ YH&=-\frac k2x^2+\frac k2y^2+\frac{kA}{4}y+\frac{kD}{2}
+       +\tau z\left(\frac{3k+2a}{2}+2y\right),\\
+ NH&=z\left(2(x^2+y^2)+(5k+2a)y+3k^2+\frac92ak+a^2+2\tau z\right).
+\end{align*}
+Set $w=\tau z$ and $Z=\tau N$. All first-order rules are now polynomial in $a,k,x,y,H,w$, and
+\[
+ [X,Y]=-kY-2Z,\qquad [X,Z]=-3aZ,\qquad [Y,Z]=0.
+\]
+Commuting these rules generates algebraic necessary conditions. For example the two $[X,Y]$ equations on $x,y$ give, up to nonzero numerical factors,
+\begin{align*}
+ P_1={}&-a^3-6a^2k+a^2y+4ak^2+4aky-12aw
+              +8Hx-8kw+4kx^2-8wy,\\
+ P_2={}&-a^2x-4aH-6akx+8Hk+8Hy+4k^2x+4kxy+8wx.
+\end{align*}
+The $[X,Z]H$ and $[Y,Z]H$ equations produce two further cubic polynomials after division by the nonzero $w$. The script derives all of these polynomials from the displayed first-order rules; they need not be separately trusted as transcribed formulas.
+
+Normalize by
+\[
+ t=\frac{k}{a}=\frac{c^2}{r^2},\qquad
+ \widehat x=x/a,\quad\widehat y=y/a,\quad
+ \widehat H=H/a^2,\quad\widehat w=w/a^2.
+\]
+The scaled operators are $\mathcal E=X/a$, $\mathcal F=Y/a$, $\mathcal G=Z/a^2$, with
+\[
+ \mathcal E t=-2t(t+1),\qquad \mathcal F t=\mathcal Gt=0.
+\]
+Working over the exact rational-function field $\mathbb Q(t)$, the initial compatibility ideal has a reduced Gr\"obner basis of seven polynomials. Differentiating this basis with the three scaled operators, reducing modulo the current basis, and adjoining the nonzero remainders produces the unit ideal:
+\[
+ \boxed{\text{after one prolongation, the exact Gr\"obner basis is }\{1\}.}
+\]
+This computation is reproduced by \texttt{check\_screw\_nonbasic.py}, which saves the exact symbolic input and output. The rational-parameter lemma below explains why possible exceptional parameter values do not leave a geometric gap.
+
+\subsubsection{\texorpdfstring{The branch $N\phi=0$}{The branch N phi=0}}
+Here the variables $x,y,H$ are invariant under $N$, and the commutator on scalar phase jets is $[X,Y]=-kY$. Commuting the first-order equations for $x,y$ determines $XH,YH$. For brevity, give the complete normalized system directly, dropping hats from the scaled jets. With $t=c^2/r^2$,
+\begingroup\small\begin{align*}
+ \mathcal E t&=-2t(t+1), &\mathcal F t&=0,\\
+ \mathcal E x&=H-\tfrac12(5t-1)x-2xy,
+ &\mathcal F x&=x^2-y^2-\tfrac12(2t+1)y+t+\tfrac14,\\
+ \mathcal E y&=x^2-y^2-(3t-\tfrac12)y+t+\tfrac14,
+ &\mathcal F y&=H+\tfrac12(3t+1)x+2xy,\\
+ \mathcal E H&=\tfrac14\bigl[(2+13t-3t^2-4ty)x+(4-26t-16y)H\bigr],\\
+ \mathcal F H&=\tfrac18\bigl[-4-25t+4y+12t^2+18ty+32Hx
+                         +4t^2y+12tx^2+4ty^2\bigr].
+\end{align*}\endgroup
+The remaining mixed-derivative equation is the single polynomial constraint
+\begin{align*}
+ P={}&16(H+tx/2)^2+4(1+4t)(x^2+y^2)\\
+     &+(-5-30t+32t^2)y+2+16t-60t^2+16t^3=0.
+\end{align*}
+The exact ideal computation over $\mathbb Q(t)$ is particularly small: the initial ideal is generated by this quadratic, the first derivative stage gives a seven-polynomial Gr\"obner basis, and the second derivative stage gives $\{1\}$. The independent script \texttt{screw\_basic\_scaled\_algebra.py} reproduces the calculation and saves all stages. The normalization formulas were also independently checked against the dimensional equations.
+
+\subsubsection{Why a rational parameter field is sufficient}
+\begin{lemma}\label{parameterTest}
+Let $t$ be a smooth parameter taking an interval of values on every nonempty open candidate patch. Suppose a finite set of polynomial necessary conditions, together with finitely many of their differentiated consequences, generates the unit ideal over $\mathbb Q(t)$ in the remaining variables. Then no solution exists on a nonempty open patch.
+\end{lemma}
+\begin{proof}
+Membership of $1$ in the ideal gives a finite polynomial combination with rational functions of $t$ as coefficients. Clearing their denominators produces an identity
+\[
+ d(t)=\sum_j Q_j(t,\mathbf y)P_j(t,\mathbf y),
+\]
+where $d$ is a nonzero polynomial. On a solution all $P_j$ vanish, so $d(t)=0$. A nonzero one-variable polynomial cannot vanish on an interval. Rational coefficients introduced while computing or differentiating intermediate bases merely add finitely many excluded parameter values; after restricting to any nonempty open subpatch avoiding them, the same argument applies.
+\end{proof}
+In the present problem $t=c^2/r^2$ is strictly monotone with $r>0$, so it takes an interval of values on every three-dimensional open patch. Thus neither branch can be supported at exceptional radii. The two exact unit-ideal calculations finish the exclusion theorem.
+
+\endgroup
+\deliver{No open neighborhood with nonzero twist and identically zero shear can support all three conservative forces. This exclusion and Appendix~\ref{app:B} require no restriction on $J$.}

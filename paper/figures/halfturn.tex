@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth,font=\small]
+\foreach \t/\a/\lab in {0/0/0,45/3.05/{\pi/4},90/6.1/{\pi/2},135/9.15/{3\pi/4},180/12.2/{\pi}}{
+\begin{scope}[shift={(\a,0)}]
+\draw[navy!30] (0,0)circle(.91) (-1.15,0)--(1.15,0) (0,-1.15)--(0,1.15);
+\draw[secondline,very thick]({180+\t/2}:1.14)--({\t/2}:1.14);
+\draw[firstline,very thick,->](0,0)--(\t:.91);
+\node at (0,-1.51){$t=\lab$};
+\end{scope}}
+\node[firstline] at (3,1.55){\textbf{Teal} arrow, matrix parameter $(a,b)$};
+\node[secondline] at (9.5,1.55){\textbf{Rust} line, positive eigenline};
+\end{tikzpicture}

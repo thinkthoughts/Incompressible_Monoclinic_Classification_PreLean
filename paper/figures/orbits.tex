@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,scale=.94,font=\small]
+\foreach \a/\s in {0/Translation,4.15/Rotation,8.3/Screw,12.45/Rotating dilation}{
+\node[navy,font=\bfseries\small] at (\a,1.9){\s};
+}
+\foreach \y in {-.8,0,.8}{\draw[water,very thick,->](-1.35,\y-.32)--(1.35,\y+.32);}
+\foreach \a in {4.15,8.3}{\draw[navy!65,dashed] (\a,-1.56)--(\a,1.58);}
+\foreach \y in {-.87,0,.87}{
+\draw[water,thick,->] plot [domain=14:333,samples=80] ({4.15+1.2*cos(\x)},{\y+.34*sin(\x)});
+\fill[clay] (5.35,\y) circle(1.8pt);}
+\draw[water,thick,->] plot[domain=0:1000,samples=180] ({8.3+1.23*cos(\x)},{-1.34+.00265*\x+.33*sin(\x)});
+\foreach \a in {0,360,720}\fill[clay] (9.53,{-1.34+.00265*\a})circle(1.8pt);
+\foreach \a in {0,180}\draw[water,thick,->] plot[domain=0:550,samples=142] ({12.45+.19*exp(.00372*\x)*cos(\x+\a)},{.19*exp(.00372*\x)*sin(\x+\a)});
+\fill[clay](12.45,0)circle(2pt);
+\end{tikzpicture}

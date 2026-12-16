@@ -1,0 +1,34 @@
+% Orthogonal views with a common length unit. h1=1.1, h2=-.7.
+\begin{tikzpicture}[>=Stealth,font=\small,text=navy]
+\foreach \i/\t in {0/{Trace in section},1/{Looking down $n$},2/{Signed heights}}{
+\begin{scope}[xshift={5.20cm*\i}]
+\node[font=\small\bfseries] at(0,2.05){\t};
+\ifcase\i
+\draw[navy!48,->](-1.98,.8)--(2,.8)node[above]{$P$};
+\draw[navy!48,->](-.92,-1.47)--(-.92,1.58)node[left]{$n$};
+\draw[->,water,very thick](-.92,.8)--(.86,.8)node[above,midway]{$-a_n$};
+\draw[->,clay,very thick](.86,.8)--(.86,-1.03);
+\node[right,clay] at (.86,-.15){$-\Div n$};
+\draw[->,navy,very thick](-.92,.8)--(.86,-1.03)node[below left,midway]{$f_{\rm tr}$};
+\fill[navy](-.92,.8)circle(1.4pt);
+\or
+\fill[wash](-2,-1.53)rectangle(2,1.66);
+\coordinate(o) at (.0,-.86);
+\draw[navy!45,dashed](o)++(0:1.80)arc(0:180:1.80);
+\draw[->,firstline,very thick](o)--++(30:1.80) node[above]{$t_-$};
+\draw[->,secondline,very thick](o)--++(120:1.80) node[above]{$t_\times$};
+\draw[navy,->] (o)++(30:.6) arc (30:120:.6);
+\draw[navy,fill=white](o)circle(3.3pt);\fill[navy](o)circle(1pt);
+\node[below] at(0,-1.04){$n$};
+\else
+\draw[navy!50,->](-2,0)--(2,0)node[above]{$P$};
+\draw[navy!50,->](0,-1.52)--(0,1.55)node[above right]{$n$};
+\draw[->,firstline,very thick] (0,0)--(-1.8,0);
+\draw[->,firstline,very thick] (-1.8,0)--(-1.8,1.1)node[above]{$h_-$};
+\draw[->,secondline,very thick] (0,0)--(1.8,0);
+\draw[->,secondline,very thick] (1.8,0)--(1.8,-.70)node[below]{$h_\times$};
+\draw[navy,->,thick](0,0)--(-1.8,1.1)node[above,midway]{$f_-$};
+\draw[navy,->,thick](0,0)--(1.8,-.7)node[below,midway]{$f_\times$};
+\fi
+\end{scope}}
+\end{tikzpicture}

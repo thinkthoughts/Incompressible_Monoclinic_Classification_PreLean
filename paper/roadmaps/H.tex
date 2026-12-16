@@ -1,0 +1,25 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries Augmented irreducible component of dimension at least four}\\[-.5pt]Meeting the ordinary twisting chart; mark a nonzero complex shear polarization.};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r1c0) at ([yshift=-12.05pt]floor0.south -| c10) {{\bfseries Normalize and restore normal motion (\S\S\ref{s:G2}--\ref{s:J10})}\\[-.5pt]Extend the last reading and all derivations over zero twist on the marked chart.};
+\node[fit=(r1c0),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\coordinate (c20) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r2c0) at ([yshift=-12.05pt]floor1.south -| c20) {{\bfseries Projectivize the weighted cone (\S\ref{s:G6})}\\[-.5pt]Use a minimal invariant projective subset and the positive scale bundle.};
+\node[fit=(r2c0),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r2c0.north |- r1c0.south) -- (r2c0.north);
+\coordinate (c30) at (-3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r3c0) at ([yshift=-12.05pt]floor2.south -| c30) {{\bfseries Stationary orbit}\\[-.5pt]Ordinary contact gives sliced dimension\\[-.5pt]at most one (\S\S\ref{s:G9}--\ref{s:H3}).};
+\coordinate (c31) at (3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r3c1) at ([yshift=-12.05pt]floor2.south -| c31) {{\bfseries Moving minimal family}\\[-.5pt]Excluded by the trace-free work form\\[-.5pt]and scaling obstruction (\S\ref{s:G6}).};
+\node[fit=(r3c0)(r3c1),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r3c0.north |- r2c0.south) -- (r3c0.north);
+\draw[road arrow] (r3c1.north |- r2c0.south) -- (r3c1.north);
+\coordinate (c40) at (0.000,0);
+\node[road return,anchor=north,text width=14.550cm] (r4c0) at ([yshift=-12.05pt]floor3.south -| c40) {{\bfseries Remaining stationary contact at zero twist (\S\ref{s:H8})}\\[-.5pt]Pass the same component to \appFull{I}.};
+\node[fit=(r4c0),inner sep=0pt] (floor4) {};
+\draw[road arrow] (r3c0.south) -- (r3c0.south |- r4c0.north);
+\end{tikzpicture}

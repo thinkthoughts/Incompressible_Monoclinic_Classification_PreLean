@@ -1,0 +1,687 @@
+stable TeX key	source	line	address	page	PDF destination	former keys	reference sites	context
+app:A	appendices/A.tex	2	A	133	appendix.319	app:D	01_opening:78,01_opening:118,04_families:356,05_frame:322,05_frame:337,08_assembly:18,09_guide:16,09_guide:20,B:152,D:966,D:968,L:42,roadmaps/B:28,roadmaps/C:15,roadmaps/case1:7,roadmaps/case1:31,roadmaps/case_tree:44,05_frame:328,06_geometry:42,06_geometry:61,06_geometry:79,06_geometry:266	\paperappendix{Case 1 --- Zero twist: Classification with straight normals}\label{app:A}\crumb{Appendix A / Case 1 / Straight normals}
+sphere	appendices/A.tex	11	A.1	133	subsection.320		A:104,B:5,B:88	\subsection{No constant-angle monoclinic frame tangent to round spheres}\label{sphere}
+poly	appendices/A.tex	16	A.1	133	theorem.321	poly	01_opening:120,04_families:356,04_families:366,06_geometry:42,09_guide:6,A:127	\begin{lemma}[Unimodular polyanalytic functions]\label{poly}
+sphereTest	appendices/A.tex	36	A.2	134	theorem.322		06_geometry:35,06_geometry:51	\begin{theorem}[Spherical normal exclusion]\label{sphereTest}
+offsets	appendices/A.tex	91	A.2	135	subsection.324			\subsection{What the parallel leaves tell us}\label{offsets}
+planemark	appendices/A.tex	127	A.3	136	section*.326		09_guide:6	\phantomsection\label{planemark}Put $z=x+iy$ and write $s$ for the third coordinate. The first equation gives $w=A(z)\bar z+B(z)$ on each plane with holomorphic coefficients. Lemma~\ref{poly} with degree one makes $w$ constant there or gives
+app:B	appendices/B.tex	2	B	137	appendix.327	app:A	01_opening:122,04_families:145,08_assembly:16,09_guide:16,E:331,roadmaps/A:32,roadmaps/case1:15,roadmaps/case_tree:14,roadmaps/case_tree:30,05_frame:329,06_geometry:53,06_geometry:266	\paperappendix{Case 1.1 --- Zero twist and zero shear}\label{app:B}\crumb{Appendix B / Case 1.1 / Zero twist and zero shear}
+meridian	appendices/B.tex	90	B.2	139	subsection.330		09_guide:6	\subsection{No constant-angle monoclinic frame in meridian halfplanes}\label{meridian}
+meridianTest	appendices/B.tex	94	B.1	139	theorem.331		04_families:145,06_geometry:61	\begin{theorem}\label{meridianTest}
+app:C	appendices/C.tex	2	C	141	appendix.334		08_assembly:16,roadmaps/case1:17,roadmaps/case_tree:16,05_frame:330,06_geometry:75,06_geometry:266	\paperappendix{Case 1.2 --- Zero twist, nonzero shear, and purely normal forces}\label{app:C}\crumb{Appendix C / Case 1.2 / Purely normal forces}
+app:D	appendices/D.tex	2	D	144	appendix.340	app:B,app:C	01_opening:129,08_assembly:16,09_guide:16,09_guide:17,09_guide:22,L:67,roadmaps/A:32,roadmaps/case1:19,roadmaps/case_tree:18,roadmaps/case_tree:30,roadmaps/pressure_grid:6,roadmaps/pressure_grid:19,05_frame:331,06_geometry:174,06_geometry:182,06_geometry:192,06_geometry:219,06_geometry:266	\paperappendix{Case 1.3 --- Zero twist, nonzero shear, and tangential forces}\label{app:D}\crumb{Appendix D / Case 1.3 / Tangential forces}
+s:B10	appendices/D.tex	8	D.1	144	subsection.341	s:B10	D:36,D:353	\subsection{From the three force equations to the plane}\label{s:B10}
+e:B1	appendices/D.tex	48	D.1	145	AMS.344	e:B1	D:50,D:65,D:65,D:79	(\bar P\zeta/\bar\zeta)_w=0.                         \tag{D.1}\label{e:B1}
+s:B2	appendices/D.tex	53	D.4	146	subsection.345	s:B2	06_geometry:192	\subsection{A primitive of continuity}\label{s:B2}
+e:B2	appendices/D.tex	68	D.2	146	AMS.346	e:B2	D:79	G+2PX+2QY=H(z)+I(w),\quad I=\bar H.                         \tag{D.2}\label{e:B2}
+e:B3	appendices/D.tex	81	D.3	146	AMS.347	e:B3	D:83,D:107,D:192,D:192	\boxed{rA+s^2 B=0.}                       \tag{D.3}\label{e:B3}
+e:B4	appendices/D.tex	90	D.4	146	AMS.348	e:B4	D:107,D:127,D:132,D:166,D:192	\end{array}                                                       \tag{D.4}\label{e:B4}
+s:B3	appendices/D.tex	94	D.5	146	subsection.349	s:B3		\subsection{The relative algebraic system}\label{s:B3}
+e:B5	appendices/D.tex	114	D.5	147	AMS.350	e:B5	D:127,D:132,D:179	\end{aligned}                                                      \tag{D.5}\label{e:B5}
+e:B6	appendices/D.tex	125	D.6	147	AMS.351	e:B6	D:147,D:151,D:172,D:172	+\frac{s^4}{r}F(v/s^2,1/s;q,S,k)=0.}                         \tag{D.6}\label{e:B6}
+s:B4	appendices/D.tex	129	D.6	147	subsection.352	s:B4	01_opening:127	\subsection{Finiteness over the phase}\label{s:B4}
+s:B5	appendices/D.tex	153	D.7	148	subsection.353	s:B5	01_opening:127	\subsection{The logarithm excludes the remaining curve}\label{s:B5}
+s:B6	appendices/D.tex	178	D.8	148	subsection.354	s:B6	D:154,D:212,D:212	\subsection{Turning algebraicity into harmonic angle}\label{s:B6}
+s:B7	appendices/D.tex	191	D.9	149	subsection.355	s:B7	06_geometry:192,06_geometry:194,D:100	\subsection{The constant holomorphic profile}\label{s:B7}
+e:B7	appendices/D.tex	195	D.7	149	AMS.356	e:B7	D:212	M_0=3ru^2+3v^2+rh+ks^4=0.                                      \tag{D.7}\label{e:B7}
+e:B8	appendices/D.tex	208	D.8	149	AMS.357	e:B8	D:210,D:212	(T^2F_0)|_0=4(r+1)F_0|_0-14dv^2(ru+v).                         \tag{D.8}\label{e:B8}
+s:B8	appendices/D.tex	214	D.10	150	subsection.358	s:B8		\subsection{The geometry of the pressure plane}\label{s:B8}
+app:harmonic	appendices/D.tex	247	D.11	150	subsection.359	app:harmonic	06_geometry:211,D:930	\subsection{Stationarity and normal forms on the harmonic-phase branch}\label{app:harmonic}
+app:jet	appendices/D.tex	374	D.13	152	subsection.366	app:jet		\subsection{A reusable jet and coefficient argument}\label{app:jet}
+lem:thirteen	appendices/D.tex	382	D.1	152	theorem.367	lem:thirteen	D:545	\begin{lemma}[Thirteen formal jets]\label{lem:thirteen}
+lem:separation	appendices/D.tex	438	D.2	153	theorem.368	lem:separation	D:549	\begin{lemma}[Separation of transverse jets]\label{lem:separation}
+case:parallel	appendices/D.tex	489	D.13	154	section*.369			\subsection*{Case 1.3.1 --- Parallel pressure directions}\label{case:parallel}\addcontentsline{toc}{subsection}{Case 1.3.1 --- Parallel pressure directions}
+fig:unwind	appendices/D.tex	492	85	154	figure.370		D:491,D:751	\readmark{fig:unwind}\plate{unwind}{Left, parallel sheets illustrate how drift corrects a fixed-label step. Right, corresponding rays in the auxiliary pressure plane and its square-root chart. Circular arcs are angular guides. Their radii are independent drawing scales.}
+app:planar	appendices/D.tex	495	D.14	154	subsection.371	app:planar		\subsection{The moving planar center is forced to be fixed}\label{app:planar}
+eq:planarE	appendices/D.tex	522	D.8a	155	AMS.373	eq:planarE	D:530,D:535	\begin{equation}\tag{D.8a}\label{eq:planarE}
+fixedCenter	appendices/D.tex	529	D.3	155	theorem.374		06_geometry:242	\begin{theorem}[Constancy of the pressure rotation center]\label{fixedCenter}
+s:translation	appendices/D.tex	613	D.15	156	subsection.376	s:translation	D:503	\subsection{Translations of the exponential pressure grid}\label{s:translation}
+drift:axial	appendices/D.tex	616	D.4	156	theorem.378		06_geometry:246	\begin{theorem}\label{drift:axial}
+drift:oblique	appendices/D.tex	669	D.5	158	theorem.380		06_geometry:246	\begin{theorem}\label{drift:oblique}
+drift:variable	appendices/D.tex	711	D.6	159	theorem.382		06_geometry:244	\begin{theorem}\label{drift:variable}
+case:radial	appendices/D.tex	749	D.15.3	160	section*.383			\subsection*{Case 1.3.2 --- Radial pressure directions}\label{case:radial}\addcontentsline{toc}{subsection}{Case 1.3.2 --- Radial pressure directions}
+app:radial	appendices/D.tex	754	D.16	160	subsection.384	app:radial	06_geometry:257	\subsection{Removing the drift of the radial grid}\label{app:radial}
+e:rad1	appendices/D.tex	777	D.9	160	AMS.386	e:rad1	D:784,D:797,D:873,D:925	\tag{D.9}\label{e:rad1}
+e:rad2	appendices/D.tex	816	D.10	161	AMS.389	e:rad2	D:819,D:822	\tag{D.10}\label{e:rad2}
+e:rad3	appendices/D.tex	861	D.11	161	AMS.391	e:rad3		\tag{D.11}\label{e:rad3}
+tab:calcD890	appendices/D.tex	889	D.1	162	proofdata.393		D:888	\readmark{tab:calcD890}\begin{dataresult}{calcD890}{Degrees and common factors of the primitive polynomials, for each sign.}
+e:rad4	appendices/D.tex	897	D.12	162	AMS.394	e:rad4	D:902,D:905	\tag{D.12}\label{e:rad4}
+tab:calcD907	appendices/D.tex	908	D.2	162	proofdata.395		D:907	\readmark{tab:calcD907}\begin{dataresult}{calcD907}{Integer determinants at the remaining rational parameters.}
+e:rad5	appendices/D.tex	919	D.13	162	AMS.396	e:rad5		\tag{D.13}\label{e:rad5}
+drift:rotation	appendices/D.tex	929	D.8	162	theorem.398			\begin{theorem}\label{drift:rotation}
+app:E	appendices/E.tex	2	E	164	appendix.399		01_opening:122,08_assembly:10,L:56,L:42,roadmaps/case_tree:20,roadmaps/case_tree:32,05_frame:332,06_geometry:329	\paperappendix{Case 2.1 --- Twist without shear: Shear-free normals and screw geometry}\label{app:E}\crumb{Appendix E / Case 2.1 / Twist without shear}
+sec:E-expansion	appendices/E.tex	8	E.1	164	subsection.400		E:4	\subsection{Expansion and twist of a shear-free normal}\label{sec:E-expansion}
+thm:normal	appendices/E.tex	10	E.1	164	theorem.401	thm:normal	06_geometry:296,E:176	\begin{theorem}\label{thm:normal}
+eq:split	appendices/E.tex	106	E.1	166	equation.405	eq:split	E:168	\begin{equation}\label{eq:split}
+sec:E-restored	appendices/E.tex	178	E.2	168	subsection.410		E:4	\subsection{Restoring the marked pair}\label{sec:E-restored}
+screwTest	appendices/E.tex	184	E.2	168	theorem.412		06_geometry:329	\begin{theorem}\label{screwTest}
+fig:thread	appendices/E.tex	200	86	168	figure.413		E:199	\readmark{fig:thread}\begin{figure}[tbp]\recordfloat{fig:thread}\centering\input{figures/thread}\caption{Developed screw trajectories at fixed radius for $c>0$. At right the second direction in the marked plane is perpendicular to the orbit. The radial direction is out of the developed surface.}\label{fig:thread}\end{figure}
+eq:force	appendices/E.tex	231	E.2	169	equation.415	eq:force	06_geometry:327,E:247	\begin{equation}\label{eq:force}
+parameterTest	appendices/E.tex	318	E.3	171	theorem.420			\begin{lemma}\label{parameterTest}
+app:F	appendices/F.tex	2	F	173	appendix.422	app:E	01_opening:134,01_opening:136,05_frame:357,05_frame:359,07_algebra:82,08_assembly:14,G:6,G:7,G:20,G:302,H:5,H:11,H:14,H:28,H:737,K:391,index:8,index:13,H:619,K:393,L:43,figures/rank-chain:2,figures/rank-chain:7,roadmaps/K:22,roadmaps/algebra:27,roadmaps/case_tree:22,roadmaps/case_tree:32,roadmaps/dimension_path:27,roadmaps/geometry_bridge:7,roadmaps/geometry_bridge:15,roadmaps/paths:7,roadmaps/paths:10,05_frame:333,07_algebra:43,07_algebra:422,09_guide:11,09_guide:11	\paperappendix{Case 2.2 --- Twist with shear: Frame compatibility and transport to two similarities}\label{app:F}\crumb{Appendix F / Case 2.2 / Transport to two similarities}
+s:F4	appendices/F.tex	12	F.1	173	subsection.423	s:F4	07_algebra:20,H:21,index:8,roadmaps/geometry_bridge:7	\subsection{The frame equations}\label{s:F4}
+e:E2	appendices/F.tex	23	F.1	173	AMS.424	e:E2	F:47,F:55,H:658,H:717,H:822,H:855	\end{split}                                                        \tag{F.1}\label{e:E2}
+e:E3	appendices/F.tex	32	F.2	173	AMS.425	e:E3	F:34,F:47	\end{pmatrix}.                                                  \tag{F.2}\label{e:E3}
+s:F10	appendices/F.tex	36	F.2	173	subsection.426	s:F10	H:21,H:780,L:36,index:8,mark:4	\subsection{Reconstruction of the derivative state}\label{s:F10}
+s:rotation	appendices/F.tex	58	F.3	174	subsection.427	s:rotation	07_algebra:62,index:8,roadmaps/geometry_bridge:7	\subsection{Closing under constant rotations}\label{s:rotation}
+s:kernel	appendices/F.tex	70	F.4	175	subsection.428	s:kernel	07_algebra:67,index:8,roadmaps/geometry_bridge:15	\subsection{The flat kernel}\label{s:kernel}
+fig:slots	appendices/F.tex	75	87	175	figure.429		F:74	\readmark{fig:slots}\begin{figure}[tbp]\recordfloat{fig:slots}\centering\input{figures/slots}\caption{The 23 filled slots represent nine, nine, and five readings of weights 1, 2, and 3, respectively. The open circle marks $r_5=nq_8$, recovered by division by the nonzero twist pivot. The two paths in the physical patch illustrate path independence of the transported kernel relation.}\label{fig:slots}\end{figure}
+app:G	appendices/G.tex	2	G	177	appendix.430	app:F	01_opening:136,05_frame:363,08_assembly:14,F:103,K:391,L:27,index:10,index:15,K:393,L:44,figures/rank-chain:6,roadmaps/F:23,roadmaps/dimension_path:27,roadmaps/geometry_bridge:19,roadmaps/geometry_bridge:21,roadmaps/geometry_bridge:23,roadmaps/obstruction:21,roadmaps/paths:11,05_frame:333,06_geometry:349,06_geometry:354,06_geometry:366,07_algebra:422,09_guide:11,09_guide:11	\paperappendix{Case 2.2 --- Twist with shear: Euclidean geometry of two similarities}\label{app:G}\crumb{Appendix G / Case 2.2 / Geometry of two similarities}
+s:pair	appendices/G.tex	13	G.1	177	subsection.431	s:pair	06_geometry:364	\subsection{The generated similarity algebra}\label{s:pair}
+fig:generate	appendices/G.tex	18	88	178	figure.432		06_geometry:349,G:17,G:300	\readmark{fig:generate}\begin{figure}[tbp]\recordfloat{fig:generate}\centering\input{figures/generate}\caption{The generated algebra in two examples. The horizontal arrow at left produces a new direction under bracketing. The axial arrow at right commutes with the rotation. These are tests on generators only.}\label{fig:generate}\end{figure}
+s:phasecomparison	appendices/G.tex	37	G.2	178	subsection.433	s:phasecomparison	G:177	\subsection{The change in physical phase is a constant}\label{s:phasecomparison}
+s:compact	appendices/G.tex	77	G.4	180	subsection.435	s:compact	06_geometry:360,L:10	\subsection{A translation and a change of scale}\label{s:compact}
+e:F1	appendices/G.tex	124	G.1	181	AMS.438	e:F1	G:128	(2p^2-1)^2=\mathcal D=1-4(B^2+C^2).                              \tag{G.1}\label{e:F1}
+e:F2	appendices/G.tex	132	G.2	182	AMS.439	e:F2		(M-\eta)(M+q_c)w=\ii\tau/w .                   \tag{G.2}\label{e:F2}
+e:F3	appendices/G.tex	147	G.3	182	AMS.441	e:F3	G:114,G:153	sH=\ell J_0.                                   \tag{G.3}\label{e:F3}
+s:E31	appendices/G.tex	157	G.8	183	subsection.442	s:E31	06_geometry:362	\subsection{A rotation about a dilation center}\label{s:E31}
+s:E32	appendices/G.tex	159	G.8.1	183	subsubsection.443	s:E32		\subsubsection{The angular normal and the tractions}\label{s:E32}
+e:F4	appendices/G.tex	167	G.4	183	AMS.444	e:F4	G:172,G:175,G:203,G:205,G:208,G:225,G:228,G:240,G:274	(\sin^2\theta\, pq)'=D\sin\theta-3hq\sin^2\theta .                \tag{G.4}\label{e:F4}
+e:F5	appendices/G.tex	179	G.5	183	AMS.445	e:F5	G:205,G:214,G:214	\ii M\phi=-\operatorname{div}M-\tfrac12 M\log k .                \tag{G.5}\label{e:F5}
+e:F6	appendices/G.tex	192	G.6	183	AMS.446	e:F6	G:201,G:203,G:210,G:214	\end{aligned}                                                       \tag{G.6}\label{e:F6}
+s:E33	appendices/G.tex	196	G.8.2	184	subsubsection.447	s:E33		\subsubsection{Continuing through the exceptional inclinations}\label{s:E33}
+s:E34	appendices/G.tex	207	G.8.3	184	subsubsection.448	s:E34	G:217,G:242	\subsubsection{What a magnification at the axis can retain}\label{s:E34}
+s:E35	appendices/G.tex	216	G.8.4	185	subsubsection.449	s:E35	G:228,G:282	\subsubsection{Axis limits and the angular character}\label{s:E35}
+s:E36	appendices/G.tex	227	G.8.5	186	subsubsection.450	s:E36		\subsubsection{The zero angular character}\label{s:E36}
+s:E37	appendices/G.tex	244	G.8.6	186	subsubsection.451	s:E37		\subsubsection{The twice-winding stress at the north pole}\label{s:E37}
+e:F7	appendices/G.tex	259	G.7	186	AMS.452	e:F7	G:261,G:271	\end{aligned}                                                       \tag{G.7}\label{e:F7}
+e:F8	appendices/G.tex	269	G.8	187	AMS.453	e:F8	G:271,G:271,G:291	\end{aligned}                                                       \tag{G.8}\label{e:F8}
+s:E38	appendices/G.tex	273	G.8.7	187	subsubsection.454	s:E38	06_geometry:362	\subsubsection{Two orders of the regular pole equation suffice}\label{s:E38}
+e:F9	appendices/G.tex	280	G.9	187	AMS.455	e:F9	G:291	\end{aligned}                                                       \tag{G.9}\label{e:F9}
+app:H	appendices/H.tex	2	H	190	appendix.457	app:G,app:H	01_opening:139,01_opening:143,05_frame:357,07_algebra:29,07_algebra:203,07_algebra:213,07_algebra:258,F:59,I:5,index:8,index:23,H:619,I:21,L:45,L:68,mark:3,figures/gallery:9,figures/rank-chain:3,roadmaps/F:15,roadmaps/I:4,roadmaps/algebra:7,roadmaps/dimension_path:7,roadmaps/geometry_bridge:11,roadmaps/paths:8,07_algebra:5,07_algebra:187,07_algebra:259,08_assembly:72,09_guide:11	\paperappendix{Case 2.2 --- Twist with shear: Stationary orbits and boundary incidence}\label{app:H}\crumb{Appendix H / Case 2.2 / Boundary incidence}
+unit:G	appendices/H.tex	7	H	190	section*.458		H:616,H:618,H:627,I:16,I:28,K:7	\subsection*{Restoring the normal motion}\label{unit:G}\addcontentsline{toc}{subsection}{Restoring the normal motion}
+s:G2	appendices/H.tex	17	H.1	190	subsection.459	s:G2	H:616,H:618,H:627,I:16,I:28,K:7,roadmaps/H:7	\subsection{Recording the normal derivative}\label{s:G2}
+fig:graphlift	appendices/H.tex	39	89	191	figure.460		07_algebra:199,H:38	\readmark{fig:graphlift}\begin{figure}[tb]\recordfloat{fig:graphlift}\centering\input{figures/graphlift}\caption{A model restriction of the graph equation and a schematic finite projection. The broken vertical line belongs to the uncancelled equation. Neither the model numerator nor the indicated fiber size is prescribed for the frame.}\label{fig:graphlift}\end{figure}
+s:G3	appendices/H.tex	42	H.2	191	subsection.461	s:G3	07_algebra:133,H:625,H:627,H:822	\subsection{The positive grading}\label{s:G3}
+e:G3	appendices/H.tex	63	H.1	192	AMS.462	e:G3	H:658	C_{ij}^k=c_{ij}^k-\alpha_i\delta_j^k+\alpha_j\delta_i^k .             \tag{H.1}\label{e:G3}
+s:H5	appendices/H.tex	69	H.3	192	subsection.463	s:H5	H:88,H:607	\subsection{A valuation on the marked chart}\label{s:H5}
+s:I3	appendices/H.tex	87	H.4	193	subsection.464	s:I3	H:264	\subsection{The two multipliers and translation in spin}\label{s:I3}
+e:G4	appendices/H.tex	103	H.2	193	AMS.465	e:G4	H:142,H:145,H:158	VB+\gamma B=0,\qquad N_0 f_i=Vp_i+\gamma p_i.        \tag{H.2}\label{e:G4}
+s:I4	appendices/H.tex	107	H.4.1	193	subsubsection.466	s:I4	H:165	\subsubsection{The single-pressure alternative}\label{s:I4}
+e:G5	appendices/H.tex	124	H.3	193	AMS.467	e:G5	H:113,H:139,H:142	\end{array}                                                              \tag{H.3}\label{e:G5}
+e:G6	appendices/H.tex	134	H.4	194	AMS.468	e:G6	H:142,H:145,H:158	\end{aligned}                                                           \tag{H.4}\label{e:G6}
+s:I5	appendices/H.tex	138	H.4.2	194	subsubsection.469	s:I5	H:113	\subsubsection{Why the opposite pressure also vanishes}\label{s:I5}
+s:I6	appendices/H.tex	160	H.5	194	subsection.470	s:I6	H:199,H:250	\subsection{A closed horizontal system on nine readings}\label{s:I6}
+e:G7	appendices/H.tex	181	H.5	195	AMS.471	e:G7	H:225,H:250	\end{array}                                                               \tag{H.5}\label{e:G7}
+s:I7	appendices/H.tex	185	H.5.1	195	subsubsection.472	s:I7	H:250	\subsubsection{A finite rational pressure identity}\label{s:I7}
+e:G8	appendices/H.tex	197	H.6	195	AMS.473	e:G8	H:202,H:219,H:250,H:255	\mathcal F=(L_5,L_9,R_U,R_W,R_Z,R_Y)                     \tag{H.6}\label{e:G8}
+tab:calcH204	appendices/H.tex	203	H.1	195	proofdata.474		H:202	\readmark{tab:calcH204}\begin{dataresult}{calcH204}{Size and rank of the rational row space by weight.}
+s:I8	appendices/H.tex	214	H.5.2	196	subsubsection.475	s:I8		\subsubsection{Three possible images before attachment}\label{s:I8}
+tab:calcH231	appendices/H.tex	232	H.2	196	proofdata.476		H:231	\readmark{tab:calcH231}\begin{dataresult}{calcH231}{The two candidate marks with spin still free.}
+s:I9	appendices/H.tex	243	H.6	196	subsection.477	s:I9		\subsection{Relative sections with the spin free}\label{s:I9}
+e:G9	appendices/H.tex	253	H.7	197	AMS.478	e:G9	H:258,H:267,H:293	\tag{H.7}\label{e:G9}
+s:I10	appendices/H.tex	266	H.6.1	197	subsubsection.479	s:I10		\subsubsection{The exceptional direction at the second mark}\label{s:I10}
+s:I11	appendices/H.tex	295	H.6.2	198	subsubsection.480	s:I11	H:222	\subsubsection{What remains on the null family}\label{s:I11}
+s:J2	appendices/H.tex	325	H.7	198	subsection.481	s:J2	H:386,H:389	\subsection{Relative equations on the marked slice}\label{s:J2}
+s:J3	appendices/H.tex	340	H.7.1	199	subsubsection.482	s:J3	07_algebra:201,H:507,H:576,H:579,H:588	\subsubsection{The null family and translation}\label{s:J3}
+e:G10	appendices/H.tex	370	H.8	199	AMS.483	e:G10	H:543	\ord(t),\ \ord(J_+)\ \ge k+l.                 \tag{H.8}\label{e:G10}
+s:J4	appendices/H.tex	374	H.8	199	subsection.484	s:J4	H:410,H:493	\subsection{Orders on the normalization}\label{s:J4}
+s:J5	appendices/H.tex	391	H.8.1	200	subsubsection.485	s:J5	H:439	\subsubsection{A single choice across all poles}\label{s:J5}
+e:G11	appendices/H.tex	399	H.9	200	AMS.486	e:G11	H:401,H:401,H:434	w^l z^k\in\widetilde A .                 \tag{H.9}\label{e:G11}
+e:G12	appendices/H.tex	405	H.10	200	AMS.487	e:G12	H:415,H:421	P G=k hG,                              \tag{H.10}\label{e:G12}
+s:J6	appendices/H.tex	417	H.8.2	200	subsubsection.488	s:J6	07_algebra:203	\subsubsection{The Riccati endpoint test}\label{s:J6}
+s:J7	appendices/H.tex	438	H.9	201	subsection.489	s:J7	H:543,H:554	\subsection{Six normal readings}\label{s:J7}
+e:G13	appendices/H.tex	459	H.11	201	AMS.490	e:G13	H:472,H:475,H:493,H:497,H:551	\end{aligned}                                                         \tag{H.11}\label{e:G13}
+e:G14	appendices/H.tex	463	H.12	201	AMS.491	e:G14	H:481,H:497,H:551,H:551	Zd=sR,                              \tag{H.12}\label{e:G14}
+e:G15	appendices/H.tex	470	H.13	201	AMS.492	e:G15	H:472,H:481,H:551	\end{aligned}                                                         \tag{H.13}\label{e:G15}
+s:J8	appendices/H.tex	474	H.9.1	201	subsubsection.493	s:J8	H:434,H:605	\subsubsection{Elimination on the whole moving image}\label{s:J8}
+s:J9	appendices/H.tex	502	H.9.2	202	subsubsection.494	s:J9	H:436,H:543	\subsubsection{Deriving the relative equations}\label{s:J9}
+s:J10	appendices/H.tex	530	H.10	203	subsection.495	s:J10	H:436,H:616,H:618,H:627,I:16,I:28,K:7,roadmaps/H:7	\subsection{A constant pivot over both motions}\label{s:J10}
+s:J11	appendices/H.tex	553	H.10.1	203	subsubsection.496	s:J11	H:500	\subsubsection{Three stationary families together}\label{s:J11}
+e:G16	appendices/H.tex	561	H.14	203	AMS.497	e:G16	H:570	H=a e(e-4a^2)=0.                          \tag{H.14}\label{e:G16}
+s:J12	appendices/H.tex	581	H.10.2	204	subsubsection.498	s:J12	07_algebra:203,H:500	\subsubsection{The intersection has no incoming pole}\label{s:J12}
+e:G17	appendices/H.tex	594	H.15	204	AMS.499	e:G17	H:596	\right|_{a=e=0}.               \tag{H.15}\label{e:G17}
+unit:H	appendices/H.tex	612	H	204	section*.500		I:16,I:790	\subsection*{A stationary orbit on the boundary}\label{unit:H}\addcontentsline{toc}{subsection}{A stationary orbit on the boundary}
+s:G6	appendices/H.tex	622	H.11	205	subsection.501	s:G6	07_algebra:209,I:16,I:790,I:868,I:1151,roadmaps/H:11,roadmaps/H:17	\subsection{The scale direction on a minimal family}\label{s:G6}
+s:G7	appendices/H.tex	643	H.11.1	206	subsubsection.502	s:G7	07_algebra:211	\subsubsection{A pressure of negative weight}\label{s:G7}
+e:H5	appendices/H.tex	650	H.16	206	AMS.503	e:H5	H:664	Y_i v^k+C_{ij}^k v^j=\mu_i v^k .                       \tag{H.16}\label{e:H5}
+e:H6	appendices/H.tex	662	H.17	206	AMS.504	e:H6		v=\lambda m+(2\ii)^{-1}n.                       \tag{H.17}\label{e:H6}
+s:G8	appendices/H.tex	674	H.11.2	206	subsubsection.505	s:G8	07_algebra:211,I:1151	\subsubsection{The end of the moving-family argument}\label{s:G8}
+e:H7	appendices/H.tex	692	H.18	207	AMS.506	e:H7	H:699,H:717	F_i S=a_i ES+b_i ZS,\qquad i=+,-,N,                         \tag{H.18}\label{e:H7}
+e:H8	appendices/H.tex	701	H.19	207	AMS.507	e:H8	H:717,H:822,H:834,H:855	(a_i+z_j b_i)h_j-(a_j+z_i b_j)h_i=c_{ij}^k h_k.                 \tag{H.19}\label{e:H8}
+s:G9	appendices/H.tex	705	H.12	207	subsection.508	s:G9	07_algebra:227,roadmaps/H:15	\subsection{An ordinary contact is Heisenberg}\label{s:G9}
+s:H3	appendices/H.tex	736	H.13	208	subsection.509	s:H3	roadmaps/H:15	\subsection{Local dimension at the ordinary orbit}\label{s:H3}
+e:H10	appendices/H.tex	754	H.20	208	AMS.510	e:H10	H:756,H:771	h(y,Z),\qquad T_i-\dd Z\,U_i,                           \tag{H.20}\label{e:H10}
+s:H4	appendices/H.tex	758	H.13.1	208	subsubsection.511	s:H4	07_algebra:237,H:752,H:818,L:61	\subsubsection{One cut suffices in characteristic zero}\label{s:H4}
+tab:calcH759	appendices/H.tex	762	H.3	208	proofdata.512		07_algebra:232,H:761,H:818	\readmark{tab:calcH759}\begin{dataresult}{calcH759}{Dimensions by order of the truncated quotient in the special fibre.}
+s:H8	appendices/H.tex	784	H.14	209	subsection.513	s:H8	H:855,I:16,I:790,roadmaps/H:22	\subsection{Stationarity at zero twist}\label{s:H8}
+tab:calcH794	appendices/H.tex	799	H.4	209	proofdata.514		07_algebra:256,H:798,H:818,I:28,I:30,I:225	\readmark{tab:calcH794}\begin{dataresult}{calcH794}{Horizontal readings at stationary marks. Stars denote free entries.}
+fig:cut-data	appendices/H.tex	817	90	210	figure.515		H:816	\readmark{fig:cut-data}\begin{figure}[tb]\recordfloat{fig:cut-data}\centering\input{figures/cut-data}
+s:H9	appendices/H.tex	833	H.14.1	210	subsubsection.516	s:H9	H:814,H:822,I:13,I:23	\subsubsection{The full list of stationary marks}\label{s:H9}
+tab:calcH835	appendices/H.tex	842	H.5	211	proofdata.517		H:841	\readmark{tab:calcH835}\begin{dataresult}{calcH835}{Remaining normal readings outside the first row.}
+app:I	appendices/I.tex	2	I	212	appendix.518	app:I,app:J,app:K,app:L,app:M	01_opening:146,07_algebra:248,07_algebra:256,07_algebra:261,07_algebra:278,H:812,H:862,I:790,I:1716,J:4,J:5,J:593,J:686,index:23,mark:3,H:864,J:4,J:1495,J:2097,K:6,L:46,L:47,figures/gallery:3,roadmaps/H:22,roadmaps/J:4,roadmaps/J:26,roadmaps/K:4,roadmaps/algebra:11,roadmaps/dimension_path:11,07_algebra:242,07_algebra:263,07_algebra:306	\paperappendix{Case 2.2 --- Twist with shear: Stationary configurations and their connecting curves}\label{app:I}\crumb{Appendix I / Case 2.2 / Connecting curves}
+unit:I	appendices/I.tex	9	I	212	section*.525		I:375,I:378,I:398,I:902	\subsection*{The common null direction}\label{unit:I}\addcontentsline{toc}{subsection}{The common null direction}
+s:K3	appendices/I.tex	19	I.1	213	subsection.526	s:K3	I:85,I:106,I:113,I:149,I:375,I:378,I:398,I:902,roadmaps/I:7	\subsection{Two comparison families with opposite shear}\label{s:K3}
+tab:calcI46	appendices/I.tex	45	I.1	214	proofdata.527		I:44	\readmark{tab:calcI46}\begin{dataresult}{calcI46}{Normal coefficients and higher entries at the two candidate marks.}
+s:K4	appendices/I.tex	56	I.1.1	214	subsubsection.528	s:K4	K:14	\subsubsection{Equations on the augmented graph}\label{s:K4}
+s:K5	appendices/I.tex	91	I.1.2	215	subsubsection.529	s:K5	I:128,I:152,I:306	\subsubsection{A curve forced by a single rate}\label{s:K5}
+ratecurve	appendices/I.tex	92	I.1	215	theorem.530			\begin{lemma}\label{ratecurve}
+s:K6	appendices/I.tex	105	I.2	215	subsection.531	s:K6		\subsection{Which rates can occur?}\label{s:K6}
+tab:calcI116	appendices/I.tex	117	I.2	215	proofdata.532		I:116	\readmark{tab:calcI116}\begin{dataresult}{calcI116}{Characteristic polynomials in the two spin regimes.}
+s:K7	appendices/I.tex	130	I.2.1	216	subsubsection.533	s:K7	I:220	\subsubsection{Testing the forced curve}\label{s:K7}
+e:I1	appendices/I.tex	141	I.1	216	AMS.534	e:I1	I:145,I:152,I:315	[x^2]\binom{F}{h}(S_*+xv)=0.                                    \tag{I.1}\label{e:I1}
+s:K8	appendices/I.tex	151	I.2.2	216	subsubsection.535	s:K8		\subsubsection{The exceptional zero rate}\label{s:K8}
+s:K9	appendices/I.tex	173	I.3	217	subsection.536	s:K9		\subsection{The two pressure readings}\label{s:K9}
+s:K10	appendices/I.tex	200	I.3.1	218	subsubsection.537	s:K10	I:220	\subsubsection{One spin reading bounds dimension}\label{s:K10}
+s:K11	appendices/I.tex	219	I.4	218	subsection.538	s:K11	I:246,I:339	\subsection{The common null line}\label{s:K11}
+tab:calcI223	appendices/I.tex	226	I.3	218	proofdata.539		I:225	\readmark{tab:calcI223}\begin{dataresult}{calcI223}{Signed stationary readings before the next reduction.}
+s:K12	appendices/I.tex	245	I.4.1	219	subsubsection.540	s:K12	I:342	\subsubsection{Use the whole null family}\label{s:K12}
+s:K13	appendices/I.tex	273	I.4.2	219	subsubsection.541	s:K13	I:309	\subsubsection{The relative rank and five special spins}\label{s:K13}
+e:I2	appendices/I.tex	293	I.2	220	AMS.542	e:I2	I:300,I:315	-\tfrac76,\quad-\tfrac{25}{48},                 \tag{I.2}\label{e:I2}
+s:K14	appendices/I.tex	299	I.5	220	subsection.543	s:K14	I:325,I:375,I:378,I:398,I:902,roadmaps/I:7	\subsection{Bringing the normal test to a curve}\label{s:K14}
+s:K15	appendices/I.tex	320	I.5.1	221	subsubsection.544	s:K15	I:342,I:346,I:454	\subsubsection{What is left at the exceptional mark?}\label{s:K15}
+s:K16	appendices/I.tex	341	I.5.2	221	subsubsection.545	s:K16	I:454	\subsubsection{A regular equation for the missing motion}\label{s:K16}
+unit:J	appendices/I.tex	368	I	222	section*.546		I:787,I:938,I:1246,I:1273,I:1287,I:1524,J:447	\subsection*{The three spins on the null family}\label{unit:J}\addcontentsline{toc}{subsection}{The three spins on the null family}
+s:L2	appendices/I.tex	381	I.6	222	subsection.547	s:L2	I:610,I:787,I:938,I:1246,I:1273,I:1287,I:1524,J:447,roadmaps/I:11	\subsection{The affine chart along the null direction}\label{s:L2}
+s:L3	appendices/I.tex	400	I.6.1	223	subsubsection.548	s:L3	I:434,I:437,I:454,I:486,I:906	\subsubsection{The comparison family}\label{s:L3}
+s:L4	appendices/I.tex	430	I.6.2	223	subsubsection.549	s:L4	I:539,I:555,I:638,I:642,I:1160,I:1169,I:1764,J:336	\subsubsection{Local rings and two kinds of linear test}\label{s:L4}
+s:L5	appendices/I.tex	441	I.7	224	subsection.550	s:L5	I:464,I:617,I:629,I:815,I:843,I:864,I:1216,I:1556,I:1783,J:339	\subsection{The sign lemma}\label{s:L5}
+s:L6	appendices/I.tex	453	I.8	224	subsection.551	s:L6	I:534	\subsection{\texorpdfstring{Spin $-1$ and the exceptional divisor}{Spin -1 and the exceptional divisor}}\label{s:L6}
+s:L7	appendices/I.tex	469	I.8.1	225	subsubsection.552	s:L7	I:521	\subsubsection{The horizontal direction over a stationary point}\label{s:L7}
+s:L8	appendices/I.tex	491	I.8.2	225	subsubsection.553	s:L8		\subsubsection{One scalar on the stationary set}\label{s:L8}
+e:J1	appendices/I.tex	497	I.3	226	AMS.554	e:J1	I:501	\underbrace{[x^2]\binom{F}{h}(C+xv)}_{q}=0.                          \tag{I.3}\label{e:J1}
+s:L9	appendices/I.tex	511	I.8.3	226	subsubsection.555	s:L9		\subsubsection{The two expanding rates fail}\label{s:L9}
+s:L10	appendices/I.tex	538	I.9	227	subsection.556	s:L10	I:585,I:615	\subsection{\texorpdfstring{Spin $-1/2$ and horizontal signs}{Spin -1/2 and horizontal signs}}\label{s:L10}
+tab:calcI535	appendices/I.tex	540	I.4	227	proofdata.557		I:539	\readmark{tab:calcI535}\begin{dataresult}{calcI535}{Characteristic polynomials for the horizontal motion.}
+e:J2	appendices/I.tex	557	I.4	227	AMS.558	e:J2		\binom{A-2l\id}{H'}z_2+[x^2]\binom{F}{H}(S_*+xv)=0.           \tag{I.4}\label{e:J2}
+s:L11	appendices/I.tex	564	I.9.1	227	subsubsection.559	s:L11	I:594,I:597	\subsubsection{A stationary curve from the change in rank}\label{s:L11}
+e:J3	appendices/I.tex	574	I.5	228	AMS.560	e:J3	I:590,I:590,I:594,I:599,I:615	y=-2s^2,\qquad w=-8s^3                         \tag{I.5}\label{e:J3}
+s:L12	appendices/I.tex	587	I.9.2	228	subsubsection.561	s:L12	I:615,I:798	\subsubsection{Recover the last reading}\label{s:L12}
+s:L13	appendices/I.tex	601	I.10	229	subsection.562	s:L13	I:620,I:660,I:763,I:853,I:1208	\subsection{Separate the rates by combining two fields}\label{s:L13}
+s:L14	appendices/I.tex	619	I.10.1	229	subsubsection.563	s:L14		\subsubsection{\texorpdfstring{How the combined curve tests $F$}{How the combined curve tests F}}\label{s:L14}
+s:L15	appendices/I.tex	633	I.10.2	230	subsubsection.564	s:L15	I:675,I:796,I:875	\subsubsection{The half-spin contradiction}\label{s:L15}
+tab:calcI644	appendices/I.tex	651	I.5	230	proofdata.565		I:650	\readmark{tab:calcI644}\begin{dataresult}{calcI644}{Residual tests in the chosen nullspace basis.}
+s:L16	appendices/I.tex	664	I.11	230	subsection.566	s:L16	I:715,I:1160,I:1231	\subsection{Zero spin forces a comparison curve}\label{s:L16}
+tab:calcI667	appendices/I.tex	676	I.6	231	proofdata.567		I:675	\readmark{tab:calcI667}\begin{dataresult}{calcI667}{Leading-column and quadratic tests by rate.}
+s:L17	appendices/I.tex	688	I.11.1	231	subsubsection.568	s:L17	I:715,I:1231	\subsubsection{The resonant rate and the comparison family}\label{s:L17}
+s:L18	appendices/I.tex	714	I.11.2	231	subsubsection.569	s:L18	07_algebra:268	\subsubsection{\texorpdfstring{The two routes to the $B$ mark}{The two routes to the B mark}}\label{s:L18}
+e:J4	appendices/I.tex	728	I.6	232	AMS.570	e:J4	07_algebra:274,I:738	R_0'=2R_0(1-2A_0+2R_0).                                             \tag{I.6}\label{e:J4}
+fig:tangents	appendices/I.tex	733	91	232	figure.571		I:732	\readmark{fig:tangents}\begin{figure}[tb]\recordfloat{fig:tangents}\centering\input{figures/tangents}
+s:L19	appendices/I.tex	737	I.12	232	subsection.572	s:L19	I:787,I:938,I:1146,I:1160,I:1246,I:1273,I:1287,I:1524,I:1676,J:447,roadmaps/I:11	\subsection{A trace obstruction on an algebraic curve}\label{s:L19}
+e:J5	appendices/I.tex	740	I.7	232	AMS.573	e:J5	07_algebra:275,I:745	3v\,\frac{\dd X}{\dd v}+X=-2v+2/X .              \tag{I.7}\label{e:J5}
+s:L20	appendices/I.tex	756	I.12.1	233	subsubsection.574	s:L20	I:796,I:875,I:930	\subsubsection{Why the endpoint is stationary upstairs}\label{s:L20}
+unit:K	appendices/I.tex	780	I	234	section*.575		I:1243,I:1246,I:1259,I:1530,I:1553,I:1815,I:1830,I:2005,I:2017,J:449,J:803,J:1440,J:1454,J:1472,J:1505,J:1509,J:1532,J:1604,J:1632,J:1684	\subsection*{Comparison curves from the outgoing mark}\label{unit:K}\addcontentsline{toc}{subsection}{Comparison curves from the outgoing mark}
+s:L21	appendices/I.tex	793	I.13	234	subsection.576	s:L21	I:824,I:895,I:1243,I:1246,I:1259,I:1530,I:1553,I:1815,I:1830,I:2005,I:2017,J:449,J:803,J:1440,J:1454,J:1472,J:1505,J:1509,J:1532,J:1604,J:1632,J:1684,roadmaps/I:11	\subsection{Contraction at the common mark}\label{s:L21}
+tab:calcI795	appendices/I.tex	806	I.7	234	proofdata.577		I:805	\readmark{tab:calcI795}\begin{dataresult}{calcI795}{Coefficients from the first horizontal row.}
+s:L22	appendices/I.tex	817	I.13.1	235	subsubsection.578	s:L22	I:873,I:875	\subsubsection{A second cone at the contact itself}\label{s:L22}
+e:K6	appendices/I.tex	831	I.8	235	AMS.579	e:K6	I:870,I:883	=\nu(x)D(\gamma),\qquad \mu(0)=\nu(0)=0 .    \tag{I.8}\label{e:K6}
+s:L23	appendices/I.tex	842	I.14	235	subsection.580	s:L23	I:858,I:980	\subsection{Homogeneous spatial fields}\label{s:L23}
+s:L24	appendices/I.tex	857	I.14.1	236	subsubsection.581	s:L24	I:1011,J:172	\subsubsection{Why a common radial line occurs}\label{s:L24}
+s:L25	appendices/I.tex	872	I.14.2	236	subsubsection.582	s:L25	I:1013	\subsubsection{The resulting direction bound}\label{s:L25}
+e:K7	appendices/I.tex	881	I.9	236	AMS.583	e:K7	I:883,I:885	Q\big(T'+\tfrac14 G'\big)v=0 .                            \tag{I.9}\label{e:K7}
+tab:calcI873	appendices/I.tex	886	I.8	236	proofdata.584		I:885	\readmark{tab:calcI873}\begin{dataresult}{calcI873}{Dimensions before and after the linear test and orders surviving the quadratic test.}
+s:M2	appendices/I.tex	901	I.15	237	subsection.585	s:M2	J:23,J:1069	\subsection{Two motions and two comparison families}\label{s:M2}
+s:M3	appendices/I.tex	904	I.15.1	237	subsubsection.586	s:M3	I:1085,I:1151,I:1166,I:1197,I:1696,I:1737,I:1777,I:1814,I:1826,J:205,J:240,J:1402,J:1454,J:1474,J:1693,J:2037,K:14,K:204	\subsubsection{Two comparison families}\label{s:M3}
+s:M4	appendices/I.tex	932	I.16	237	subsection.587	s:M4	J:1505,J:1604	\subsection{The local cone at B}\label{s:M4}
+e:K8	appendices/I.tex	945	I.10	238	AMS.588	e:K8	I:952,I:958,I:977,I:1004,I:1069,I:1082,I:1122,I:1129	\end{aligned}                                                     \tag{I.10}\label{e:K8}
+s:M5	appendices/I.tex	957	I.16.1	238	subsubsection.589	s:M5	I:1016,I:1045,I:1129,J:1438,J:1474,J:1693	\subsubsection{Why there is no nilpotent part}\label{s:M5}
+tab:calcI944	appendices/I.tex	959	I.9	238	proofdata.590		I:958	\readmark{tab:calcI944}\begin{dataresult}{calcI944}{Retained entries, ranks, and products at successive orders.}
+s:M6	appendices/I.tex	979	I.16.2	238	subsubsection.591	s:M6	J:1505,J:1555,J:1581,J:1586,J:1604	\subsubsection{A homogeneous second motion}\label{s:M6}
+s:M7	appendices/I.tex	1010	I.17	239	subsection.592	s:M7	J:1438,J:1474,J:1534	\subsection{A line and its first two readings}\label{s:M7}
+s:M8	appendices/I.tex	1037	I.17.1	240	subsubsection.593	s:M8		\subsubsection{The finite projective calculation}\label{s:M8}
+e:K9	appendices/I.tex	1047	I.11	240	AMS.594	e:K9	I:1082	[U(S)]_k=\rho(k-1)X_{k-1},\qquad 2\le k\le5.       \tag{I.11}\label{e:K9}
+tab:calcI1037	appendices/I.tex	1054	I.10	240	proofdata.595		I:1053	\readmark{tab:calcI1037}\begin{dataresult}{calcI1037}{Initial data and consequences by chart.}
+s:M9	appendices/I.tex	1068	I.17.2	240	subsubsection.596	s:M9	I:1122	\subsubsection{Five possible lines}\label{s:M9}
+tab:calcI1051	appendices/I.tex	1070	I.11	240	proofdata.597		I:1069	\readmark{tab:calcI1051}\begin{dataresult}{calcI1051}{Surviving model parameters by case number.}
+s:M10	appendices/I.tex	1089	I.18	241	subsection.598	s:M10	I:1132,I:1492,I:1528,J:221	\subsection{The family behind the exception}\label{s:M10}
+s:M11	appendices/I.tex	1121	I.18.1	241	subsubsection.599	s:M11	I:1087,I:1149,I:1528	\subsubsection{From the lines to the whole families}\label{s:M11}
+s:M12	appendices/I.tex	1141	I.18.2	242	subsubsection.600	s:M12	I:1676	\subsubsection{Where the comparison families lead}\label{s:M12}
+s:M13	appendices/I.tex	1155	I.19	242	subsection.601	s:M13	07_algebra:275,I:1178,I:1190,J:287	\subsection{The return through zero spin}\label{s:M13}
+s:M14	appendices/I.tex	1173	I.19.1	243	subsubsection.602	s:M14		\subsubsection{A moving spectral test}\label{s:M14}
+e:K10	appendices/I.tex	1176	I.12	243	AMS.603	e:K10	I:1178,I:1187,I:1187,I:1187,I:1192,I:1192,I:1192,I:1195	\Gamma:\qquad y=-2s^2,\qquad w=-8s^3               \tag{I.12}\label{e:K10}
+s:M15	appendices/I.tex	1189	I.19.2	243	subsubsection.604	s:M15		\subsubsection{The normal motion on the curve}\label{s:M15}
+s:M16	appendices/I.tex	1203	I.20	244	subsection.605	s:M16	I:1243,I:1246,I:1259,I:1530,I:1553,I:1815,I:1830,I:2005,I:2017,J:287,J:449,J:803,J:1440,J:1454,J:1472,J:1505,J:1509,J:1532,J:1604,J:1632,J:1684,roadmaps/I:11	\subsection{When the stationary curve is absent}\label{s:M16}
+s:M17	appendices/I.tex	1218	I.20.1	245	subsubsection.606	s:M17		\subsubsection{The horizontal test on that curve}\label{s:M17}
+unit:L	appendices/I.tex	1236	I	245	section*.607		I:1713,J:19,K:15	\subsection*{Local dimension at the isolated marks}\label{unit:L}\addcontentsline{toc}{subsection}{Local dimension at the isolated marks}
+s:T11	appendices/I.tex	1251	I.21	245	subsection.608	s:T11	I:1556,I:1713,J:19,K:15,roadmaps/I:11	\subsection{The contracting mark}\label{s:T11}
+s:T12	appendices/I.tex	1275	I.21.1	246	subsubsection.609	s:T12	I:1310,I:1485,I:1517	\subsubsection{The linear calculation at the mark}\label{s:T12}
+e:L3	appendices/I.tex	1290	I.13	246	AMS.610	e:L3	I:1322,I:1412,I:1450,I:1530,I:1533	\tag{I.13}\label{e:L3}
+tab:calcI1272	appendices/I.tex	1293	I.12	246	proofdata.611		I:1292	\readmark{tab:calcI1272}\begin{dataresult}{calcI1272}{Slots fixing the basis in each generalized eigenspace.}
+s:T13	appendices/I.tex	1304	I.21.2	247	subsubsection.612	s:T13		\subsubsection{How to reproduce the recursion}\label{s:T13}
+s:T14	appendices/I.tex	1317	I.21.3	247	subsubsection.613	s:T14		\subsubsection{Both nilpotent terms disappear}\label{s:T14}
+s:T15	appendices/I.tex	1348	I.22	248	subsection.614	s:T15		\subsection{The two other motions}\label{s:T15}
+s:T16	appendices/I.tex	1374	I.22.1	248	subsubsection.615	s:T16		\subsubsection{A short differential system}\label{s:T16}
+e:L4	appendices/I.tex	1404	I.14	249	AMS.616	e:L4	I:1415	Ig=I(3B+2f)=0,\qquad 5IK+84d^2g=0,                        \tag{I.14}\label{e:L4}
+e:L5	appendices/I.tex	1410	I.15	249	AMS.617	e:L5	I:1415,I:1444,I:1457	\end{aligned}\tag{I.15}\label{e:L5}
+s:T17	appendices/I.tex	1414	I.22.2	249	subsubsection.618	s:T17	I:1450,I:1461	\subsubsection{Eliminating the first factor}\label{s:T17}
+s:T18	appendices/I.tex	1443	I.23	250	subsection.619	s:T18		\subsection{The two pure powers}\label{s:T18}
+e:L6	appendices/I.tex	1459	I.16	250	AMS.620	e:L6	I:1472,I:1472,I:1476,I:1481	27Bg+720f^2+54g^2=0 .                 \tag{I.16}\label{e:L6}
+s:T19	appendices/I.tex	1467	I.23.1	250	subsubsection.621	s:T19	I:1461	\subsubsection{The surviving transport}\label{s:T19}
+e:L7	appendices/I.tex	1470	I.17	250	AMS.622	e:L7	I:1476,I:1481	108Bag-11172J^2+10080af^2+216ag^2=0.           \tag{I.17}\label{e:L7}
+s:T20	appendices/I.tex	1491	I.23.2	251	subsubsection.623	s:T20	I:1465,I:1524,I:1549,I:1628	\subsubsection{The translating model closes the argument}\label{s:T20}
+s:T21	appendices/I.tex	1516	I.24	251	subsection.624	s:T21	I:1556,I:1559,I:1583	\subsection{The mark with a zero rate}\label{s:T21}
+s:T22	appendices/I.tex	1532	I.24.1	252	subsubsection.625	s:T22	I:1563,I:1565,I:1567	\subsubsection{Only one pure positive curve}\label{s:T22}
+s:T23	appendices/I.tex	1555	I.24.2	252	subsubsection.626	s:T23		\subsubsection{A linear form on moving orbits}\label{s:T23}
+s:T24	appendices/I.tex	1569	I.25	253	subsection.627	s:T24	I:1586	\subsection{The three fields on the center}\label{s:T24}
+s:T25	appendices/I.tex	1585	I.25.1	253	subsubsection.628	s:T25	I:1607,I:1641,I:1657	\subsubsection{A simultaneous calculation on the center}\label{s:T25}
+s:T26	appendices/I.tex	1606	I.25.2	254	subsubsection.629	s:T26	I:1641	\subsubsection{The tangent cone of the center}\label{s:T26}
+tab:calcI1588	appendices/I.tex	1611	I.13	254	proofdata.630		I:1610	\readmark{tab:calcI1588}\begin{dataresult}{calcI1588}{Independent initial forms by lowest degree.}
+s:T27	appendices/I.tex	1627	I.26	254	subsection.631	s:T27	I:1680,I:1713,J:19,K:15,roadmaps/I:11	\subsection{A plane and its formal curve}\label{s:T27}
+s:T28	appendices/I.tex	1652	I.26.1	255	subsubsection.632	s:T28		\subsubsection{The normal motion prevents departure}\label{s:T28}
+s:T29	appendices/I.tex	1675	I.26.2	256	subsubsection.633	s:T29		\subsubsection{From the plane to the second contact}\label{s:T29}
+unit:M	appendices/I.tex	1706	I	256	section*.634		I:2017,I:2160,J:16,J:19,J:30,J:44,J:784,J:795	\subsection*{The equilibrium parameter and its lifts}\label{unit:M}\addcontentsline{toc}{subsection}{The equilibrium parameter and its lifts}
+s:M18	appendices/I.tex	1719	I.27	257	subsection.635	s:M18	07_algebra:280,I:1800,I:2017,I:2160,J:16,J:19,J:30,J:44,J:720,J:784,J:795,J:1431,L:51,L:51,roadmaps/I:15	\subsection{The equilibrium parameter and the incoming branches}\label{s:M18}
+e:M4	appendices/I.tex	1732	I.18	257	AMS.636	e:M4	I:1787,I:1794	\Re(b/Y)<0 .                             \tag{I.18}\label{e:M4}
+s:M19	appendices/I.tex	1736	I.27.1	257	subsubsection.637	s:M19	I:1833	\subsubsection{Twist vanishes to a higher order}\label{s:M19}
+e:M5	appendices/I.tex	1739	I.19	257	AMS.638	e:M5	I:1755,I:1780	t\in\cJ\cI.                               \tag{I.19}\label{e:M5}
+s:M20	appendices/I.tex	1757	I.27.2	258	subsubsection.639	s:M20	I:1780,I:1961	\subsubsection{The rates transverse to the family}\label{s:M20}
+s:M21	appendices/I.tex	1779	I.27.3	258	subsubsection.640	s:M21	I:1790,I:1800,I:1833	\subsubsection{A compulsory contracting branch}\label{s:M21}
+s:M22	appendices/I.tex	1789	I.27.4	259	subsubsection.641	s:M22	I:1835,J:720,J:1431,J:1456,J:1478,J:1504	\subsubsection{A residue sum over the whole curve}\label{s:M22}
+s:N2	appendices/I.tex	1810	I.28	259	subsection.642	s:N2	J:691	\subsection{The transverse slice}\label{s:N2}
+s:N3	appendices/I.tex	1817	I.28.1	260	subsubsection.643	s:N3	J:720	\subsubsection{The curve of horizontal equilibria}\label{s:N3}
+s:N4	appendices/I.tex	1837	I.28.2	260	subsubsection.644	s:N4	I:2169	\subsubsection{What can move transversely}\label{s:N4}
+e:M6	appendices/I.tex	1860	I.20	261	AMS.645	e:M6	I:1925	\end{aligned}                                                     \tag{I.20}\label{e:M6}
+s:N5	appendices/I.tex	1871	I.29	261	subsection.646	s:N5	I:1917	\subsection{Two triangular motions}\label{s:N5}
+e:M7	appendices/I.tex	1885	I.21	261	AMS.647	e:M7	I:1925,I:2003,I:2087,I:2091,I:2098,I:2115	\dot L=2yL,\quad\dot K=yK,\quad \dot v=yv-(2y+1)L.              \tag{I.21}\label{e:M7}
+e:M8	appendices/I.tex	1900	I.22	261	AMS.648	e:M8	I:1925,I:2087,I:2093,I:2098,I:2115	\end{aligned}\tag{I.22}\label{e:M8}
+s:N6	appendices/I.tex	1904	I.29.1	262	subsubsection.649	s:N6	I:1862	\subsubsection{How to reproduce the linear calculation}\label{s:N6}
+s:N7	appendices/I.tex	1927	I.29.2	262	subsubsection.650	s:N7	I:1862	\subsubsection{The quadratic calculation}\label{s:N7}
+s:N8	appendices/I.tex	1958	I.30	263	subsection.651	s:N8	I:2019,I:2182,J:1417	\subsection{The spectrum at minus two}\label{s:N8}
+tab:calcI1945	appendices/I.tex	1970	I.14	263	proofdata.652		I:1969	\readmark{tab:calcI1945}\begin{dataresult}{calcI1945}{Upper bounds for the multiplicity of each rate.}
+s:N9	appendices/I.tex	1983	I.30.1	263	subsubsection.653	s:N9		\subsubsection{Regrading the local action}\label{s:N9}
+s:N10	appendices/I.tex	1995	I.30.2	264	subsubsection.654	s:N10		\subsubsection{Why a fixed branch is impossible}\label{s:N10}
+s:N11	appendices/I.tex	2007	I.30.3	264	subsubsection.655	s:N11	07_algebra:289,I:2145	\subsubsection{The resulting sign alternatives}\label{s:N11}
+s:N12	appendices/I.tex	2021	I.31	265	subsection.656	s:N12	I:2072	\subsection{A signed local multiplicity}\label{s:N12}
+s:N13	appendices/I.tex	2047	I.31.1	266	subsubsection.657	s:N13		\subsubsection{Passage to the normal cone}\label{s:N13}
+e:M9	appendices/I.tex	2050	I.23	266	AMS.658	e:M9	I:2072	\Phi_{R_*}=\Phi_A .                         \tag{I.23}\label{e:M9}
+s:N14	appendices/I.tex	2059	I.31.2	266	subsubsection.659	s:N14		\subsubsection{The contribution of a single branch}\label{s:N14}
+e:M10	appendices/I.tex	2066	I.24	266	AMS.660	e:M10	I:2068,I:2072,I:2100	\tag{I.24}\label{e:M10}
+e:M11	appendices/I.tex	2074	I.25	267	AMS.661	e:M11	07_algebra:299,I:2156,I:2166	\boxed{\displaystyle\sum_i E_i/\lambda_i<0.} \tag{I.25}\label{e:M11}
+s:N15	appendices/I.tex	2077	I.32	267	subsection.662	s:N15	I:2127	\subsection{Comparing the different ends of a curve}\label{s:N15}
+e:M12	appendices/I.tex	2083	I.26	267	AMS.663	e:M12	I:2085,I:2130	E_i\ge E_C\quad(\lambda_i>0).                         \tag{I.26}\label{e:M12}
+tab:calcI2061	appendices/I.tex	2088	I.15	267	proofdata.664		I:2087	\readmark{tab:calcI2061}\begin{dataresult}{calcI2061}{Reference weights of the five coordinates in each chart.}
+s:N16	appendices/I.tex	2105	I.32.1	268	subsubsection.665	s:N16	07_algebra:301	\subsubsection{The maximal weights persist at a negative end}\label{s:N16}
+s:N17	appendices/I.tex	2119	I.32.2	268	subsubsection.666	s:N17	07_algebra:301	\subsubsection{The comparison of weight series}\label{s:N17}
+s:N18	appendices/I.tex	2134	I.32.3	269	subsubsection.667	s:N18	K:14	\subsubsection{The global contradiction}\label{s:N18}
+fig:liftcount	appendices/I.tex	2137	92	269	figure.668		I:2136	\readmark{fig:liftcount}\begin{figure}[tb]\recordfloat{fig:liftcount}\centering\input{figures/liftcount}\caption{Under the contrary hypothesis, keep only active curves and replace $E_i$ by the common weight $E_{C(i)}$ as above. The sum is negative at each mark and over all marks. Grouping the same terms by normalized curve gives a positive total. Branch counts are schematic.}\label{fig:liftcount}\end{figure}
+e:M13	appendices/I.tex	2152	I.27	269	AMS.669	e:M13	I:2156	=\frac{\deg_C(y)}2>0.                    \tag{I.27}\label{e:M13}
+s:N19	appendices/I.tex	2168	I.33	270	subsection.670	s:N19	I:2017,I:2160,I:2194,J:16,J:19,J:30,J:33,J:44,J:455,J:784,J:795,J:998,L:51,roadmaps/I:15	\subsection{The positive endpoint has a pressure mode}\label{s:N19}
+e:M14	appendices/I.tex	2175	I.28	270	AMS.671	e:M14	I:2200,I:2203,I:2206	\end{gathered}}                                                   \tag{I.28}\label{e:M14}
+s:N20	appendices/I.tex	2188	I.33.1	270	subsubsection.672	s:N20	J:455,J:998	\subsubsection{The two horizontal fields}\label{s:N20}
+s:N21	appendices/I.tex	2205	I.33.2	271	subsubsection.673	s:N21	J:33	\subsubsection{The degree-zero chart}\label{s:N21}
+app:J	appendices/J.tex	2	J	272	appendix.674	app:N,app:O,app:P	01_opening:151,01_opening:153,J:686,I:2225,J:1495,K:6,L:48,L:49,roadmaps/I:19,roadmaps/I_counts:14,roadmaps/K:4,roadmaps/algebra:15,roadmaps/dimension_path:15,roadmaps/incidence:30,07_algebra:310,07_algebra:314	\paperappendix{Case 2.2 --- Twist with shear: Dimension at the contracting contact}\label{app:J}\crumb{Appendix J / Case 2.2 / Contracting contact}
+unit:N	appendices/J.tex	7	J	272	section*.675		J:481,J:511,J:683,J:989,J:1011,J:1018,J:1061,J:1085,J:1085,J:1195,J:1400,J:1411,J:1888,J:1899,J:1919,J:1959,J:2023	\subsection*{Forcing the equilibrium curve}\label{unit:N}\addcontentsline{toc}{subsection}{Forcing the equilibrium curve}
+s:O2	appendices/J.tex	22	J.1	272	subsection.676	s:O2	J:454,J:481,J:511,J:683,J:987,J:989,J:998,J:1011,J:1018,J:1061,J:1085,J:1085,J:1195,J:1400,J:1411,J:1888,J:1899,J:1919,J:1959,J:2023,roadmaps/J:7	\subsection{The normalized positive lift}\label{s:O2}
+s:O3	appendices/J.tex	32	J.1.1	273	subsubsection.677	s:O3	J:455	\subsubsection{What has to be recovered}\label{s:O3}
+s:O4	appendices/J.tex	61	J.2	274	subsection.678	s:O4	J:124,J:2035	\subsection{The delayed linear equations}\label{s:O4}
+s:O5	appendices/J.tex	86	J.2.1	274	subsubsection.679	s:O5	J:129	\subsubsection{Four resonances and no later ones}\label{s:O5}
+s:O6	appendices/J.tex	109	J.2.2	275	subsubsection.680	s:O6	J:236,J:462,J:2035,J:2035	\subsubsection{The finite calculation}\label{s:O6}
+tab:calcJ112	appendices/J.tex	111	J.1	275	proofdata.681		J:110	\readmark{tab:calcJ112}\begin{dataresult}{calcJ112}{Deviation and base slots and residual ranks by weight.}
+s:O7	appendices/J.tex	131	J.3	275	subsection.682	s:O7	J:236,J:462,J:487,J:987,J:2035	\subsection{Exact scaling and the first motion}\label{s:O7}
+s:O8	appendices/J.tex	154	J.3.1	276	subsubsection.683	s:O8	J:455,J:519	\subsubsection{A forced projective direction}\label{s:O8}
+s:O9	appendices/J.tex	176	J.3.2	277	subsubsection.684	s:O9	J:232,J:246,J:507,J:1905,J:2023	\subsubsection{Solving the stationary equations}\label{s:O9}
+tab:stationaryP	appendices/J.tex	185	J.2	277	proofdata.685		J:184	\readmark{tab:stationaryP}\begin{dataresult}{stationaryP}{The two stationary triples at $P=1$.}
+s:O10	appendices/J.tex	204	J.4	277	subsection.686	s:O10	J:236,J:510,J:1454,J:2037	\subsection{The two comparison families}\label{s:O10}
+s:O11	appendices/J.tex	231	J.4.1	278	subsubsection.687	s:O11	J:449,J:2037	\subsubsection{From a line to a contact}\label{s:O11}
+s:O12	appendices/J.tex	245	J.4.2	278	subsubsection.688	s:O12	J:487,J:1417	\subsubsection{The zero-pressure directions}\label{s:O12}
+s:O13	appendices/J.tex	268	J.5	279	subsection.689	s:O13	J:449,J:507,J:1426	\subsection{The two remaining geometries}\label{s:O13}
+e:N1	appendices/J.tex	278	J.1	279	AMS.690	e:N1	J:319,J:319,J:406,J:430,J:443	\dot s=s-y,\qquad \dot y=w+2y .          \tag{J.1}\label{e:N1}
+s:O14	appendices/J.tex	289	J.5.1	279	subsubsection.691	s:O14	J:319	\subsubsection{Horizontal motion near the curved locus}\label{s:O14}
+s:O15	appendices/J.tex	310	J.5.2	280	subsubsection.692	s:O15	J:420	\subsubsection{Finiteness over spin}\label{s:O15}
+s:O16	appendices/J.tex	321	J.6	280	subsection.693	s:O16	J:339,J:351,J:401	\subsection{A required negative direction}\label{s:O16}
+s:O17	appendices/J.tex	338	J.6.1	281	subsubsection.694	s:O17	J:406	\subsubsection{From a transverse arc to a base velocity}\label{s:O17}
+s:O18	appendices/J.tex	355	J.6.2	281	subsubsection.695	s:O18		\subsubsection{Two quadratic tests}\label{s:O18}
+e:N2	appendices/J.tex	371	J.2	282	AMS.696	e:N2	J:376,J:422,J:437	B_*(\xi^2,\eta^2,\xi\eta)^\top=0 .       \tag{J.2}\label{e:N2}
+s:O19	appendices/J.tex	375	J.7	282	subsection.697	s:O19	J:420	\subsection{Excluding a surface}\label{s:O19}
+e:N3	appendices/J.tex	378	J.3	282	AMS.698	e:N3	J:382	d_1d_2-d_3^2=0 .                         \tag{J.3}\label{e:N3}
+tab:calcJ383	appendices/J.tex	385	J.3	282	proofdata.699		J:384	\readmark{tab:calcJ383}\begin{dataresult}{calcJ383}{Factorization data over the rationals on the indicated slice.}
+s:O20	appendices/J.tex	400	J.7.1	282	subsubsection.700	s:O20	J:437	\subsubsection{Two motions of one curve}\label{s:O20}
+e:N4	appendices/J.tex	408	J.4	282	AMS.701	e:N4		L_1\xi+L_2\eta=0.                      \tag{J.4}\label{e:N4}
+s:O21	appendices/J.tex	424	J.7.2	283	subsubsection.702	s:O21		\subsubsection{A test at a single spin}\label{s:O21}
+s:O22	appendices/J.tex	442	J.7.3	283	subsubsection.703	s:O22	J:420,J:507,J:1426	\subsubsection{Two possible graphs}\label{s:O22}
+s:P3	appendices/J.tex	453	J.8	284	subsection.704	s:P3	J:512	\subsection{The positive cone and its coordinate algebra}\label{s:P3}
+tab:calcJ459	appendices/J.tex	463	J.4	284	proofdata.705		J:462	\readmark{tab:calcJ459}\begin{dataresult}{calcJ459}{Weights of the readings before the pressure cut.}
+s:P4	appendices/J.tex	483	J.8.1	284	subsubsection.706	s:P4		\subsubsection{When the eleven readings suffice}\label{s:P4}
+s:P5	appendices/J.tex	503	J.8.2	285	subsubsection.707	s:P5		\subsubsection{Only one direction could remain}\label{s:P5}
+s:P6	appendices/J.tex	521	J.9	285	subsection.708	s:P6	J:557,J:659	\subsection{Angular motion on the returning line}\label{s:P6}
+s:P7	appendices/J.tex	553	J.9.1	286	subsubsection.709	s:P7	J:659	\subsubsection{Why every angular rate is negative}\label{s:P7}
+s:P8	appendices/J.tex	566	J.9.2	286	subsubsection.710	s:P8	J:642	\subsubsection{Two weighted degrees}\label{s:P8}
+s:P9	appendices/J.tex	592	J.10	287	subsection.711	s:P9	07_algebra:320,J:481,J:511,J:683,J:989,J:1011,J:1018,J:1061,J:1085,J:1085,J:1195,J:1400,J:1411,J:1888,J:1899,J:1919,J:1959,J:2023,roadmaps/J:7	\subsection{A residue on a possibly singular cone}\label{s:P9}
+s:P10	appendices/J.tex	618	J.10.1	288	subsubsection.712	s:P10	J:645	\subsubsection{Why multiplicities survive localization}\label{s:P10}
+s:P11	appendices/J.tex	633	J.10.2	288	subsubsection.713	s:P11	J:669	\subsubsection{Localization at the two zeros}\label{s:P11}
+s:P12	appendices/J.tex	649	J.10.3	289	subsubsection.714	s:P12		\subsubsection{The pressure deficit}\label{s:P12}
+unit:O	appendices/J.tex	675	J	289	section*.715		J:16,J:1492,J:1495,J:1874,J:1901,J:1905	\subsection*{Two different cones and two pressure estimates}\label{unit:O}\addcontentsline{toc}{subsection}{Two different cones and two pressure estimates}
+fig:orders	appendices/J.tex	678	93	290	figure.716		J:677	\readmark{fig:orders}\begin{figure}[tb]\recordfloat{fig:orders}\centering\input{figures/orders}\caption{Normal order along the retained curve and a schematic pressure cut on a section of the positive cone. The selected readings $t$ and $k$ vanish on the divisor $P=0$. The sketch supplies no dimension estimate.}\label{fig:orders}\end{figure}
+s:Q3	appendices/J.tex	690	J.11	290	subsection.717	s:Q3	J:16,J:742,J:754,J:962,J:1492,J:1495,J:1874,J:1901,J:1905,roadmaps/J:11	\subsection{The equilibrium array and transverse readings}\label{s:Q3}
+s:Q4	appendices/J.tex	722	J.11.1	291	subsubsection.718	s:Q4	J:864,J:979	\subsubsection{Which cone carries the calculation?}\label{s:Q4}
+s:Q5	appendices/J.tex	737	J.12	291	subsection.719	s:Q5	J:852	\subsection{The relative linear solve}\label{s:Q5}
+s:Q6	appendices/J.tex	763	J.12.1	292	subsubsection.720	s:Q6	J:828,J:896	\subsubsection{The needed quadratic coefficients}\label{s:Q6}
+e:O1	appendices/J.tex	782	J.5	292	AMS.721	e:O1	J:806,J:852	Lp=Lj=0.                           \tag{J.5}\label{e:O1}
+e:O2	appendices/J.tex	786	J.6	292	AMS.722	e:O2	J:903,J:957	t_2=\frac{8(y-4)}{W}\,u^2.             \tag{J.6}\label{e:O2}
+s:Q7	appendices/J.tex	790	J.13	293	subsection.723	s:Q7	07_algebra:284,07_algebra:322,J:825	\subsection{Normal transport and the straight graph}\label{s:Q7}
+e:O3	appendices/J.tex	801	J.7	293	AMS.724	e:O3	J:846,J:852,J:896	\end{aligned}                                                 \tag{J.7}\label{e:O3}
+s:Q8	appendices/J.tex	820	J.13.1	293	subsubsection.725	s:Q8		\subsubsection{The first test of the slope}\label{s:Q8}
+e:O4	appendices/J.tex	841	J.8	293	AMS.726	e:O4	J:864	\boxed{160c^2+270c+129=0.}              \tag{J.8}\label{e:O4}
+s:Q9	appendices/J.tex	848	J.13.2	294	subsubsection.727	s:Q9		\subsubsection{Dividing the horizontal motion}\label{s:Q9}
+s:Q10	appendices/J.tex	866	J.13.3	294	subsubsection.728	s:Q10		\subsubsection{The two polynomials disagree}\label{s:Q10}
+e:O5	appendices/J.tex	873	J.9	294	AMS.729	e:O5	J:875	\end{aligned}                                               \tag{J.9}\label{e:O5}
+s:Q11	appendices/J.tex	895	J.14	295	subsection.730	s:Q11	07_algebra:322,roadmaps/J:11	\subsection{When both pressures vanish}\label{s:Q11}
+e:O6	appendices/J.tex	905	J.10	295	AMS.731	e:O6	J:910,J:910,J:915	N=\frac{w+y^2-2y}{y-4},\qquad MN=2yN .       \tag{J.10}\label{e:O6}
+s:Q12	appendices/J.tex	914	J.14.1	295	subsubsection.732	s:Q12		\subsubsection{Two singularities of the scalar equation}\label{s:Q12}
+e:O7	appendices/J.tex	918	J.11	295	AMS.733	e:O7	J:923,J:934,J:937	2yN\,\frac{\dd y}{\dd N}=(y-4)N+y(y+2).                \tag{J.11}\label{e:O7}
+e:O8	appendices/J.tex	925	J.12	295	AMS.734	e:O8	J:953	A=24Z+10ZA+ZA^2+8Z^2A'+2Z^2AA',                        \tag{J.12}\label{e:O8}
+s:Q13	appendices/J.tex	936	J.14.2	296	subsubsection.735	s:Q13		\subsubsection{Residues exclude the remaining possibility}\label{s:Q13}
+e:O9	appendices/J.tex	939	J.13	296	AMS.736	e:O9		A=(1+A/2)\big(N(1+A)+2N^2 A'\big),            \tag{J.13}\label{e:O9}
+s:Q14	appendices/J.tex	961	J.14.3	296	subsubsection.737	s:Q14	07_algebra:322	\subsubsection{The bound at a generic point of the curve}\label{s:Q14}
+e:O10	appendices/J.tex	976	J.14	297	AMS.738	e:O10		\end{array}                                                  \tag{J.14}\label{e:O10}
+s:R3	appendices/J.tex	985	J.15	297	subsection.739	s:R3	07_algebra:324,J:1890,roadmaps/J:15	\subsection{The second cone and the pressure cut}\label{s:R3}
+tab:calcJ984	appendices/J.tex	990	J.5	297	proofdata.740		J:989	\readmark{tab:calcJ984}\begin{dataresult}{calcJ984}{Weights in the positive grading at the vertex.}
+e:O11	appendices/J.tex	1006	J.15	297	AMS.741	e:O11	07_algebra:326,J:677,J:1374,J:1377,J:1411	\end{aligned}}\tag{J.15}\label{e:O11}
+s:R4	appendices/J.tex	1010	J.15.1	297	subsubsection.742	s:R4		\subsubsection{The pressure-preserving motion}\label{s:R4}
+e:O12	appendices/J.tex	1032	J.16	298	AMS.743	e:O12	J:1058,J:1085,J:1093,J:1395	[U,W]=-6a W+ Q D,\qquad Q=6Wa-2B_* .                  \tag{J.16}\label{e:O12}
+s:R5	appendices/J.tex	1043	J.15.2	298	subsubsection.744	s:R5	J:1016	\subsubsection{The bracket before taking the section}\label{s:R5}
+s:R6	appendices/J.tex	1071	J.16	299	subsection.745	s:R6	J:1195,J:1296	\subsection{A closed system on the divisor}\label{s:R6}
+e:O13	appendices/J.tex	1083	J.17	299	AMS.746	e:O13	J:1095,J:1104,J:1195,J:1276	\end{aligned}                                                     \tag{J.17}\label{e:O13}
+s:R7	appendices/J.tex	1097	J.16.1	299	subsubsection.747	s:R7		\subsubsection{The moving scale}\label{s:R7}
+e:O14	appendices/J.tex	1109	J.18	299	AMS.748	e:O14	J:1146,J:1183	\end{aligned}                                                       \tag{J.18}\label{e:O14}
+s:R8	appendices/J.tex	1118	J.16.2	300	subsubsection.749	s:R8		\subsubsection{Why no algebraic curve can carry the scale}\label{s:R8}
+s:R9	appendices/J.tex	1145	J.17	300	subsection.750	s:R9	J:1170,J:1212	\subsection{The Riccati motion excludes surfaces}\label{s:R9}
+s:R10	appendices/J.tex	1169	J.17.1	301	subsubsection.751	s:R10		\subsubsection{A surface cannot avoid the plane either}\label{s:R10}
+s:R11	appendices/J.tex	1194	J.18	301	subsection.752	s:R11		\subsection{\texorpdfstring{The constant scales when $T=1$}{The constant scales when T=1}}\label{s:R11}
+e:O15	appendices/J.tex	1202	J.19	301	AMS.753	e:O15	J:1204,J:1214,J:1237	\frac{\partial c_*}{\partial u}\,Wu\right).      \tag{J.19}\label{e:O15}
+s:R12	appendices/J.tex	1216	J.18.1	302	subsubsection.754	s:R12		\subsubsection{Two linear rows and a translation}\label{s:R12}
+tab:calcJ1210	appendices/J.tex	1218	J.6	302	proofdata.755		J:1217	\readmark{tab:calcJ1210}\begin{dataresult}{calcJ1210}{Degrees and coefficient gcds over the stated polynomial ring.}
+s:R13	appendices/J.tex	1245	J.18.2	302	subsubsection.756	s:R13		\subsubsection{Only two constant values need testing}\label{s:R13}
+s:R14	appendices/J.tex	1275	J.19	303	subsection.757	s:R14		\subsection{A repeated pressure zero}\label{s:R14}
+e:O16	appendices/J.tex	1281	J.20	303	AMS.758	e:O16	J:1299,J:1303,J:1315,J:1317,J:1320,J:1348	\end{aligned}                                                        \tag{J.20}\label{e:O16}
+e:O17	appendices/J.tex	1294	J.21	303	AMS.759	e:O17	J:1327	=-\ell(J^2-2Jk+8Sa+8k^2+2z)/6 .                  \tag{J.21}\label{e:O17}
+s:R15	appendices/J.tex	1305	J.19.1	303	subsubsection.760	s:R15		\subsubsection{The logarithm and the quartic}\label{s:R15}
+s:R16	appendices/J.tex	1326	J.20	304	subsection.761	s:R16		\subsection{\texorpdfstring{Two translations at $S=0$}{Two translations at S=0}}\label{s:R16}
+s:R17	appendices/J.tex	1350	J.20.1	304	subsubsection.762	s:R17		\subsubsection{The last moving entry and the free base}\label{s:R17}
+s:R18	appendices/J.tex	1376	J.20.2	305	subsubsection.763	s:R18		\subsubsection{Division now becomes legitimate}\label{s:R18}
+s:R19	appendices/J.tex	1399	J.21	305	subsection.764	s:R19	07_algebra:326	\subsection{From graded data to the recorded family}\label{s:R19}
+s:R20	appendices/J.tex	1419	J.21.1	306	subsubsection.765	s:R20	J:1463	\subsubsection{The dimension drops}\label{s:R20}
+s:P19	appendices/J.tex	1437	J.22	306	subsection.766	s:P19	J:16,J:1474,J:1478,J:1492,J:1495,J:1529,J:1874,J:1901,J:1905,roadmaps/J:15	\subsection{A test of a moving family at its common endpoint}\label{s:P19}
+s:R21	appendices/J.tex	1462	J.22.1	307	subsubsection.767	s:R21	J:1504,J:1529	\subsubsection{What three dimensions would force}\label{s:R21}
+unit:P	appendices/J.tex	1485	J	307	section*.768		K:7,K:14	\subsection*{The two residual dimensions}\label{unit:P}\addcontentsline{toc}{subsection}{The two residual dimensions}
+s:S3	appendices/J.tex	1501	J.23	308	subsection.769	s:S3	J:1539,J:1604,K:7,K:14,L:51,L:51,roadmaps/J:19	\subsection{Directions at the common endpoint}\label{s:S3}
+tab:calcJ1500	appendices/J.tex	1510	J.7	308	proofdata.770		J:1509	\readmark{tab:calcJ1500}\begin{dataresult}{calcJ1500}{Free readings in the graded columns.}
+s:S4	appendices/J.tex	1531	J.23.1	308	subsubsection.771	s:S4	J:1576,J:1604	\subsubsection{A curve on a surface}\label{s:S4}
+s:S5	appendices/J.tex	1554	J.24	309	subsection.772	s:S5		\subsection{The first transport}\label{s:S5}
+e:P1	appendices/J.tex	1571	J.22	309	AMS.773	e:P1	J:1700,J:1771,J:1792,J:1821,J:1828	\end{aligned}                                                        \tag{J.22}\label{e:P1}
+s:S6	appendices/J.tex	1580	J.24.1	310	subsubsection.774	s:S6	J:1628	\subsubsection{The second transport}\label{s:S6}
+e:P2	appendices/J.tex	1597	J.23	310	AMS.775	e:P2	J:1640,J:1647,J:1658,J:1676,J:1720,J:1776,J:1804	(R_4)_4=0,\qquad (R_6)_4=Wi+3r_3 i.                 \tag{J.23}\label{e:P2}
+s:S7	appendices/J.tex	1601	J.24.2	310	subsubsection.776	s:S7	J:1573	\subsubsection{Reconstructing the finite calculation}\label{s:S7}
+s:S8	appendices/J.tex	1620	J.25	311	subsection.777	s:S8	J:1702	\subsection{Keeping the weight-five correction}\label{s:S8}
+e:P3	appendices/J.tex	1645	J.24	311	AMS.778	e:P3	J:1647,J:1647,J:1720	\end{aligned}                                                     \tag{J.24}\label{e:P3}
+s:S9	appendices/J.tex	1649	J.25.1	311	subsubsection.779	s:S9	J:1573	\subsubsection{The small equations}\label{s:S9}
+e:P4	appendices/J.tex	1656	J.25	311	AMS.780	e:P4	J:1676,J:1742	\end{aligned}                                                     \tag{J.25}\label{e:P4}
+e:P5	appendices/J.tex	1671	J.26	311	AMS.781	e:P5	J:1742,J:1776,J:1804,J:1814,J:1860	\end{aligned}                                                       \tag{J.26}\label{e:P5}
+s:S10	appendices/J.tex	1675	J.25.2	312	subsubsection.782	s:S10	J:1576,J:1602,J:1874	\subsubsection{When there is no departure}\label{s:S10}
+s:S11	appendices/J.tex	1695	J.26	312	subsection.783	s:S11	J:1806,J:1828	\subsection{The normal order forces a gain}\label{s:S11}
+s:S12	appendices/J.tex	1719	J.26.1	313	subsubsection.784	s:S12	J:1804	\subsubsection{The terms that decide the orders}\label{s:S12}
+e:P6	appendices/J.tex	1726	J.27	313	AMS.785	e:P6	J:1788,J:1788,J:1799,J:1809,J:1837,J:1847	\pmod{(\beta^3)+\mfr\If}.                 \tag{J.27}\label{e:P6}
+e:P7	appendices/J.tex	1737	J.28	313	AMS.786	e:P7	J:1742,J:1804,J:1837,J:1853	\end{aligned}                                                        \tag{J.28}\label{e:P7}
+s:S13	appendices/J.tex	1741	J.26.2	313	subsubsection.787	s:S13	J:1673,J:1776	\subsubsection{Why the support checks are finite}\label{s:S13}
+s:S14	appendices/J.tex	1766	J.27	314	subsection.788	s:S14	J:1804,J:1821,J:1865	\subsection{A test that forces the straight graph}\label{s:S14}
+e:P8	appendices/J.tex	1769	J.29	314	AMS.789	e:P8	J:1776,J:1776,J:1788,J:1814,J:1851	\phi=\nu F<\min(2\delta,\delta+2\alpha).           \tag{J.29}\label{e:P8}
+e:P9	appendices/J.tex	1780	J.30	314	AMS.790	e:P9	J:1788,J:1814,J:1837,J:1853,J:1860	\boxed{\ell=6g+4,\quad V=2(g+1)K,\quad \Delta=K^2}   \tag{J.30}\label{e:P9}
+s:S15	appendices/J.tex	1787	J.27.1	314	subsubsection.791	s:S15	J:1717	\subsubsection{Separating the orders}\label{s:S15}
+s:S16	appendices/J.tex	1808	J.28	315	subsection.792	s:S16	roadmaps/J:19	\subsection{\texorpdfstring{A high order of $\beta$ is impossible}{A high order of beta is impossible}}\label{s:S16}
+e:P10	appendices/J.tex	1830	J.31	315	AMS.793	e:P10	J:1839,J:1853	\nu\left(W\beta/\beta-2Wx/x\right)>s_0.         \tag{J.31}\label{e:P10}
+s:S17	appendices/J.tex	1836	J.28.1	315	subsubsection.794	s:S17		\subsubsection{How the two motions disagree}\label{s:S17}
+e:P11	appendices/J.tex	1849	J.32	315	AMS.795	e:P11	J:1851,J:1860	P_1=48c^2+20c+(2c+25)h=0 .                      \tag{J.32}\label{e:P11}
+e:P12	appendices/J.tex	1856	J.33	316	AMS.796	e:P12	J:1860	(-56c+\tfrac{80}{3})h=0.             \tag{J.33}\label{e:P12}
+s:S18	appendices/J.tex	1859	J.28.2	316	subsubsection.797	s:S18	07_algebra:335	\subsubsection{End of the surface argument}\label{s:S18}
+s:T3	appendices/J.tex	1885	J.29	316	subsection.798	s:T3	07_algebra:338,roadmaps/J:21	\subsection{Four rates on a projective curve}\label{s:T3}
+tab:calcJ1879	appendices/J.tex	1891	J.8	316	proofdata.799		J:1890	\readmark{tab:calcJ1879}\begin{dataresult}{calcJ1879}{Weights of the homogeneous coordinates in the second cone.}
+e:P13	appendices/J.tex	1910	J.34	317	AMS.800	e:P13	J:1926,J:2008,J:2042	Xr=\sigma r,\qquad \sigma=3+12a-6T.             \tag{J.34}\label{e:P13}
+s:T4	appendices/J.tex	1914	J.29.1	317	subsubsection.801	s:T4		\subsubsection{Four quantities with one rate}\label{s:T4}
+e:P14	appendices/J.tex	1932	J.35	317	AMS.802	e:P14	07_algebra:344,J:2042	\end{aligned}                                                     \tag{J.35}\label{e:P14}
+fig:rate-section	appendices/J.tex	1940	94	318	figure.803		J:1939	\readmark{fig:rate-section}\begin{figure}[tb]\recordfloat{fig:rate-section}\centering\input{figures/rate-section}
+s:T5	appendices/J.tex	1944	J.29.2	318	subsubsection.804	s:T5	J:2010	\subsubsection{A small algebraic system}\label{s:T5}
+tab:calcJ1949	appendices/J.tex	1963	J.9	318	proofdata.805		J:1962	\readmark{tab:calcJ1949}\begin{dataresult}{calcJ1949}{Degrees for the pole calculation with fixed parameters.}
+s:T6	appendices/J.tex	1973	J.30	318	subsection.806	s:T6	07_algebra:344	\subsection{The equations at zero}\label{s:T6}
+s:T7	appendices/J.tex	2003	J.30.1	319	subsubsection.807	s:T7	07_algebra:344	\subsubsection{A zero of the scale cannot hide a pole}\label{s:T7}
+s:T8	appendices/J.tex	2022	J.30.2	319	subsubsection.808	s:T8	07_algebra:344,07_algebra:344,J:2046	\subsubsection{How a finite limit forces contact}\label{s:T8}
+tab:limitP	appendices/J.tex	2024	J.10	320	proofdata.809		J:2023	\readmark{tab:limitP}\begin{dataresult}{limitP}{The possible residues at a finite limit on the pressure chart.}
+s:T9	appendices/J.tex	2041	J.31	320	subsection.810	s:T9	07_algebra:344,K:7,K:14,L:51,roadmaps/J:21	\subsection{A nonzero constant scale}\label{s:T9}
+s:T10	appendices/J.tex	2065	J.31.1	320	subsubsection.811	s:T10	07_algebra:344	\subsubsection{The last two ratios}\label{s:T10}
+app:K	appendices/K.tex	2	K	322	appendix.812	app:Q	01_opening:78,01_opening:156,05_frame:357,L:51,index:8,mark:3,I:2225,J:2097,L:49,L:68,figures/rank-chain:3,roadmaps/F:15,roadmaps/I:21,roadmaps/I_counts:16,roadmaps/J:26,roadmaps/algebra:17,roadmaps/case_tree:22,roadmaps/case_tree:32,roadmaps/dimension_path:17,roadmaps/geometry_bridge:11,roadmaps/incidence:32,roadmaps/paths:8,05_frame:333,07_algebra:5,08_assembly:72,09_guide:11	\paperappendix{Case 2.2 --- Twist with shear: Dimension at the nilpotent contact}\label{app:K}\crumb{Appendix K / Case 2.2 / Nilpotent contact}
+s:U2	appendices/K.tex	13	K.1	322	subsection.813	s:U2	roadmaps/K:7	\subsection{The last mark in signed coordinates}\label{s:U2}
+s:U3	appendices/K.tex	17	K.2	322	subsection.814	s:U3	07_algebra:350,K:201,K:256	\subsection{A choice of weights}\label{s:U3}
+tab:nilweights	appendices/K.tex	35	K.1	322	proofdata.815		K:34	\readmark{tab:nilweights}\begin{dataresult}{nilweights}{Weights assigned to the local coordinates at zero spin.}
+s:U4	appendices/K.tex	48	K.2.1	323	subsubsection.816	s:U4	K:73,K:368	\subsubsection{Solving for the recorded state}\label{s:U4}
+s:U5	appendices/K.tex	72	K.2.2	324	subsubsection.817	s:U5	K:230,K:368	\subsubsection{What survives on the cone}\label{s:U5}
+s:U6	appendices/K.tex	82	K.3	324	subsection.818	s:U6	K:175	\subsection{Recovering a normal motion}\label{s:U6}
+s:U7	appendices/K.tex	103	K.3.1	325	subsubsection.819	s:U7		\subsubsection{Two pressure tests}\label{s:U7}
+s:U8	appendices/K.tex	123	K.3.2	325	subsubsection.820	s:U8	K:145	\subsubsection{Eliminating the translating case}\label{s:U8}
+s:U9	appendices/K.tex	144	K.4	326	subsection.821	s:U9	K:116,roadmaps/K:7	\subsection{Two exact certificates}\label{s:U9}
+tab:calcK145	appendices/K.tex	146	K.2	326	proofdata.822		K:145	\readmark{tab:calcK145}\begin{dataresult}{calcK145}{Integer certificates for the two rational row-space inclusions.}
+s:U10	appendices/K.tex	165	K.4.1	326	subsubsection.823	s:U10	07_algebra:361,K:266	\subsubsection{Three shapes on the reduced cone}\label{s:U10}
+s:U11	appendices/K.tex	190	K.5	327	subsection.824	s:U11	K:227,K:253,K:343,roadmaps/K:11	\subsection{Exact comparison families}\label{s:U11}
+s:U12	appendices/K.tex	215	K.5.1	328	subsubsection.825	s:U12	K:266	\subsubsection{Which points can be stationary?}\label{s:U12}
+s:U13	appendices/K.tex	225	K.6	328	subsection.826	s:U13	07_algebra:359,07_algebra:359,K:78,K:228,K:279,K:368,roadmaps/K:11	\subsection{The deformation to the cone}\label{s:U13}
+fig:deform	appendices/K.tex	228	95	328	figure.827		K:227	\readmark{fig:deform}\begin{figure}[tb]\recordfloat{fig:deform}\centering\input{figures/deform}\caption{In the rescaled readings of \S\ref{s:U13}, the dashed parabola is the limit. The other curves at left are schematic. Figure~\ref{fig:leading} gives the exact finite projection. At right the base $(y,w)$ is stationary and the $b$ arrow belongs to the moving comparison.}\label{fig:deform}\end{figure}
+s:U14	appendices/K.tex	252	K.6.1	329	subsubsection.828	s:U14	07_algebra:375	\subsubsection{Three stationary exclusions}\label{s:U14}
+s:U15	appendices/K.tex	268	K.7	330	subsection.829	s:U15	K:3,K:296,K:326,K:381,roadmaps/K:17	\subsection{The surviving Riccati trajectories}\label{s:U15}
+s:U16	appendices/K.tex	285	K.7.1	330	subsubsection.830	s:U16	07_algebra:392,K:323	\subsubsection{No first departure on a cylinder}\label{s:U16}
+s:U17	appendices/K.tex	309	K.7.2	331	subsubsection.831	s:U17	07_algebra:390	\subsubsection{Infinity on the whole line}\label{s:U17}
+s:U18	appendices/K.tex	328	K.8	331	subsection.832	s:U18	K:3,roadmaps/K:15	\subsection{Separating three stationary families}\label{s:U18}
+fig:last-plane	appendices/K.tex	363	96	332	figure.833		K:362	\readmark{fig:last-plane}\begin{figure}[tb]\recordfloat{fig:last-plane}\centering\input{figures/last-plane}
+s:U19	appendices/K.tex	367	K.8.1	332	subsubsection.834	s:U19	07_algebra:411,07_algebra:413	\subsubsection{\texorpdfstring{The last coefficient is $-3$}{The last coefficient is -3}}\label{s:U19}
+app:L	appendices/L.tex	2	L	334	appendix.835	app:R	01_opening:78,01_opening:158,08_assembly:72	\paperappendix{Verification, reproducibility, and proof provenance}\label{app:L}\crumb{Appendix L / Verification and provenance}
+tab:calcL14	appendices/L.tex	13	L.1	334	proofdata.837		L:12	\readmark{tab:calcL14}\begin{dataresult}{calcL14}{Equation counts and contributions to the rows of degree five.}
+tab:drivers	appendices/L.tex	38	13	336	table.840		L:51	\readmark{tab:drivers}\begin{table}[tb]\recordfloat{tab:drivers}\centering\tabletext
+guide:geometry_bridge	appendices/index.tex	7	E	172	section*.421	module:twist		\clearpage\proofmodule{Case 2.2 --- Geometric rigidity and the algebra--geometry bridge}{guide:geometry_bridge}\crumb{Case 2.2 --- Geometric rigidity and the algebra--geometry bridge}
+guide:algebra	appendices/index.tex	19	G	189	section*.456			\clearpage\proofmodule{Case 2.2 --- Algebraic rigidity and the dimension bound}{guide:algebra}\crumb{Case 2.2 --- Algebraic rigidity and the dimension bound}
+guide:contact	appendices/mark.tex	1	I	212	section*.520	guide:contact	I:4,I:15,I:377,I:789,I:1245,I:1715,J:4,J:18,J:685,J:1494,K:6	\subsection*{Conventions at the stationary marks}\phantomsection\label{guide:contact}\addcontentsline{toc}{subsection}{Conventions at the stationary marks}
+fig:bend	sections/01_opening.tex	37	1	7	figure.6	fig:bend	01_opening:36,01_opening:65,02_foundations:4,08_assembly:67	\readmark{fig:bend}\plate{bend}{Pure bending of a block into a cylindrical sector. The rings identify the same particle. Compare each coloured line element with its image and the highlighted plane with its tangent plane on the cylinder. The arrow lengths show the effect of the deformation gradient.}
+fig:overview	sections/01_opening.tex	58	2	8	figure.8		01_opening:50,01_opening:81,08_assembly:3	\readmark{fig:overview}\begin{figure}[tb]\recordfloat{fig:overview}\centering
+tab:reading-route	sections/01_opening.tex	68	1	9	table.10		01_opening:67	\readmark{tab:reading-route}\begin{table}[tb]\recordfloat{tab:reading-route}\centering\tabletext
+sec:aniso	sections/01_opening.tex	99	2.2	10	subsection.13		01_opening:88	\subsection{Universal deformations in anisotropic elasticity}\label{sec:aniso}
+sec:math	sections/01_opening.tex	114	2.3	11	subsection.14		01_opening:88	\subsection{Mathematical context of the proof}\label{sec:math}
+part:I	sections/02_foundations.tex	2	I	15	part.22	part:I	01_opening:23,01_opening:67,01_opening:71,01_opening:88,02b_classification:3,02b_classification:60,02b_classification:261,04_families:392,05_frame:74,07_algebra:13,08_assembly:61,08_assembly:72	\clearpage\part{Foundations of the monoclinic problem}\label{part:I}
+sec:config	sections/02_foundations.tex	6	3	15	section.23			\section{Material and current configurations}\label{sec:config}\crumb{Material and current configurations}
+fig:placement	sections/02_foundations.tex	15	3	15	figure.25		02_foundations:14	\readmark{fig:placement}\begin{figure}[tb]\recordfloat{fig:placement}\centering\input{figures/placement}
+sec:kin	sections/02_foundations.tex	25	4	16	section.27		02_foundations:153	\section{Deformation kinematics, strain, and incompressibility}\label{sec:kin}\crumb{Deformation kinematics and strain}
+fig:case_cell	sections/02_foundations.tex	33	4	16	figure.29		02_foundations:32	\readmark{fig:case_cell}\plate[.96]{case_cell}{Edges, faces, and volume \cite{iso}. The arrows $M,m$ are the unit normals to corresponding oriented faces. Compare the image of an edge with the direction perpendicular to the upper face after shear.}
+fig:ellip	sections/02_foundations.tex	45	5	17	figure.31		02_foundations:44	\readmark{fig:ellip}\begin{figure}[tb]\recordfloat{fig:ellip}\centering\input{figures/ellip}
+tab:notation	sections/02_foundations.tex	58	2	17	table.33		02_foundations:57	\readmark{tab:notation}\begin{table}[tb]\recordfloat{tab:notation}\centering\tabletext
+sec:marks	sections/02_foundations.tex	69	5	18	section.34		02_foundations:341,02b_classification:91,02b_classification:214	\section{Geometry of the material layout}\label{sec:marks}\crumb{Geometry of the material layout}
+fig:directors	sections/02_foundations.tex	92	6	19	figure.36	fig:directors	02_foundations:87	\readmark{fig:directors}\plate[.97]{directors}{Transport of the two marks and their reference normal under the shear specified in the text. The teal arrow $N_1$ is carried to $a_1=e_1$; the rust arrow $N_2$ is carried to $a_2=(0.4+0.30\sqrt{0.84})e_1+\sqrt{0.84}\,e_2$. The gold arrow $FN=0.65e_1+e_3$ is the carried normal line element, not the geometric normal $n=e_3$ to the horizontal image plane $P$. The right-angle marks indicate perpendicularity in space; the panels use an oblique projection.}
+principal	sections/02_foundations.tex	101	5.1	18	equation.38	principal	02_foundations:105,03_tests:13,03_tests:30	\begin{equation}\label{principal}
+sec:gram	sections/02_foundations.tex	107	5.3	19	subsection.39		02_foundations:405,02a_fortyfour:75,05_frame:62	\subsection{The Gram frame}\label{sec:gram}
+fig:gram	sections/02_foundations.tex	116	7	20	figure.40		02_foundations:115	\readmark{fig:gram}\begin{figure}[tb]\recordfloat{fig:gram}\centering\input{figures/gram}
+sec:readings	sections/02_foundations.tex	119	6	19	section.41		04_families:317	\section{Material invariants}\label{sec:readings}\crumb{Material invariants}
+tab:readings	sections/02_foundations.tex	122	3	20	table.43		02_foundations:121	\readmark{tab:readings}\begin{table}[tb]\recordfloat{tab:readings}\centering\tabletext
+sec:rigidmaps	sections/02_foundations.tex	151	7	21	section.45		05_frame:8	\section{Rigid and nonrigid placements}\label{sec:rigidmaps}\crumb{Rigid and nonrigid placements}
+fig:placements	sections/02_foundations.tex	165	8	21	figure.48		02_foundations:164	\readmark{fig:placements}\begin{figure}[tb]\recordfloat{fig:placements}\centering\input{figures/placements}
+sec:coords	sections/02_foundations.tex	176	8	22	section.49		02b_classification:43	\section{Cartesian, cylindrical, and spherical frames}\label{sec:coords}\crumb{Cartesian, cylindrical, and spherical frames}
+fig:rulers	sections/02_foundations.tex	189	9	22	figure.51		02_foundations:188	\readmark{fig:rulers}\begin{figure}[tb]\recordfloat{fig:rulers}\centering\input{figures/rulers}
+tab:axes	sections/02_foundations.tex	202	4	23	table.53		02_foundations:201,02_foundations:224	\readmark{tab:axes}\begin{table}[tb]\recordfloat{tab:axes}\centering\tabletext
+sec:diff	sections/02_foundations.tex	213	9	23	section.54		02b_classification:178,03_tests:97	\section{Geometric differentiation and surface geometry}\label{sec:diff}\crumb{Geometric differentiation and surface geometry}
+fig:walks	sections/02_foundations.tex	242	10	24	figure.58		02_foundations:241	\readmark{fig:walks}\begin{figure}[tb]\recordfloat{fig:walks}\centering\input{figures/walks}
+fig:curvature	sections/02_foundations.tex	264	11	25	figure.60	fig:curvature	02_foundations:263,05_frame:197	\readmark{fig:curvature}\plate[.94]{curvature}{Choose the indicated upward unit normal at each centre. The two sections bend in opposite senses, one is straight, or both bend towards the normal. Only the middle sheet here unrolls without stretching. Compare the last sheet with the spherical trial in Figure~\ref{fig:atlas_F4}.}
+sec:response	sections/02_foundations.tex	272	10	25	section.62		02_foundations:55,02b_classification:101,08_assembly:39	\section{Constitutive response and ordinary equilibrium}\label{sec:response}\crumb{Constitutive response and ordinary equilibrium}
+sec:law	sections/02_foundations.tex	273	10.1	25	subsection.63		02_foundations:341	\subsection{The constitutive class}\label{sec:law}
+sec:channels	sections/02_foundations.tex	292	10.3	26	subsection.65		01_opening:102,02_foundations:105,04_families:317,05_frame:16	\subsection{Contributions to the elastic stress}\label{sec:channels}
+tab:channels	sections/02_foundations.tex	295	5	26	table.66		02_foundations:293,02_foundations:408,02a_fortyfour:49,02a_fortyfour:91,05_frame:20	\readmark{tab:channels}\begin{table}[tb]\recordfloat{tab:channels}\centering\tabletext
+sec:balance	sections/02_foundations.tex	317	10.4	27	subsection.67		04_families:317	\subsection{Traction and force balance}\label{sec:balance}
+pressure	sections/02_foundations.tex	324	10.1	27	equation.68	pressure	02_foundations:341,02_foundations:343	\begin{equation}\label{pressure}
+fig:columns	sections/02_foundations.tex	337	12	28	figure.69		02_foundations:335	\readmark{fig:columns}\begin{figure}[tb]\recordfloat{fig:columns}\centering\input{figures/columns}\caption{Three current layers and a thin piece cut from the stack. For clarity, the teal strokes illustrate only one of the two marks, whose inclinations may vary from layer to layer. The fixed normal to the planes is $m=e_3$; outward normals of the piece are $+m$ and $-m$ on its thickness faces. The divergence contains $\partial_1(Te_1)$, $\partial_2(Te_2)$, and $\partial_s(Tm)$, of which only the last need be nonzero. The normal force $T'_{33}m$ is balanced by the pressure gradient. The schematic traction arrows show the positive-$T_{33}$ case.}\label{fig:columns}\end{figure}
+sec:universal	sections/02_foundations.tex	339	11	28	section.70		01_opening:93,02b_classification:223,04_families:413,05_frame:48,08_assembly:63	\section{Universal equilibrium and constitutive tests}\label{sec:universal}\crumb{Universal equilibrium and constitutive tests}
+fig:experiments	sections/02_foundations.tex	346	13	28	figure.72		02_foundations:345	\readmark{fig:experiments}\begin{figure}[tb]\recordfloat{fig:experiments}\centering\input{figures/experiments}
+finite	sections/02_foundations.tex	350	11.1	29	theorem.74	finite	02_foundations:379,02a_fortyfour:147	\begin{proposition}[A fixed finite test]\label{finite}
+sec:shorttest	sections/02a_fortyfour.tex	2	11.5	31	subsection.77		01_opening:115	\subsection{An experiment with 44 laws}\label{sec:shorttest}
+fortyfour	sections/02a_fortyfour.tex	12	11.2	31	theorem.78		01_opening:44,02a_fortyfour:139,02b_classification:8,03_tests:5	\begin{theorem}[Forty-four laws]\label{fortyfour}
+tab:fortyfour	sections/02a_fortyfour.tex	16	6	31	table.79		01_opening:71,02a_fortyfour:13	\readmark{tab:fortyfour}\begin{table}[tb]\recordfloat{tab:fortyfour}\centering\tabletext
+sec:centres	sections/02a_fortyfour.tex	30	11.6	31	subsection.80		03_tests:5	\subsection{The direction of variation}\label{sec:centres}
+shortcubic	sections/02a_fortyfour.tex	36	11.1	31	equation.81		02a_fortyfour:91	\begin{equation}\label{shortcubic}
+semicircle	sections/02a_fortyfour.tex	41	11.3	32	theorem.82		02a_fortyfour:60,03_tests:45	\begin{lemma}[A semicircle of stresses]\label{semicircle}
+fivegrad	sections/02a_fortyfour.tex	56	11.4	32	theorem.83		02a_fortyfour:91,02a_fortyfour:110,02a_fortyfour:129,05_frame:85	\begin{lemma}[Five readings]\label{fivegrad}
+sec:turn	sections/02a_fortyfour.tex	74	11.7	32	subsection.84			\subsection{Reconstruction of the mixed strain column}\label{sec:turn}
+tipblock	sections/02a_fortyfour.tex	81	11.2	33	equation.85		02a_fortyfour:97,02a_fortyfour:106,02a_fortyfour:110,02a_fortyfour:129	\begin{equation}\label{tipblock}
+tip	sections/02a_fortyfour.tex	87	11.5	33	theorem.86		02a_fortyfour:110	\begin{lemma}[The direction of the mixed column]\label{tip}
+fig:tipcircle	sections/02a_fortyfour.tex	99	14	33	figure.87		02a_fortyfour:97	\readmark{fig:tipcircle}\begin{figure}[tb]\recordfloat{fig:tipcircle}\centering\input{figures/tipcircle}
+sec:squareforce	sections/02a_fortyfour.tex	109	11.8	34	subsection.88			\subsection{Force directions from the square tests}\label{sec:squareforce}
+shortsquare	sections/02a_fortyfour.tex	118	11.3	34	equation.89		02a_fortyfour:127,02a_fortyfour:136	\begin{equation}\label{shortsquare}
+normalforces	sections/02a_fortyfour.tex	123	11.6	34	theorem.90		02a_fortyfour:145,03_tests:86,05_frame:85	\begin{lemma}[Three plane forces]\label{normalforces}
+part:classification-overview	sections/02b_classification.tex	1	II	35	part.91		01_opening:63,01_opening:72,01_opening:80,02_foundations:174,02a_fortyfour:28	\clearpage\part{Classification at a glance}\label{part:classification-overview}
+sec:maps	sections/02b_classification.tex	7	12	35	section.92		01_opening:19,01_opening:63,01_opening:97,02_foundations:168,02b_classification:3,02b_classification:60,02b_classification:261,04_families:413,08_assembly:59,08_assembly:63	\section{The local classification for isotropic materials}\label{sec:maps}\crumb{The six prescribed maps}
+tab:families	sections/02b_classification.tex	16	7	35	table.93		01_opening:63,02b_classification:8	\readmark{tab:families}\begin{table}[tb]\recordfloat{tab:families}\centering\tabletext
+fig:case_atlas	sections/02b_classification.tex	29	15	36	figure.94		02b_classification:28	\readmark{fig:case_atlas}\begin{figure}[tb]\recordfloat{fig:case_atlas}\centering
+sec:nonrigid-atlas	sections/02b_classification.tex	40	13	36	section.95		02b_classification:5	\section{The local classification for nonrigid deformations of monoclinic materials}\label{sec:nonrigid-atlas}\crumb{Nonrigid placements and their markings}
+sec:layouts	sections/02b_classification.tex	41	13.1	36	subsection.96		01_opening:39,04_families:362,08_assembly:34	\subsection{Uniform pairs and three reference layouts}\label{sec:layouts}
+Rcase	sections/02b_classification.tex	46	13.1	37	equation.97	Rcase	02b_classification:74,02b_classification:226,02b_classification:246,02b_classification:277,04_families:40,04_families:70,04_families:288	&&\text{cylinder tangent},\label{Rcase}\\
+Qcase	sections/02b_classification.tex	48	13.2	37	equation.98	Qcase	02b_classification:74,02b_classification:227,02b_classification:246,02b_classification:277,04_families:288	&&\text{horizontal polar}.\label{Qcase}
+Pcase	sections/02b_classification.tex	51	13.3	37	equation.99	Pcase	02b_classification:74,02b_classification:225,02b_classification:246,02b_classification:277,04_families:305	\begin{equation}\label{Pcase}
+fig:freedom	sections/02b_classification.tex	56	16	37	figure.100		02b_classification:42	\readmark{fig:freedom}\begin{figure}[tb]\recordfloat{fig:freedom}\centering\input{figures/freedom}\caption{Reference layouts. The \inkword{firstline}{teal} and \inkword{secondline}{rust} lines keep their inclinations within each plane or unrolled shell. Compare the openings on different rows. In the polar drawing the two angles to the radius stay fixed at every point and height.}\label{fig:freedom}\end{figure}
+nonrigid	sections/02b_classification.tex	59	13.1	37	theorem.102		04_families:412,08_assembly:59	\begin{theorem}[Nonrigid placements]\label{nonrigid}
+tab:fixed	sections/02b_classification.tex	63	8	38	table.103		01_opening:63,02b_classification:60,02b_classification:62,02b_classification:168,04_families:408,04_families:413,04_families:421	\readmark{tab:fixed}\begin{table}[tb]\recordfloat{tab:fixed}\centering\small
+fig:uniform	sections/02b_classification.tex	92	17	39	figure.105		02b_classification:91,02b_classification:101	\readmark{fig:uniform}\begin{figure}[tb]\recordfloat{fig:uniform}\centering\input{figures/uniform}
+fig:atlas_F0	sections/02b_classification.tex	112	18	40	figure.106	fig:F0	02b_classification:80,02b_classification:101,04_families:303	\readmark{fig:atlas_F0}\plate{atlas_F0}{The affine map with stretches $1.25,0.8,1$ preserves the horizontal planes. Their two inclinations may change independently with height subject to obliquity. This illustrates P. A uniform pair can also occupy a nonprincipal plane.}
+fig:atlas_F0_shell	sections/02b_classification.tex	126	19	41	figure.107		02b_classification:116,04_families:371,04_families:373,04_families:386	\readmark{fig:atlas_F0_shell}\plate{atlas_F0_shell}{Family 0, shell profile $\mathrm R$. The simple axis is tangent. At $\lambda=1.22$ slopes scale by $\lambda^{-3}$. Each radius allows two inclinations.}
+fig:atlas_F0_polar	sections/02b_classification.tex	130	20	41	figure.108		02b_classification:128,04_families:371,04_families:383,04_families:386	\readmark{fig:atlas_F0_polar}\lowplate{atlas_F0_polar}{Family 0, polar layout $\mathrm Q$. The ring is at $R=1.3$, $\Theta=0.06$. The end views follow the \inkword{patchgold}{gold} ray $\Theta=0$ at that radius.}
+fig:atlas_F1	sections/02b_classification.tex	141	21	42	figure.110	fig:F1	02b_classification:139,02b_classification:159,04_families:12,08_assembly:67	\readmark{fig:atlas_F1}\lowplate{atlas_F1}{The ring follows a particle of a plane $X=\mathrm{const}$ into a cylindrical bend. Each line is parallel to itself across the reference plane. Both inclinations can depend on $X$ alone, independently of $Y,Z$. Arrows show $FN_i$ with their lengths retained. Below, unrolling the image shows how an axial component arises even from a horizontal step. Here $\alpha=\beta=1$, $d=2.1$, $\gamma=0.18$ with angular shift $0.15$.}
+fig:atlas_F2	sections/02b_classification.tex	153	22	43	figure.111	fig:F2	02b_classification:151,02b_classification:159,04_families:38	\readmark{fig:atlas_F2}\lowplate{atlas_F2}{A cylinder of fixed $R$ opens into a plane. Two helical markings have constant inclinations on each shell, with new choices as $R$ changes, independent of $\Theta,Z$. The arrows show the actual lengths after transport. In the lower panels the developed grid maps to straight lines with different slopes. Here $\alpha=\beta=1$, $\gamma=0.25$.}
+fig:atlas_F3	sections/02b_classification.tex	170	23	44	figure.113	fig:F3	02b_classification:164,04_families:59	\readmark{fig:atlas_F3}\lowplate{atlas_F3}{Both marks stay tangent to the shell. Their inclinations may vary with $R$ alone. The developed image of an axial step gains a circumferential component under torsion. Here $A=k=b=1$, $C_0=a=0$, and $\delta=0.52$.}
+fig:atlas_F4	sections/02b_classification.tex	180	24	45	figure.115	fig:F4	02_foundations:264,02b_classification:178,04_families:83	\readmark{fig:atlas_F4}\lowplate{atlas_F4}{Rejected trial at $R=1.3$ with $Q=I$, $C_0=1.25$. The lower arcs are perpendicular normal sections of a single sphere in each configuration. Their curvature product is positive. A parallel pair on a regular layer requires zero Gaussian curvature.}
+fig:atlas_F5	sections/02b_classification.tex	207	25	46	figure.117	fig:F5	02b_classification:193,04_families:105,04_families:292	\readmark{fig:atlas_F5}\lowplate{atlas_F5}{Horizontal polar pair. The marked particle above has $R=1.3$, $\Theta=0.06$. Below, the \inkword{patchgold}{gold} ray $\Theta=0$ becomes a logarithmic spiral. \inkword{faceblue}{Navy} follows its tangent below and the face normal above. Both inclinations are constant in each configuration, generally with different values. Here $A_r=1$, $M=1.16$, $E=1/M$, $K=0.85$, $R_*=1.3$.}
+fig:atlas_F5_zero	sections/02b_classification.tex	211	26	47	figure.118		02b_classification:80,02b_classification:209,04_families:292	\readmark{fig:atlas_F5_zero}\lowplate{atlas_F5_zero}{At $K=0$ the circumferential and axial directions form another admissible plane. On the developed grids the two steps scale by $1.16$ and $1/1.16$ for $M=1.16$, $A_r=1$. This nonaffine option requires $M^2\ne1$. For $M^2=1$ use $\F0$.}
+sec:rigid-atlas	sections/02b_classification.tex	221	14	48	section.119		02b_classification:5,02b_classification:37	\section{The local classification for rigid deformations of monoclinic materials}\label{sec:rigid-atlas}\crumb{Rigid placements and the complete atlas}
+tab:rigid	sections/02b_classification.tex	240	9	48	table.121		01_opening:63,02b_classification:223,02b_classification:250,08_assembly:53	\readmark{tab:rigid}\begin{table}[tb]\recordfloat{tab:rigid}\centering\tabletext\renewcommand{\arraystretch}{1.37}
+fig:rigid_atlas	sections/02b_classification.tex	252	27	49	figure.122		02b_classification:250,02b_classification:253,05_frame:307,08_assembly:22,08_assembly:69	\readmark{fig:rigid_atlas}\plate{rigid_atlas}{One rotation $Q_m$ acts on all three pairs of drawings. Translation is omitted. The ring identifies one corresponding point in each row. The \inkword{firstline}{teal} and \inkword{secondline}{rust} arrows represent the two oblique lines. Carry the normal, distance, and radius rulers with them. In Q compare the \inkword{patchgold}{gold} radial rays at two heights.}
+atlas	sections/02b_classification.tex	260	14.1	50	theorem.124	atlas	01_opening:72,08_assembly:58,L:70	\begin{theorem}[Complete local material atlas]\label{atlas}
+tab:atlas	sections/02b_classification.tex	263	10	50	table.125	tab:atlas	01_opening:63,02b_classification:74,02b_classification:261,02b_classification:279,08_assembly:56,08_assembly:59,08_assembly:69	\readmark{tab:atlas}\begin{table}[tb]\recordfloat{tab:atlas}\centering\small
+sec:routes	sections/02b_classification.tex	278	15	50	section.126		01_opening:80,02b_classification:5	\section{From the classification to its proof}\label{sec:routes}\crumb{The two proofs}
+part:II	sections/03_tests.tex	1	III	51	part.127	part:II,fig:systems	01_opening:73,02b_classification:218,02b_classification:279,08_assembly:3,09_guide:6,A:14,B:91,D:355,L:41	\clearpage\part{Material layouts supported by nonrigid deformations}\label{part:II}
+sec:additional	sections/03_tests.tex	2	16	51	section.128		04_families:40	\section{Additional constitutive tests for a prescribed placement}\label{sec:additional}\crumb{Additional constitutive tests}
+pencil	sections/03_tests.tex	8	16.1	51	equation.130	pencil	03_tests:11,03_tests:34,03_tests:37,03_tests:39	\begin{equation}\label{pencil}
+span	sections/03_tests.tex	15	16.1	51	theorem.131	span	03_tests:37,03_tests:41,03_tests:57,03_tests:115,03_tests:121	\begin{lemma}[Stress span at a particle]\label{span}
+variation	sections/03_tests.tex	33	16.2	52	theorem.132	variation	03_tests:86,03_tests:115,04_families:16,04_families:70,04_families:120,04_families:289,04_families:305,04_families:362	\begin{lemma}[Where can a reading vary?]\label{variation}
+fig:halfturn	sections/03_tests.tex	48	28	52	figure.133	fig:halfturn	03_tests:45,03_tests:51	\readmark{fig:halfturn}\begin{figure}[tb]\recordfloat{fig:halfturn}\centering\input{figures/halfturn}
+reconstruct	sections/03_tests.tex	73	16.2	53	equation.135	reconstruct	03_tests:93,04_families:126,04_families:305,04_families:346	\begin{equation}\label{reconstruct}
+common	sections/03_tests.tex	78	16.3	53	theorem.136	common	03_tests:123,04_families:130,05_frame:74,08_assembly:27	\begin{proposition}[The common frame problem]\label{common}
+regularlayer	sections/03_tests.tex	98	16.4	54	theorem.138		03_tests:127,04_families:16,04_families:87,04_families:126,04_families:344	\begin{proposition}[Regular layers]\label{regularlayer}Under universal equilibrium, wherever a reading has nonzero differential, the Gram pair is parallel on each layer, the normal trajectories are straight, and the layers are locally planes or coaxial circular cylinders.
+sec:off	sections/03_tests.tex	114	16.4	54	subsection.139		04_families:130	\subsection{Nonprincipal planes}\label{sec:off}
+fig:bending	sections/03_tests.tex	128	29	55	figure.140		03_tests:127	\readmark{fig:bending}\begin{figure}[tb]\recordfloat{fig:bending}\centering\input{figures/bending}\caption{The two principal sections at a point. A plane has two straight sections, a cylinder one, and a sphere none.}\label{fig:bending}\end{figure}
+sec:fam1	sections/04_families.tex	1	17	56	section.141		atlas_rows:9	\section{Family 1. Bending the block}\label{sec:fam1}\crumb{Nonrigid material layouts}
+sec:fam2	sections/04_families.tex	18	18	56	section.142		atlas_rows:10	\section{Family 2. Opening a sector}\label{sec:fam2}\crumb{Nonrigid material layouts}
+sec:fam3	sections/04_families.tex	48	19	57	section.143		atlas_rows:11	\section{Family 3. Cylindrical shear and torsion}\label{sec:fam3}\crumb{Nonrigid material layouts}
+sec:fam4	sections/04_families.tex	72	20	58	section.144		atlas_rows:12	\section{Family 4. Why a curved sheet can be too curved}\label{sec:fam4}\crumb{Nonrigid material layouts}
+sec:fam5	sections/04_families.tex	92	21	58	section.145		02b_classification:214,atlas_rows:13,atlas_rows:14	\section{Family 5. A cylinder with logarithmic shear}\label{sec:fam5}\crumb{Nonrigid material layouts}
+radius	sections/04_families.tex	112	21.1	59	equation.146	radius	04_families:120,04_families:128	\begin{equation}\label{radius}
+sec:turning-frame	sections/04_families.tex	119	21.1	59	subsection.147		L:66	\subsection{Which part of a turning strain frame can the marks follow?}\label{sec:turning-frame}
+simpleNormal	sections/04_families.tex	138	21.2	60	subsection.148			\subsection{The free angle when the simple axis is normal}\label{simpleNormal}
+tilt	sections/04_families.tex	153	21.3	61	subsection.149			\subsection{The free angle when the simple axis is tangent}\label{tilt}
+fig:tilt	sections/04_families.tex	159	30	61	figure.150		04_families:154	\readmark{fig:tilt}\begin{figure}[b]\recordfloat{fig:tilt}\centering\input{figures/tilt}
+twoforces	sections/04_families.tex	162	21.2	61	equation.151		04_families:197,04_families:200	\begin{equation}\label{twoforces}
+Qtilt	sections/04_families.tex	172	21.3	61	equation.152		04_families:178,04_families:205	\begin{equation}\label{Qtilt}
+tiltfinite	sections/04_families.tex	196	21.1	62	theorem.155		04_families:236,L:56,L:66	\begin{lemma}\label{tiltfinite}
+tab:fibre	sections/04_families.tex	217	21.1	63	proofdata.156		04_families:216,04_families:227	\readmark{tab:fibre}\begin{dataresult}{fibre}{Resultant degrees at $\rho_\psi=1/2$. Each coefficient gcd is a unit.}
+fig:rates	sections/04_families.tex	234	31	63	figure.157		04_families:233	\readmark{fig:rates}\begin{figure}[tb]\recordfloat{fig:rates}\centering\input{figures/rates}\caption{A fixed tilt permits only finitely many rate triples on the chosen interval. A continuous choice on one connected level patch stays at a single triple.}\label{fig:rates}\end{figure}
+fig:levels	sections/04_families.tex	247	32	64	figure.159		04_families:246	\readmark{fig:levels}\begin{figure}[tb]\recordfloat{fig:levels}\centering\input{figures/levels}\caption{Meridian views of candidate tilt levels. A common vertex gives cones, while fixed radii give cylinders. These are levels of the angle, with no assertion about material surfaces.}\label{fig:levels}\end{figure}
+fig:continuation	sections/04_families.tex	263	33	64	figure.160		04_families:262	\readmark{fig:continuation}\begin{figure}[tb]\recordfloat{fig:continuation}\centering\input{figures/continuation}\caption{The scalar equation continues along the entire real axis. Only the highlighted interval comes from the chosen physical patch.}\label{fig:continuation}\end{figure}
+fig:carried	sections/04_families.tex	291	34	66	figure.162		04_families:290	\readmark{fig:carried}\begin{figure}[tb]\recordfloat{fig:carried}\centering\input{figures/carried}\caption{The carried radius and the face normal agree at zero logarithmic shear. The circumferential component of the carried radius breaks this agreement for nonzero shear.}\label{fig:carried}\end{figure}
+sec:fam0	sections/04_families.tex	299	22	66	section.163		01_opening:108,01_opening:120,02_foundations:306,atlas_rows:3,atlas_rows:4,atlas_rows:5,atlas_rows:6,L:66	\section{Family 0. An affine stretch with fixed axes}\label{sec:fam0}\crumb{Nonrigid material layouts}
+fig:stretch	sections/04_families.tex	308	35	66	figure.164		04_families:307	\readmark{fig:stretch}\begin{figure}[tb]\recordfloat{fig:stretch}\centering\input{figures/stretch}
+fig:repeated	sections/04_families.tex	313	36	67	figure.165		01_opening:108,04_families:312	\readmark{fig:repeated}\begin{figure}[tb]\recordfloat{fig:repeated}\centering
+fixedaxis	sections/04_families.tex	324	22.1	67	theorem.167		04_families:342	\begin{lemma}\label{fixedaxis}
+fig:center	sections/04_families.tex	339	37	68	figure.168		04_families:338	\readmark{fig:center}\begin{figure}[tb]\recordfloat{fig:center}\centering\input{figures/center}\caption{For nonzero turning rate the signed step to the center has zero endpoint derivative in both horizontal directions. The axis through this point is fixed.}\label{fig:center}\end{figure}
+fig:inclination	sections/04_families.tex	365	38	69	figure.170		04_families:364	\readmark{fig:inclination}\begin{figure}[tb]\recordfloat{fig:inclination}\centering\input{figures/inclination}\caption{A fixed direction in a Cartesian frame and a fixed inclination in a polar frame give different markings. A polar center lies off the patch.}\label{fig:inclination}\end{figure}
+sec:pressure	sections/04_families.tex	388	23	70	section.172		02b_classification:62	\section{The converse and a material test}\label{sec:pressure}\crumb{Nonrigid material layouts}
+atlaspressure	sections/04_families.tex	390	23.1	70	subsection.173		02b_classification:74,02b_classification:101,02b_classification:277,04_families:2,04_families:46,04_families:70,04_families:294,08_assembly:61,08_assembly:61	\label{atlaspressure}
+part:III	sections/05_frame.tex	2	IV	72	part.176	part:III	01_opening:67,01_opening:74,02_foundations:405,02b_classification:257,02b_classification:277,02b_classification:279,04_families:89,07_algebra:41,07_algebra:75	\clearpage\part{Rigid placements: The Euclidean geometry problem}\label{part:III}
+sec:rigid-reduction	sections/05_frame.tex	6	24	72	section.177		01_opening:67,01_opening:85,08_assembly:53	\section{Reduction of rigid equilibrium to three Euclidean equations}\label{sec:rigid-reduction}
+fig:dyads	sections/05_frame.tex	33	39	73	figure.180		05_frame:32,05_frame:132	\readmark{fig:dyads}\begin{figure}[tb]\recordfloat{fig:dyads}\centering\input{figures/dyads}
+identity	sections/05_frame.tex	37	24.1	72	equation.181	identity	05_frame:48	\begin{equation}\label{identity}
+raw	sections/05_frame.tex	49	24.2	73	equation.182		05_frame:67	\begin{equation}\label{raw}
+rigid-gram-reduction	sections/05_frame.tex	76	24.1	74	theorem.185		05_frame:289,08_assembly:27,08_assembly:59,08_assembly:61	\begin{lemma}[Rigid frame reduction]\label{rigid-gram-reduction}
+sec:two-fields	sections/05_frame.tex	101	25	74	section.186			\section{Geometry of two vector fields}\label{sec:two-fields}\crumb{Geometry of two vector fields}
+fig:polar	sections/05_frame.tex	123	40	75	figure.189	fig:polar	05_frame:122,05_frame:134,05_frame:284	\readmark{fig:polar}\begin{figure}[tb]\recordfloat{fig:polar}\centering\input{figures/polar}
+fig:raw	sections/05_frame.tex	133	41	76	figure.190		05_frame:132	\readmark{fig:raw}\begin{figure}[tb]\recordfloat{fig:raw}\centering\input{figures/raw}
+fig:plane-marks	sections/05_frame.tex	144	42	76	figure.192		05_frame:143	\readmark{fig:plane-marks}\begin{figure}[tb]\recordfloat{fig:plane-marks}\centering\input{figures/plane-marks}
+sec:normal-plane	sections/05_frame.tex	147	26	76	section.193		01_opening:83	\section{Geometry of the plane field and its normal}\label{sec:normal-plane}\crumb{Twist, shear, and two curvatures}
+fig:twist_circuit	sections/05_frame.tex	158	43	77	figure.195	fig:twist	05_frame:157	\readmark{fig:twist_circuit}\begin{figure}[tb]\recordfloat{fig:twist_circuit}\centering\input{figures/twist_circuit}
+fig:planegrid	sections/05_frame.tex	162	44	77	figure.196		05_frame:161	\readmark{fig:planegrid}\plate{planegrid}{At left, changing the label translates a parabolic graph. At right the individual patches at $z=0$ follow $\dd z=x\,\dd y$. The normal arrows exist in both drawings. Only the left planes fit together into surfaces. Neither drawing prescribes a solution of the force equations.}
+fig:normal_measurements	sections/05_frame.tex	173	45	78	figure.198		05_frame:172	\readmark{fig:normal_measurements}\begin{figure}[tb]\recordfloat{fig:normal_measurements}\centering\input{figures/normal_measurements}
+fig:swirl	sections/05_frame.tex	187	46	78	figure.199		05_frame:186	\readmark{fig:swirl}\begin{figure}[tb]\recordfloat{fig:swirl}\centering\input{figures/swirl}
+fig:normal	sections/05_frame.tex	211	47	79	figure.202	fig:normal	05_frame:210,06_geometry:47	\readmark{fig:normal}\begin{figure}[tb]\recordfloat{fig:normal}\centering\input{figures/normal}
+forceparts	sections/05_frame.tex	214	27	79	section.203	forceparts	06_geometry:158,08_assembly:37,G:250	\section{Trace-free dyads and force components}\label{forceparts}\crumb{What the forces measure}
+fig:force-shadows	sections/05_frame.tex	235	48	80	figure.206		05_frame:234	\readmark{fig:force-shadows}\begin{figure}[tb]\recordfloat{fig:force-shadows}\centering\input{figures/force-shadows}
+tab:normal-key	sections/05_frame.tex	272	11	81	table.209		05_frame:271	\readmark{tab:normal-key}\begin{table}[tb]\recordfloat{tab:normal-key}\centering\tabletext
+frame	sections/05_frame.tex	288	28	82	section.210	frame	01_opening:67,01_opening:83,08_assembly:18,08_assembly:30	\section{The Euclidean frame theorem and roadmap}\label{frame}\crumb{The frame theorem and its proof}
+rigid	sections/05_frame.tex	291	28.1	82	theorem.211	rigid	07_algebra:7,07_algebra:53,08_assembly:9,08_assembly:18,08_assembly:30,08_assembly:59,A:6,L:70,preface:37	\begin{theorem}[Euclidean frame theorem]\label{rigid}
+fig:textures	sections/05_frame.tex	304	49	82	figure.212	fig:textures	05_frame:289,08_assembly:22	\readmark{fig:textures}\plate{textures}{The strokes show the orthonormal pair associated to the marks. P allows a new angle at each signed distance. In Q the inclinations from the local radius are fixed at every height. R permits a fresh angle on each coaxial cylinder. In R the shells have been separated for visibility. These local drawings prescribe directions only.}
+fig:decisions	sections/05_frame.tex	319	50	83	figure.215		05_frame:318,06_geometry:3,08_assembly:7	\readmark{fig:decisions}\begin{figure}[tb]\recordfloat{fig:decisions}\centering\input{figures/decisions}
+tab:rigid-routes	sections/05_frame.tex	325	12	84	table.216		05_frame:324	\readmark{tab:rigid-routes}\begin{table}[tb]\recordfloat{tab:rigid-routes}\centering\tabletext
+sec:two-spaces	sections/05_frame.tex	339	28.3	84	subsection.217			\subsection{Two spaces in Case 2.2}\label{sec:two-spaces}
+part:IV	sections/06_geometry.tex	2	V	86	part.218	part:IV	01_opening:75,01_opening:83,02b_classification:281,05_frame:346,05_frame:363,07_algebra:191,08_assembly:3,D:9	\part{Rigid placements: Geometric classification by case}\label{part:IV}
+sec:untwisted	sections/06_geometry.tex	9	29	86	section.219			\section{Case 1 --- Zero twist}\label{sec:untwisted}\crumb{Case 1 / A conditional classification}
+zero	sections/06_geometry.tex	10	29.1	86	theorem.220	zero	06_geometry:35,06_geometry:266,08_assembly:16	\begin{proposition}[Straightness on a material foliation]\label{zero}
+sec:conditional	sections/06_geometry.tex	13	29.1	86	subsection.221		06_geometry:122,06_geometry:209,06_geometry:226	\subsection{Conditional classification with straight normals}\label{sec:conditional}
+fig:offsets	sections/06_geometry.tex	30	51	87	figure.222		06_geometry:29	\readmark{fig:offsets}\begin{figure}[tb]\recordfloat{fig:offsets}\centering\input{figures/offsets}
+sec:umbilics	sections/06_geometry.tex	44	29.2	87	subsection.223			\subsection{Case 1.1 --- Zero shear}\label{sec:umbilics}\crumb{Case 1.1 / Umbilic leaves}
+fig:plane_trials	sections/06_geometry.tex	58	52	88	figure.224		06_geometry:57	\readmark{fig:plane_trials}\begin{figure}[tb]\recordfloat{fig:plane_trials}\centering\input{figures/plane_trials}
+sec:normalforces	sections/06_geometry.tex	63	29.3	88	subsection.225			\subsection{Case 1.2 --- Nonzero shear and purely normal forces}\label{sec:normalforces}\crumb{Case 1.2 / Purely normal forces}
+sec:grid	sections/06_geometry.tex	82	29.4	89	subsection.226			\subsection{Case 1.3 --- Nonzero shear and tangential forces}\label{sec:grid}\crumb{Case 1.3 / A pressure grid}
+sec:charts	sections/06_geometry.tex	89	29.4.1	89	subsubsection.227		06_geometry:209	\subsubsection{Drawing a grid on a material leaf}\label{sec:charts}
+fig:coordinates	sections/06_geometry.tex	96	53	90	figure.228	fig:coordinates	06_geometry:95	\readmark{fig:coordinates}\plate{coordinates}{Two equal coordinate increments at one point. On the left the shear $(\xi+0.45\eta,\eta)$ changes their angle. On the right the map $(e^\xi\cos\eta,e^\xi\sin\eta)$ takes the middle grid to an annular sector. The two coordinate vectors are perpendicular and both have length $e^\xi$. The arrows show the differential at the dot. A whole curved cell need not be a square.}
+fig:cylinder_charts	sections/06_geometry.tex	103	54	91	figure.229		06_geometry:102	\readmark{fig:cylinder_charts}\plate[.94]{cylinder_charts}{Two isothermal charts on one isothermic cylinder. Above, the same square of the development. Below, its image on the cylinder. The dark arrows at right retain the principal directions. Only the grid at left follows them. A projected angle on the page need not equal the angle on the surface.}
+fig:torus_charts	sections/06_geometry.tex	119	55	92	figure.230		06_geometry:118	\readmark{fig:torus_charts}\plate[.94]{torus_charts}{One isothermic torus patch. Above, the principal parameter rectangle and, on the right, the preimages of a square grid in $Z$. Below, the corresponding curves on the same surface. Both charts are isothermal. Follow the coloured curves through the dot and compare their tangents with the principal arrows. No equilibrium is assumed.}
+sec:flatgrid	sections/06_geometry.tex	121	29.4.2	91	subsubsection.231			\subsubsection{Compatibility and the meaning of flatness}\label{sec:flatgrid}
+eq:stack	sections/06_geometry.tex	133	29.1	91	equation.232			\begin{equation}\label{eq:stack}
+sec:gridwalk	sections/06_geometry.tex	144	29.4.3	92	subsubsection.233			\subsubsection{A derivative at a moving grid point}\label{sec:gridwalk}
+fig:drift	sections/06_geometry.tex	154	56	93	figure.234		06_geometry:153	\readmark{fig:drift}\begin{figure}[tb]\recordfloat{fig:drift}\centering\input{figures/drift}
+sec:pressuregrid	sections/06_geometry.tex	157	29.4.4	93	subsubsection.235			\subsubsection{Pressure coordinates and the induced metric}\label{sec:pressuregrid}
+leaf	sections/06_geometry.tex	175	29.2	93	equation.236	leaf	06_geometry:196	\begin{equation}\label{leaf}
+sec:profiles	sections/06_geometry.tex	184	29.4.5	94	subsubsection.237			\subsubsection{Harmonic phase and stationary pressure profiles}\label{sec:profiles}
+fig:directions	sections/06_geometry.tex	207	57	95	figure.238	fig:directions	06_geometry:206	\readmark{fig:directions}\plate[.93]{directions}{The auxiliary $(\xi,\eta)$ plane. On the right the arrows point away from the fixed pressure centre $z_c$. Reverse every arrow for $\sigma=-1$. These lines describe the pressure phase. Neither drawing prescribes the shape of a leaf in the body.}
+sec:spacing	sections/06_geometry.tex	218	29.4.6	96	subsubsection.239			\subsubsection{Spacing, drift, and Euclidean compatibility}\label{sec:spacing}
+gridtest	sections/06_geometry.tex	232	29.3	96	equation.240	gridtest	06_geometry:242	\begin{equation}\label{gridtest}
+sec:pressureparallel	sections/06_geometry.tex	239	29.4.7	96	subsubsection.241		L:67	\subsubsection{Case 1.3.1 --- Parallel pressure directions}\label{sec:pressureparallel}
+sec:pressureradial	sections/06_geometry.tex	248	29.4.8	97	subsubsection.242		L:67	\subsubsection{Case 1.3.2 --- Radial pressure directions}\label{sec:pressureradial}
+sec:case1return	sections/06_geometry.tex	265	29.4.9	97	subsubsection.243			\subsubsection{Return to Case 1}\label{sec:case1return}
+sec:twisted	sections/06_geometry.tex	270	30	97	section.244			\section{Case 2 --- Nonzero twist}\label{sec:twisted}\crumb{Case 2 / No material foliation}
+sec:sim	sections/06_geometry.tex	273	30.1	97	subsection.245		06_geometry:246	\subsection{Infinitesimal similarities and frame symmetry}\label{sec:sim}
+eq:carry	sections/06_geometry.tex	282	30.1	97	equation.246		06_geometry:340,06_geometry:343,06_geometry:364,07_algebra:53,07_algebra:72,08_assembly:14	\begin{equation}\label{eq:carry}
+fig:orbits	sections/06_geometry.tex	292	58	98	figure.247	fig:orbits	06_geometry:291	\readmark{fig:orbits}\begin{figure}[tb]\recordfloat{fig:orbits}\centering\input{figures/orbits}
+sec:screw	sections/06_geometry.tex	295	30.2	98	subsection.248			\subsection{Case 2.1 --- Twist without shear}\label{sec:screw}\crumb{Case 2.1 / A screw direction}
+fig:helix	sections/06_geometry.tex	311	59	99	figure.249		06_geometry:310	\readmark{fig:helix}\begin{figure}[tb]\recordfloat{fig:helix}\centering
+sec:twoMotions	sections/06_geometry.tex	332	30.3	99	subsection.250			\subsection{Case 2.2 --- Twist with shear}\label{sec:twoMotions}\crumb{Case 2.2 / Two similarities}
+pair	sections/06_geometry.tex	335	30.1	100	theorem.251	pair	05_frame:346,06_geometry:366,06_geometry:368,07_algebra:3,07_algebra:80,07_algebra:422,08_assembly:14,G:6,G:304	\begin{proposition}[Geometric obstruction to two similarities]\label{pair}
+part:V	sections/07_algebra.tex	2	VI	102	part.252		01_opening:50,01_opening:76,01_opening:83,02b_classification:281,05_frame:320,05_frame:333,05_frame:352,05_frame:354,05_frame:363,06_geometry:5,06_geometry:368,08_assembly:3,H:19,I:1812,index:8	\clearpage\part{Rigid placements: Algebraic rigidity}\label{part:V}
+sec:records	sections/07_algebra.tex	6	31	102	section.253		07_algebra:187	\section{Case 2.2: Frame measurements and transport}\label{sec:records}\crumb{Case 2.2 / Measurement and transport}
+fig:state	sections/07_algebra.tex	42	60	103	figure.256	fig:frame,fig:state	07_algebra:41	\readmark{fig:state}\begin{figure}[tb]\recordfloat{fig:state}\centering\input{figures/state}
+matrix	sections/07_algebra.tex	46	31.1	104	equation.257	matrix	07_algebra:89	\begin{equation}\label{matrix}
+motion	sections/07_algebra.tex	52	31.1	104	theorem.258	motion	07_algebra:57,08_assembly:14,F:103,G:6,G:304	\begin{theorem}[From a dimension bound to motion]\label{motion}
+fig:transport	sections/07_algebra.tex	77	61	105	figure.260		07_algebra:75	\readmark{fig:transport}\begin{figure}[tb]\recordfloat{fig:transport}\centering\input{figures/transport}\caption{On the left, two paths and the bracket correction are schematic. We compare coefficients in the kernel at the same endpoint. On the right, the plan view gives an example of a spatial velocity with axial rotation and positive dilation. The projection to $Y$ retains independence.}\label{fig:transport}\end{figure}
+fig:rank-chain	sections/07_algebra.tex	81	62	105	figure.261		07_algebra:80,07_algebra:182,08_assembly:12	\readmark{fig:rank-chain}\begin{figure}[tb]\recordfloat{fig:rank-chain}\centering\input{figures/rank-chain}\caption{Implications for one hypothetical twisting frame with shear. The upper row goes from measurements to their complex dimension bound and back to real rank. The lower row returns to the coefficients of a relation and ultimately to Euclidean space.}\label{fig:rank-chain}\end{figure}
+sec:projective	sections/07_algebra.tex	86	32	106	section.262		07_algebra:422,08_assembly:12,index:8	\section{Algebraic closure and its projectivization}\label{sec:projective}\crumb{The actual augmented records}
+dimension	sections/07_algebra.tex	92	32.1	106	theorem.263	dimension	05_frame:357,07_algebra:420,08_assembly:12,F:6,F:7,K:393,L:68,index:20	\begin{theorem}[Dimension of the actual augmented records]\label{dimension}
+fig:closure	sections/07_algebra.tex	102	63	107	figure.265			\readmark{fig:closure}\begin{figure}[tb]\recordfloat{fig:closure}\centering\input{figures/closure}
+fig:cone	sections/07_algebra.tex	136	64	108	figure.267	fig:cone	07_algebra:135	\readmark{fig:cone}\plate{cone}{An exact real section of the ambient weighted action. The three readings vary along a curved orbit. The section $A=1$ picks one representative. The projected points on the right stand for different pairs of ratios. No orbit drawn here is asserted to lie in $V$.}
+fig:weights	sections/07_algebra.tex	139	65	108	figure.268		07_algebra:138	\readmark{fig:weights}\plate{weights}{The residual action on two projected coordinates of the marked shear slice. The paths $t=cA^2$ are exact real sections of the ambient action. The two signs of a square root arise if we use $t=1$ instead. Dots distinguish projected orbits. Membership of those paths in the selected component is not asserted.}
+fig:proof-architectures	sections/07_algebra.tex	147	66	109	figure.269		05_frame:365,07_algebra:145,concluding-remarks:11	\readmark{fig:proof-architectures}\begin{figure}[tb]\recordfloat{fig:proof-architectures}\centering
+fig:weighted_contact	sections/07_algebra.tex	171	67	111	figure.272			\readmark{fig:weighted_contact}\begin{figure}[tb]\recordfloat{fig:weighted_contact}\centering\input{figures/weighted_contact}
+sec:stationary	sections/07_algebra.tex	186	33	111	section.273			\section{Stationary orbits and boundary incidence}\label{sec:stationary}\crumb{Stationary orbits / Boundary incidence}
+fig:poleflow	sections/07_algebra.tex	202	68	112	figure.275		07_algebra:201	\readmark{fig:poleflow}\plate{poleflow}{Fields on the candidate polar image in the marked chart. Each line at left represents translation in $q_8$. At right the speed is plotted on the real section $Z_0=2$. Arrows on the axis give its sign. This is a necessary comparison on a hypothetical pole.}
+fig:heisenberg	sections/07_algebra.tex	218	69	114	figure.278		07_algebra:217	\readmark{fig:heisenberg}\begin{figure}[tb]\recordfloat{fig:heisenberg}\centering\input{figures/heisenberg}\caption{One complex orbit. The real and imaginary parts of $b$ are drawn separately. The bracket of two component vectors lies on the central line $\mathbb C b$. The phase curve in the middle is a real section of a complex change of representative.}\label{fig:heisenberg}\end{figure}
+fig:ordinary-cut	sections/07_algebra.tex	232	70	114	figure.279		07_algebra:227,H:707	\readmark{fig:ordinary-cut}\begin{figure}[tb]\recordfloat{fig:ordinary-cut}\centering\input{figures/ordinary-cut}\caption{The two values of $l$ belong to one complex orbit. The middle drawing is a schematic cut at $X_0$ after removing the two orbit directions. At right the bars give the exact successive dimensions after the cut in the special fibre of Table~\ref{tab:calcH759}.}\label{fig:ordinary-cut}\end{figure}
+sec:connections	sections/07_algebra.tex	241	34	115	section.280		07_algebra:346	\section{Stationary configurations and connecting curves}\label{sec:connections}\crumb{Boundary configurations / Connecting curves}
+fig:contact	sections/07_algebra.tex	245	71	115	figure.282	fig:contact	07_algebra:242,07_algebra:244	\readmark{fig:contact}\begin{figure}[tb]\recordfloat{fig:contact}\centering\input{figures/contact}
+fig:gallery	sections/07_algebra.tex	259	72	116	figure.284		07_algebra:258,H:786,H:812	\readmark{fig:gallery}\begin{figure}[tb]\recordfloat{fig:gallery}\centering\input{figures/gallery}\caption{Five signed entries project two different records to one row of numbers. The extra pair from \appFull{H} distinguishes them. Only the three indicated spins survive the first test. Crosses denote exclusions on the hypothetical large component. The arrow represents a forced incidence. It does not specify a single orbit between the records.}\label{fig:gallery}\end{figure}
+fig:transfer	sections/07_algebra.tex	262	73	116	figure.285	fig:transfer	07_algebra:261,I:665	\readmark{fig:transfer}\begin{figure}[tb]\recordfloat{fig:transfer}\centering\input{roadmaps/incidence}
+fig:ratios	sections/07_algebra.tex	274	74	117	figure.287		07_algebra:273,I:782	\readmark{fig:ratios}\plate{ratios}{Solid and dashed lines on the left are the two zero-velocity sets of \eqref{e:J4}. The gold tangent of slope $2/5$ comes from linearization. Dark arcs are numerical forward paths from the dots. On the different section $c=a=1$, $r=0$ the three positions are exact. The left chart misses $d=0$.}
+fig:record	sections/07_algebra.tex	285	75	118	figure.289		07_algebra:322,I:1708	\readmark{fig:record}\lowplate{record}{The real section of $w=-2y^2$ and the conditional comparison $w=6y+4$ meet at $y=-1,-2$. Intersection alone selects no lift. At right the model $y-Y=u^2$ doubles the rate read downstairs. One must retain the parameter $u$ on each branch.}
+fig:branches	sections/07_algebra.tex	306	76	119	figure.291		07_algebra:305	\readmark{fig:branches}\begin{figure}[tb]\recordfloat{fig:branches}\centering\input{figures/branches}\caption{Schematic accounting in \appFull{I}. Each edge denotes one branch with the same weight in both totals after replacement. Several places can lie over one mark. The incidence pattern and counts are illustrative.}\label{fig:branches}\end{figure}
+sec:contracting	sections/07_algebra.tex	309	35	119	section.292			\section{Dimension at the contracting contact}\label{sec:contracting}\crumb{Contracting contact / Two dimension bounds}
+fig:two_cones	sections/07_algebra.tex	315	77	120	figure.294		07_algebra:312	\readmark{fig:two_cones}\plate{two_cones}{Exact real views of one model and two leading equations. The middle construction retains each base point. On the right the base coordinate scales too. The highlighted ruling in the middle is over a fixed value of $y$.}
+fig:pressurecut	sections/07_algebra.tex	325	78	121	figure.296		07_algebra:324	\readmark{fig:pressurecut}\plate{pressurecut}{Schematic incidence spaces at the contracting lift. Left, retain the points of the lifted equilibrium curve while taking transverse order. Right, take the zero set of $P$ on the entire positive cone. The edges drawn for that divisor do not specify its components.}
+fig:returnfan	sections/07_algebra.tex	334	79	122	figure.298		07_algebra:333,J:1487	\readmark{fig:returnfan}\plate{returnfan}{Left, exact signed slots over the conditional line $w=6Y+4$ for several values of $Y$. All paths have the same tangent at $B$. Right, the ratios retain their distinct values. The example illustrates how a curve of directions can occur. It does not identify the actual curve $\Gamma$ with that line.}
+fig:proportional	sections/07_algebra.tex	343	80	122	figure.300		J:1487	\readmark{fig:proportional}\plate{proportional}{Left, one generic tangent direction in the section $P=1$, with $W_*=P^{-3}W$ on weight-zero functions. Right, the elementary model $f=c\xi^2$ with sample ratios $c$. The constants and shapes in the model are illustrative.}
+sec:nilpotent	sections/07_algebra.tex	348	36	123	section.301			\section{Dimension at the nilpotent contact}\label{sec:nilpotent}\crumb{Nilpotent contact / A weighted deformation}
+tab:weightintro	sections/07_algebra.tex	351	36.1	123	proofdata.303		07_algebra:350	\readmark{tab:weightintro}\begin{dataresult}{weightintro}{Weights assigned to the local coordinates at the nilpotent lift.}
+fig:leading	sections/07_algebra.tex	374	81	124	figure.304		07_algebra:369,07_algebra:395,K:228	\readmark{fig:leading}\plate{leading}{Real sections in rescaled coordinates. The horizontal projection of $\mathcal T$ hides $h$. At right the finite curves use $m=\epsilon M$, with $b,x$ divided by $\epsilon,\epsilon^2$, respectively. The limiting parabola is tangent to $x=0$. These are comparisons in measurement space.}
+fig:riclines	sections/07_algebra.tex	384	82	125	figure.306		07_algebra:383,K:270	\readmark{fig:riclines}\plate{riclines}{Left, the exact velocity signs at $z=1,0$ and the stationary parabola. Right, the remaining space with coordinates $(b,y,w)$ and $h=-3b^2$. The upright lines stand for full affine lines with base $(y,w)$ fixed. Their number in the drawing is illustrative.}
+fig:infty	sections/07_algebra.tex	391	83	125	figure.308		07_algebra:392,K:270	\readmark{fig:infty}\plate{infty}{One complete normalized curve over the projective $b$-line. The arrows in each sample fibre illustrate the need to test every place. Integrality removes finite poles of $W_x,W_u,W_p$. The order estimate makes them vanish over infinity. Neither degree nor genus is specified.}
+fig:interpolate	sections/07_algebra.tex	410	84	127	figure.310		K:330	\readmark{fig:interpolate}\plate{interpolate}{The exact trace at finite scale and the limiting trace share the tangent of $x=0$. The seven differences from the interpolant and $f_*$ describe all three stationary families. The last panel records the incompatible orders at a departure.}
+part:VI	sections/08_assembly.tex	1	VII	128	part.311		01_opening:48,01_opening:77,02_foundations:405,02b_classification:277,02b_classification:281	\clearpage\part{Assembly of the nonrigid and rigid classifications}\label{part:VI}
+sec:restore	sections/08_assembly.tex	5	37	128	section.312		01_opening:85,02b_classification:246,02b_classification:267,02b_classification:268,02b_classification:269,02b_classification:277,05_frame:99,05_frame:335	\section{Returning to the physical body}\label{sec:restore}\crumb{Classification and converse}
+sec:frame-completion	sections/08_assembly.tex	6	37.1	128	subsection.313			\subsection{Completion of the Euclidean frame theorem}\label{sec:frame-completion}
+sec:opening-restored	sections/08_assembly.tex	21	37.2	129	subsection.314		08_assembly:59	\subsection{Restoration of the material angle}\label{sec:opening-restored}
+sec:material-completion	sections/08_assembly.tex	55	37.3	130	subsection.315			\subsection{Completion of the material atlas}\label{sec:material-completion}
+part:VII	sections/09_guide.tex	3	VIII	131	part.316	part:V	01_opening:78,02b_classification:281,08_assembly:72	\clearpage\part{Detailed proofs for rigid placements and verification}\label{part:VII}
+guide:proof	sections/09_guide.tex	5	VIII	131	section*.317	guide:proof	01_opening:78	\phantomsection\label{guide:proof}
+guide:case1	sections/09_guide.tex	15	VIII	132	section*.318			\clearpage\proofmodule{Case 1 --- Zero twist}{guide:case1}\crumb{Case 1 --- Zero twist}

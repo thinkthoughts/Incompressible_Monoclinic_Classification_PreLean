@@ -1,0 +1,2 @@
+107 local Markdown links, 13 PDF landmarks and both license entries checked.
+55 calculation entries agree with 31 top-level commands in 24 groups.

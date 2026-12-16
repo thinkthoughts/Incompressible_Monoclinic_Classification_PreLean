@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,text=navy,draw=navy]
+\draw[navy!25] (7.58,.1)--(7.58,3.99);
+\node[anchor=west,font=\bfseries] at (0,3.81){Quotient dimension by order};
+\node[anchor=west,font=\bfseries] at (7.89,3.81){Horizontal rows at zero twist};
+\draw[->](.27,.71)--(7.08,.71);
+\foreach \j/\m/\n in {0/1/1,1/7/6,2/21/14,3/36/15,4/47/11,5/36/1,6/31/0}{
+\fill[teal] (.62+.91*\j,.71)rectangle(.88+.91*\j,.71+.046*\m);
+\draw[clay,thick](.94+.91*\j,.71)rectangle(1.2+.91*\j,.71+.046*\n);
+\node at (.91+.91*\j,.39){$\j$};}
+\node[clay] at(6.58,1.04){$0$};
+\node[teal] at (1.7,3.22){before the cut};
+\node[clay] at(5.35,3.22){after $\ell=0$};
+\begin{scope}[xshift=7.9cm]
+\draw[->,navy!50](.5,1.88)--(6.72,1.88)node[right]{$b$};
+\draw[->,navy!50](1,.44)--(1,3.33)node[right]{$G$};
+\foreach \x/\lab in {2/1,6/5}{
+ \draw[navy!75](\x,1.97)--(\x,1.77)node[below,inner sep=1pt]{$\lab$};}
+\foreach \y/\lab in {.82/-2,2.94/2}{
+ \draw[navy!75](1.10,\y)--(.88,\y)node[left,inner sep=1.5pt]{$\lab$};}
+\foreach \x/\y in {1/1.88,1/2.94,2/2.94,2/1.88,6/.82}\fill[teal](\x,\y)circle(2.3pt);
+\node[below left,inner sep=2.8pt]at(.98,1.86){$0$};\node[above right]at(1,1.88){$A$};\node[above right]at(2,1.88){$D_0$};
+\node[right]at(2.04,2.94){$B$};\node[right]at(6.04,.82){$D_{-2}$};
+\node[above left,inner sep=1.4pt]at(.94,3.12){$C_0,C_4$};
+\end{scope}
+\end{tikzpicture}

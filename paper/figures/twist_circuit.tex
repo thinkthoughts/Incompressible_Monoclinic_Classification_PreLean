@@ -1,0 +1,17 @@
+% Exact lifted-coordinate example: dz=c x dy. Projected screen coordinates only.
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small]
+\foreach \k/\title in {0/Surface-tangent planes,1/Twisting planes}{
+\begin{scope}[shift={({7.8*\k},0)},x={(1.15cm,-.24cm)},y={(.78cm,.48cm)},z={(0cm,1cm)}]
+\fill[wash] (-.5,-.5,0)--(2.5,-.5,0)--(2.5,2.5,0)--(-.5,2.5,0)--cycle;
+\foreach \a in {0,.5,1,1.5,2}{\draw[teal!30] (\a,0,0)--(\a,2,0);\draw[teal!30] (0,\a,0)--(2,\a,0);}
+\ifnum\k=0
+\draw[clay,thick,->] (0,0,0)--(2,0,0);\draw[clay,thick,->] (2,0,0)--(2,2,0);\draw[clay,thick,->] (2,2,0)--(0,2,0);\draw[clay,thick,->] (0,2,0)--(0,0,0);
+\else
+\draw[clay,thick,->] (0,0,0)--(2,0,0);\draw[clay,thick,->] (2,0,0)--(2,2,1.25);\draw[clay,thick,->] (2,2,1.25)--(0,2,1.25);\draw[clay,thick,->] (0,2,1.25)--(0,0,1.25);
+\draw[navy,dashed,<->] (0,0,0)--(0,0,1.25) node[midway,left] {$cab$};
+\fi
+\fill[navy] (0,0,0) circle (1.8pt);
+\node[font=\bfseries,text=navy] at (1,1,2.58) {\title};
+\node[text=navy] at (1,1,-1.11) {\ifnum\k=0$\dd z=0$\else$\dd z=cx\,\dd y$\fi};
+\end{scope}}
+\end{tikzpicture}

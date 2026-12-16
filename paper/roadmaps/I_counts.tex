@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (xr0c0) at (0.0,0);
+\node[road box,anchor=north,text width=14.36cm] (r0c0) at (xr0c0) {Mark the equilibrium parameter on the same normalized component.};
+\node[fit=(r0c0),inner sep=0pt] (f0) {};
+\coordinate (xr1c0) at (0.0,0);
+\node[road box,anchor=north,text width=14.36cm] (r1c0) at ([yshift=-10.3pt]f0.south -| xr1c0) {Distinguish the branches above a recorded point. Keep the orders of their local parameters.};
+\node[fit=(r1c0),inner sep=0pt] (f1) {};
+\draw[road arrow] (r0c0.south) -- (r0c0.south |- r1c0.north);
+\coordinate (xr2c0) at (0.0,0);
+\node[road box,anchor=north,text width=14.36cm] (r2c0) at ([yshift=-10.3pt]f1.south -| xr2c0) {Compare both ends of a complete curve with the signed multiplicities.};
+\node[fit=(r2c0),inner sep=0pt] (f2) {};
+\draw[road arrow] (r1c0.south) -- (r1c0.south |- r2c0.north);
+\coordinate (xr3c0) at (-3.75,0);
+\node[road return,anchor=north,text width=6.86cm] (r3c0) at ([yshift=-10.3pt]f2.south -| xr3c0) {Positive contracting lift at $A_0(-2)$\\\appFull{J}};
+\coordinate (xr3c1) at (3.75,0);
+\node[road return,anchor=north,text width=6.86cm] (r3c1) at ([yshift=-10.3pt]f2.south -| xr3c1) {Full nilpotent lift at $A_0(0)$\\\appFull{K}};
+\node[fit=(r3c0)(r3c1),inner sep=0pt] (f3) {};
+\draw[road arrow] (r3c0.north |- r2c0.south) -- (r3c0.north);
+\draw[road arrow] (r3c1.north |- r2c0.south) -- (r3c1.north);\end{tikzpicture}

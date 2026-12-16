@@ -1,0 +1,30 @@
+% Native TikZ guide. The detailed mathematical implications are in the text.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\coordinate (c00) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r0c0) at (c00) {{\bfseries Case 2.2: Twist with shear}\\[-.5pt]Suppose one irreducible component of the augmented closure has full dimension at least four.\\[-.5pt]After removing scale and phase the sliced dimension is at least two.};
+\node[fit=(r0c0),inner sep=0pt] (floor0) {};
+\coordinate (c10) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r1c0) at ([yshift=-13pt]floor0.south -| c10) {{\bfseries \appFull{H}: Stationary orbits and boundary incidence}\\[-.5pt]Extend all motions on the normalization over nonzero marked shear.\\[-.5pt]Force a stationary orbit at zero twist.};
+\node[fit=(r1c0),inner sep=0pt] (floor1) {};
+\draw[road arrow] (r1c0.north |- r0c0.south) -- (r1c0.north);
+\coordinate (c20) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r2c0) at ([yshift=-13pt]floor1.south -| c20) {{\bfseries \appFull{I}: Stationary configurations and connecting curves}\\[-.5pt]On the same component, exclude intermediate contacts and force one of two remaining lifts.};
+\node[fit=(r2c0),inner sep=0pt] (floor2) {};
+\draw[road arrow] (r2c0.north |- r1c0.south) -- (r2c0.north);
+\coordinate (c30) at (-3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r3c0) at ([yshift=-13pt]floor2.south -| c30) {{\bfseries \appFull{J}: Contracting contact}\\[-.5pt]Positive lift; sliced dimension at most one.};
+\coordinate (c31) at (3.750,0);
+\node[road branch,anchor=north,text width=6.885cm] (r3c1) at ([yshift=-13pt]floor2.south -| c31) {{\bfseries \appFull{K}: Nilpotent contact}\\[-.5pt]Full lift; sliced dimension at most one.};
+\node[fit=(r3c0)(r3c1),inner sep=0pt] (floor3) {};
+\draw[road arrow] (r3c0.north |- r2c0.south) -- (r3c0.north);
+\draw[road arrow] (r3c1.north |- r2c0.south) -- (r3c1.north);
+\coordinate (c40) at (0.000,0);
+\node[road box,anchor=north,text width=14.550cm] (r4c0) at ([yshift=-13pt]floor3.south -| c40) {{\bfseries Contradiction to excessive dimension}\\[-.5pt]Both possible contacts exclude sliced dimension at least two. Restore two group directions. The full dimension is at most three.};
+\node[fit=(r4c0),inner sep=0pt] (floor4) {};
+\draw[road arrow] (r3c0.south) -- (r3c0.south |- r4c0.north);
+\draw[road arrow] (r3c1.south) -- (r3c1.south |- r4c0.north);
+\coordinate (c50) at (0.000,0);
+\node[road return,anchor=north,text width=14.550cm] (r5c0) at ([yshift=-13pt]floor4.south -| c50) {{\bfseries Return to \appFull{F}}\\[-.5pt]Use the rank bound on the actual real patch.};
+\node[fit=(r5c0),inner sep=0pt] (floor5) {};
+\draw[road arrow] (r5c0.north |- r4c0.south) -- (r5c0.north);
+\end{tikzpicture}

@@ -1,0 +1,103 @@
+\clearpage
+\paperappendix{Case 2.2 --- Twist with shear: Frame compatibility and transport to two similarities}\label{app:F}\crumb{Appendix F / Case 2.2 / Transport to two similarities}
+\smallmap{F}{The first nine entries determine the brackets. Keep the other fourteen throughout transport so that derivatives can be recovered from the state.}
+The infinitesimal rotations at one particle do not specify all their rates of change. How much more should we record so that an instruction to take a step has a unique meaning?
+
+\proofentry{The dimension to be bounded in Theorem~\ref{dimension} is dictated by this argument.}{An actual frame with $\tau K\ne0$ and augmented state of differential rank at most three.}{Two infinitesimal similarities preserve the normal and have independent values at a point.}{The Euclidean argument uses two motions of the same layout.}{The state $S$ contains nine components of the infinitesimal rotations $X$, nine derivative readings $q$, and five further readings $r_0,\ldots,r_4$. Compatibility determines $r_5$. The generator $P$ gives a constant rotation in the material plane.}
+\dependencies{Frame commutators, local parallel transport, and the rank bound from Theorem~\ref{dimension}.}
+
+
+\begingroup
+
+\subsection{The frame equations}\label{s:F4}
+Let $(e_1,e_2,e_3)=(u,v,n)$. Define $\nabla_{e_i}e_j=X_i\times e_j$ in frame components. Number the entries $x_0,\ldots,x_8$ in row order. The three forces in the order $u^2,v^2,u\otimes v+v\otimes u$ are
+\[
+ (x_5-x_7,x_2,-x_1),\quad (-x_5,x_6-x_2,x_3),\quad
+ (x_6-2x_2,2x_5-x_7,x_0-x_4).
+\]
+Call them $f$. Put $c_{ij}=X_i\times e_j-X_j\times e_i$ in frame components. The Euclidean and force equations are
+\[
+\begin{split}
+ e_i X_j-e_j X_i+X_i\times X_j-X^\top c_{ij}&=0,\\
+ e_i f_j-e_j f_i-f\cdot c_{ij}&=0 \qquad (i<j).
+\end{split}                                                        \tag{F.1}\label{e:E2}
+\]
+Rows in vector equations are identified with columns. At fixed $X$ these eighteen affine equations on $e_i X$ have rank eighteen. Their homogeneous kernel, in direction rows and row-major slots, is the table
+\[
+\setlength{\arraycolsep}{3pt}
+ W=\begin{pmatrix}
+ -3c+G&-f+H&a-e&-f&-c&(b_1+d_1)/4&-e&b_1&c\\
+ -f&-c&(b_1+d_1)/4&-c+G&-3f+H&a&d_1&e&f\\
+ -e&b_1&c&d_1&e&f&G&H&k
+ \end{pmatrix}.                                                  \tag{F.2}\label{e:E3}
+\]
+The nine parameters here are independent scalars. These are differences of possible derivative tables, so no physical pressure variable appears in \eqref{e:E3}.
+
+\subsection{Reconstruction of the derivative state}\label{s:F10}
+In this paragraph numerical subscripts on $x,q,r$ start at zero. Write $n a$ for differentiation in direction $n$ and take
+\[
+\begin{aligned}
+  q&=(v x_5,n x_1,n x_2,n x_3,n x_4,n x_5,n x_6,n x_7,n x_8),\\
+  r&=(n q_0,n q_3,n q_4,n q_6,n q_7,n q_8),\\
+  S&=(x_0,\ldots,x_8,q_0,\ldots,q_8,r_0,\ldots,r_4).
+\end{aligned}
+\]
+The weights of the three blocks are $1,2,3$.
+
+Solve \eqref{e:E2} for $e_i X=A_i(x)+B_i q$, where $B_i$ are the rows of \eqref{e:E3} interpreted as linear maps. Commute on $x$ and solve for $e_i q$. The constant coefficient matrix is the map $(M_i)\mapsto (B_jM_i-B_iM_j)_{i<j}$ of rank $21$. This gives $e_i q=F_i(x,q)+R_i r$ with the six displayed entries of $r$. Retain any unused equations as constraints. Commuting on $q$ gives the same construction with $R$ in place of $B$, of rank $17$ with only $n r_5$ free. In particular all changes of $r_0,\ldots,r_4$ are now prescribed given $r_5$.
+
+\sub{The variable pivot}
+At each solve use the lexicographically first independent rows with the displayed free entries fixed. In the unsolved residual of the $(1,2)$ commutator on $q_8$, evaluated as left side minus bracket direction, the coefficient of $r_5$ is
+\[
+                              -x_0-x_4=\tau .
+\]
+Indeed before the last row reduction the coefficients of $r$ are
+$F_{j,q}R_i-F_{i,q}R_j-c_{ij}^k R_k$. The finite check constructs these matrices from \eqref{e:E2}. Weight four prevents any quadratic dependence on $r$. Solving this residual yields $e_i S=D_i(S)$ rational, with only powers of $\tau$ required as variable denominators.
+
+This supplies a full state on the twisting chart for every smooth solution. A candidate must still obey the unselected equations, all bracket identities, and tangency. The code builds the three fields and checks all 51 bracket identities on $x$ and $q_0,\ldots,q_7$ by substitution. The converse from just the solved rows is not asserted. In particular $r_5$ was determined by compatibility, not set to zero. 
+\subsection{Closing under constant rotations}\label{s:rotation}
+There are two uses of the equations below. The first passes identities on actual frames to their polynomial closure after the stated denominators have been cleared. The second returns a relation of constant rank to a real patch by transport. They use different hypotheses. The first is the only one needed to begin Appendix~\ref{app:H}.
+
+Let $\HH b=e_3\times b$ in moving components and $R=\exp(\theta\HH)$. The action on $X$ is $X\mapsto a R^\top X R$, $a>0$. A spatial derivative acquires one further factor $a$ and its direction index is rotated. It follows from the first two linear solves that the induced action on the 23 entries can be computed without any further free derivative. Indeed one can record redundantly $X$, all $e_i X$, all $n^2X$ except $n^2 x_8$, and $n e_h(x_2,x_5)$ for $h=u,v$. This list contains the 23 entries and is closed under the rotations. The entry $n^2x_0$, absent from the minimal list, can be computed using $n\tau=2(x_3-x_1)\tau$. In the $n e_h$ entries the free last derivative does not occur, by substitution in the second solve. This gives polynomial rotation formulas on actual states. We denote the infinitesimal action by $P$, so that $PX=X\HH-\HH X$. Length has Euler field $E$ with the three weights found above.
+
+On the twisting chart write $F_i$ for the state velocities. If a function of the state vanishes on every rotated, rescaled, and spatially translated record of the patch, so do its derivatives in these five directions. Thus the following bracket identities are identities along the family. There is no need to extend them to arbitrary points in the ambient space.
+\[
+ [F_i,F_j]=c_{ij}^k F_k,\qquad [E,F_i]=F_i,\qquad
+                          [P,F_i]=\HH_{ki}F_k .
+\]
+For example, under $X'=aR^\top X R$, the transformed $i$th derivative of $X$ is $a^2\sum_j R_{ji}R^\top (F_jX)(S)R$. All these relations hold on the actual family.
+
+\subsection{The flat kernel}\label{s:kernel}
+The realization question for a coframe asks which changes of its measurements come from motions in space \cite{FernandesStruchiner14}. Here we can test this directly. We first preserve a subspace of five coefficients under transport. We then check path independence on that subspace. Only at the end do we project out the two coefficients that have no spatial velocity.
+
+
+Let $t=-\tau$ and write $B_*$ for the corresponding numerator in the missing reading. The last open circle of Figure~\ref{fig:slots} is recoverable precisely on this chart. For a combination $M$ of the five columns acting on a scalar $f$, transport should turn the derivative of $Mf$ into the same combination applied to $F_i f$. The bracket coefficients are functions of the first block. This is why the curvature test can use the same relation as the reconstruction.
+\readmark{fig:slots}\begin{figure}[tbp]\recordfloat{fig:slots}\centering\input{figures/slots}\caption{The 23 filled slots represent nine, nine, and five readings of weights 1, 2, and 3, respectively. The open circle marks $r_5=nq_8$, recovered by division by the nonzero twist pivot. The two paths in the physical patch illustrate path independence of the transported kernel relation.}\label{fig:slots}\end{figure}
+
+For constants $\gamma,\eta$ transport $y$ by
+\[
+       e_i y^k=\gamma\delta_i^k+\eta\HH_{ki}+c_{ai}^k y^a,\quad
+       e_i\gamma=e_i\eta=0.
+\]
+Choose a point of locally maximal rank and restrict to a ball where that rank is constant. For a function on the state space put $M f=y^jF_j f+\gamma E f+\eta P f$. The bracket rules give $e_i(M f)=M(F_i f)$ along this transport. In particular the 23 scalar relations $MS=0$ are preserved. Explicitly, the derivative of $MS$ is the Jacobian of $F_i$ applied to $MS$, using the actual family in taking the bracket. These constant-rank relations define a vector subbundle. The curvature on the $y$ coordinates, with the bracket direction subtracted, is $M c_{ij}^k$ up to overall sign. Indeed the terms in $y$ reduce by Jacobi to $y^a e_a c_{ij}^k$. The other terms are $\gamma c_{ij}^k$ and
+\[
+    \eta\big(\HH_{ai}c_{aj}^k+\HH_{aj}c_{ia}^k-\HH_{ka}c_{ij}^a\big)
+          =\eta P c_{ij}^k.
+\]
+The connection is consequently flat on the kernel. Every kernel vector extends locally to a parallel section. With $Y=y^a e_a$ this reads
+\[
+                  [Y,e_i]=-\gamma e_i-\eta\HH_{ki}e_k .
+\]
+In particular $\mathcal L_Y g_{\rm Eucl}=2\gamma g_{\rm Eucl}$ and $[Y,n]=-\gamma n$. The extra angular velocity is constant. No variable material phase has been removed.
+
+The trace of the upper left block is $-\tau$ on $X$ and zero on $PX$. Nonzero horizontal shear ensures $PX\ne0$. Thus a kernel vector with $y=0$ vanishes. Rank at most three for the five columns of the full state produces at least two motions with independent values at the mark. 
+
+Every infinitesimal similarity is $Y(x)=b+(\gamma I+\Omega)x$ with $\Omega$ constant skew, by differentiating the constant-rate conformal Killing equation and taking cyclic differences. Its preservation of the normal direction means $Y(n)=\Omega n$ in Cartesian components.
+
+\endgroup
+
+
+
+\par\lead{Which relations produce displacements?} Suppose two independent initial relations gave collinear displacements. A nonzero linear combination would then have $y=0$. The trace test would kill its scale coefficient and the shear test would kill its rotation coefficient. Thus independence survives projection onto space. By contrast, a relation obtained by setting a scale equal to one in a complex chart has already discarded one column. Such a relation cannot be used as initial data for this transport without restoring that column.
+
+\deliver{Theorem~\ref{motion} supplies two independent velocities on the same specimen. Appendix~\ref{app:G} uses their brackets.}

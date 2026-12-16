@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth,font=\small,text=navy]
+\foreach \shift/\name in {0/{Plane profile},7.6/{Polar pair}}{
+\begin{scope}[xshift=\shift cm]
+\node[font=\small\bfseries] at (0,2.18){\name};
+\draw[navy!30](0,0)circle(1.19);
+\foreach \ang in {0,60,...,300}{
+\ifdim\shift pt>0pt
+\draw[navy!45](0,0)--(\ang:1.19);
+\draw[firstline,thick,->](\ang:1.19)--++({\ang+28}:.67);
+\draw[secondline,thick,->](\ang:1.19)--++({\ang+78}:.67);
+\else
+\draw[firstline,thick,->](\ang:1.19)--++(28:.67);
+\draw[secondline,thick,->](\ang:1.19)--++(78:.67);
+\fi}
+\ifdim\shift pt>0pt
+\fill[navy](0,0)circle(1.5pt) node[fill=white,inner sep=1.2pt] at (-.55,-.31) {$a$};
+\node at (0,-2.27){Fixed relative to the radius};
+\else
+\node at (0,-2.27){Fixed relative to the page};
+\fi
+\end{scope}}
+\end{tikzpicture}

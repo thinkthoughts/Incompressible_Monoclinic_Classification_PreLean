@@ -1,0 +1,43 @@
+cd verification/U && python -Bu verify.py
+Both stationary comparisons checked.
+The moving family and its stationary subfamily checked.
+degree 1 res 0
+degree 2 res 0
+degree 3 res 0
+degree 4 res 0
+degree 5 res 0
+degree 6 res 0
+degree 7 res 9
+degree 8 res 7
+degree 9 res 9
+degree 10 res 7
+Two normal rows checked.
+Specialization and residual spans checked.
+2207 monomials, 1952 pivots, <2^91587, 4821 digits.
+digit 0
+digit 500
+digit 1000
+digit 1500
+digit 2000
+digit 2500
+digit 3000
+digit 3500
+digit 4000
+digit 4500
+b^2 p_reading^5 belongs to the rational ideal.
+368 monomials, 281 pivots, <2^14431, 760 digits.
+digit 0
+digit 500
+p_reading^4 belongs to the rational ideal.
+Testing three affine charts.
+Nonzero x checked.
+Nonzero L checked.
+Nonzero u checked.
+0 53 24 [7]
+1 87 52 []
+C determinant 3317760
+0 51 19 [0, 1, 5, 6]
+1 82 38 []
+All stationary tests and the Riccati spectrum checked.
+Separation determinant 32/3
+All checks passed.

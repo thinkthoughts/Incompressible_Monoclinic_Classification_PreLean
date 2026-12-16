@@ -1,0 +1,49 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,lmodern,xcolor,fancyhdr}
+\definecolor{sea}{HTML}{15555D}
+\definecolor{ink}{HTML}{233E50}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\head}[1]{\par\medskip\noindent{\large\color{sea}\bfseries #1}\par\nobreak\smallskip\noindent}
+\newcommand{\diver}{\operatorname{div}}
+\newcommand{\curl}{\operatorname{curl}}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{sea}Universal Deformations of Incompressible Monoclinic Solids}
+\fancyhead[R]{\small\color{sea}John A. Evans}
+\fancyfoot[L]{\small\color{sea}Reading key \qquad / \qquad The following four pages retain the manuscript pagination.}
+\setlength{\parindent}{0pt}
+\begin{document}
+{\LARGE\color{ink}\bfseries Forty-four laws for two oblique lines}\par
+\medskip
+Keep the placement and the drawing of the two lines fixed. Change only the stored energy. If a pressure balances the elastic force in each of the 44 experiments on the next page, a pressure exists for every smooth energy of the specified class. Here is the notation needed to read the proof independently.
+
+\head{The specimen}
+Take a smooth orientation-preserving placement $x=\Xi(X)$, $F=D\Xi$, $\det F=1$. Work on a single current ball with a smooth inverse. The labelled reference lines have smooth local unit representatives $N_i$. Put $q=N_1\cdot N_2$, $0<q^2<1$, and evaluate reference data at the preimage. Set $a_i=FN_i$, $B=FF\T$. The plane $P$ spanned by $a_1,a_2$ has unit normal $n$ along $a_1\times a_2$. It is principal when $Bn$ is parallel to $n$. The Gram pair is $u=a_1/|a_1|$, $v=n\times u$. Thus $a_2=\ell u+r_2v$ with $r_2>0$. The lines need not be tangent to a family of surfaces.
+
+\head{What the energy reads and what stress it produces}
+Use $S(a,b)=ab\T+ba\T$ and $\mathcal J=(1,2,4,5,6,7,8,9)$. For the coordinate law $y_j$, its value $I_j$ and stress $T_j$ are as follows (manuscript Table~5).
+\begin{center}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{.92\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+$j$&$I_j$&$T_j$\\\midrule
+$1,2$&$\operatorname{tr}B,\ \operatorname{tr}B^{-1}$&$2B,\ -2B^{-1}$\\
+$4,6$&$|a_i|^2$ for $i=1,2$ respectively&$2a_i a_i\T$\\
+$5,7$&$a_i\cdot Ba_i$ for $i=1,2$ respectively&$2S(a_i,Ba_i)$\\
+$8$&$q(a_1\cdot a_2)$&$qS(a_1,a_2)$\\
+$9$&$q^2$&$0$\\\bottomrule
+\end{tabular*}
+\end{center}
+Use one smooth function $W(y)$ throughout the ball, with no separate dependence on $X$. Its domain is an open set containing all readings $\mathcal I=(I_j)_{j\in\mathcal J}$. Evaluate its partial derivatives at $\mathcal I$. Write $T_W=\sum_j W_j T_j$, $f_j=\diver T_j$ and $(\diver T)_i=\sum_k\partial_{x_k}T_{ik}$. Without body forces, equilibrium of $T_W-p_W I$ means
+\[
+ \diver T_W=\sum_j W_j f_j+\sum_{j,k}W_{jk}T_j\nabla I_k=\nabla p_W .
+\]
+This is the product rule used in Proposition 11.1. On a ball, a pressure exists precisely when the curl of the left side vanishes. Each energy gets its own pressure.
+
+\head{Why centre a cubic at a particle?}
+For a linear form $d$ let $s=d(\mathcal I)$ and $T_d=\sum_j d_jT_j$. The stress for $(d-c)^3/6$ is $(s-c)^2T_d/2$. Its force is $(s-c)^2\diver T_d/2+(s-c)T_d\nabla s$. Choose the number $c=s(x_0)$. At $x_0$ the curl leaves just $\nabla s\times T_d\nabla s$, the starting point of the directional test. The proof uses no classification of the placements.
+
+\head{How to read the last experiment}
+$Z_3$ includes three times the reference-angle reading. Its square supplies a fourth sample of a force that is linear in $t$, paired with a gradient that can be quadratic in $t$. The last step on page 34 explains why a fourth cube is unnecessary.
+\end{document}

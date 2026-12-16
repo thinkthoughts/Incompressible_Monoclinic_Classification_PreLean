@@ -1,0 +1,412 @@
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
+\clearpage\part{Foundations of the monoclinic problem}\label{part:I}
+\crumb{Foundations}
+Return to the block in Figure~\ref{fig:bend}. Suppose we are given the position of every particle before and after bending. We can already calculate the lengths of the two strokes, the area of the little patch, and the direction of its normal. To calculate the forces on the patch we need one more ingredient, a law for the material. We shall first make the measurements, then choose one law, and finally ask what remains true as we vary that law.
+
+\section{Material and current configurations}\label{sec:config}\crumb{Material and current configurations}
+\subsection{Particles and line elements}
+Let $\Omega_0$ be an open material region in Euclidean space $\R^3$. The placement $\Xi$ assigns to the particle at $X$ in the reference configuration a position $x=\Xi(X)$ in the current configuration. Throughout, smooth means $C^\infty$. We work locally with a smooth orientation-preserving placement with nonsingular derivative. By the inverse function theorem we may restrict to a connected patch with smooth inverse and call the two regions $\Omega_0$ and $\Omega=\Xi(\Omega_0)$.
+
+Draw a short curve $X(t)$ through the particle. Its initial tangent $U=X'(0)$ is a vector based at $X(0)$. The curve traced by the same particles after placement has initial tangent
+\[
+ \left.\frac{\dd}{\dd t}\Xi(X(t))\right|_{t=0}=FU,\qquad F=D_X\Xi(X(0)).
+\]
+The linear map $F$ is the \emph{deformation gradient}. In Figure~\ref{fig:placement}, $T_X\Omega_0$ and $T_x\Omega$ denote the vector spaces of tangents at the indicated points. The three arrows at a point all see the same linear map, even in a bend.
+\readmark{fig:placement}\begin{figure}[tb]\recordfloat{fig:placement}\centering\input{figures/placement}
+\caption{One particle and three tangent vectors in two configurations. Translate the current body. The point moves again, while all three current arrows keep their components. Adapted from \cite{iso}.}\label{fig:placement}\end{figure}
+
+\subsection{Components and changes of variable}
+Use right-handed orthonormal Cartesian bases $E_i$ and $e_i$ in the reference and current regions. With coordinate indices from one to three, $F_{ij}=\partial x_i/\partial X_j$. Write $I$ for the identity, $A\T$ for transpose, $A^{-\mathsf T}=(A^{-1})\T$ for inverse transpose, and $\tr A$ for the sum of diagonal entries of a square matrix. We use the Euclidean dot and cross products $\cdot,\times$, length $|a|=\sqrt{a\cdot a}$, and $a\parallel b$ for parallel vectors. The dyadic product $a\otimes b=ab\T$ sends $w$ to $a(b\cdot w)$.
+
+We distinguish objects by their roles. Thus $X,x$ denote positions, $U,FU$ vectors, and $F$ a linear map. Indexed components in a specified basis are scalars. Repeated Cartesian component indices are summed from one to three. Labels on lines, eigenvalues, and arguments of a function are never summed by this convention. Upper and lower case distinguish reference and current positions and bases. We introduce temporary symbols where we need them. A letter defined within a calculation or an appendix has that local meaning.
+
+For $U=U_jE_j$, the carried vector has components $F_{ij}U_j$. To compare temperatures, for example, we evaluate a reference scalar $s$ at $\Xi^{-1}(x)$. We use this convention silently in spatial formulas, so $F(x)$ means $D_X\Xi(\Xi^{-1}(x))$. A change of independent variable alone does not carry a tangent vector. A linear measurement of vectors, or \emph{covector}, goes the other way. A current measurement $w\mapsto b\cdot w$ applied to a carried tangent gives $b\cdot FU=(F\T b)\cdot U$. This elementary observation will give the transformation of a face normal.
+
+\section{Deformation kinematics, strain, and incompressibility}\label{sec:kin}\crumb{Deformation kinematics and strain}
+\subsection{Line, area, and volume elements}
+Take three edges $U,V,W$ of an infinitesimal parallelepiped. The determinant $J=\det F>0$ multiplies their scalar triple product. Thus the current volume element is $\dd v=J\,\dd V$. For an oriented face with unit reference normal $M$ and area $\dd A$, write $U\times V=M\,\dd A$. Pair the cross product of the carried edges with $FW$. Since $W$ is arbitrary,
+\[
+ (FU)\times(FV)=J F^{-\mathsf T}(U\times V),\qquad
+ m\,\dd a=(\operatorname{cof} F) M\,\dd A,\qquad \operatorname{cof}F=J F^{-\mathsf T}.
+\]
+The middle equality is Nanson's formula. The direction of the result gives the current unit normal $m$, its length the current area $\dd a$. Figure~\ref{fig:case_cell} separates the three measurements.
+\readmark{fig:case_cell}\plate[.96]{case_cell}{Edges, faces, and volume \cite{iso}. The arrows $M,m$ are the unit normals to corresponding oriented faces. Compare the image of an edge with the direction perpendicular to the upper face after shear.}
+
+We impose \emph{incompressibility}, $J=1$, from now on. A rectangular element with edge multipliers $2,1,1/2$ retains its volume. A face spanned by the first two edges doubles in area. Its normal line element becomes half as long, even though the oriented area vector doubles.
+
+\subsection{The two strain tensors and their axes}
+Define the right and left Cauchy--Green tensors
+\[
+ C=F\T F,\qquad B=FF\T,\qquad |FU|^2=U\cdot CU .
+\]
+Both are symmetric positive definite. Since $B=FCF^{-1}$ they have the same eigenvalues $d_i=\lambda_i^2$, where $\lambda_i>0$ are the principal stretches. Choose an orthonormal eigenbasis $M_i$ of $C$. The vectors $m_i=FM_i/\lambda_i$ have unit length, are mutually perpendicular, and satisfy $Bm_i=d_i m_i$. The operator $m_i\otimes m_i$ projects onto the corresponding line. For a repeated stretch only the sum of the projectors on its eigenspace is fixed by the strain. We may turn the two axes of a double stretch together.
+
+In Figure~\ref{fig:ellip} the image of the unit circle is a section of the strain ellipsoid. A unit arrow on the circle at angle $\alpha$ to $M_1$ acquires squared length $d_1\cos^2\alpha+d_2\sin^2\alpha$. At $d_1=d_2$ the section is circular again. The stretch product is $\lambda_1\lambda_2\lambda_3=1$. Since the axes of the ellipsoid and their lengths are physically meaningful but their components depend on coordinates, it is useful next to record quantities unaffected by that choice.
+\readmark{fig:ellip}\begin{figure}[tb]\recordfloat{fig:ellip}\centering\input{figures/ellip}
+\caption{A principal section in each tangent space, adapted from \cite{iso}. The arrows on the right are the two carried unit elements. Their lengths give stretches and their directions give current strain axes.}\label{fig:ellip}\end{figure}
+
+\subsection{Strain invariants}
+A change of orthonormal axes changes matrix entries. The three elementary symmetric functions of the $d_i$ have the same values in either frame,
+\[
+ I_1=\tr C=\sum_i d_i,\quad
+ I_2=\tr(\operatorname{cof} C)=\sum_{i<j}d_i d_j,\quad
+ I_3=\det C=J^2.
+\]
+They determine the unordered squared stretches as the roots of $t^3-I_1t^2+I_2t-I_3$. For the admissible placements $I_3=1$. Thus the two isotropic arguments are $I_1$ and $I_2$, and $I_2=\tr C^{-1}=\tr B^{-1}$. We use the inverse trace to extend this last reading when differentiating off the constraint. Section~\ref{sec:response} explains the pressure convention.
+
+Table~\ref{tab:notation} gives a choice of rulers for each measurement. In a bend we may have access to the flat face of the block before bending or to the curved face afterwards. The two calculations must give the same strain invariants.
+\readmark{tab:notation}\begin{table}[tb]\recordfloat{tab:notation}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}lLL@{}}\toprule
+Measurement&Reference configuration&Current configuration\\\midrule
+Particle&$X\in\Omega_0$&$x=\Xi(X)$\\
+Tangent&$U_j E_j$&$(F_{ij}U_j)e_i$\\
+Area vector&$M\,\dd A$&$m\,\dd a=(\operatorname{cof}F)M\,\dd A$\\
+Volume&$\dd V$&$\dd v=J\,\dd V$\\
+Strain axes&$CM_i=d_i M_i$&$Bm_i=d_i m_i$\\
+Strain invariants&$\tr C,\ \tr C^{-1},\ 1$&$\tr B,\ \tr B^{-1},\ 1$\\\bottomrule
+\end{tabularx}\caption{Corresponding measurements under incompressibility. An axis $m_i$ has unit length. The carried element $FM_i$ has length $\lambda_i$.}\label{tab:notation}\end{table}
+
+\section{Geometry of the material layout}\label{sec:marks}\crumb{Geometry of the material layout}
+\subsection{Two labelled lines and their plane}
+We can recover the stretch eigenspaces from the placement. Even three distinct stretches do not tell us where the maker of the body drew the two lines. Labelling them allows the law to distinguish the first from the second. Each line is unoriented, so we may reverse either of our representative arrows.
+
+Choose smooth local unit representatives $N_1(X),N_2(X)$ of the labelled reference lines. For their angle $\beta\in(0,\pi)$ put
+\[
+ q=\cos\beta=N_1\cdot N_2,\quad 0<q^2<1,\quad
+ s_q=\sqrt{1-q^2},\qquad N=\frac{N_1\times N_2}{s_q}.
+\]
+The inequality states genuine reference obliquity: the lines are neither parallel nor perpendicular. The sign of $q$ stays fixed on the connected patch; the smaller angle between the unoriented lines is $\arccos|q|$. Reversing one representative reverses $q$ and the unit normal $N$, leaving the reference plane $P_0=\operatorname{span}(N_1,N_2)$ unchanged. Here the span consists of all linear combinations at one particle. The normal is determined by the two marks; it is not a third preferred direction. A material \emph{surface} would require a sheet tangent to the planes at all its points. We do not yet know whether such sheets exist.
+
+For line labels $i=1,2$ write $a_i=FN_i$. These line elements have unit tangents $a_i/|a_i|$ and span the current plane $P=FP_0$. The scalar triple product gives $(Fa)\times(Fb)=(\det F)F^{-\mathsf T}(a\times b)$. Thus $a_1\times a_2=s_q F^{-\mathsf T}N$ and the current unit normal is
+\[
+ n=\frac{a_1\times a_2}{|a_1\times a_2|}
+   =\frac{F^{-\mathsf T}N}{|F^{-\mathsf T}N|}.
+\]
+Indeed $(F^{-\mathsf T}N)\cdot FN_i=N\cdot N_i=0$. The line element $FN$, carried with the material, need not remain a unit vector or perpendicular to the carried marks.
+
+For the next two examples identify the reference and current Cartesian axes ($E_i=e_i$). In the simple shear $F=I+\gamma e_1\otimes e_3$ with real shear $\gamma$, take both marks horizontal and $N=e_3$. Neither mark changes. The carried normal line element tips to $FN=e_3+\gamma e_1$, while $F^{-\mathsf T}N=e_3$ is still perpendicular to the carried plane. In Figure~\ref{fig:directors} we add an in-plane shear. The data in the respective Cartesian bases are
+\[
+ F=\begin{pmatrix}1&0.30&0.65\\0&1&0\\0&0&1\end{pmatrix},
+ \qquad N_1=E_1,\qquad N_2=0.4E_1+\sqrt{0.84}\,E_2 .
+\]
+\readmark{fig:directors}\plate[.97]{directors}{Transport of the two marks and their reference normal under the shear specified in the text. The teal arrow $N_1$ is carried to $a_1=e_1$; the rust arrow $N_2$ is carried to $a_2=(0.4+0.30\sqrt{0.84})e_1+\sqrt{0.84}\,e_2$. The gold arrow $FN=0.65e_1+e_3$ is the carried normal line element, not the geometric normal $n=e_3$ to the horizontal image plane $P$. The right-angle marks indicate perpendicularity in space; the panels use an oblique projection.}
+
+\subsection{Principal material planes}
+The two strain tensors now answer a geometric question. When does the transported normal remain perpendicular to both transported marks? Direct multiplication gives
+\[
+ a_i\cdot B^{-1}a_j=N_i\cdot N_j,\qquad
+ Bn=\frac{FN}{|F^{-\mathsf T}N|}.
+\]
+Call the material plane \emph{principal} when $C$ maps $P_0$ into itself. By symmetry this means that $N$ is an eigenvector. Equivalently,
+\begin{equation}\label{principal}
+ CN\parallel N\quad\Longleftrightarrow\quad Bn\parallel n
+ \quad\Longleftrightarrow\quad BP=P.
+\end{equation}
+Indeed $Bn\parallel n$ says $FN\parallel F^{-\mathsf T}N$. Multiplication by $F\T$ gives the first test. Symmetry and invertibility of $B$ give the last one, where $BP$ denotes the image subspace. In precisely this case $FN$ remains perpendicular to both marks. The condition is independent of the choice of eigenbasis, including at repeated stretches. Call a particle principal when its material plane satisfies \eqref{principal}, and a patch principal when this holds at every particle. Section~\ref{sec:channels} will show why the stress at such a particle has no mixed normal and tangent entries.
+
+\subsection{The Gram frame}\label{sec:gram}
+The carried marks need not be orthogonal. To describe their plane in orthonormal axes, start with the first mark and take $u=a_1/|a_1|$, $v=n\times u$. Then
+\[
+ a_1=r_1u,\quad a_2=\ell u+r_2v,\quad
+ r_1=|a_1|,\quad \ell=u\cdot a_2,\quad r_2=\sqrt{|a_2|^2-\ell^2}>0 .
+\]
+Here $\ell$ is the signed projection of the second mark onto $u$; our orientation gives $r_2=a_2\cdot v=|a_2-\ell u|>0$. This is Gram--Schmidt orthogonalization in the material plane. Call the right-handed orthonormal triple $(u,v,n)$ the \emph{current Gram frame}. The transported marks have Gram matrix $(a_i\cdot a_j)_{i,j=1,2}$. The frame describes the orientation of the marks, while $r_1,\ell,r_2$ describe their lengths and mutual angle. Given a specified oriented local orthonormal basis of $P$, the angle of $u$ relative to its first vector is its \emph{phase} (modulo $2\pi$ for the chosen arrow).
+
+Read Figure~\ref{fig:gram} by first covering the horizontal projection of $a_2$. Its height above the first line is positive in either example. Uncover the projection to recover the sign of the current dot product $a_1\cdot a_2=r_1\ell$.
+\readmark{fig:gram}\begin{figure}[tb]\recordfloat{fig:gram}\centering\input{figures/gram}
+\caption{Two resolutions in the Gram frame. The circled dot points along $n$ out of the page. The signed projection $\ell$ can even vanish: genuine reference obliquity does not require genuine current obliquity. The height $r_2$ cannot vanish under an invertible placement of two distinct lines.}\label{fig:gram}\end{figure}
+
+\section{Material invariants}\label{sec:readings}\crumb{Material invariants}
+\subsection{Lengths, coupling, and opening}
+The strain invariants make no use of the drawing on the block. We now put the drawing back. Measure the two squared lengths, apply $B$ once more in the corresponding quadratic forms, and compare the two directions. Table~\ref{tab:readings} collects these measurements with the two strain invariants. The index set is $\mathcal J=\{1,2,4,5,6,7,8,9\}$. We retain the conventional gap at the prescribed determinant \cite{Aniso21}.
+\readmark{tab:readings}\begin{table}[tb]\recordfloat{tab:readings}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}l l l L@{}}\toprule
+ &Reference expression&Current expression&Measurement\\\midrule
+$I_1$&$\tr C$&$\tr B$&Sum of squared stretches\\
+$I_2$&$\tr C^{-1}$&$\tr B^{-1}$&Sum of reciprocal squares\\
+$I_4$&$N_1\cdot CN_1$&$|a_1|^2$&First squared length\\
+$I_5$&$N_1\cdot C^2N_1$&$a_1\cdot Ba_1$&First strain-weighted length squared\\
+$I_6$&$N_2\cdot CN_2$&$|a_2|^2$&Second squared length\\
+$I_7$&$N_2\cdot C^2N_2$&$a_2\cdot Ba_2$&Second strain-weighted length squared\\
+$I_8$&$q(N_1\cdot CN_2)$&$q(a_1\cdot a_2)$&Coupling of the two lines\\
+$I_9$&$q^2$&$q^2$ at $\Xi^{-1}(x)$&Reference opening\\\bottomrule
+\end{tabularx}\caption{The eight constitutive readings. The last entry at the current point still records the angle drawn on the undeformed body.}\label{tab:readings}\end{table}
+
+For example, if $N_1$ is a principal direction with stretch $\lambda$, then $I_4=\lambda^2$ and $I_5=\lambda^4$. In general the difference $I_5-I_4^2=|CN_1-I_4 N_1|^2$ measures the squared component of $CN_1$ perpendicular to the first line. It can detect a misalignment that its stretch alone does not describe.
+
+The mixed reading $I_8$ couples both lengths to the current angle. The cosine of the angle between the directed current arrows is $I_8/(q\sqrt{I_4 I_6})$. Its absolute value gives the cosine for the smaller angle between the unoriented lines. The current lines can even be perpendicular. Reversing one representative changes the signs of both $q$ and $a_1\cdot a_2$, preserving $I_8$. Both $I_8$ and $I_9$ survive either reversal. The labels still distinguish the two marks.
+
+The Gram construction gives
+\[
+ I_4=r_1^2,\qquad I_6=\ell^2+r_2^2,\qquad I_8=qr_1\ell .
+\]
+In particular the three lengths and projections in the Gram frame can be recovered from $I_4,I_6,I_8$ and the signed $q$.
+
+\subsection{The arguments of a law}
+Write $y=(y_j)_{j\in\mathcal J}$ for eight independent scalar coordinates on which a law can be defined. Its input at $x$ is $y=\mathcal I(x)=(I_j(x))_{j\in\mathcal J}$. These measured values obey geometric relations. The independent arguments let us differentiate a function of $y$ before making the substitution.
+
+Hold one particle fixed and vary its strain. The two reference arrows do not change, so the strain derivative of $I_9$ vanishes. Walk instead to the next particle and the reference opening itself may change. The distinction will survive in the equilibrium equations.
+
+
+\section{Rigid and nonrigid placements}\label{sec:rigidmaps}\crumb{Rigid and nonrigid placements}
+\subsection{Local preservation of length}
+Before turning to the constitutive law, distinguish the information supplied by the placement itself. An affine placement has $x=FX+b$ with $F,b$ constant. A rigid placement is affine with $F=Q$, $Q\T Q=I$, $\det Q=1$. The rectangular stretch of Section~\ref{sec:kin} is affine and nonrigid. To distinguish the two it suffices to test the lengths of all infinitesimal elements, since their squared lengths determine $C$ by polarization.
+
+Indeed suppose $C=I$ throughout a connected neighborhood. Put $X_i$ for the Cartesian coordinates of $X$ and $g_i=\partial\Xi/\partial X_i$. The quantities $g_i\cdot g_j$ are constant. Differentiate and use equality of mixed derivatives to obtain
+\[
+ 2g_k\cdot\partial_{X_i}g_j
+ =\partial_{X_i}(g_j\cdot g_k)+\partial_{X_j}(g_i\cdot g_k)
+   -\partial_{X_k}(g_i\cdot g_j)=0.
+\]
+The $g_k$ span space. Thus every derivative of $F$ vanishes and integration gives a single proper rigid motion. Conversely this motion preserves every distance. Equivalently all three stretches are one throughout the neighborhood.
+
+\subsection{The information left by the strain}
+Follow the same edge across Figure~\ref{fig:placements}. In the bend, neighbouring lengths change by different factors at different depths. The affine stretch applies one matrix everywhere. The spiral shear turns a ray into a spiral while preserving the values of the principal stretches. The rigid turn preserves every length.
+\readmark{fig:placements}\begin{figure}[tb]\recordfloat{fig:placements}\centering\input{figures/placements}
+\caption{One square and four area-preserving images at the same scale. The \inkword{secondline}{rust} edge and central ring identify corresponding material points. In the shear the angular displacement is $0.72\log(R/1.6)$ at distance $R$ from an axis outside the square.}\label{fig:placements}\end{figure}
+
+How can all the stretches stay fixed while the axes turn? Constancy of $I_1,I_2$ fixes the roots of the characteristic polynomial, leaving the eigenspaces free to move. The spiral shear is a section of the logarithmic cylinder in Section~\ref{sec:maps}.
+
+For a rigid placement $B=C=I$, $a_i=QN_i$, $r_1=1$, $\ell=q$, and $r_2=s_q$. Consequently
+\[
+ I_1=I_2=3,\qquad I_4=I_5=I_6=I_7=1,\qquad I_8=I_9=q^2 .
+\]
+At fixed opening all eight numbers are constant. Both lines may still turn together. Undoing the motion leaves that drawing intact. In Part~\ref{part:classification-overview} the nonrigid problem has the strain to guide us. In the rigid problem we must find the geometry in the drawing itself.
+
+\section{Cartesian, cylindrical, and spherical frames}\label{sec:coords}\crumb{Cartesian, cylindrical, and spherical frames}
+\subsection{Physical components}
+The six families use three coordinate systems. We introduce the physical frames now so that the maps and the force calculations can be read in the same convention. Use $(X,Y,Z)$ and $(x,y,z)$ for Cartesian coordinates, with the first letter alone denoting the full position when a vector is intended. In Cartesian axes $\dd x=\sum_i e_i\,\dd x_i$ for the position increment, with $\dd X=\sum_i E_i\,\dd X_i$ in the body. A unit vector along a coordinate curve tells us the direction of travel. The coordinate increment need not give the distance travelled. In the reference cylinder write
+\[
+ X=R\cos\Theta,\quad Y=R\sin\Theta,\qquad
+ E_R=\cos\Theta E_X+\sin\Theta E_Y,\quad
+ E_\Theta=-\sin\Theta E_X+\cos\Theta E_Y .
+\]
+The current convention is identical with lower-case symbols. For example,
+\[
+ \dd x_{\rm vector}=e_r\,\dd r+e_\theta\,r\,\dd\theta+e_z\,\dd z .
+\]
+On a fixed cylinder the strip between two rays has width $r\,\dd\theta$. Figure~\ref{fig:rulers} shows why we will use this width on an unrolled grid. Work locally with positive radii and one branch of each angle.
+\readmark{fig:rulers}\begin{figure}[tb]\recordfloat{fig:rulers}\centering\input{figures/rulers}
+\caption{Physical rulers. A fixed angular increment gives a longer step on the outer circle. On a sphere the parallel at colatitude $\phi$ has radius $r\sin\phi$. The meridian step uses the full radius.}\label{fig:rulers}\end{figure}
+
+In spherical coordinates $R,\Phi,\Theta$ and $r,\phi,\theta$ measure radius, colatitude down from the positive axial direction, and azimuth. Use $0<\phi,\Phi<\pi$. In the current frame let $e_\rho=(\cos\theta,\sin\theta,0)$ denote the cylindrical radial direction. In this paragraph $e_r$ is spherical, and
+\[
+ e_r=\sin\phi\,e_\rho+\cos\phi\,e_z,\qquad
+ e_\phi=\cos\phi\,e_\rho-\sin\phi\,e_z,\qquad
+ e_\theta=(-\sin\theta,\cos\theta,0).
+\]
+The corresponding displacements have components $\dd r,r\,\dd\phi,r\sin\phi\,\dd\theta$. Use the same formulas in material coordinates. The reference spherical radius direction will also be written $\omega$. It is specified by position, independently of the plane of the marks.
+
+\subsection{Differentiation of the axes}
+Let $\nabla_a b$ denote the ordinary Euclidean derivative of a vector field $b$ along the velocity $a$. A unit circumferential step acts on components and axes alike by $r^{-1}\partial_\theta$ in a cylinder. For example, $\partial_\theta e_\theta=-e_r$. Table~\ref{tab:axes} lists the resulting rates per unit length.
+\readmark{tab:axes}\begin{table}[tb]\recordfloat{tab:axes}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}l l L@{}}\toprule
+Frame&Unit step&Nonzero basis derivatives along that step\\\midrule
+Cartesian&any&None\\
+Cylindrical&$e_\theta$&$\nabla_{e_\theta}e_r=e_\theta/r,\quad \nabla_{e_\theta}e_\theta=-e_r/r$\\
+Spherical&$e_\phi$&$\nabla_{e_\phi}e_r=e_\phi/r,\quad \nabla_{e_\phi}e_\phi=-e_r/r$\\
+Spherical&$e_\theta$&$\nabla_{e_\theta}e_r=e_\theta/r,\quad \nabla_{e_\theta}e_\phi=(\cot\phi)e_\theta/r$,\newline $\nabla_{e_\theta}e_\theta=-(e_r+\cot\phi\,e_\phi)/r$\\\bottomrule
+\end{tabularx}\caption{Rates in the current configuration. Unlisted derivatives vanish. Replace each coordinate and basis symbol by its upper-case counterpart for the material formulas.}\label{tab:axes}\end{table}
+
+The basis can turn even where the components of the field are constant. This elementary source of a force will occur repeatedly. There is no assumption that the coordinate axes are principal axes of strain.
+
+\section{Geometric differentiation and surface geometry}\label{sec:diff}\crumb{Geometric differentiation and surface geometry}
+\subsection{Directional derivatives and tensor divergence}
+Put $\partial_i=\partial/\partial x_i$. Repeated Cartesian component indices are summed from one to three. This convention applies neither to line labels nor to labels of energy arguments. For a scalar $f$ and vector fields $a,b$ we use $(\grad f)_i=(\nabla f)_i=\partial_i f$, $(\nabla b)_{ij}=\partial_j b_i$, and $\nabla_a b=(a\cdot\nabla)b$. Write $\Div b=\partial_i b_i$ and $(\curl b)_i=\epsilon_{ijk}\partial_j b_k$. The alternating symbol $\epsilon_{ijk}$ is zero for repeated indices and is $+1$ or $-1$ for an even or odd permutation of $123$. For a scalar $f$ write $a(f)=a\cdot\nabla f$. The commutator $[a,b]=\nabla_a b-\nabla_b a$ satisfies $[a,b](f)=a(b(f))-b(a(f))$. It measures the failure of differentiation along the two fields to commute.
+The Hessian of a scalar has entries $\partial_i\partial_j f$ in fixed Cartesian axes. In a moving frame,
+\[
+ \operatorname{Hess} f(a,b)=a(b(f))-(\nabla_a b)(f).
+\]
+The last term removes the turning of the second ruler. The commutator identity makes this expression symmetric. For a tensor $T$ our divergence is the vector with components $\partial_j T_{ij}$ in Cartesian coordinates. In particular
+\[
+ \Div(a\otimes b)=\nabla_b a+a\Div b .
+\]
+Test this on $e_\theta\otimes e_\theta$ in a cylinder. The field $e_\theta$ has zero divergence, since each basis derivative in Table~\ref{tab:axes} has zero component along its differentiating direction for this field. Its dyad has divergence $-e_r/r$. A ring in uniform tension pulls inwards.
+
+\subsection{Circulation and potentials}
+A one-form is a field of covectors. Given a vector field $f$, the form $f^\flat=f\cdot\dd x$ assigns $f\cdot a$ to a displacement $a$. The coordinate forms $\dd x_i$ take its Cartesian components. Their alternating product $\dd x_i\wedge\dd x_j$ takes $a,b$ to $a_i b_j-a_j b_i$. The exterior derivative measures infinitesimal circulation,
+\[
+ \dd(f^\flat)=\sum_{i<j}(\partial_i f_j-\partial_j f_i)\,dx_i\wedge dx_j .
+\]
+A form is \emph{closed} when this derivative is zero, equivalently $\curl f=0$, and \emph{exact} when $f^\flat=\dd p$ for some scalar $p$. Mixed derivatives commute, so exact forms are closed. On a ball a closed form integrates from a base point to give a potential, since Stokes' theorem gives zero circulation on loops \cite{Lee13}. In the cylinder example the potential is $-\log(r/r_*)$ for a fixed radius $r_*>0$. In contrast $e_\theta/r$ has local potential $\theta$ and circulation $2\pi$ on a full positive circle. We use local potentials throughout.
+
+\subsection{Motions of a field}
+The flow $\varphi_t$ of $a$ follows the differential equation $\dot x=a(x)$ from each starting point, with $\varphi_0$ the identity. Its initial rate on a scalar is $a(f)$. Differentiation of a one-form $\alpha$ also has to account for motion of its argument. Bring it back by evaluating $\alpha_{\varphi_t(x)}$ on $D\varphi_t(x)b$. The derivative at zero is the Lie derivative $(\mathcal L_a\alpha)(b)$. On writing $\alpha=\sum_i\alpha_i\,\dd x_i$ one obtains Cartan's formula
+\[
+ (\mathcal L_a\alpha)_i=a_j\partial_j\alpha_i+\alpha_j\partial_i a_j,\qquad
+ \mathcal L_a\alpha=\dd\big(\alpha(a)\big)+\iota_a\dd\alpha ,
+\]
+where $\iota_a$ inserts $a$ into the first slot. Thus if the flow preserves a closed form, its value on the generating velocity is constant on a connected patch. For instance the field $r e_\theta$ generates rotations, $r e_r+z e_z$ dilations about the origin. Both preserve $\dd\theta$. Its values on them are respectively one and zero.
+
+Rotation and radial motion give a useful comparison. Taking one unit circumferential step after moving outward covers less angle. In fact $[e_r,e_\theta]=-e_\theta/r$ in cylindrical coordinates. For the rotation generator the factor $r$ cancels precisely this error and $[e_r,r e_\theta]=0$. Figure~\ref{fig:walks} compares the endpoints.
+\readmark{fig:walks}\begin{figure}[tb]\recordfloat{fig:walks}\centering\input{figures/walks}
+\caption{Interchanging two small walks. At left the arcs have equal length. The endpoints differ by a term of second order in the step sizes. At right the arcs have equal angle and the two orders give the same point.}\label{fig:walks}\end{figure}
+
+\subsection{Bending of a surface}
+The gradient of a scalar can select a direction and hence a candidate material plane. A regular level of a scalar $s$, meaning $\nabla s\ne0$, is locally a smooth sheet $\Sigma$. Choose a unit normal $n$ there. For tangent vectors $X,Y$, using these letters locally for vector fields, the tangential part $\nabla^\Sigma_XY$ of $\nabla_XY$ is the surface derivative. Differentiating $n\cdot Y=0$ gives the second fundamental form
+\[
+ \mathrm{II}(X,Y)=-\nabla_Xn\cdot Y=n\cdot\nabla_X Y .
+\]
+The bracket of two tangent fields is tangent, since it kills $s$. Thus $\mathrm{II}$ is symmetric. Its eigenvalues in an orthonormal tangent basis are the principal curvatures $\kappa_1,\kappa_2$. Their eigenvectors locate the extremes of the normal bending of unit-speed curves. These directions are independent of the definition of principal stretch.
+
+A plane through $n$ and a tangent cuts a normal section in the sheet. Its signed curvature is $\mathrm{II}(X,X)$ for the unit tangent $X$. We can also measure curvature entirely with rulers on the surface. Put
+\[
+ R^\Sigma(X,Y)Z=\nabla^\Sigma_X\nabla^\Sigma_Y Z-
+ \nabla^\Sigma_Y\nabla^\Sigma_X Z-\nabla^\Sigma_{[X,Y]}Z .
+\]
+The corresponding expression for the ambient derivative vanishes in Euclidean space. Substitute $\nabla_X Y=\nabla^\Sigma_XY+\mathrm{II}(X,Y)n$ in that identity and take the tangent part. For an orthonormal pair $u,v$ the Gauss equation gives
+\[
+ \langle R^\Sigma(u,v)v,u\rangle
+ =\mathrm{II}(u,u)\mathrm{II}(v,v)-\mathrm{II}(u,v)^2
+ =\kappa_1\kappa_2=:\Gamma .
+\]
+This product is the Gaussian curvature. A parallel tangent pair, one whose surface derivatives vanish in both directions, makes the left side zero. The cylinder can carry such a pair. Its circumferential derivative in space is normal to the sheet. A sphere of radius $r$ has product $1/r^2$ and cannot carry one. Compare the tangent planes in Figure~\ref{fig:curvature}. A plane itself has both curvatures zero.
+\readmark{fig:curvature}\plate[.94]{curvature}{Choose the indicated upward unit normal at each centre. The two sections bend in opposite senses, one is straight, or both bend towards the normal. Only the middle sheet here unrolls without stretching. Compare the last sheet with the spherical trial in Figure~\ref{fig:atlas_F4}.}
+
+\subsection{Plane fields and signed distance}
+Now start with a smooth field of unit normals on an open region. Can we fit a surface through each point with the prescribed tangent planes $n^\perp$? The Frobenius criterion \cite[Ch.~19]{Lee13} says precisely that brackets of tangent fields must stay tangent. In that case there is a local family of sheets, called leaves, with $n=\nabla s/|\nabla s|$ after orienting the label $s$. We call the plane field integrable. We have not assumed this property of the material planes.
+
+A unit normal trajectory is a solution of $\dot x=n(x)$. Its acceleration is $a_n=\nabla_n n$. The spacing of nearby leaves per unit label is $1/|\nabla s|$, which can vary over a leaf. If $n=\nabla d$ with $|\nabla d|=1$, symmetry of the Hessian gives $a_n=\nabla(|\nabla d|^2/2)=0$. Conversely, for an integrable field, $\dd n^\flat$ vanishes on tangent pairs. On $n,X$ it equals $a_n\cdot X$. Straight trajectories therefore give $n^\flat=\dd d$ locally. Since $d$ grows at unit speed along these straight normals, after adding a constant it measures signed distance from one leaf. This is the distinction between a general level coordinate and a distance ruler. We will use it to compare neighboring layers. Nothing here assumes that the prescribed material plane field actually admits layers.
+
+
+\section{Constitutive response and ordinary equilibrium}\label{sec:response}\crumb{Constitutive response and ordinary equilibrium}
+\subsection{The constitutive class}\label{sec:law}
+We have introduced the geometry of the placement and the layout, the measurements used by a law, and the derivatives needed for force balance. Choose any one smooth function $W$ of eight scalar arguments $y_j$, $j\in\mathcal J$, on an open set containing the readings of the patch. The stored energy per unit reference volume is $W(\mathcal I)$ at every particle. The $y_j$ are independent coordinates in the domain of the function; the $I_j$ are their measured values at a particle. We make no assertion of independence of the eight readings as functions of strain. We exclude additional explicit dependence on $X$. We impose no stability, ellipticity, or stress-free reference condition.
+
+A superposed proper rotation of the current body leaves $C$ unchanged, giving objectivity. In the reference body the reflection $R_0=I-2N\otimes N$ through $P_0$ fixes both $N_i$. Replacing $C$ by $R_0\T C R_0$ while holding the marks fixed leaves each reading unchanged. This is the material symmetry built into the specified monoclinic class \cite{Spencer86,MO20,Aniso21}. A law can have more symmetry, as it does when it ignores the marks.
+
+\subsection{Virtual work and the pressure reaction}
+Imagine imposing a small additional motion while we hold the reference body fixed. The work per unit current volume of a symmetric stress $\sigma$ against a displacement gradient $D$ is the sum of the products of corresponding entries, $\sigma:D$. In a constrained body this work determines the stress only up to a term which does no work on admissible motions.
+
+Let $\delta$ denote first variation and superpose a smooth virtual spatial displacement $h(x)$. Then $\delta F=(\nabla h)F$ and $\delta(\det F)=(\det F)\tr(\nabla h)=\tr(\nabla h)$. Use the matrix pairing $A:D=\tr(A\T D)$. The stress $-pI$ does zero work against every trace-free displacement gradient. Conversely the orthogonal complement of the trace-free symmetric matrices among symmetric matrices is the span of $I$. We therefore write $\sigma=T-pI$ for the elastic contribution $T$ and the scalar pressure $p$ enforcing incompressibility. Positive pressure is compressive. Either sign is allowed.
+
+Hold both marks, and hence $q$, fixed at a particle when differentiating with respect to strain. Denote the symmetric derivative of the composed energy with respect to $C$ by $W_C$, so $\delta W=W_C:\delta C$ for symmetric increments. Use a smooth extension to positive definite $C$ off $\det C=1$. Two extensions agreeing on $\det C=1$ have derivatives differing on the constraint by a multiple of $C^{-1}$, the normal to the constraint since $\delta\det C=\tr(C^{-1}\delta C)$ there. As $FC^{-1}F\T=I$, this difference will only change the pressure.
+
+From $\delta C=F\T\delta F+\delta F\T F$ the virtual work is
+\[
+ W_C:F\T\big((\nabla h)\T+\nabla h\big)F
+         =(2FW_CF\T):\nabla h .
+\]
+Reference and current volumes agree. The symmetric elastic stress and total stress are therefore $T_W=2FW_CF\T$ and $\sigma_W=T_W-p_W I$.
+
+\subsection{Contributions to the elastic stress}\label{sec:channels}
+Write $W_j=\partial W/\partial y_j$, $W_{jk}=\partial^2 W/(\partial y_k\partial y_j)$, and $W_{jk\ell}=\partial^3 W/(\partial y_\ell\partial y_k\partial y_j)$, evaluated at $y=\mathcal I$. In sums over readings all argument indices run over $\mathcal J$. Put $S(a,b)=a\otimes b+b\otimes a$. For the law $W(y)=y_j$ set $T_j=2F(\partial I_j/\partial C)F\T$. The chain rule gives $T_W=\sum_j W_jT_j$. Table~\ref{tab:channels} gives all eight contributions.
+
+\readmark{tab:channels}\begin{table}[tb]\recordfloat{tab:channels}\centering\tabletext
+\begin{tabularx}{\linewidth}{@{}l l L@{}}\toprule
+Law&Contribution&Source\\\midrule
+$y_1,\ y_2$&$T_1=2B,\quad T_2=-2B^{-1}$&Isotropic strain\\
+$y_4,\ y_6$&$T_4=2a_1\otimes a_1,\quad T_6=2a_2\otimes a_2$&Stretches of the marks\\
+$y_5,\ y_7$&$T_5=2S(a_1,Ba_1),\quad T_7=2S(a_2,Ba_2)$&Strain along the marks\\
+$y_8$&$T_8=qS(a_1,a_2)$&Coupling\\
+$y_9$&$T_9=0$&Reference angle\\\bottomrule
+\end{tabularx}\caption{One law for each argument. To form the elastic stress for $W$, multiply each $T_j$ by the corresponding partial derivative $W_j$ and sum. The symmetric product here is the full sum of two dyads.}\label{tab:channels}\end{table}
+For $I_2$ use $\delta I_2=-\tr(C^{-1}\delta C\,C^{-1})$. For $I_5,I_7$ the two terms in $\delta(C^2)=C\delta C+\delta C\,C$ give the derivative $S(N_i,CN_i)$ for the appropriate line. For $I_8=qN_1\cdot CN_2$ the symmetric derivative is $qS(N_1,N_2)/2$. The factor two from virtual work leaves $qW_8$ multiplying the full sum $S(a_1,a_2)$ \cite[eqs.~(2.34), (2.38)]{Aniso21}. Compare also \cite[eqs.~(190), (191), (197)]{MY26}.
+
+On a principal patch $B$ preserves $P$. Every term displayed above therefore preserves the plane, so there is no mixed normal and tangent entry. In particular, if both marks lie in a horizontal plane preserved by $B$, only $T_1,T_2$ contribute to the vertical entry in this stress convention. Section~\ref{sec:fam0} uses this observation at a repeated stretch.
+
+When we differentiate in space, both the strain and the reference marking can change from particle to particle. For the law $W(y)=y_9 y_4$ the stress is $I_9 T_4$. With $f_4=\Div T_4$, the difference $\Div(I_9T_4)-I_9 f_4$ is
+\[
+                 T_4\nabla I_9=2(a_1\cdot\nabla I_9)a_1.
+\]
+Thus spatial variation of the reference angle can contribute to the elastic force even though $T_9=0$. The vanishing strain derivative of $I_9$ does not justify deleting that argument from the class.
+
+\par\lead{Differentiate before inserting the placement.}
+At the identity $I_4=I_6=1$. The law $W(y)=(y_4-1)y_6$ vanishes there at every particle. Yet $W_4=1$ and $W_6=0$ there, giving $T_W=2N_1\otimes N_1$. This stress can turn with the first mark and is not an isotropic stress. Nevertheless its divergence might be a pressure gradient. Zero strain does not imply zero elastic stress in the prescribed class.
+
+\subsection{Traction and force balance}\label{sec:balance}
+The total Cauchy stress $\sigma$ is the symmetric tensor giving traction $\sigma m$ on a face of outward unit normal $m$, per unit current area. Reversing the normal reverses the traction. For an elastic stress contribution $T$, the associated force per unit current volume is the row divergence $(\Div T)_i=\partial_j T_{ij}$. Take any small smooth subbody $U$ of the current region with boundary $\partial U$. Write $da$ and $dv$ for current area and volume. In the absence of body forces equilibrium requires
+\[
+ 0=\int_{\partial U}\sigma m\,da=\int_U\Div\sigma\,dv .
+\]
+By the divergence theorem and localization this holds for every such $U$ precisely when $\Div\sigma=0$. The separate stress contributions may have nonzero divergence.
+Substituting $\sigma=T-pI$ gives the pressure equation
+\begin{equation}\label{pressure}
+ \Div T=\grad p.
+\end{equation}
+A nonzero elastic force is allowed whenever the pressure gradient balances it.
+
+\par\lead{A flat-stack example.}
+Choose fixed axes with $m=e_3$ and signed distance $s=x\cdot m-s_0$ from a fixed plane, where $s_0$ is constant. Suppose $T=T(s)$ is symmetric and preserves the tangent plane. Thus $T_{13}=T_{23}=T_{31}=T_{32}=0$. Each column $Te_j$ is the elastic traction on the corresponding coordinate face. Since $\partial_1 T=\partial_2 T=0$ and $\nabla s=m$, differentiation in $s$, written $\partial_s$ or a prime, gives
+\[
+ \Div T=\sum_{j=1}^3\partial_j(Te_j)=\partial_s(Tm)=T'_{33}(s)m
+   =\grad T_{33}(s),\qquad p=T_{33}(s)+\text{constant}.
+\]
+Although the in-plane entries may vary with depth, the divergence differentiates the first two columns in $x_1,x_2$, not in $s$. Figure~\ref{fig:columns} illustrates the resulting force balance. The two opposing tractions cancel on parallel side faces at each height. Compare instead two horizontal cuts at $s_-<s<s_+$. On the piece between them the upper elastic traction is $T(s_+)m$ and the lower one is $-T(s_-)m$. Their sum per unit area divided by $s_+-s_-$ tends to $T'_{33}(s)m$ as both cuts approach $s$. Subtracting pressure makes the total normal traction independent of the height of the cut.
+
+\readmark{fig:columns}\begin{figure}[tb]\recordfloat{fig:columns}\centering\input{figures/columns}\caption{Three current layers and a thin piece cut from the stack. For clarity, the teal strokes illustrate only one of the two marks, whose inclinations may vary from layer to layer. The fixed normal to the planes is $m=e_3$; outward normals of the piece are $+m$ and $-m$ on its thickness faces. The divergence contains $\partial_1(Te_1)$, $\partial_2(Te_2)$, and $\partial_s(Tm)$, of which only the last need be nonzero. The normal force $T'_{33}m$ is balanced by the pressure gradient. The schematic traction arrows show the positive-$T_{33}$ case.}\label{fig:columns}\end{figure}
+
+\section{Universal equilibrium and constitutive tests}\label{sec:universal}\crumb{Universal equilibrium and constitutive tests}
+\subsection{The fixed body and its pressures}
+Fix the smooth placement and labelled line fields of Section~\ref{sec:marks} with $\det F=1$ and $0<q^2<1$. Choose a sufficiently small current ball $D\subset\Omega$, with its reference preimage, independently of the law. We call the placement and marking \emph{universal} on this ball if for every single law of Section~\ref{sec:law} defined on an open set containing the readings on $D$, there exists a scalar pressure $p_W$ satisfying \eqref{pressure} with $T=T_W$ throughout $D$. The body force is zero. The pressure is determined up to a constant for each law. Boundary tractions are those of the resulting total stress.
+
+Define $\LL(T)=\curl\Div T$. On a ball \eqref{pressure} is solvable precisely when $\LL(T_W)=0$. A nonzero force density can pass this test. For example $(x_1,0,0)$ is the gradient of $x_1^2/2$, whereas $(-x_2,x_1,0)$ has circulation twice the area around a positively oriented square in the first two coordinates.
+
+In Figure~\ref{fig:experiments} take six laws $W^{(a)}$ on the same marked specimen. In each row calculate $T^{(a)}=T_{W^{(a)}}$ and $f^{(a)}=\Div T^{(a)}$. Can we reach the last column in every row? The rows may use entirely different pressures $p^{(a)}$. Universality asks us to succeed for every law we could add to the figure.
+\readmark{fig:experiments}\begin{figure}[tb]\recordfloat{fig:experiments}\centering\input{figures/experiments}
+\caption{Six schematic rows on the same specimen. Repeat the circulation test on the same ball, allowing a new pressure each time. The full monoclinic experiment below has 44 rows.}\label{fig:experiments}\end{figure}
+
+\subsection{A polynomial test for all eight arguments}
+\begin{proposition}[A fixed finite test]\label{finite}
+Local universal equilibrium is equivalent to $\LL(T_W)=0$ throughout the ball for each of the 164 nonconstant monomials in the eight arguments of total degree at most three.
+\end{proposition}
+\begin{proof}
+Necessity follows by choosing those laws. Set $f_j=\Div T_j$. Spatial differentiation gives $\nabla W_j=\sum_k W_{jk}\nabla I_k$ by the chain rule. For a scalar coefficient $\alpha$ multiplying any test stress, $\Div(\alpha T_j)=\alpha f_j+T_j\nabla\alpha$. Thus
+\[
+ \Div T_W=\sum_j W_j f_j+\sum_{j,k}W_{jk}T_j\nabla I_k .
+\]
+Taking the curl differentiates these scalar coefficients once more, giving $\nabla W_{jk}=\sum_\ell W_{jk\ell}\nabla I_\ell$. In particular, the part of the curl containing third energy derivatives is
+\[
+ \sum_{j,k,\ell} W_{jk\ell}\,\nabla I_\ell\times(T_j\nabla I_k).
+\]
+The remaining terms contain only first and second derivatives of the energy. Thus stress uses one derivative of $W$, divergence at most two, and curl at most three. No assumption of independence of the actual readings in space is needed.
+
+At any $x_0\in D$ take the cubic Taylor polynomial of $W$ in its eight independent arguments about $\mathcal I(x_0)$. Its first three derivatives agree with those of $W$ at that reading, so it gives the same curl of the force density at $x_0$. As a fixed linear combination of the tested monomials and a constant, it passes throughout the ball. A constant gives zero stress. The coefficients are numbers chosen at the centre, not functions of the particle. Each choice of centre therefore defines a single law on the whole ball. Varying $x_0$ proves $\LL(T_W)=0$ everywhere, giving the required pressure.
+\end{proof}
+
+There are $8$ linear, $\binom{9}{2}=36$ quadratic, and $\binom{10}{3}=120$ cubic monomials. Of the $164$, the three pure powers $y_9,y_9^2,y_9^3$ give zero stress. Of the remaining $161$, exactly $2+3+4=9$ use only $y_1,y_2$. This leaves $152$ additional tests. The counts agree with \cite[Sec.~7]{Aniso21}. Counting laws here does not identify individual coefficient equations in that work or establish independence or minimality.
+
+For $W(y)=w(y_1,y_2)$ the same Taylor argument shows why the nine isotropic monomials suffice. They give concrete polynomial choices for the derivatives considered by Parry \cite[Sec.~3]{Parry79}. In particular the two linear laws give $\LL(B)=\LL(B^{-1})=0$. The other seven laws are the three quadratic products $y_1^2,y_1y_2,y_2^2$ and the four cubic products $y_1^3,y_1^2y_2,y_1y_2^2,y_2^3$. They test the variation of the isotropic stress coefficients as well as the two tensor divergences. These nine tests depend on the placement alone.
+
+\subsection{The six isotropic laws and the additional tests}
+In the isotropic problem an argument using the principal directions reduces nine tests to six \cite[Six tests and a principal normal]{iso}. With $\zeta=y_1+\mathrm i y_2$, $\mathrm i^2=-1$, use the real and imaginary parts of
+\[
+             \zeta,\qquad \frac{\zeta^2}{2},\qquad \frac{\zeta^3}{6}.
+\]
+For example the middle pair tests $(y_1^2-y_2^2)/2$ and $y_1y_2$. Linear combinations of the two do not even give $y_1^2+y_2^2$. The reduction uses the special relation of the two isotropic stresses to the same strain axes.
+
+\par\lead{Replacing the isotropic tests alone.}
+Under the smooth local hypotheses here, the cited theorem recovers all nine isotropic balances from these six on the fixed ball. Retain all $152$ additional monomials. The three pure angle powers give zero stress identically. This recovers every test of Proposition~\ref{finite}, so $6+152=158$ laws suffice. The following calculation explains why the additional tests cannot be replaced by linear directional laws alone, and prepares the shorter test based on the geometry of the two marks.
+
+Take $W(y)=y_4^2/2$. Even if $\Div(a_1\otimes a_1)$ is a gradient, the new elastic force density is
+\[
+ 2I_4\Div(a_1\otimes a_1)+2(a_1\cdot\nabla I_4)a_1 .
+\]
+A variable multiple of a gradient can have circulation, and the second term must be included as well. To see the directional information in a cubic law, choose its first and second energy derivatives to vanish at a given reading. Its third derivatives isolate the effect of the reading gradients at that particle and provide information about the orientation of the plane.
+
+\subsection{Two sources of information}
+It is helpful to do the centring once by hand. Fix a current particle $x_0$ and write $c=I_4(x_0)$. Choose the single law $W=(y_4-c)^3/6$. Throughout the ball
+\[
+ T_W=\tfrac12(I_4-c)^2 T_4,\qquad
+ \Div T_W=\tfrac12(I_4-c)^2f_4+(I_4-c)T_4\nabla I_4.
+\]
+The stress and its divergence vanish at $x_0$. The curl of the second term need not vanish there. It leaves precisely
+\[
+       \nabla I_4(x_0)\times\big(T_4(x_0)\nabla I_4(x_0)\big).
+\]
+For universal equilibrium this vector is zero. Whenever $\nabla I_4$ is nonzero it must therefore be parallel or perpendicular to $a_1$, since $T_4$ is a multiple of the projector onto that line. We can make the same experiment with a linear combination of readings. The different choices must agree on the available directions at this one particle.
+
+Now mark a specimen and leave it at identity. Even a highly variable drawing has $I_4=1$. The centred law just used produces no force anywhere on that specimen. Return instead to $W=y_4$. Its elastic force is
+\[
+              2\big(\nabla_{N_1}N_1+N_1\Div N_1\big).
+\]
+The first term measures the bending of the lines traced by the first mark. The second records how they spread. Neither effect requires a change in the measured length. This is why we have to keep the first derivatives of the law in the problem.
+
+At identity the two isotropic test stresses are scalar matrices. The directional test stresses reduce to combinations of $N_1\otimes N_1$, $N_2\otimes N_2$, and $S(N_1,N_2)$. At fixed reference angle the change to the Gram pair of Section~\ref{sec:gram} has constant coefficients; the corresponding three symmetric products of $u,v$ span the same stress fields over the constants. A varying reference angle adds derivatives of the coefficients to the force. Parts~\ref{part:III} and~\ref{part:VI} will treat these distinctions.
+
+\par\lead{A circulation missed by the linear laws.}
+At identity take $N_1=e_1$, $N_2=\cos\theta\,e_1+\sin\theta\,e_2$. Let $\sin 2\theta=r=x_1/\ell$ on a ball with $0<r<1$, where $\ell>0$ is fixed and $0<\theta<\pi/4$. For a symmetric plane stress $T$ depending only on $x_1$ the only possible curl component is $(\LL(T))_3=\partial_1^2 T_{21}$. The directional stresses in Table~\ref{tab:channels} have shear entries zero or constant multiples of $\sin 2\theta$. All linear laws therefore pass. But $I_8=\cos^2\theta$ and $T_8$ has shear entry $r/2$. For $W=y_8^2/2$ the shear entry becomes $r(1+\sqrt{1-r^2})/4$. Thus
+\[
+            (\LL(I_8T_8))_3=\frac{r(2r^2-3)}{4\ell^2(1-r^2)^{3/2}}\ne0 .
+\]
+Weighting the stress with a reading has produced a force that no pressure can balance.
