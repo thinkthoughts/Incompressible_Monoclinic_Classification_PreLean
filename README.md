@@ -24,10 +24,10 @@ Open **Family 5** in the [atlas](https://monoclinic-deformation-atlas.leapingmed
 
 At the identity, no stretch singles out a direction. Fix the angle between the lines and choose local unit representatives $N_1,N_2$. For each vector and for their sum, take the divergence of its dyadic square. Each resulting force must be a pressure gradient. Locally this amounts to three curl tests.
 
-$$
-\operatorname{curl}\operatorname{div}(a\otimes a)=0,
-\qquad a\in\{N_1,N_2,N_1+N_2\}.
-$$
+```math
+\mathrm{curl}\,\mathrm{div}(a\otimes a)=0,
+\qquad a\in\lbrace N_1,N_2,N_1+N_2\rbrace.
+```
 
 Must the planes spanned by the two lines fit together into surfaces? Must their normals follow straight lines? [Theorem 28.1, p. 82](release/Monoclinic.pdf#page=85) gives the proposed answer. Compare its three orthonormal frames with the actual oblique markings in [Figure 27, p. 49](release/Monoclinic.pdf#page=52). Restoring a variable angle requires a further argument on [p. 129](release/Monoclinic.pdf#page=132).
 
