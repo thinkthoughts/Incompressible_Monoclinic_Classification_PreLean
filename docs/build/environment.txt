@@ -8,3 +8,9 @@ scipy==1.17.0
 matplotlib==3.10.8
 PyMuPDF==1.26.6
 Pillow==13.0.0
+
+The CI manuscript build uses python:3.12.16-slim-trixie and the Debian 13
+TeX Live packages. The job generates its own pdflatex format in build/format
+with English patterns from hyphen.tex. The preamble specifies a two-letter
+minimum on each side of a break to preserve release lines. The workflow
+prints package versions and keeps the TeX logs if the build fails.

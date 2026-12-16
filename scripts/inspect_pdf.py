@@ -10,9 +10,22 @@ pdf=root/'release/Monoclinic.pdf'
 build=root/'build'
 if not (build/'Monoclinic.pdf').exists():build=root/'docs/build'
 elif pdf.read_bytes()!=(build/'Monoclinic.pdf').read_bytes():raise SystemExit('PDF differs from current build.')
-source=(build/'Monoclinic.log').read_text(errors='replace')
+log = build / 'Monoclinic.log'
+source = log.read_text(errors='replace')
+lines = source.splitlines()
 for flag in ('undefined references','undefined on input line','multiply defined','multiply-defined','Overfull','Rerun to get','Missing character','destination with the same identifier','Token not allowed in a PDF','has been referenced but does not','LaTeX Error:','please rerun'):
- assert flag not in source,flag
+    if flag not in source:
+        continue
+    hits = [i for i, line in enumerate(lines) if flag in line]
+    print(f"{log.relative_to(root)} contains {len(hits)} occurrence(s) of {flag!r}.")
+    for i in hits[:10]:
+        # A warning may occur after an included file closed. Show the most
+        # recent input as a hint, not as a claim about the offending file.
+        inputs = re.findall(r'\(\./([^\s()]+\.tex)\b', '\n'.join(lines[:i+1]))
+        hint = f" (last TeX input opened: paper/{inputs[-1]})" if inputs else ""
+        print(f"\nLog line {i+1}{hint}")
+        print('\n'.join(lines[max(0, i-2):i+7]))
+    raise SystemExit(f"PDF check failed. See {log.relative_to(root)} for the full diagnostic.")
 print('No unresolved references or destinations, duplicate labels, overfull boxes or missing glyphs in compiler log.')
 from folios import Folios
 doc=fitz.open(pdf)

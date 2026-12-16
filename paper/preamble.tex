@@ -129,3 +129,7 @@
   \patchcmd{\l@section}{1.0em}{.78em}{}{\PackageWarning{contents}{Section spacing unchanged}}}
 \newcommand{\ordinarycontentspage}{\newpage\let\l@section\regularsectionentry}
 \makeatother
+
+% Keep release line breaks across TeX installations, including short endings
+% such as "ze-ro" in narrow table cells. Use the same rules throughout.
+\AtBeginDocument{\lefthyphenmin=2\relax\righthyphenmin=2\relax}
