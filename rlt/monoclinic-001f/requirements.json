@@ -1,0 +1,17 @@
+{
+  "requirements": [
+    {
+      "id": "pressure",
+      "title": "Polar constants, quadratic cylinder and diagonal plane pressure identities",
+      "mandatory": true,
+      "verification": "semantic"
+    },
+    {
+      "id": "obstructions",
+      "title": "Nonzero Cartesian curls for the specified Q and sheared F5 examples",
+      "mandatory": true,
+      "verification": "semantic"
+    }
+  ],
+  "schema": "rlt-rv/requirements/v1"
+}

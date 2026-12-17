@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "requirement": "pressure",
+      "status": "PASS",
+      "basis": "READ",
+      "evidence": [
+        "evidence/mechanics.json"
+      ]
+    },
+    {
+      "requirement": "obstructions",
+      "status": "PASS",
+      "basis": "READ",
+      "evidence": [
+        "evidence/mechanics.json"
+      ]
+    }
+  ],
+  "schema": "rlt-rv/compliance/v1"
+}

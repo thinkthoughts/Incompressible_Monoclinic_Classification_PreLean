@@ -1,0 +1,5 @@
+'Evans.div_dyad' depends on axioms: [propext]
+'Evans.plane_pressure' depends on axioms: [propext, Quot.sound]
+'Evans.polarisation' does not depend on any axioms
+'Evans.plane_zero' depends on axioms: [propext, Quot.sound]
+'Evans.P_forces' depends on axioms: [propext, Quot.sound]

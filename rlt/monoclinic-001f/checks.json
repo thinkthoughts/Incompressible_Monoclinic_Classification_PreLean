@@ -1,0 +1,36 @@
+{
+  "assets": [
+    "alternate.py"
+  ],
+  "checks": {
+    "pressure": [
+      {
+        "engine": "command",
+        "argv": [
+          "{python}",
+          "-I",
+          "{assets}/alternate.py",
+          "pressure"
+        ],
+        "timeout": 60,
+        "expect_exit": 0,
+        "expect_stdout": "^RESULT PASS$"
+      }
+    ],
+    "obstructions": [
+      {
+        "engine": "command",
+        "argv": [
+          "{python}",
+          "-I",
+          "{assets}/alternate.py",
+          "obstructions"
+        ],
+        "timeout": 60,
+        "expect_exit": 0,
+        "expect_stdout": "^RESULT PASS$"
+      }
+    ]
+  },
+  "schema": "rlt-rv/checks/v1"
+}

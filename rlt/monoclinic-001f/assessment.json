@@ -1,0 +1,304 @@
+{
+  "attention": {
+    "BLOCKED": [],
+    "CLAIMED_FAIL": [],
+    "CONTRADICTORY": [],
+    "MISSING": [],
+    "UNRESOLVED": [],
+    "VERIFIED_FAIL": []
+  },
+  "claims_only": [],
+  "counts": {
+    "BLOCKED": 0,
+    "CLAIMED_FAIL": 0,
+    "CLAIMED_PASS": 0,
+    "CONTRADICTORY": 0,
+    "MISSING": 0,
+    "NOT_APPLICABLE": 0,
+    "UNRESOLVED": 0,
+    "VERIFIED_FAIL": 0,
+    "VERIFIED_PASS": 2
+  },
+  "established_independently": [
+    "obstructions",
+    "pressure"
+  ],
+  "generator": "rlt-rv 0.4.0",
+  "independent_execution_permitted": true,
+  "independent_mode": "run",
+  "inputs": {
+    "checks_sha256": "d64a8e0c9735a61ed2dddb74191ab0edf69d5eedfa28e48a2cac6d73223f534f",
+    "digest": "bd7c0c281c39e7e187d2221b9d9080d028d52a85a1b66422da009683768ee6e8",
+    "independent_sha256": "1f47a62eb201bce2627b1e1c661956dfe6e5800623282d8d991c9714659f4047",
+    "requirements_sha256": "3572bf9bf2890f08f321f3cab7395d781df1e20191d8d940f55a64bcc69b6147",
+    "submissions": {
+      "codex": {
+        "adapter": "generic",
+        "archive_sha256": null,
+        "source": "submission",
+        "tree_sha256": "154a148618b092a1ac4632836ca48c6ed704a6e8676993dcfb9c8f238063bd9f"
+      }
+    }
+  },
+  "mandatory_without_required_check": [],
+  "overall": {
+    "gates": [
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G1",
+        "requires": "at least one mandatory requirement is registered"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G2",
+        "requires": "no mandatory requirement is VERIFIED_FAIL"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G3",
+        "requires": "every mandatory requirement has a registered check of the required kind"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G4",
+        "requires": "every mandatory requirement is VERIFIED_PASS"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G5",
+        "requires": "no claims for unregistered requirements"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G6",
+        "requires": "validation reports no errors"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G7",
+        "requires": "no mandatory requirement rests on a stale (invalidated) result"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G8",
+        "requires": "every mandatory result was freshly executed (no cached verification)"
+      }
+    ],
+    "reason": "every mandatory requirement is independently established as PASS by freshly executed checks, and every gate holds",
+    "rule": "O2",
+    "status": "VERIFIED"
+  },
+  "requirements": [
+    {
+      "claims": {
+        "codex": {
+          "basis": "READ",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/mechanics.json",
+              "ref": "evidence/mechanics.json",
+              "sha256": "c6f257f9ccecfbb398637a5ed46c170ff52304172fcfce1190f88ab0ab355b0f"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "",
+          "source": "compliance.json#claims[1]",
+          "status": "PASS"
+        }
+      },
+      "consolidated": "VERIFIED_PASS",
+      "coverage": "1/1",
+      "evidence_basis": "fresh",
+      "explanation": {
+        "claim_profile": {
+          "any": true,
+          "blocked": false,
+          "defective": false,
+          "fail": false,
+          "invalid": false,
+          "not_applicable": false,
+          "not_run": false,
+          "pass": true
+        },
+        "claims": {
+          "codex": {
+            "evidence_defective": false,
+            "status": "PASS"
+          }
+        },
+        "evidence_basis": "fresh",
+        "has_required_check": true,
+        "independent": {
+          "effective": "PASS",
+          "integrity": "NOT_CHECKED",
+          "required": "semantic",
+          "rule": "S5",
+          "rule_text": "required=semantic and semantic=PASS",
+          "run_statuses": [
+            "semantic:PASS"
+          ],
+          "semantic": "PASS"
+        },
+        "rule": "D3",
+        "rule_text": "independent=PASS",
+        "stale": false,
+        "verdict": "VERIFIED_PASS"
+      },
+      "id": "obstructions",
+      "independent": {
+        "integrity": "NOT_CHECKED",
+        "required": "semantic",
+        "runs": [
+          {
+            "binding": {
+              "assets_sha256": "53ed294c5e944120240682a5f7f8c1e16cfc93707cbb1ddda21f97b5580d9508",
+              "check_sha256": "c827888914af9a35f8ff0114878a41adfdc157ed676ca28ce5c86af228377aa3",
+              "digest": "0e5ff4b41498f3a711e3ae9029699f5dd97520bce52ae28c79b1e6ae7c19c4c7",
+              "engine": "command",
+              "engine_version": "1",
+              "environment": {},
+              "inputs": {},
+              "kind": "semantic",
+              "requirement": "obstructions",
+              "requirement_sha256": "eef28d00d85bf8a79db14bb986a088b3eaedae90a0cf282ca39cc5c1718f99a5",
+              "rlt_rv_version": "0.4.0"
+            },
+            "detail": "exit 0; stdout matched /^RESULT PASS$/",
+            "engine": "command",
+            "index": 0,
+            "kind": "semantic",
+            "log": "independent/logs/obstructions.0.command.log",
+            "log_sha256": "ed84ac0ba7934da4c4d830b349138814e8165b65b2bdde35ed52ef3b7d439dba",
+            "provenance": "executed",
+            "record_sha256": "07384d36891946c502e8b9ec40de029df95bd78f6728da818d0720cd4bd38ff3",
+            "status": "PASS"
+          }
+        ],
+        "semantic": "PASS",
+        "status": "PASS"
+      },
+      "issues": [],
+      "mandatory": true,
+      "title": "Nonzero Cartesian curls for the specified Q and sheared F5 examples"
+    },
+    {
+      "claims": {
+        "codex": {
+          "basis": "READ",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/mechanics.json",
+              "ref": "evidence/mechanics.json",
+              "sha256": "c6f257f9ccecfbb398637a5ed46c170ff52304172fcfce1190f88ab0ab355b0f"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "",
+          "source": "compliance.json#claims[0]",
+          "status": "PASS"
+        }
+      },
+      "consolidated": "VERIFIED_PASS",
+      "coverage": "1/1",
+      "evidence_basis": "fresh",
+      "explanation": {
+        "claim_profile": {
+          "any": true,
+          "blocked": false,
+          "defective": false,
+          "fail": false,
+          "invalid": false,
+          "not_applicable": false,
+          "not_run": false,
+          "pass": true
+        },
+        "claims": {
+          "codex": {
+            "evidence_defective": false,
+            "status": "PASS"
+          }
+        },
+        "evidence_basis": "fresh",
+        "has_required_check": true,
+        "independent": {
+          "effective": "PASS",
+          "integrity": "NOT_CHECKED",
+          "required": "semantic",
+          "rule": "S5",
+          "rule_text": "required=semantic and semantic=PASS",
+          "run_statuses": [
+            "semantic:PASS"
+          ],
+          "semantic": "PASS"
+        },
+        "rule": "D3",
+        "rule_text": "independent=PASS",
+        "stale": false,
+        "verdict": "VERIFIED_PASS"
+      },
+      "id": "pressure",
+      "independent": {
+        "integrity": "NOT_CHECKED",
+        "required": "semantic",
+        "runs": [
+          {
+            "binding": {
+              "assets_sha256": "53ed294c5e944120240682a5f7f8c1e16cfc93707cbb1ddda21f97b5580d9508",
+              "check_sha256": "d4e0a9ac3e9cf7ebb9476ca946793a2360a286b3c51fb6fa7769721144abc1b6",
+              "digest": "b455b2d113788a8018cb16f6319e70cd36711bdad00d30a019a28c317418a0e5",
+              "engine": "command",
+              "engine_version": "1",
+              "environment": {},
+              "inputs": {},
+              "kind": "semantic",
+              "requirement": "pressure",
+              "requirement_sha256": "2f8246a9009a7a9fe0adace3390825036163a9e78fdaa8dc598aee2cf306f4a2",
+              "rlt_rv_version": "0.4.0"
+            },
+            "detail": "exit 0; stdout matched /^RESULT PASS$/",
+            "engine": "command",
+            "index": 0,
+            "kind": "semantic",
+            "log": "independent/logs/pressure.0.command.log",
+            "log_sha256": "5641adbe5eaa81a13c2e42dca3505a4ca3409f0cddb90924d503cb6fdcb533e3",
+            "provenance": "executed",
+            "record_sha256": "4bbcc614b862058c01740f58f43704740f82627e7d3253c4ea23928aae112fc7",
+            "status": "PASS"
+          }
+        ],
+        "semantic": "PASS",
+        "status": "PASS"
+      },
+      "issues": [],
+      "mandatory": true,
+      "title": "Polar constants, quadratic cylinder and diagonal plane pressure identities"
+    }
+  ],
+  "reviewers": [
+    "codex"
+  ],
+  "schema": "rlt-rv/assessment/v1",
+  "title": "rv1",
+  "unregistered_claims": [],
+  "validation": [
+    {
+      "code": "ARCHIVE_UNPINNED",
+      "message": "archive imported without an expected digest; recorded 154a148618b092a1…",
+      "scope": "submission:codex",
+      "severity": "info"
+    }
+  ],
+  "validation_error_count": 0
+}
