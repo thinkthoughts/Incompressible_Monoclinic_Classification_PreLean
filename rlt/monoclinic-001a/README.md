@@ -60,7 +60,7 @@ cd ~/monoclinic-fork/rlt/monoclinic-001a
 # 1. Check the published evidence.
 sha256sum -c --quiet EVIDENCE_SHA256SUMS && echo evidence intact
 
-# 2. Full baseline, safe against a dropped SSH session.
+# 2. Full baseline, 15 to 25 minutes, safe against a dropped SSH session.
 nohup python3.12 run_baseline.py --work ~/monoclinic-001a-work > ~/monoclinic-001a.log 2>&1 &
 wait $!; echo "acceptance exit code $?"
 
@@ -69,7 +69,7 @@ python3.12 selftest.py ~/monoclinic-001a-work/checkout \
   ~/monoclinic-001a-work/venv/bin/python ~/monoclinic-001a-selftest ~/monoclinic-001a-selftest.json
 ```
 
-Results appear in `~/monoclinic-001a-work/results/`. `--work` must be a new directory on every run. To fetch the pinned commit straight from upstream, add `--repo https://github.com/johndtuesday/Incompressible_Monoclinic_Classification_PreLean`.
+Results appear in `~/monoclinic-001a-work/results/`. `--work` must be a new directory on every run. Use a full clone as shown: a `--depth 1` clone lacks the pinned commit, and the harness then stops with exit code `2`. To fetch the pinned commit straight from upstream, add `--repo https://github.com/johndtuesday/Incompressible_Monoclinic_Classification_PreLean`.
 
 Smaller runs, which end with exit code `3` because some checks stay NOT_RUN:
 
