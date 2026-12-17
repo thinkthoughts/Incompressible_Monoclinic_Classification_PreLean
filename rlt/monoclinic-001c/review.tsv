@@ -1,0 +1,6 @@
+id	kind	status	scope	assumptions	unresolved
+C1	derivation	PASS	TRACE.md C1, repeated stretch	smooth signed axes, local regular boxes, closed forces, finite fibre table, regular-layer proposition	general reconstruction and cited unit-modulus lemma assumed
+C2	derivation	PASS	TRACE.md C2, grid drift	flat positive pressure chart, zero twist, nonzero J, harmonic normal forms, jet elimination	Gaussian separation and smooth high-jet argument assumed
+C3	derivation	PASS	TRACE.md C3, component provenance	actual records, dense ordinary chart, finite lifts, chosen normalized germs, characteristic zero	incidence, descent and valuation estimates assumed
+C3-proof	derivation	UNSUPPORTED	independent proof of global component transitions	local computations alone	requires independent geometric proofs
+classification	derivation	NOT_RUN	full theorem	outside 001C	outside 001C
