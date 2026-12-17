@@ -1,0 +1,13 @@
+id	applies	assumption	role
+A1	B1-B10	Euclidean oriented Cartesian 3-space	component formulas
+A2	B2	smooth source, C1 extension	product rule, arbitrary length
+A3	B3,B5	algebra pointwise, smooth source, C2 extension for L	classical derivatives
+A4	B4	smooth source, C2 field extension	C1 force, C2 pressure
+A5	B4,B7-B9	open ball	Poincare lemma for converse only, global periods separate (B10)
+A6	B5-B9	smooth labelled unit inputs	diagonal squared length 2+2q, no unit assumption on sum
+A7	B5-B8	prescribed constant q, |q|<1	nonparallel, invertible frame, constant coefficients, q=0 allowed geometrically
+A8	B6	constant 0<q²<1 for original constitutive equivalence	I8/q law, no constitutive conclusion at zero
+A9	B5	constant turn angle	commute with derivatives
+A10	B6	identity deformation	nonzero stress allowed
+A11	B9	smooth varying opening, 0<q²<1	deliberately drops constancy
+A12	B10	smooth on complement of axis	closed need not imply globally exact

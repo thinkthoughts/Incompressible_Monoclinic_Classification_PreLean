@@ -1,0 +1,196 @@
+{
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "records": [
+    {
+      "id": "B1",
+      "kind": "derivation",
+      "status": "PASS",
+      "command": null,
+      "exit_code": null,
+      "wall_s": null,
+      "log_sha256": "dda85a109537e2d733d12e36364806c9e4e6f1007293d042001d6f4d2bd0484a"
+    },
+    {
+      "id": "B1",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 check_identities.py B1",
+      "exit_code": 0,
+      "wall_s": 0.3079,
+      "log_sha256": "2c13e914fba29c6524dfa933e4b82a9ca4a297739fe3b5dc658eb48b93a4e784",
+      "output": "B1 residuals\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\n"
+    },
+    {
+      "id": "B2",
+      "kind": "derivation",
+      "status": "PASS",
+      "command": null,
+      "exit_code": null,
+      "wall_s": null,
+      "log_sha256": "107046e92f5840fd3dc70030e8b56fccb2810876a7771d6a817d2846d9c3215b"
+    },
+    {
+      "id": "B2",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 check_identities.py B2",
+      "exit_code": 0,
+      "wall_s": 0.3781,
+      "log_sha256": "a9a8510557c3172382cf641ee6168bdce356681d1d263d45fd659cc010ef86f8",
+      "output": "B2 residuals\nMatrix([[0], [0], [0]])\n"
+    },
+    {
+      "id": "B3",
+      "kind": "derivation",
+      "status": "PASS",
+      "command": null,
+      "exit_code": null,
+      "wall_s": null,
+      "log_sha256": "49c82c07c09e8aa50558078a1a9676570900bd996489bd37d59b21c496bb7d4a"
+    },
+    {
+      "id": "B3",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 check_identities.py B3",
+      "exit_code": 0,
+      "wall_s": 1.586,
+      "log_sha256": "39474c11c9fad8c6eb31626a502dff697b5f062c99910cfe64a17a46e783a25e",
+      "output": "B3 residuals\nMatrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])\nMatrix([[0], [0], [0]])\n"
+    },
+    {
+      "id": "B4",
+      "kind": "derivation",
+      "status": "PASS",
+      "command": null,
+      "exit_code": null,
+      "wall_s": null,
+      "log_sha256": "ae00693d573eaff7c9ce43199247404a4c191ee8fe5a99338853151cca1119f3"
+    },
+    {
+      "id": "B4",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 check_identities.py B4",
+      "exit_code": 0,
+      "wall_s": 0.2624,
+      "log_sha256": "4b84e2cba6478d3cd8bfa9ae599d75ca875652146562fd3fce26424a460e33b4",
+      "output": "B4 residuals\nMatrix([[0], [0], [0]])\n"
+    },
+    {
+      "id": "B5",
+      "kind": "derivation",
+      "status": "PASS",
+      "command": null,
+      "exit_code": null,
+      "wall_s": null,
+      "log_sha256": "bb2e9b4f0642f953693dc24ef34656bc1e731badb2cb2754fba4331f5abaea58"
+    },
+    {
+      "id": "B5",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 check_identities.py B5",
+      "exit_code": 0,
+      "wall_s": 0.7769,
+      "log_sha256": "ce913632e16466e1366d13dca39fd6620e73f1fce8deef1dd024ec9e725e5ae9",
+      "output": "B5 residuals\nMatrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])\nMatrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])\nMatrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])\nMatrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])\n"
+    },
+    {
+      "id": "B6",
+      "kind": "derivation",
+      "status": "PASS",
+      "command": null,
+      "exit_code": null,
+      "wall_s": null,
+      "log_sha256": "59b6f857e19f47caf0f32eedefbe82227514d0c9d8cbe130401f0139f9bc65e5"
+    },
+    {
+      "id": "B6",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 check_identities.py B6",
+      "exit_code": 0,
+      "wall_s": 0.3643,
+      "log_sha256": "37eaa71a5c50b851492c9a69795b4086ed32527ad7eb684f2302e282f383d188",
+      "output": "B6 residuals\n0\nMatrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])\n"
+    },
+    {
+      "id": "B7",
+      "kind": "derivation",
+      "status": "PASS",
+      "command": null,
+      "exit_code": null,
+      "wall_s": null,
+      "log_sha256": "2f1fb449fbe10384d7df1d196e5954855f97859e3dad205759ab16261c3ac6ea"
+    },
+    {
+      "id": "B7",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 check_identities.py B7",
+      "exit_code": 0,
+      "wall_s": 1.0983,
+      "log_sha256": "1c4b325c568c4bd8ec61e510748335f78c46efb23ab41f60c658e4cde91c345a",
+      "output": "B7 residuals\n0\n0\n0\nMatrix([[0], [0], [0]])\n0\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\n"
+    },
+    {
+      "id": "B8",
+      "kind": "derivation",
+      "status": "PASS",
+      "command": null,
+      "exit_code": null,
+      "wall_s": null,
+      "log_sha256": "b10389d0c64ee073f12e7ffa3c47c5fe9365d9dedf66cc8b19eec575f196b632"
+    },
+    {
+      "id": "B8",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 check_identities.py B8",
+      "exit_code": 0,
+      "wall_s": 0.4233,
+      "log_sha256": "5a4bc6ee425c45bd6f1c3272cf52f6bd82fe1a2cf437c41b5dcf82eb2ad74f66",
+      "output": "B8 residuals\n0\n0\n0\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\n0\n"
+    },
+    {
+      "id": "B9",
+      "kind": "derivation",
+      "status": "PASS",
+      "command": null,
+      "exit_code": null,
+      "wall_s": null,
+      "log_sha256": "44d2aaa78e761e38fd2b169940841d851f7990d548b330c64f129e5d7e74a6f4"
+    },
+    {
+      "id": "B9",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 check_identities.py B9",
+      "exit_code": 0,
+      "wall_s": 0.3726,
+      "log_sha256": "a4d086193ef33d9cbf4a48200cbaf8dfd7749b6897be2d679d19ea67c8eec964",
+      "output": "B9 residuals\n0\n0\n0\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\n"
+    },
+    {
+      "id": "B10",
+      "kind": "derivation",
+      "status": "PASS",
+      "command": null,
+      "exit_code": null,
+      "wall_s": null,
+      "log_sha256": "ab3a26fa8201bfed12148803f5c3daffd6f26a0a453d766dda810189d48d15e9"
+    },
+    {
+      "id": "B10",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 check_identities.py B10",
+      "exit_code": 0,
+      "wall_s": 0.5222,
+      "log_sha256": "e245586fe694c3e3d41ce2880c1790156e2109ae2268bad4532c5fcd73a0fc91",
+      "output": "B10 residuals\nperiod 2*pi\nMatrix([[0], [0], [0]])\nMatrix([[0], [0], [0]])\n0\n"
+    }
+  ]
+}
