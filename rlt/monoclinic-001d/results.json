@@ -1,0 +1,76 @@
+{
+  "python": "3.12.14",
+  "git": "git version 2.56.1",
+  "records": [
+    {
+      "id": "freeze.py",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 -B freeze.py",
+      "wall_s": 0.1254,
+      "exit_code": 0,
+      "output": "PASS 3 theorems, Section 12, 13 Table 10 rows, 44 laws, 50 proposed interfaces\n",
+      "log_sha256": "b87294afc09d072d4ffc655ef23d907b8b4c0d9ae35f97f754b3ff0a43795b7c"
+    },
+    {
+      "id": "check.py",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "python3 -B check.py",
+      "wall_s": 0.1284,
+      "exit_code": 0,
+      "output": "PASS 3 theorems, Section 12, 13 Table 10 rows, 44 laws, 50 proposed interfaces\nPASS literal ranges, signature patterns and 5 negative controls\n",
+      "log_sha256": "b11937198cfa20429bf13453944f12e566c2766a4c9902d0fabe330d620763e2"
+    },
+    {
+      "id": "external.sh",
+      "kind": "computational",
+      "status": "PASS",
+      "command": "bash external.sh",
+      "wall_s": 2.3249,
+      "exit_code": 0,
+      "output": "import.pdf: OK\nPASS external citation identity and statement headings\n",
+      "log_sha256": "2e01428027cdf4f0a6aaf78d18d147cf15303d8cce80cf58f0367611d69a5f46"
+    }
+  ],
+  "correspondence": [
+    {
+      "id": "11.2",
+      "status": "PASS",
+      "kind": "derivation",
+      "scope": "statement correspondence",
+      "source": "fortyfour"
+    },
+    {
+      "id": "14.1",
+      "status": "PASS",
+      "kind": "derivation",
+      "scope": "statement correspondence",
+      "source": "atlas"
+    },
+    {
+      "id": "28.1",
+      "status": "PASS",
+      "kind": "derivation",
+      "scope": "statement correspondence",
+      "source": "rigid"
+    },
+    {
+      "id": "Table 10",
+      "status": "PASS",
+      "kind": "derivation",
+      "scope": "statement correspondence",
+      "source": "tab:atlas"
+    },
+    {
+      "id": "Section 12",
+      "status": "PASS",
+      "kind": "derivation",
+      "scope": "statement correspondence",
+      "source": "sec:maps"
+    }
+  ],
+  "proof": "NOT_RUN",
+  "lean_compilation": "NOT_RUN",
+  "C3_independent_geometric_proof": "UNSUPPORTED"
+}

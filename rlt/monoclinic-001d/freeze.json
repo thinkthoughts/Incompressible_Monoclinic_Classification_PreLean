@@ -1,0 +1,871 @@
+{
+  "baseline": "ad1b2a08ae97b99386fe137b9d7bff0e97853fe7",
+  "imported_pdf_sha256": "76f75b69257bdc3b878538a48830ebb1684445502279cebb188b507eaa7bddfc",
+  "inputs": {
+    "paper/sections/02a_fortyfour.tex": "04886d42f6a1a78e3e1105b2ecf384349577160c0d7f39d522047c159ce3a35d",
+    "paper/sections/02b_classification.tex": "2a75c9d20fb63b7c7882195e4dec4421788e066ab82e9331ccd735be4de2bab1",
+    "paper/sections/05_frame.tex": "39201b49ba7bca0b7bfa700619493aa567ca784709d2d4f20a8f85be3418ecf5",
+    "paper/sections/atlas_rows.tex": "b775e92f4d7e5d9ebb7e9e2384ef9adfcb532149499fdedf7a66d4367dbc99b9",
+    "docs/registers/current_statements.tsv": "b37695c0b7faa24c686a6aab3dd63d952da727d614f2fb9e61150c5d1cb5a842",
+    "paper/preamble.tex": "af1ca10ca58ef43b4c2365ea56292295365d9b75211e3b4e868663f5ba24f9b0",
+    "research/laws44.tsv": "ba1b5d71ca8bb6ad0fe023104dda91960827afe57abdf7b281db32b2ca462e1d",
+    "docs/registers/declaration_plan.tsv": "d1253dea9b1aed8f8978b2ad6baefed1a3ed97ecfb603a413e795de781fd37b9",
+    "docs/registers/citation_evidence.tsv": "23575dd3cc2c6dbdcf924ae5576b660aa45e45d1e593f7e67dc8c2cbac9ddef1",
+    "paper/sections/02_foundations.tex": "5eb5964e64680ea6df16b355ca7a2baec3502e5b0879da8b9a885d1dd872ba0a",
+    "paper/sections/03_tests.tex": "2bb392916a59e90b9a2f5e858e29fdb94f9f5b7ce4a9f2cfcf4957a148d7d3fb",
+    "paper/sections/04_families.tex": "1ba767db48a141795bac1a9e23ad126b66f012ea344a97eb2ffea065b44d47db",
+    "paper/sections/06_geometry.tex": "da1c56b188bfd4e59fd2ec0decbc35ca438adb99128691516c5c088b8ae3bf02",
+    "paper/sections/07_algebra.tex": "e91737f00bd252747b238b7101bd67072caf43fc88b2a01ad4a17b0bc7285a54",
+    "paper/sections/08_assembly.tex": "f97adf30299290a497730bd8070c742b4baf172ce0b97ff4b9a9d69cee6bed39",
+    "paper/references.tex": "e632d5ab9eb3ea196ae5f215c4f7096937ebe8e268be6683db19e8b720a6589e"
+  },
+  "sources": {
+    "fortyfour": {
+      "path": "paper/sections/02a_fortyfour.tex",
+      "first": 12,
+      "last": 14,
+      "tex": "\\begin{theorem}[Forty-four laws]\\label{fortyfour}\nOn the fixed current ball, for a smooth incompressible placement and two smooth labelled lines with $0<q^2<1$, universal equilibrium is equivalent to equilibrium for the 44 laws in Table~\\ref{tab:fortyfour}. Each law may have its own pressure. The reference angle may vary.\n\\end{theorem}\n",
+      "sha256": "a9bc89c5992b928923101801079864d7b07042c4d717c1d662701614cc113e04",
+      "address": "11.2",
+      "page": 31
+    },
+    "atlas": {
+      "path": "paper/sections/02b_classification.tex",
+      "first": 260,
+      "last": 262,
+      "tex": "\\begin{theorem}[Complete local material atlas]\\label{atlas}\nFix a smooth orientation-preserving incompressible placement and two smooth labelled reference lines with $0<(N_1\\cdot N_2)^2<1$. On a sufficiently small fixed current ball, equilibrium without body forces holds for every smooth law of the class in Part~\\ref{part:I}, with a pressure allowed to depend on the law, if and only if the given placement and layout occur together in Table~\\ref{tab:atlas}. Use the coordinates, smooth extensions, and overlap conventions of Section~\\ref{sec:maps}.\n\\end{theorem}\n",
+      "sha256": "876377a7d059798a785dbaffbe9debd390e83a018a6e1ba1426b246447c31170",
+      "address": "14.1",
+      "page": 50
+    },
+    "rigid": {
+      "path": "paper/sections/05_frame.tex",
+      "first": 291,
+      "last": 303,
+      "tex": "\\begin{theorem}[Euclidean frame theorem]\\label{rigid}\nLet $u,v,n=u\\times v$ be a smooth oriented orthonormal frame on a Euclidean open set. Suppose\n\\[\n \\LL(u\\otimes u)=\\LL(v\\otimes v)=\\LL(S(u,v))=0 .\n\\]\nThen $\\tau=0$ and $\\nabla_n n=0$. The planes fit into surfaces and the normal trajectories are straight. Locally, up to fixed Euclidean axes and orientation choices, the frame has one of the following forms. In each row $v=n\\times u$.\n\\begin{align*}\n \\mathrm P\\quad& n=e_z,& u&=\\cos f(z)e_x+\\sin f(z)e_y,\\\\\n \\mathrm Q\\quad& n=e_z,& u&=\\cos\\alpha\\,e_r+\\sin\\alpha\\,e_\\theta,\\\\\n \\mathrm R\\quad& n=e_r,& u&=\\cos f(r)e_\\theta+\\sin f(r)e_z .\n\\end{align*}\nThe function $f$ is arbitrary smooth and $\\alpha$ is constant. Either sign of the indicated normal is permitted, with the corresponding choice of $v$. All the displayed frames work.\n\\end{theorem}\n",
+      "sha256": "05995aea30923b6109b3d9eeed4a43507642dc73f7dcdd4bd2fc11d0712c5c10",
+      "address": "28.1",
+      "page": 82
+    },
+    "tab:atlas": {
+      "path": "paper/sections/02b_classification.tex",
+      "first": 263,
+      "last": 277,
+      "tex": "\\readmark{tab:atlas}\\begin{table}[tb]\\recordfloat{tab:atlas}\\centering\\small\n\\setlength{\\tabcolsep}{4pt}\\renewcommand{\\arraystretch}{1.15}\n\\def\\AtlasRigidRows{% \n\\midrule\n$\\F0$ rigid & P & Parallel planes with any fixed normal & Carried planes. Uniform pairs included. & \\S\\ref{sec:restore}\\\\\n & R & Coaxial cylinders about any fixed line & Cylinders about the carried line. & \\S\\ref{sec:restore}\\\\\n & Q & Transverse planes about any fixed line & Carried planes with the same fixed polar inclinations. & \\S\\ref{sec:restore}\\\\}\n\\begin{tabularx}{\\linewidth}{@{}l l >{\\hsize=.94\\hsize\\linewidth=\\hsize}L >{\\hsize=1.06\\hsize\\linewidth=\\hsize}L r@{}}\n\\toprule\n\\textbf{Placement}&\\textbf{Layout}&\\textbf{Reference geometry}&\\textbf{Current geometry and scope}&\\textbf{Proof}\\\\\n\\midrule\n\\AtlasBody\n\\bottomrule\n\\end{tabularx}\n\\caption{Complete local atlas after restoration of the reference angle. In \\eqref{Pcase} and \\eqref{Rcase} the two angles may depend on distance and radius respectively. Both angles in \\eqref{Qcase} are fixed. Retain genuine reference obliquity. At double stretch the axis may be offset. For $\\F5$ with $K=0$ and $M^2=1$ use $\\F0$. For rigid necessity see Parts~\\ref{part:III}--\\ref{part:VI}. For the converse see \\S\\ref{atlaspressure} and \\S\\ref{sec:restore}.}\\label{tab:atlas}\\end{table}\n",
+      "sha256": "7f218fe4c8eb50a2fe16f7480874b0578b9408b3aeb1c0cb7a087d8b24512fcd",
+      "address": "10",
+      "page": 50
+    },
+    "sec:maps": {
+      "path": "paper/sections/02b_classification.tex",
+      "first": 7,
+      "last": 37,
+      "tex": "\\section{The local classification for isotropic materials}\\label{sec:maps}\\crumb{The six prescribed maps}\nTake $W(y)=w(y_1,y_2)$. Theorem~\\ref{fortyfour} makes every such choice available. We invoke the smooth local case of Theorem~10.1 and Table~11 of \\cite{iso}. Up to fixed Euclidean motions, Table~\\ref{tab:families} gives exactly the incompressible placements universal for these laws without body forces, including their regular Cartesian extensions.\n\nThe reported formal development of the general $C^3$ result uses Morrey's interior regularity theorem \\cite{Morrey} externally in the varying-invariant argument \\cite[Lemma B.18]{iso}. We use no formal conclusion about the added material equations.\n\n\\par\\lead{Regular charts.} Use positive radii, nonzero denominators, and local angular branches. At an axis require smooth Cartesian extension of both placement and labelled lines before passing the curl equations to the limit. A horizontal line of fixed radial inclination has no such limit. Of the directions tangent to concentric cylinders only the axial one survives every azimuth, too few for an oblique pair.\n\nIn $\\F0$ the symbols $X,x$ are vectors. Elsewhere $(X,Y,Z)$ and $(x,y,z)$ are Cartesian components, $(R,\\Theta,Z)$ and $(r,\\theta,z)$ cylindrical coordinates. In $\\F4$ write $X=R\\omega$ with $Q$ orthogonal. Constants are real and local to each row. Angular and axial origins may shift. In $\\F5$ take $R_*>0$.\n\n\\readmark{tab:families}\\begin{table}[tb]\\recordfloat{tab:families}\\centering\\tabletext\n\\begin{tabularx}{\\linewidth}{@{}p{.23\\linewidth}L@{}}\\toprule\nFamily and geometry & Material-to-current map and volume condition\\\\\\midrule\n$\\F0$ Affine & $x=FX+b$ with constant $F,b$; $\\det F=1$.\\\\[2pt]\n$\\F1$ Plane to cylinder & $r^2=2\\alpha X+d,\\ \\theta=\\beta Y,\\ z=Z/(\\alpha\\beta)+\\gamma Y$, $\\alpha\\beta\\ne0$.\\\\[2pt]\n$\\F2$ Cylinder to plane & $x=\\alpha R^2/2,\\ y=\\beta\\Theta,\\ z=Z/(\\alpha\\beta)+\\gamma\\Theta$, $\\alpha\\beta\\ne0$.\\\\[2pt]\n$\\F3$ Cylinder to cylinder & $r^2=AR^2+C_0,\\ \\theta=k\\Theta+\\delta Z,\\ z=a\\Theta+bZ$, $A(kb-\\delta a)=1$.\\\\[2pt]\n$\\F4$ Sphere to sphere & $x=rQ\\omega$, $|\\omega|=1$, $\\varepsilon=\\det Q$, $r^3=\\varepsilon R^3+C_0$.\\\\[2pt]\n$\\F5$ Logarithmic cylinder & $r=A_rR,\\ \\theta=M\\Theta+K\\log(R/R_*),\\ z=EZ$, $A_r>0$, $A_r^2ME=1$.\\\\\\bottomrule\n\\end{tabularx}\n\\caption{The six local isotropic placements \\cite{iso}. The right column maps reference to current coordinates. Fix the constants, including their signs, before choosing a layout.}\\label{tab:families}\n\\end{table}\nIn Figure~\\ref{fig:case_atlas} follow the heavy curves from reference to current body. We have yet to select either preferred line.\n\\readmark{fig:case_atlas}\\begin{figure}[tb]\\recordfloat{fig:case_atlas}\\centering\n\\includegraphics[width=.93\\linewidth]{figures/case_atlas.pdf}\n\\caption{Representatives of the six local isotropic maps \\cite{iso}, in table order. Each heavy curve is a finite material curve. Its tangents are line elements. The shaded sheets in Families 1--4 are representative regular strain-invariant levels. In Family 0 the diagonal stretches are $(1.35,1,1/1.35)$. In Families 1--2 take $\\alpha=\\beta=1$ and zero offsets and shear. In Family 3 take $r^2=R^2+0.5$, $\\theta=\\Theta+0.65Z$, $z=Z$. In Family 4 take $Q=I$, $r^3=R^3+0.6$. In Family 5 take $r=R$, $z=Z$, $\\theta=\\Theta+0.96\\log(R/R_*)$ with $R_*=1$. The bottom inset views Family 5 along the cylinder axis.}\\label{fig:case_atlas}\\end{figure}\n\n\\par\\lead{Signs.} The factors $\\alpha,\\beta$ can have either sign. In $\\F3$, $A$ can be negative if $C_0\\ne0$. In $\\F4$ the radial derivative compensates for the sign of $\\det Q$. At $C_0=0$ positive radii require $\\varepsilon=1$ and the map is rigid. In $\\F5$, $M$ and $E$ have the same sign, possibly negative.\n\n\\par\\lead{Overlapping formulas.} In $\\F3$ set $C_0=a=\\delta=0$. Then $A>0$ and we have $\\F5$ with $A_r=\\sqrt A$, $M=k$, $K=0$, $E=b$. Whenever $K=0$ and $M^2=1$, use the affine row $\\F0$. The choice $M=-1$ reverses the angular and axial directions together.\n\nA rigid member of \\emph{any} row goes to Section~\\ref{sec:rigid-atlas}. Otherwise the map is now fixed, incompressible, and already in isotropic equilibrium. Which layouts pass the additional tests?\n",
+      "sha256": "3d6aeb1314926d8e2e2d06b5dcc82be0bf5d2520d76fd0bcf1dbeae7dccb2c5c",
+      "address": "12",
+      "page": 35
+    },
+    "tab:families": {
+      "path": "paper/sections/02b_classification.tex",
+      "first": 16,
+      "last": 27,
+      "tex": "\\readmark{tab:families}\\begin{table}[tb]\\recordfloat{tab:families}\\centering\\tabletext\n\\begin{tabularx}{\\linewidth}{@{}p{.23\\linewidth}L@{}}\\toprule\nFamily and geometry & Material-to-current map and volume condition\\\\\\midrule\n$\\F0$ Affine & $x=FX+b$ with constant $F,b$; $\\det F=1$.\\\\[2pt]\n$\\F1$ Plane to cylinder & $r^2=2\\alpha X+d,\\ \\theta=\\beta Y,\\ z=Z/(\\alpha\\beta)+\\gamma Y$, $\\alpha\\beta\\ne0$.\\\\[2pt]\n$\\F2$ Cylinder to plane & $x=\\alpha R^2/2,\\ y=\\beta\\Theta,\\ z=Z/(\\alpha\\beta)+\\gamma\\Theta$, $\\alpha\\beta\\ne0$.\\\\[2pt]\n$\\F3$ Cylinder to cylinder & $r^2=AR^2+C_0,\\ \\theta=k\\Theta+\\delta Z,\\ z=a\\Theta+bZ$, $A(kb-\\delta a)=1$.\\\\[2pt]\n$\\F4$ Sphere to sphere & $x=rQ\\omega$, $|\\omega|=1$, $\\varepsilon=\\det Q$, $r^3=\\varepsilon R^3+C_0$.\\\\[2pt]\n$\\F5$ Logarithmic cylinder & $r=A_rR,\\ \\theta=M\\Theta+K\\log(R/R_*),\\ z=EZ$, $A_r>0$, $A_r^2ME=1$.\\\\\\bottomrule\n\\end{tabularx}\n\\caption{The six local isotropic placements \\cite{iso}. The right column maps reference to current coordinates. Fix the constants, including their signs, before choosing a layout.}\\label{tab:families}\n\\end{table}\n",
+      "sha256": "fc25f52132ea9cb661ccb8f9c31e85d8c5eaa8fb78c89baeb8a6f746dce32ee9",
+      "address": "7",
+      "page": 35
+    },
+    "tab:fortyfour": {
+      "path": "paper/sections/02a_fortyfour.tex",
+      "first": 16,
+      "last": 26,
+      "tex": "\\readmark{tab:fortyfour}\\begin{table}[tb]\\recordfloat{tab:fortyfour}\\centering\\tabletext\n\\begin{tabularx}{\\linewidth}{@{}l L r@{}}\\toprule\nLaw for each $d$&Linear forms $d$&Laws\\\\\\midrule\n$d$&$y_1,\\ y_2,\\ y_4,\\ y_5,\\ y_6,\\ y_7,\\ y_8$&7\\\\\\midrule\n$d^2/2$ and $d^3/6$&$H,\\ K,\\ H+K,\\ H-K$&8\\\\\n$d^2/2$ and $d^3/6$&$Z_0,\\ Z_0+H,\\ Z_0-H,\\ Z_0+K,\\ Z_0-K,\\ Z_0+H+K$&12\\\\\n$d^2/2$ and $d^3/6$&$Z_t,\\ Z_t+H,\\ Z_t+K$ for each $t=1,2$&12\\\\\n$d^2/2$ and $d^3/6$&$L,\\ L+H$&4\\\\\\midrule\n$d^2/2$&$Z_3=y_1+3U+3y_9$&1\\\\\\bottomrule\n\\end{tabularx}\n\\caption{Use $d^m/m!$ for each indicated degree $m$. For instance the corner $Z_0+H+K$ gives the square and cube of $y_1+y_4-y_6+y_8$ divided by two and six. No additional isotropic tests are required.}\\label{tab:fortyfour}\\end{table}\n",
+      "sha256": "a02f3422fd047e8ca5a796b5e99ad28a1a6c9020822da78d3e25f6ac25a96f3d",
+      "address": "6",
+      "page": 31
+    },
+    "forms": {
+      "path": "paper/sections/02a_fortyfour.tex",
+      "first": 5,
+      "last": 10,
+      "tex": "For this proof only, use the following letters for linear forms in the independent arguments of the law,\n\\[\n H=y_4-y_6,\\qquad K=y_8,\\qquad U=y_4+y_6,\\qquad L=y_1+y_5,\n \\qquad Z_t=y_1+tU+\\tfrac12t(t-1)y_9 .\n\\]\nIn particular $Z_0=y_1$, $Z_1=y_1+U$, and $Z_2=y_1+2U+y_9$. The second difference $Z_2-2Z_1+Z_0$ recovers $y_9$.\n",
+      "sha256": "644cb8585e1f75c290010a244d25074b43856a5420dc55ebdc5fb1cd57cd9bd5"
+    },
+    "layouts": {
+      "path": "paper/sections/02b_classification.tex",
+      "first": 41,
+      "last": 54,
+      "tex": "\\subsection{Uniform pairs and three reference layouts}\\label{sec:layouts}\nA \\emph{uniform} pair has two fixed line directions throughout the reference body. To describe a varying pair, first ask which particles share the same inclinations. Figure~\\ref{fig:freedom} compares a plane profile $\\mathrm P$, a shell profile $\\mathrm R$, and a polar layout $\\mathrm Q$. These upright letters name reference layouts. The italic $P$ still denotes the current plane.\nFor $\\mathrm P$ each row in the drawing is a separate plane. For $\\mathrm R$ it is a separate cylinder cut and unrolled. The $\\mathrm Q$ drawing looks down the axis. In cylindrical coordinates take the reference basis $E_R,E_\\Theta,E_Z$ of Section~\\ref{sec:coords}. The two cylindrical descriptions are\n\\begin{align}\n N_i&=\\cos\\beta_i(R)E_\\Theta+\\sin\\beta_i(R)E_Z ,\n       &&\\text{cylinder tangent},\\label{Rcase}\\\\\n N_i&=\\cos\\gamma_i E_R+\\sin\\gamma_i E_\\Theta ,\n       &&\\text{horizontal polar}.\\label{Qcase}\n\\end{align}\nIn $\\mathrm R$ the signed inclination $\\beta_i(R)$ is measured from $E_\\Theta$ toward $E_Z$. When finite the axial rise per positive turn is $2\\pi R\\tan\\beta_i(R)$. An axial line has no such pitch. In $\\mathrm Q$ the angles $\\gamma_i$ from $E_R$ toward $E_\\Theta$ are constant, even between heights. For $\\mathrm P$ use $m$ locally for a fixed \\emph{reference} unit normal and write\n\\begin{equation}\\label{Pcase}\n N_i=\\cos\\beta_i(s)E+\\sin\\beta_i(s)G,\\quad s=m\\cdot X,\n\\end{equation}\nwith $E,G$ fixed orthonormal vectors perpendicular to $m$. Here $m$ is parallel to the reference normal $N$. In the current body the face normal is along $F^{-\\mathsf T}N$. In every case retain $0<(N_1\\cdot N_2)^2<1$. If the reference opening is prescribed to be constant, the difference of the two continuously chosen profile angles is locally constant. Otherwise the two profiles may be chosen independently subject to genuine obliquity.\n",
+      "sha256": "256c866be89c7f1ca2bee528a082da5ff7f84a37d7dbe4200a3889fd9e1a3254"
+    },
+    "shared": {
+      "path": "paper/sections/atlas_rows.tex",
+      "first": 1,
+      "last": 15,
+      "tex": "\\newcommand{\\AtlasBody}{%\n% Both atlases read this alignment. Rigid rows enter only in the complete table.\n$\\F0$ nonrigid & Uniform & Fixed lines in any plane & Fixed lines. No principal-plane condition. & \\S\\ref{sec:fam0}\\\\\n & P & Parallel planes, normal $m$ an eigenvector of $C$ & Parallel planes, normal along $F^{-\\mathsf T}m$. & \\S\\ref{sec:fam0}\\\\\n & R & Coaxial cylinders about a line parallel to the simple axis & Coaxial cylinders about the image line. Double stretch only. & \\S\\ref{sec:fam0}\\\\\n & Q & Planes perpendicular to such a line, fixed polar angles & Transverse planes with the same polar angles in transported axes. Double stretch only. & \\S\\ref{sec:fam0}\\\\\n\\AtlasRigidRows\n\\midrule\n$\\F1$ bend & P & Planes at constant $X$ & Cylinders at constant $r$. & \\S\\ref{sec:fam1}\\\\\n$\\F2$ opening & R & Cylinders at constant $R$ & Planes at constant $x$. & \\S\\ref{sec:fam2}\\\\\n$\\F3$ cylinder & R & Coaxial cylinders for $(C_0,\\delta,a)\\ne(0,0,0)$ & Coaxial cylinders. For the zero triple use $\\F5$ at $K=0$ and check the affine overlap. & \\S\\ref{sec:fam3}\\\\\n$\\F4$ sphere & None & No nonrigid layout & At $C_0=0$ an admissible map is rigid. & \\S\\ref{sec:fam4}\\\\\n$\\F5$ nonaffine & Q & Transverse planes, fixed polar angles & Transverse planes. Polar angles stay constant but may change in value. & \\S\\ref{sec:fam5}\\\\\n & R & Coaxial cylinders only if $K=0$, $M^2\\ne1$ & Coaxial cylinders. The polar choice remains available. & \\S\\ref{sec:fam5}\\\\\n}\n",
+      "sha256": "b775e92f4d7e5d9ebb7e9e2384ef9adfcb532149499fdedf7a66d4367dbc99b9"
+    },
+    "opening": {
+      "path": "paper/sections/05_frame.tex",
+      "first": 76,
+      "last": 83,
+      "tex": "\\begin{lemma}[Rigid frame reduction]\\label{rigid-gram-reduction}\nAt identity, for smooth labelled lines with $0<q^2<1$ on a ball, universal equilibrium is equivalent to the three frame equations above together with\n\\[\n \\nabla q\\parallel n,\\qquad\n \\Div U,\\ \\Div V,\\ \\Div D_0\\parallel n\\quad\\text{wherever }\\nabla q\\ne0 .\n\\]\nThe gradient condition holds everywhere, with zero allowed.\n\\end{lemma}\n",
+      "sha256": "0a6559838773e4d8abc9921d7888c59fa6b58fd189bdc461f3ce5db5fea7bd61"
+    }
+  },
+  "table10": [
+    [
+      "$\\F0$ nonrigid",
+      "Uniform",
+      "Fixed lines in any plane",
+      "Fixed lines. No principal-plane condition.",
+      "\\S\\ref{sec:fam0}\\\\"
+    ],
+    [
+      "$\\F0$ nonrigid",
+      "P",
+      "Parallel planes, normal $m$ an eigenvector of $C$",
+      "Parallel planes, normal along $F^{-\\mathsf T}m$.",
+      "\\S\\ref{sec:fam0}\\\\"
+    ],
+    [
+      "$\\F0$ nonrigid",
+      "R",
+      "Coaxial cylinders about a line parallel to the simple axis",
+      "Coaxial cylinders about the image line. Double stretch only.",
+      "\\S\\ref{sec:fam0}\\\\"
+    ],
+    [
+      "$\\F0$ nonrigid",
+      "Q",
+      "Planes perpendicular to such a line, fixed polar angles",
+      "Transverse planes with the same polar angles in transported axes. Double stretch only.",
+      "\\S\\ref{sec:fam0}\\\\"
+    ],
+    [
+      "$\\F0$ rigid",
+      "P",
+      "Parallel planes with any fixed normal",
+      "Carried planes. Uniform pairs included.",
+      "\\S\\ref{sec:restore}\\\\"
+    ],
+    [
+      "$\\F0$ rigid",
+      "R",
+      "Coaxial cylinders about any fixed line",
+      "Cylinders about the carried line.",
+      "\\S\\ref{sec:restore}\\\\"
+    ],
+    [
+      "$\\F0$ rigid",
+      "Q",
+      "Transverse planes about any fixed line",
+      "Carried planes with the same fixed polar inclinations.",
+      "\\S\\ref{sec:restore}\\\\"
+    ],
+    [
+      "$\\F1$ bend",
+      "P",
+      "Planes at constant $X$",
+      "Cylinders at constant $r$.",
+      "\\S\\ref{sec:fam1}\\\\"
+    ],
+    [
+      "$\\F2$ opening",
+      "R",
+      "Cylinders at constant $R$",
+      "Planes at constant $x$.",
+      "\\S\\ref{sec:fam2}\\\\"
+    ],
+    [
+      "$\\F3$ cylinder",
+      "R",
+      "Coaxial cylinders for $(C_0,\\delta,a)\\ne(0,0,0)$",
+      "Coaxial cylinders. For the zero triple use $\\F5$ at $K=0$ and check the affine overlap.",
+      "\\S\\ref{sec:fam3}\\\\"
+    ],
+    [
+      "$\\F4$ sphere",
+      "None",
+      "No nonrigid layout",
+      "At $C_0=0$ an admissible map is rigid.",
+      "\\S\\ref{sec:fam4}\\\\"
+    ],
+    [
+      "$\\F5$ nonaffine",
+      "Q",
+      "Transverse planes, fixed polar angles",
+      "Transverse planes. Polar angles stay constant but may change in value.",
+      "\\S\\ref{sec:fam5}\\\\"
+    ],
+    [
+      "$\\F5$ nonaffine",
+      "R",
+      "Coaxial cylinders only if $K=0$, $M^2\\ne1$",
+      "Coaxial cylinders. The polar choice remains available.",
+      "\\S\\ref{sec:fam5}\\\\"
+    ]
+  ],
+  "law_columns": [
+    "degree",
+    "y1",
+    "y2",
+    "y4",
+    "y5",
+    "y6",
+    "y7",
+    "y8",
+    "y9"
+  ],
+  "laws": [
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0,
+      3,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      3,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      1,
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      1,
+      1,
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      3,
+      0,
+      3,
+      0,
+      0,
+      3
+    ]
+  ],
+  "proposed_dependencies": {
+    "isotropic": [],
+    "cubic": [],
+    "centredForms": [
+      "cubic"
+    ],
+    "halfCircle": [],
+    "fiveReadings": [
+      "centredForms",
+      "halfCircle"
+    ],
+    "turningColumn": [
+      "fiveReadings"
+    ],
+    "planeForces": [
+      "turningColumn",
+      "fiveReadings"
+    ],
+    "laws44": [
+      "cubic",
+      "planeForces"
+    ],
+    "pencil": [
+      "cubic"
+    ],
+    "stressSpan": [
+      "pencil"
+    ],
+    "readingGradients": [
+      "stressSpan",
+      "halfCircle"
+    ],
+    "commonPlane": [
+      "readingGradients",
+      "planeForces"
+    ],
+    "rigidReduction": [
+      "fiveReadings",
+      "planeForces"
+    ],
+    "regularLayer": [
+      "commonPlane"
+    ],
+    "planeFactor": [],
+    "planeMark": [
+      "planeFactor"
+    ],
+    "meridian": [],
+    "fixedAxis": [
+      "commonPlane"
+    ],
+    "tiltFibre": [
+      "commonPlane"
+    ],
+    "affineOther": [
+      "fixedAxis",
+      "planeFactor",
+      "regularLayer",
+      "stressSpan"
+    ],
+    "logCylinder": [
+      "tiltFibre",
+      "meridian",
+      "commonPlane",
+      "regularLayer",
+      "stressSpan"
+    ],
+    "variableStrain": [
+      "regularLayer"
+    ],
+    "fixedPlacements": [
+      "isotropic",
+      "affineOther",
+      "logCylinder",
+      "variableStrain",
+      "laws44"
+    ],
+    "rawTests": [
+      "cubic"
+    ],
+    "sphere": [
+      "planeFactor"
+    ],
+    "offsets": [
+      "sphere",
+      "planeMark"
+    ],
+    "umbilic": [
+      "sphere",
+      "meridian"
+    ],
+    "pureNormal": [],
+    "grid": [],
+    "parallelGrid": [
+      "grid"
+    ],
+    "radialGrid": [
+      "grid"
+    ],
+    "straight": [
+      "umbilic",
+      "pureNormal",
+      "parallelGrid",
+      "radialGrid"
+    ],
+    "screw": [],
+    "reconstruct23": [],
+    "augment": [
+      "reconstruct23"
+    ],
+    "poleTest": [
+      "augment"
+    ],
+    "stationary": [
+      "poleTest"
+    ],
+    "ordinaryCut": [
+      "stationary"
+    ],
+    "boundary": [
+      "ordinaryCut"
+    ],
+    "incidence": [
+      "boundary"
+    ],
+    "lifts": [
+      "incidence"
+    ],
+    "contracting": [
+      "lifts"
+    ],
+    "nilpotent": [
+      "lifts",
+      "contracting"
+    ],
+    "dimension": [
+      "ordinaryCut",
+      "contracting",
+      "nilpotent"
+    ],
+    "realRank": [
+      "dimension",
+      "augment"
+    ],
+    "transport": [
+      "realRank",
+      "augment"
+    ],
+    "pairExclusion": [],
+    "twistImpossible": [
+      "transport",
+      "pairExclusion",
+      "screw"
+    ],
+    "frames": [
+      "straight",
+      "offsets",
+      "twistImpossible"
+    ],
+    "restore": [
+      "frames",
+      "rawTests",
+      "rigidReduction",
+      "fixedPlacements"
+    ]
+  }
+}
