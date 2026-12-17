@@ -1,0 +1,42 @@
+[
+  {
+    "id": "research/check_force.py",
+    "kind": "computational",
+    "status": "PASS",
+    "command": "python3 research/check_force.py",
+    "exit_code": 0,
+    "wall_s": 2.4312,
+    "input_sha256": {
+      "research/check_force.py": "3b3242c5cfb7ce037785266e820ac60f21e498a0c7924c545f7c0e5d04cda350",
+      "research/laws44.tsv": "ba1b5d71ca8bb6ad0fe023104dda91960827afe57abdf7b281db32b2ca462e1d"
+    },
+    "log_sha256": "f93fed4ab68751ee42ee8f9e66256ce899173e24523dd253169eb5df3dd3b5e8",
+    "output": "Centred curl in three coordinates and all nonlinear degrees checked.\nIdentity example. Eight linear stresses pass and the square of the coupling fails for 0 < r < 1.\n17 square forms. 177 maximal zero patterns checked. Active-force ranks {4: 177}.\nEvery active span contains H, K and U for every nonzero five-reading rate.\nWithout the last square, rate (0,0,1,-1,1) leaves U outside this span.\nThis is a linear-algebra witness only. No realizability or minimality is inferred.\n"
+  },
+  {
+    "id": "verification/E/check_geometry.py",
+    "kind": "computational",
+    "status": "PASS",
+    "command": "python3 verification/E/check_geometry.py",
+    "exit_code": 0,
+    "wall_s": 0.6467,
+    "input_sha256": {
+      "verification/E/check_geometry.py": "973813ed61cc1905c8e68478f3d1f8122706b523d0ea159328a224c93f02ed2a"
+    },
+    "log_sha256": "bfea7eb091255a4f621d338a5806d7d874b242ebaeeffaad4f6f6f8a97ee4864",
+    "output": "PASS. Trace, quotient bracket, complex pairings, discriminants, cylinder equations and half-turn test.\n"
+  },
+  {
+    "id": "verification/atlas/check_forces.py",
+    "kind": "computational",
+    "status": "PASS",
+    "command": "python3 verification/atlas/check_forces.py",
+    "exit_code": 0,
+    "wall_s": 0.4829,
+    "input_sha256": {
+      "verification/atlas/check_forces.py": "3f7a15355ee1e6da81845fc3a054a462fa496deb013463bd51e1f63b79db9a93"
+    },
+    "log_sha256": "1cd9a9575aca8e707960d07f4ee67439907b4010c998ed94d78bf098cd1e4ead",
+    "output": "Cartesian divergence gives the three cylindrical force components, including the angular factor 2.\nAll seven elastic generators preserve the required block; the mixed radial-axial shear test agrees.\nUnit reference length and two directional readings recover the three squared eigencomponents at simple spectrum.\n"
+  }
+]
