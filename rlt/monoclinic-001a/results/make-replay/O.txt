@@ -1,0 +1,65 @@
+O python -Bu verify.py
+Positive endpoint brackets and twist term in H p checked
+det -z10 - z11 + 1
+[(22, 6987), (22, 6964), (21, 3074), (16, 11907), (1, 3)]
+odd minors [(q - 11)*(q - 5)**3*(q - 3)**4*(q - 1)**3/2, 8*(q - 5)**2*(q - 3)**4*(q - 1)**2*(q**2 - 38*q + 117)]
+weight 2 residual dimension 0
+weight 3 residual dimension 0
+weight 4 residual dimension 0
+weight 5 residual dimension 1
+weight 6 residual dimension 1
+weight 7 residual dimension 2
+G3 in normalized a (96*a**3 + 72*a**2 + 32*a*v - 8*a*y + 24*a - 16*b - 16*c + 12*k**2 + 4*k*y - 6*k - 4*t**2 + 4*t*y - 10*t + 8*v - 6*y + 3)/16
+chart P = 0 first row -2*r*(4*a**2 - 2*a*r + 2*t + y)
+P zero t*(6*a**2 + t) 0
+t=r=0 {k: 0, v: -2*a**2, b: -a*(-4*a**2 + y)/4, d: -a*(-4*a**2 + y)/2, c: -a*(-4*a**2 + y)/4, m: a**2*(-4*a**2 + y)}
+{r: 0, a: 1, t: -6} [1]
+{r: 1} [y, z, a*(2*a - 1)/2]
+{r: 1, a: 0} [t, y, z]
+{r: 1, a: 1/2} [t, y, z]
+chart P = 1 first row -(2*r + 1)*(8*a**2 - 4*a*r + 10*a - r + 4*t + 2*y + 2)/2
+{r: -1/2} [1]
+{y: -4*a**2 + 2*a*r - 5*a + r/2 - 2*t - 1} [-(2*r - 1)*(-6*a + r - 2)*(6*a + r + 1)/72, (2*r - 1)**2*(6*a + r + 1)/24, (2*r - 1)**3*(4*r - 5)/32]
+{r: 1/2} [(-752*a**2 - 376*a + 16*y**2 - 47)/16, (4*a + 1)*(44*a + 8*y + 11)/32, (4*a + 1)**3/64]
+{r: 5/4} [t, y, (8*a + 3)/8]
+Null family and C0 motion verified
+Comparison family on c=1 verified including both horizontal w rows and 23 normal rows
+Unshifted normal system (lambda - 5)*(lambda - 4)**2*(lambda - 3)**3*(lambda - 2)**3*(lambda - 1)**2
+P=1 lines matched through order five
+P=0 families matched through order five
+Leading pure w direction adds seven ranks at the origin
+Six minors at s=0, gcd y^36, last minor at y=0 -18014083153920*W**10
+piv [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 23, 24, 41, 42]
+res True
+piv [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25]
+L Matrix([[60*(W*s + 2*y**2)*(2*W*s - 21*W + 72*s**3 - 68*s**2 + 116*s*y - 42*s + 4*y**2 - 42*y), 60*(4*W*s**4 - 94*W*s**3 + 2*W*s**2*y + 128*W*s**2 - 73*W*s*y - 525*W*s - 120*s**5 + 120*s**4*y + 316*s**4 + 8*s**3*y**2 - 492*s**3*y - 1050*s**3 - 12*s**2*y**2 + 1208*s**2*y + 4*s*y**3 + 40*s*y**2 - 525*s*y - 88*y**3 - 525*y**2)]])
+C -288*s**7 + 6800*s**6 - 368*s**5*y - 12288*s**5 + 12960*s**4*y + 33820*s**4 - 48*s**3*y**2 - 10928*s**3*y - 8274*s**3 + 8372*s**2*y**2 + 36792*s**2*y - 22050*s**2 + 32*s*y**3 - 2856*s*y**2 - 11025*s*y + 1848*y**3 + 11025*y**2
+quadratic rows applied to the slope kernel (17, 11, 5) (18, 12, 6)
+s=1 resultant degree 66, residual degree 45 coprime to tangent test
+At y=1 the surface test has (degrees, multiplicity) [((0, 2), 4), ((1, 5), 2), ((8, 28), 1)]
+All stated symbolic checks passed.
+Exit 0 seconds 194.61
+O python -Bu tables.py
+det -z10 - z11 + 1
+[(22, 6987), (22, 6964), (21, 3074), (16, 11907), (1, 3)]
+odd minors [(q - 11)*(q - 5)**3*(q - 3)**4*(q - 1)**3/2, 8*(q - 5)**2*(q - 3)**4*(q - 1)**2*(q**2 - 38*q + 117)]
+weight 2 residual dimension 0
+weight 3 residual dimension 0
+weight 4 residual dimension 0
+weight 5 residual dimension 1
+weight 6 residual dimension 1
+weight 7 residual dimension 2
+G3 in normalized a (96*a**3 + 72*a**2 + 32*a*v - 8*a*y + 24*a - 16*b - 16*c + 12*k**2 + 4*k*y - 6*k - 4*t**2 + 4*t*y - 10*t + 8*v - 6*y + 3)/16
+chart P = 0 first row -2*r*(4*a**2 - 2*a*r + 2*t + y)
+P zero t*(6*a**2 + t) 0
+t=r=0 {k: 0, v: -2*a**2, b: -a*(-4*a**2 + y)/4, d: -a*(-4*a**2 + y)/2, c: -a*(-4*a**2 + y)/4, m: a**2*(-4*a**2 + y)}
+{r: 0, a: 1, t: -6} [1]
+{r: 1} [y, z, a*(2*a - 1)/2]
+{r: 1, a: 0} [t, y, z]
+{r: 1, a: 1/2} [t, y, z]
+chart P = 1 first row -(2*r + 1)*(8*a**2 - 4*a*r + 10*a - r + 4*t + 2*y + 2)/2
+{r: -1/2} [1]
+{y: -4*a**2 + 2*a*r - 5*a + r/2 - 2*t - 1} [-(2*r - 1)*(-6*a + r - 2)*(6*a + r + 1)/72, (2*r - 1)**2*(6*a + r + 1)/24, (2*r - 1)**3*(4*r - 5)/32]
+{r: 1/2} [(-752*a**2 - 376*a + 16*y**2 - 47)/16, (4*a + 1)*(44*a + 8*y + 11)/32, (4*a + 1)**3/64]
+{r: 5/4} [t, y, (8*a + 3)/8]
+Exit 0 seconds 22.81

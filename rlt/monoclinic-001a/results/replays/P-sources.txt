@@ -1,0 +1,3 @@
+P python -Bu rebuild.py ../O/equations.txt
+The sparse field and constraints agree with PM term for term.
+Exit 0 seconds 1.81

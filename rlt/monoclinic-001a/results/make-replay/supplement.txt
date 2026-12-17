@@ -1,0 +1,63 @@
+. python -Bu supplement.py
+RUN A/mono_normal_pressure_check
+PASS: full Cartan table, twist obstruction, and normal-acceleration sum of squares.
+PASS A/mono_normal_pressure_check
+RUN A/shearfree_normal_small_check
+PASS: original geometric residuals, differentiated branch identities, and two univariate contradictions.
+No Groebner basis, differential saturation, or sampled numerical values are used in this checker.
+PASS A/shearfree_normal_small_check
+RUN A/check_azimuthal_normal
+Cartesian calculation verifies divergence including arbitrary azimuthal dependence.
+Meridian halfplane equation and general holomorphic-coefficient solution verified.
+PASS A/check_azimuthal_normal
+RUN A/check_spherical_normal
+Conformal intrinsic divergence formula verified by Christoffel calculation.
+Sphere PDE transforms exactly to (W/(1+z*w))_ww=0.
+PASS A/check_spherical_normal
+RUN A/screw_basic_scaled_algebra
+square remainder= -(1664*t**3 + 516*t**2 - 84*t - 7)/(16*(4*t + 1))
+stage 0 seconds 0.007869482040405273 gb 1 degrees [2]
+new remainders 2
+stage 1 seconds 0.17581486701965332 gb 7 degrees [3, 3, 3, 3, 3, 3, 2]
+new remainders 12
+stage 2 seconds 2.808135986328125 gb 1 degrees [0]
+Verified unit differential ideal over QQ(t).
+PASS A/screw_basic_scaled_algebra
+RUN A/check_screw_nonbasic
+Direct cylindrical stress divergence verified.
+Stage 0: exact Groebner basis has 7 polynomials.
+Stage 1: 14 nonzero derivative remainders; exact basis = {1}.
+Saved exact input/output certificate: check_screw_nonbasic.pkl
+PASS A/check_screw_nonbasic
+RUN C/audit_moving_center
+independent operators, scaling and physical kernel verified
+{
+  "status": "EXACT_Q_AUDIT_PASSED",
+  "operator_syzygy_verified": true,
+  "independent_matrix_matches_production": true,
+  "q_scaling_verified_at_nontrivial_rational_data": true,
+  "universal_degree5_kernel_example_verified": true,
+  "base_matrix_shape": [
+    112,
+    120
+  ],
+  "base_matrix_rank": 106,
+  "base_left_kernel_dimension": 6,
+  "tangent_rank": 2,
+  "tangent_first_two_rows_minor": "-29081195392/17001877763",
+  "tangent_matrix_matches_production_exactly": true,
+  "scope": "The universal high-kernel and exponential-separation proofs are given in the accompanying mathematical audit note."
+}
+PASS C/audit_moving_center
+RUN C/affine_radial_certificate
+sigma 1 lambda 1/2 integer minor digits 66
+sigma -1 lambda 1/4 integer minor digits 72
+sigma -1 lambda 1/2 integer minor digits 70
+{
+  "operator_verified_from_geometric_vector_equation": true,
+  "status": "EXACT_STATIC_AFFINE_RADIAL_EXCLUSION",
+  "scope": "For every complex finite lambda, the static107-minors do not vanish identically in space. The smooth theorem additionally uses the universal high-jet kernel and Gaussian weight separation."
+}
+PASS C/affine_radial_certificate
+Additional checks passed.
+Exit 0 seconds 37.21

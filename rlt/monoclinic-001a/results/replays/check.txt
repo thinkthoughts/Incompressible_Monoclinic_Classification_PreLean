@@ -1,0 +1,108 @@
+. python -Bu check.py
+RUN atlas/check_radii
+F1-F3 stretch matrices, the determinant test and all exceptional-parameter identities agree.
+The Cartesian derivative gives r^2 |grad B|^2 = 2 A_r^4 ((1-K^2-M^2)^2 + 4 K^2).
+PASS atlas/check_radii
+RUN atlas/check_forces
+Cartesian divergence gives the three cylindrical force components, including the angular factor 2.
+All seven elastic generators preserve the required block; the mixed radial-axial shear test agrees.
+Unit reference length and two directional readings recover the three squared eigencomponents at simple spectrum.
+PASS atlas/check_forces
+RUN atlas/check_axis
+Fixed stretch det F = 1, its inverse and both strain powers verified on the unit sphere.
+Eight readings have degree <=2 and all reference stress generators degree <=4 in the constant axis.
+164 energy monomials, degree <=8 after composition, and 45 homogeneous ternary coefficients.
+One mixed energy detects every oblique probe axis on the rotating plane example.
+PASS atlas/check_axis
+RUN B/verify
+Checking pressure.py
+The two primitive derivatives and the exact continuity multiplier -2 agree.
+Both slope equations and the two cross derivatives of A and B agree.
+Checking fibre.py
+Raw logarithmic coordinates give [D,E] on x,a,b,A equal to 0,xM,-r x^3 M,xM.
+The shifted system, full quadratic M and all its commutator multipliers agree.
+Both size regimes at fixed phase have the stated leading forms.
+All four affine residues retain the nonzero linear and cubic coefficients.
+The affine row at the phase zero begins with h + 4 p s.
+Checking constant.py
+Constant P gives the conic and the zero-place identity without division by 1+r.
+Both leading coefficients of the reduced conic checked.
+Both first derivatives on the two homogeneous lines checked.
+Checking geometry.py
+Direct Christoffel calculation verifies the tangential, normal and trace forces.
+Both radial signs, the harmonic modes and the radial flux profile agree.
+Control: the linear equation alone allows nonharmonic phase.
+All stated symbolic checks passed.
+PASS B/verify
+RUN C/verify_radial_rotation
+PASS: two normal forms, determinant and extended Euclidean identity.
+PASS C/verify_radial_rotation
+RUN C/verify_leaf_obstructions
+PASS: two radial modes, curl elimination, both meridian systems, exact meridian and oblique resultants
+PASS C/verify_leaf_obstructions
+RUN C/verify_rotation_center
+PASS: an integer 106 by 106 subdeterminant is nonzero modulo 101.
+PASS C/verify_rotation_center
+RUN E/check_geometry
+PASS. Trace, quotient bracket, complex pairings, discriminants, cylinder equations and half-turn test.
+PASS E/check_geometry
+RUN E4/check
+1009 exponential (3, 10) 3
+1009 exponential (15, 15) 13
+1009 exponential (45, 21) 21
+1019 cayley (3, 10) 3
+1019 cayley (15, 15) 13
+1019 cayley (45, 21) 21
+PASS E4/check
+RUN F/verify
+Checking equations.py
+Dyad forces, 18 independent rows, 9 symbol parameters, phase action and horizontal determinant verified.
+Checking circuit.py
+Reconstruction pivots 18 21 17
+Nonzero residual coefficients of r5 [(8, -x0 - x4), (16, -x0 - x4), (20, x0 + x4), (24, 3*x0 + 3*x4)]
+Both constant complex shear contacts verified.
+69 numerator polynomials built. All lower debts and 51 substituted brackets vanish.
+The seven ratios annihilate scaling and phase. Built 33 weight-six tests on t*x7 != 0.
+The tests are targets. No differential-ideal membership is assumed.
+Non-identically-zero cleared bracket entries: 17
+All weight-six coefficients cross-checked at a rational input using direct minors.
+All stated symbolic checks passed.
+PASS F/verify
+RUN G/verify
+Checking relative.py
+327 51
+464 64
+533 87
+542 89
+544 90
+545 91
+546 91
+Residual basis [g - 3*l, h - l, -3*l + p, l**2 - 1/8]
+All rotation and scale characters vanish. Two normalized Heisenberg marks remain.
+Checking contact.py
+Verified regular horizontal fields, the single normal pole and the vertical boundary line.
+The vertical variation at zero twist has the stated limit in the equivariant lift.
+rank 0 9
+rank 1 14
+dim 9
+projection 9
+Quadratic step 0 rank 9 normal rank 9
+Quadratic step 1 rank 21 normal rank 14
+Quadratic step 2 rank 21 normal rank 14
+Quadratic support after removing the two orbit directions is the four-plane a=b=f=0.
+Quadratic Taylor coefficients checked by univariate substitution.
+Checking axis.py
+The polynomial left row, exceptional minor, discriminant and differentiated minor pass.
+Rows of the 16-square determinant [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 18] remainder 378048*a - 96096
+Both common-null-line conditions agree exactly with the transverse four-plane.
+Checking boundary.py
+Free coordinates [b0, C1, G1, e, s, b1, C3, y] weights [1, 1, 1, 2, 2, 3, 3, 4] extra equations 42
+Dimension and basis size 3 170
+All stated symbolic checks passed.
+PASS G/verify
+RUN U/audit
+All signed input rows checked by translation.
+Independent expansion from the uncentered EB circuit checked.
+PASS U/audit
+Selected symbolic checks passed. No smooth argument is automated.
+Exit 0 seconds 122.04

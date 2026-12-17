@@ -1,0 +1,14 @@
+J python -Bu verify.py
+Verified the two pressure multipliers of the spin derivative.
+Full triangular family checked for horizontal, regular normal and translation tangency.
+Marked tangent splitting, connection residues and square-zero translation checked.
+Determinant of the full transverse matrix with y free: -2097152
+Affine translation law, six rates and both obstructions checked.
+Moving and nonzero stationary reductions checked.
+Graph pivot rows [(1, 0), (1, 1), (1, 2), (1, 3), (1, 5), (1, 6), (-1, 0), (-1, 2)]
+Graph pivot rows [(1, 9), (1, 11), (1, 12), (1, 14), (-1, 11)]
+Both marked fields, spin laws and multipliers verified on all three curves.
+Stationary matrix (44, 19) selected determinant 3072*s
+Independent cubic substitution checked all 44 rows over the complex coordinates.
+All stated symbolic checks passed.
+Exit 0 seconds 18.72

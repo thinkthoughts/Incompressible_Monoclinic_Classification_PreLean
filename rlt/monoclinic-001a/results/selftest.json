@@ -1,0 +1,70 @@
+{
+ "schema": "rlt-monoclinic-001a-selftest/1",
+ "all_ok": true,
+ "controls": [
+  {
+   "control": "undamaged-manifest",
+   "expected": "PASS",
+   "observed": "PASS",
+   "exit_code": 0,
+   "reason": null,
+   "ok": true
+  },
+  {
+   "control": "undamaged-fibre",
+   "expected": "PASS",
+   "observed": "PASS",
+   "exit_code": 0,
+   "reason": null,
+   "ok": true
+  },
+  {
+   "control": "one-byte-appended",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "reason": null,
+   "ok": true
+  },
+  {
+   "control": "file-removed",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "reason": null,
+   "ok": true
+  },
+  {
+   "control": "failing-assertion",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "reason": null,
+   "ok": true
+  },
+  {
+   "control": "nonzero-driver-exit",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "reason": null,
+   "ok": true
+  },
+  {
+   "control": "hung-calculation",
+   "expected": "TIMEOUT",
+   "observed": "TIMEOUT",
+   "exit_code": -9,
+   "reason": null,
+   "ok": true
+  },
+  {
+   "control": "silently-skipped-command",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 0,
+   "reason": "recorded exits differ from the planned command count",
+   "ok": true
+  }
+ ]
+}

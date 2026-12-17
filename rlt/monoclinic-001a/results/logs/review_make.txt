@@ -1,0 +1,178 @@
+/home/claude/work/full/venv/bin/python scripts/inspect_pdf.py
+No unresolved references or destinations, duplicate labels, overfull boxes or missing glyphs in compiler log.
+345 printed page numbers checked. All pages rendered without raster artwork. Text and ink margins passed. 512 outline entries, 1956 resolved internal links, 96 numbered figures and 50 tables.
+4 contents pages. Each appendix needs an entry, a live link, an opening statement and its own roadmap in its opening sequence.
+A  opening 133  roadmap 134
+B  opening 137  roadmap 138
+C  opening 141  roadmap 142
+D  opening 144  roadmap 145
+E  opening 164  roadmap 165
+F  opening 173  roadmap 174
+G  opening 177  roadmap 178
+H  opening 190  roadmap 191
+I  opening 212  roadmap 213
+J  opening 272  roadmap 273
+K  opening 322  roadmap 323
+L  opening 334  roadmap 335
+Source includes 37 local result tables, 28 guides. No unwrapped artwork or tabular inputs detected.
+All identifiers, predecessor positions, roadmap placements and caption pages agree.
+Output routine, including local and appendix maps: {'bottom': 121, 'top': 53}
+110 technical equation tags in the print text.
+All indexed technical equation tags are distinct. These checks are editorial and do not prove the mathematics.
+174 measured boxes on 149 pages. No body text precedes a top stack or follows a bottom stack.
+/home/claude/work/full/venv/bin/python scripts/check_bookends.py
+345 PDF pages. Printed numbers and PDF labels agree on 1–5, i–iii, 6–342.
+Outline, running titles and contents links locate both pieces, the Introduction and References.
+preface.tex agrees with the supplied source after reversing the layout and reference markup. Theorem 28.1 links to 82
+concluding-remarks.tex agrees with the supplied source after reversing the layout and reference markup. Figure 66 links to 109
+/home/claude/work/full/venv/bin/python scripts/check_package.py
+107 local Markdown links, 13 PDF landmarks and both license entries checked.
+55 calculation entries agree with 31 top-level commands in 24 groups.
+/home/claude/work/full/venv/bin/python scripts/check_review.py
+Labels, planning order, reading ledger, contacts and 128 citation sites agree.
+174 top or bottom objects, same page or next page after their source introductions.
+All 1056 current display hashes recomputed.
+Shared ten rows, three rigid insertions, nine material colour keys and proof plate locations checked.
+24 replay groups contain 31 successful invocations.
+Figure and guide clearance register covers all 124 release locations.
+Recomputed 35 result hashes and all 15 appendix source hashes.
+/home/claude/work/full/venv/bin/python scripts/check_routes.py
+686 current keys agree with resolved PDF destinations. Legacy overview anchor preserved.
+p. 9 verified 22 distinct route targets
+p. 50 verified 13 distinct route targets
+p. 72 verified 3 distinct route targets
+p. 74 verified 4 distinct route targets
+p. 83 verified 3 distinct route targets
+p. 84 verified 12 distinct route targets
+p. 85 verified 8 distinct route targets
+Equation (24.1) and Lemma 24.1 have distinct destinations.
+p. 105 verified 4 distinct route targets
+p. 116 verified 2 distinct route targets
+p. 131 verified 9 distinct route targets
+p. 132 verified 4 distinct route targets
+p. 134 verified 2 distinct route targets
+p. 172 verified 4 distinct route targets
+p. 174 verified 3 distinct route targets
+p. 189 verified 5 distinct route targets
+p. 336 verified 8 distinct route targets
+p. 4 verified 15 distinct route targets
+p. 95 verified 4 distinct route targets
+p. 97 verified 6 distinct route targets
+p. 99 verified 3 distinct route targets
+p. 100 verified 5 distinct route targets
+p. 101 verified 8 distinct route targets
+p. 102 verified 2 distinct route targets
+p. 104 verified 2 distinct route targets
+p. 105 verified 5 distinct route targets
+p. 111 verified 7 distinct route targets
+p. 127 verified 5 distinct route targets
+p. 4 verified 6 distinct route targets
+p. 5 verified 4 distinct route targets
+p. 39 verified 2 distinct route targets
+sec:restore 21 destinations on the indicated assembly pages.
+sec:opening-restored 11 destinations on the indicated assembly pages.
+sec:material-completion 17 destinations on the indicated assembly pages.
+p. 164 verified 2 distinct route targets
+p. 172 verified 10 distinct route targets
+p. 173 verified 1 distinct route target
+Page 172 guide verified in reading order from F.1 through F.3, via H and K, back to F.4, then all three G branches.
+p. 116 fig:transfer verified in order: app:I
+p. 189 road:algebra verified in order: app:H app:I app:J app:K app:F
+p. 191 road:H verified in order: s:G2 s:J10 s:G6 s:G9 s:H3 s:G6 s:H8 app:I
+p. 210 fig:cut-data verified in order: tab:calcH759 s:H4 tab:calcH794
+p. 211 verified 1 distinct route target
+p. 212 verified 2 distinct route targets
+p. 213 road:I verified in order: app:H s:K3 s:K14 s:L2 s:L19 s:L21 s:M16 s:T11 s:T27 s:M18 s:N19 app:J app:K
+p. 222 road:incidence verified in order: app:J app:K
+p. 256 road:I_counts verified in order: app:J app:K
+p. 271 verified 2 distinct route targets
+Endpoint labels link left to Appendix J, right to Appendix K. Both targets recur in the concluding paragraph.
+p. 273 road:J verified in order: app:I s:O2 s:P9 s:Q3 s:Q11 s:R3 s:P19 s:S3 s:S16 s:T3 s:T9 app:I app:K
+p. 323 road:K verified in order: app:I app:J s:U2 s:U9 s:U11 s:U13 s:U18 s:U15 app:F s:U18 s:U15
+p. 328 fig:deform verified in order: s:U13 fig:leading
+p. 272 verified 1 distinct route target
+p. 321 verified 2 distinct route targets
+p. 322 verified 2 distinct route targets
+p. 333 verified 3 distinct route targets
+p. 336 verified 11 distinct route targets
+Four different destinations numbered 21.1 remain distinct. Global Table 13 and local Table L.1 checked.
+All three pending questions located. The H through K range links its endpoints. The ledger resolves each of the four appendices.
+/home/claude/work/full/venv/bin/python scripts/check_style.py
+32 review items match revised source lines and reference points.
+All 685 previous keys carried forward.
+Author, affiliation, email link, proposed status, law count, and current inclination locator confirmed.
+All four retitled entries occur in the TeX contents and PDF outline. All colon titles in the outline checked.
+Two Part V sections, seven subsections and nine nested headings agree in the linked contents, outline and address register.
+Legacy ap calls and double prefixes absent. Linked range endpoints ordered.
+Opening split, rank explanation, Table 12 details, and polar sampling pair checked.
+Within tab:rigid-routes on p. 84 8 appendix destinations including repetitions checked.
+Within road:pressure_grid on p. 95 2 appendix destinations including repetitions checked.
+Within road:obstruction on p. 100 1 appendix destinations including repetitions checked.
+Within road:paths on p. 85 5 appendix destinations including repetitions checked.
+Within fig:rank-chain on p. 105 5 appendix destinations including repetitions checked.
+Within fig:gallery on p. 116 2 appendix destinations including repetitions checked.
+Within road:case_tree on p. 131 12 appendix destinations including repetitions checked.
+Within road:case1 on p. 132 5 appendix destinations including repetitions checked.
+Within road:geometry_bridge on p. 172 7 appendix destinations including repetitions checked.
+Within road:dimension_path on p. 111 6 appendix destinations including repetitions checked.
+Within road:algebra on p. 189 5 appendix destinations including repetitions checked.
+Within tab:drivers on p. 336 10 appendix destinations including repetitions checked.
+p. 85 measured body-to-guide separation 37.11 pt.
+These checks cover explicit editorial targets. Serial punctuation elsewhere requires contextual reading.
+All six sections of Part VI and assembly in Section 37 agree with the linked contents and outline.
+Seven Part VI headings, three linked assembly subsections, and both closing proofs checked.
+Common energy function and variable readings checked on pages 1, 6, 25, 28, and in the source of Section 24.4.
+Appendices E, F, G end with their conclusions. F.2 and G.1 titles agree. Algebraic module opens on p. 189.
+Fresh openings for contents, Sections 1 and 2, all eight parts, and all twelve appendices.
+/home/claude/work/full/venv/bin/python scripts/check_navigation.py
+Page 131. Five vertical drops, two disjoint horizontal segments, and two single arrowheads checked on the PDF vector paths.
+Distance from lowest box edge to connector centerline 6.68 pt. Distance to next row 6.48 pt.
+Appendix A opens on 133 and its roadmap starts on 134
+Appendix B opens on 137 and its roadmap starts on 138
+Appendix C opens on 141 and its roadmap starts on 142
+Appendix D opens on 144 and its roadmap starts on 145
+Case 1.3.1: Parallel pressure directions links to the guide on page 155
+Case 1.3.2: Radial pressure directions links to the guide on page 160
+Page 163. The return and boundary paragraphs precede the conclusion.
+/home/claude/work/full/venv/bin/python scripts/check_opening.py
+Bend: det F = 1
+Figure 6. F^{-T}N=e3; Bn=FN=(13/20,0,1)
+Mixed derivative: q S/2; at identity W=(I4−1)I6 gives T=2 N1⊗N1 for unit N2
+Degrees 1,2,3: [8, 36, 120] =164; subtract 3 pure angle and 9 isotropic =152 additional
+Repeated stretch: det F=1, a_i=lambda N_i, fixed angle and constant I4; T_j have constant normal column
+Flat layers. All eight readings constant for equal lateral stretch. General flat stack balanced by p=T33.
+Circular tension of unit magnitude: div(w tensor w) = grad(-log radius).
+Direct enumeration agrees with binomial counts.
+/home/claude/work/full/venv/bin/python scripts/check_bridge.py
+Channel derivatives at I, all three laws and Gram determinant 4 q s_q^3. Normal multiplication and parallel cross term.
+All nine free connection entries. Trace, height, quarter turn, twist, bracket, acceleration, shear norm and both phase weights.
+Lifted circuit and horizontal turns. Exact pressure gradients for all marked inclinations and the full diagonal.
+Sphere normal ODE and acceleration. All 530 sampled tangents agree with the outward normals.
+Scope limited to the displayed local formulas and underlying figure models.
+/home/claude/work/full/venv/bin/python scripts/check_algebra.py
+F.1 from the three forces. Ranks 18, 21, 17. Prescribed selectors, final free slot and coefficient -x0-x4 checked.
+Weights, central bracket, null orbit, both signs, transverse minor, specialization and cut sequence. The dimension transfer uses the local algebra argument in Appendix H.
+Ratio slope 2/5, signed length example, conditional crossings, and the two initial equations.
+Exact rescaled trace and its shared tangent, stationary locus and interpolated u slot. Two determinant values agree with the U replay.
+Scope is local algebra and selected data. These checks do not establish global incidence, purity, valuation arguments or the classification.
+/home/claude/work/full/venv/bin/python scripts/check_assembly.py
+Polar product law at identity, r>0. Cartesian divergence 2 q^2 e_r/r, curl 4 q q_prime e_theta/r, and normal opening gradient.
+For the same fixed law, zero plane force and radial shell force equal to the pressure gradient.
+For every constant polar inclination the two trace-free forces are tangential with length 2/r.
+In P, R, and Q the local reconstruction gives f plus the opening for the displayed normal and f minus the opening for its reverse.
+Plane and cylinder divergence formulas match the local pressure derivatives of Section 23.1.
+Scope limited to regular charts, local formulas, and orientation choices. No global classification or pressure conclusion.
+/home/claude/work/full/venv/bin/python research/check_tests.py
+44 distinct laws. Rows specify (d dot y)^degree / degree factorial.
+Interpolation determinants 2 4 [1, 3, 3, 1]
+Plane basis determinant 8*a**3*e**3*q
+Mixed shift at arbitrary gradients including single zero coefficient
+Schur complement, trace, mixed column and last reading checked
+Eight virtual-work identities passed. No formal proof claimed.
+/home/claude/work/full/venv/bin/python research/check_force.py
+Centred curl in three coordinates and all nonlinear degrees checked.
+Identity example. Eight linear stresses pass and the square of the coupling fails for 0 < r < 1.
+17 square forms. 177 maximal zero patterns checked. Active-force ranks {4: 177}.
+Every active span contains H, K and U for every nonzero five-reading rate.
+Without the last square, rate (0,0,1,-1,1) leaves U outside this span.
+This is a linear-algebra witness only. No realizability or minimality is inferred.

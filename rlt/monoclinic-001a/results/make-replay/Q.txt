@@ -1,0 +1,14 @@
+Q python -Bu verify.py
+Pivot determinant -188743680*y*(w + 2*y**2)*(y - 2)*(y + 2)*(4*y - 1)*(w + y**2 - 2*y)**3*(w + y**2 + 2*y)
+Relative rank 13, pressure system and horizontal rows checked
+Surviving column and all three motions checked
+Quadratic pressure minor 2*(w + 2*y**2)*(13*w**2*y + 14*w**2 + 33*w*y**3 + 200*w*y**2 - 44*w*y + 6*y**5 + 184*y**4 + 256*y**3 - 176*y**2)/((4*y - 1)*(w + y**2 + 2*y))
+Row 18 on p = j = 0 is 3 L^2/2
+Straight graph normal and horizontal polynomials 160*c**2 + 270*c + 129 40*c**2 + 72*c + 33 resultant 286560
+Remaining quadratic twist 8*u**2*(y - 4)/(w + y**2 - 2*y)
+Both singular differential equations checked
+Stationary points and logarithmic differentials checked on both models
+Endpoint eigenspaces 2 3 3 2 1, positive restriction 2 3 3 1
+Horizontal ranks 9 6 3 1 0, G zero, fixed plane checked
+All stated symbolic checks passed.
+Exit 0 seconds 45.61

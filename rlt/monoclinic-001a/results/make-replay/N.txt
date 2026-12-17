@@ -1,0 +1,15 @@
+N python -Bu verify.py
+Null family and C0 motion verified
+Endpoint normal kernel and three family tangents checked
+Relative rates 1,2,3,4,5 for -M, multiplicities 2,3,3,2,1
+Semisimple linear bound. Lowest coordinates a,p with j=2p. Twist seen at 2.
+Positive endpoint brackets and twist term in H p checked
+Pressure minor -3019898880*y**2*(y - 2)*(y + 2)**2*(4*y - 1)*(W + y**2 - 2*y)**3*(W + y**2 + 2*y)
+Pressure transport, arbitrary derivative of w checked
+Five-dimensional linear motion checked
+Horizontal shear and polynomial coordinates on the exceptional curve checked
+Elimination denominator 188743680*y*(W + 2*y**2)*(y - 2)*(y + 2)*(4*y - 1)*(W + y**2 - 2*y)**3*(W + y**2 + 2*y)
+Two by two minor 2*(W + 2*y**2)*(13*W**2*y + 14*W**2 + 33*W*y**3 + 200*W*y**2 - 44*W*y + 6*y**5 + 184*y**4 + 256*y**3 - 176*y**2)/((4*y - 1)*(W + y**2 + 2*y))
+Uniform quadratic identities verified including pole order check
+All stated symbolic checks passed.
+Exit 0 seconds 48.52

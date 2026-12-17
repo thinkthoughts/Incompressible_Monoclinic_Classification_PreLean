@@ -1,0 +1,6 @@
+T python -Bu source.py ../O
+Normalized curves and the PM table agree.
+Exit 0 seconds 2.21
+T python -Bu contact_source.py ../M
+Shifted frame polynomials agree with EB.
+Exit 0 seconds 4.81

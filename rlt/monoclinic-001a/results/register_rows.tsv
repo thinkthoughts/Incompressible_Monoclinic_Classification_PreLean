@@ -1,0 +1,56 @@
+group	driver	command	consumer	arithmetic	checked_scope	upstream_reported	reproduced
+H	verification/H/verify.py	verify.py	Appendix H, s:H9	Q and F1009, F1013	local cuts and stationary charts, no implication of incidence	exit 0	PASS
+I	verification/I/verify.py	verify.py	Appendix H, pole tests	Q, symbolic identities after clearing	relative pressure and tangency identities	exit 0	PASS
+J	verification/J/verify.py	verify.py	Appendix H, boundary table	Q, symbolic identities after clearing	44-row substitution and spin identities	exit 0	PASS
+K	verification/K/verify.py	verify.py	Appendix I, s:K3 and ratecurve	Q, symbolic identities after clearing	null direction, rank minors and special polynomials	exit 0	PASS
+K	verification/K/trial.py	trial.py	Appendix I, s:K3 and ratecurve	Q, symbolic identities after clearing	null direction, rank minors and special polynomials	exit 0	PASS
+K	verification/K/division.py	division.py	Appendix I, s:K3 and ratecurve	Q, symbolic identities after clearing	null direction, rank minors and special polynomials	exit 0	PASS
+L	verification/L/verify.py	verify.py	Appendix I, s:L2 to s:L21	Q, symbolic identities after clearing	spin alternatives, spectrum and B arcs	exit 0	PASS
+M	verification/M/verify.py	verify.py	Appendix I, s:M2 and s:M18	Q, symbolic identities after clearing	B weights, endpoints, derivative stacks and comparison rows	exit 0	PASS
+N	verification/N/verify.py	verify.py	Appendix I, s:N18 to s:N20	Q, symbolic identities after clearing	linear rates and pressure isolation	exit 0	PASS
+O	verification/O/verify.py	verify.py	Appendix J, s:O2	Q, symbolic identities after clearing	horizontal motion table and leading terms	exit 0	PASS
+O	verification/O/tables.py	tables.py	Appendix J, s:O2	Q, symbolic identities after clearing	horizontal motion table and leading terms	exit 0	PASS
+P-sources	verification/P/rebuild.py	rebuild.py ../O/equations.txt	Appendix J, s:P6	Q, symbolic identities after clearing	Upstream-array comparison only. angular linearization, matches O through comparison driver	exit 0	PASS
+P	verification/P/verify.py	verify.py	Appendix J, s:P6	Q, symbolic identities after clearing	angular linearization, matches O through comparison driver	exit 0	PASS
+Q-sources	verification/Q/rebuild.py	rebuild.py ../O	Appendix J, s:Q3	Q, symbolic identities after clearing	Upstream-array comparison only. transverse pressures and graded slot comparison	exit 0	PASS
+Q-sources	verification/Q/verify.py	verify.py ../O	Appendix J, s:Q3	Q, symbolic identities after clearing	Upstream-array comparison only. transverse pressures and graded slot comparison	exit 0	PASS
+Q	verification/Q/verify.py	verify.py	Appendix J, s:Q3	Q, symbolic identities after clearing	transverse pressures and graded slot comparison	exit 0	PASS
+R-sources	verification/R/rebuild.py	rebuild.py ../O	Appendix J, s:R3	Q, symbolic identities after clearing	Upstream-array comparison only. relative divisor calculations and exceptional translations	exit 0	PASS
+R	verification/R/verify.py	verify.py	Appendix J, s:R3	Q, symbolic identities after clearing	relative divisor calculations and exceptional translations	exit 0	PASS
+S-sources	verification/S/rebuild.py	rebuild.py ../M	Appendix J, s:S3	Q, symbolic identities after clearing	Upstream-array comparison only. comparison entries and order equations	exit 0	PASS
+S	verification/S/verify.py	verify.py	Appendix J, s:S3	Q, symbolic identities after clearing	comparison entries and order equations	exit 0	PASS
+T-sources	verification/T/source.py	source.py ../O	Appendix I, s:T11 and Appendix J, s:T3 and Appendix K	Q, symbolic identities after clearing	Upstream-array comparison only. common rates, center, signed ray and stationary comparisons	exit 0	PASS
+T-sources	verification/T/contact_source.py	contact_source.py ../M	Appendix I, s:T11 and Appendix J, s:T3 and Appendix K	Q, symbolic identities after clearing	Upstream-array comparison only. common rates, center, signed ray and stationary comparisons	exit 0	PASS
+T	verification/T/verify.py	verify.py	Appendix I, s:T11 and Appendix J, s:T3 and Appendix K	Q, symbolic identities after clearing	common rates, center, signed ray and stationary comparisons	exit 0	PASS
+T	verification/T/center.py	center.py	Appendix I, s:T11 and Appendix J, s:T3 and Appendix K	Q, symbolic identities after clearing	common rates, center, signed ray and stationary comparisons	exit 0	PASS
+T	verification/T/last_mark.py	last_mark.py	Appendix I, s:T11 and Appendix J, s:T3 and Appendix K	Q, symbolic identities after clearing	common rates, center, signed ray and stationary comparisons	exit 0	PASS
+U-sources	verification/U/audit.py	audit.py ../T ../M	Appendix K, s:U9	Z certificates and Q	Upstream-array comparison only. two membership identities, moving spectrum and final separation	exit 0	PASS
+U	verification/U/verify.py	verify.py	Appendix K, s:U9	Z certificates and Q	two membership identities, moving spectrum and final separation	exit 0	PASS
+check	verification/atlas/check_radii.py	check_radii.py	Part III, radius and converse	Q, symbolic identities after clearing	radial derivatives, degeneracies and forces	exit 0	PASS
+check	verification/atlas/check_forces.py	check_forces.py	Part III, radius and converse	Q, symbolic identities after clearing	radial derivatives, degeneracies and forces	exit 0	PASS
+check	verification/atlas/check_axis.py	check_axis.py	Part III, radius and converse	Q, symbolic identities after clearing	radial derivatives, degeneracies and forces	exit 0	PASS
+check	verification/B/verify.py	verify.py	Appendix D, s:B10 to s:B8	Q, symbolic identities after clearing	Christoffel, continuity, phase identities and rational compatibility	exit 0	PASS
+check	verification/C/verify_radial_rotation.py	verify_radial_rotation.py	Appendix D, drift:rotation	Q, symbolic identities after clearing	radial determinant and polynomial identity	exit 0	PASS
+check	verification/C/verify_leaf_obstructions.py	verify_leaf_obstructions.py	Appendix D, drift:axial through drift:variable	Q, symbolic identities after clearing	modes, curl and resultants	exit 0	PASS
+check	verification/C/verify_rotation_center.py	verify_rotation_center.py	Appendix D, app:planar	F101, integral nonvanishing witness	one nonvanishing 106-row minor only	exit 0	PASS
+check	verification/E/check_geometry.py	check_geometry.py	Appendix G	Q, symbolic identities after clearing	normal-force, discriminant and half-turn formulas	exit 0	PASS
+check	verification/E4/check.py	check.py	Appendix G, s:compact and Appendix L	F1009 and F1019	rank 21 at degree five, generic implication for varying inclination only	exit 0	PASS
+check	verification/F/verify.py	verify.py	Appendix F, s:F10	Q, symbolic identities after clearing	23-state rational reconstruction and bracket identities	exit 0	PASS
+check	verification/G/verify.py	verify.py	Appendix H, s:G2	Q, symbolic identities after clearing	regular horizontal equations and normal pole data	exit 0	PASS
+check	verification/U/audit.py	audit.py ../T ../M	Appendix K, s:U9	Z certificates and Q	Upstream-array comparison only. two membership identities, moving spectrum and final separation	exit 0	PASS
+fibre	verification/atlas/assessor_fibre.py	assessor_fibre.py	tiltfinite, Qtilt	Q, symbolic identities after clearing	unit Hessian pivot, two resultants with coefficient gcd 1, incompatible azimuthal endpoints	exit 0	PASS
+lines	verification/E/check_geometry.py	check_geometry.py	Appendix G	Q, symbolic identities after clearing	normal-force, discriminant and half-turn formulas	exit 0	PASS
+lines	verification/E2/frames.py	frames.py	Appendix G	Q, symbolic identities after clearing	cylinder equations and resultants	exit 0	PASS
+lines	verification/E2/cylinder.py	cylinder.py	Appendix G	Q, symbolic identities after clearing	cylinder equations and resultants	exit 0	PASS
+lines	verification/E3/geometry.py	geometry.py	Appendix G	Q, symbolic identities after clearing	spherical equations and polar elimination	exit 0	PASS
+lines	verification/E3/pole_stress.py	pole_stress.py	Appendix G	Q, symbolic identities after clearing	spherical equations and polar elimination	exit 0	PASS
+lines	verification/E3/pole_elimination.py	pole_elimination.py	Appendix G	Q, symbolic identities after clearing	spherical equations and polar elimination	exit 0	PASS
+lines	verification/E4/check.py	check.py	Appendix G, s:compact and Appendix L	F1009 and F1019	rank 21 at degree five, generic implication for varying inclination only	exit 0	PASS
+supplement	verification/A/mono_normal_pressure_check.py	mono_normal_pressure_check.py	Appendix C	Q, symbolic identities after clearing	Cartan equations and sum of squares	exit 0	PASS
+supplement	verification/A/shearfree_normal_small_check.py	shearfree_normal_small_check.py	Appendix E, thm:normal	Q, symbolic identities after clearing	five commutator polynomials, two univariate tests	exit 0	PASS
+supplement	verification/A/check_azimuthal_normal.py	check_azimuthal_normal.py	Appendix B, meridianTest	Q, symbolic identities after clearing	local angle equations and obstruction in the named chart	exit 0	PASS
+supplement	verification/A/check_spherical_normal.py	check_spherical_normal.py	Appendix A, sphereTest	Q, symbolic identities after clearing	local angle equations and obstruction in the named chart	exit 0	PASS
+supplement	verification/A/screw_basic_scaled_algebra.py	screw_basic_scaled_algebra.py	Appendix E, screwTest	Q, symbolic identities after clearing	local angle equations and obstruction in the named chart	exit 0	PASS
+supplement	verification/A/check_screw_nonbasic.py	check_screw_nonbasic.py	Appendix E, parameterTest	Q, symbolic identities after clearing	local angle equations and obstruction in the named chart	exit 0	PASS
+supplement	verification/C/audit_moving_center.py	audit_moving_center.py	Appendix D, app:planar	Q, symbolic identities after clearing	entries agree, no claim about separating weights	exit 0	PASS
+supplement	verification/C/affine_radial_certificate.py	affine_radial_certificate.py	Appendix D, app:radial	Q, symbolic identities after clearing	integer minors and coefficient checks, separate high-order argument required	exit 0	PASS

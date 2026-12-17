@@ -1,0 +1,1764 @@
+{
+ "schema": "rlt-monoclinic-001a/1",
+ "meta": {
+  "assignment": "RLT-MONOCLINIC-001A",
+  "pinned_commit": "ad1b2a08ae97b99386fe137b9d7bff0e97853fe7",
+  "tree": "88d742b039bc7e1be4a998861e468a4f9f706c30",
+  "harness_sha256": "fa3e166094e0b24ad2174989a0140085a945e4e101d1709c8441504e02cb356a",
+  "started_utc": "2026-12-17T19:39:55+00:00",
+  "host": {
+   "platform": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39",
+   "machine": "x86_64",
+   "cpus": 2,
+   "disk_free_gb": 63.6,
+   "harness_python": "3.12.3",
+   "python": "3.12.3",
+   "make": "GNU Make 4.3",
+   "gxx": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+   "git": "git version 2.43.0",
+   "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+   "mem_total_gb": 8.2,
+   "mem_available_gb": 7.8
+  },
+  "parameters": {
+   "phases": [
+    "environment",
+    "manifest",
+    "review",
+    "replay",
+    "make-replay"
+   ],
+   "groups": null,
+   "jobs": 2,
+   "timeout_s": 1800
+  },
+  "upstream_manifest_sha256": "7e22417fcb0918dad6481dcdd03936515a0284d59ce8ab5543856443bf783066",
+  "requirements_sha256": "8763b0f2934ad02cceb258de74ec137625851fd69b5a5d3e0fac6b9098a34d8b",
+  "checkout_changes_after_run": [],
+  "upstream_transcripts_not_matching_register": [],
+  "finished_utc": "2026-12-17T19:57:14+00:00",
+  "acceptance_exit_code": 0
+ },
+ "summary": {
+  "PASS": 43,
+  "FAIL": 0,
+  "UNSUPPORTED": 0,
+  "TIMEOUT": 0,
+  "BLOCKED": 0,
+  "NOT_RUN": 0
+ },
+ "checks": [
+  {
+   "id": "environment",
+   "kind": "environment",
+   "status": "PASS"
+  },
+  {
+   "id": "manifest:before",
+   "kind": "integrity",
+   "status": "PASS",
+   "command": "$PYTHON scripts/manifest.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:39:55+00:00",
+   "wall_s": 0.1,
+   "timeout_s": 300,
+   "cpu_user_s": 0.05,
+   "cpu_sys_s": 0.0,
+   "max_rss_mb": 19.1,
+   "log": "logs/manifest_before.txt",
+   "log_sha256": "173489596bc570ab68d9a18474bc9ec14fa29eb2f141f11bdfee64919374d84c",
+   "files_listed": 498
+  },
+  {
+   "id": "dependencies",
+   "kind": "environment",
+   "status": "PASS",
+   "command": "$PYTHON -m pip install -r requirements.txt",
+   "exit_code": 0
+  },
+  {
+   "id": "review:make",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "make review PYTHON=$PYTHON",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:03+00:00",
+   "wall_s": 25.05,
+   "timeout_s": 1800,
+   "cpu_user_s": 24.19,
+   "cpu_sys_s": 0.76,
+   "max_rss_mb": 162.4,
+   "log": "logs/review_make.txt",
+   "log_sha256": "34b0ea1fcf02a271bfc5895ad7fdc54c15f6372507a321c9f8da12aae279222b"
+  },
+  {
+   "id": "review:scripts/inspect_pdf.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/inspect_pdf.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:28+00:00",
+   "wall_s": 4.72,
+   "timeout_s": 1800,
+   "cpu_user_s": 4.56,
+   "cpu_sys_s": 0.1,
+   "max_rss_mb": 162.5,
+   "log": "logs/review_scripts_inspect_pdf.py.txt",
+   "log_sha256": "c2dcff60b82b76ba88a9cf3abfdd207d36fd809a84520d5e33ea7599f936d1ec",
+   "upstream_record": "docs/checks/pdf.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:scripts/check_bookends.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/check_bookends.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:32+00:00",
+   "wall_s": 1.16,
+   "timeout_s": 1800,
+   "cpu_user_s": 1.04,
+   "cpu_sys_s": 0.07,
+   "max_rss_mb": 149.2,
+   "log": "logs/review_scripts_check_bookends.py.txt",
+   "log_sha256": "75ae95c744e4cc72b13f023b7fedc1c07e8c42e1bd139144bd939ef7d9b7b704",
+   "upstream_record": "docs/checks/bookends.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:scripts/check_package.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/check_package.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:34+00:00",
+   "wall_s": 0.7,
+   "timeout_s": 1800,
+   "cpu_user_s": 0.56,
+   "cpu_sys_s": 0.1,
+   "max_rss_mb": 149.5,
+   "log": "logs/review_scripts_check_package.py.txt",
+   "log_sha256": "b22946fc017186f5a1c3937de0759b875213007638d8f79530d5eb44aa63fb1b",
+   "upstream_record": "docs/checks/package.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:scripts/check_review.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/check_review.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:34+00:00",
+   "wall_s": 0.96,
+   "timeout_s": 1800,
+   "cpu_user_s": 0.79,
+   "cpu_sys_s": 0.09,
+   "max_rss_mb": 152.3,
+   "log": "logs/review_scripts_check_review.py.txt",
+   "log_sha256": "07d58c93ea7cad530556204614011210d2afb0858f6bcbb8fed7ea6b5e0a4b1d",
+   "upstream_record": "docs/checks/review.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:scripts/check_routes.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/check_routes.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:35+00:00",
+   "wall_s": 0.75,
+   "timeout_s": 1800,
+   "cpu_user_s": 0.64,
+   "cpu_sys_s": 0.07,
+   "max_rss_mb": 149.3,
+   "log": "logs/review_scripts_check_routes.py.txt",
+   "log_sha256": "66ff49db51b0c534294370eb7e85938e8bd1901b17d0db5e550b9f535dab591d",
+   "upstream_record": "docs/checks/routes.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:scripts/check_style.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/check_style.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:36+00:00",
+   "wall_s": 0.85,
+   "timeout_s": 1800,
+   "cpu_user_s": 0.73,
+   "cpu_sys_s": 0.09,
+   "max_rss_mb": 149.5,
+   "log": "logs/review_scripts_check_style.py.txt",
+   "log_sha256": "e800b1783d7d105f0bd63f10a9eb5258d72f2bf907bf63c075910ac5c777a520",
+   "upstream_record": "docs/checks/style.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:scripts/check_navigation.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/check_navigation.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:37+00:00",
+   "wall_s": 0.65,
+   "timeout_s": 1800,
+   "cpu_user_s": 0.57,
+   "cpu_sys_s": 0.04,
+   "max_rss_mb": 148.9,
+   "log": "logs/review_scripts_check_navigation.py.txt",
+   "log_sha256": "8fe5ac7f5f93efcd229ace7973c28b22b99a70409224be389e8adf0c1b1f0216",
+   "upstream_record": "docs/checks/navigation.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:scripts/check_opening.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/check_opening.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:38+00:00",
+   "wall_s": 2.01,
+   "timeout_s": 1800,
+   "cpu_user_s": 1.85,
+   "cpu_sys_s": 0.06,
+   "max_rss_mb": 59.3,
+   "log": "logs/review_scripts_check_opening.py.txt",
+   "log_sha256": "83b5b2a35ecf756b9541b4689842a105202d934577883243aeae6ee999007bbc",
+   "upstream_record": "docs/checks/opening.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:scripts/check_bridge.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/check_bridge.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:40+00:00",
+   "wall_s": 1.86,
+   "timeout_s": 1800,
+   "cpu_user_s": 1.77,
+   "cpu_sys_s": 0.04,
+   "max_rss_mb": 60.8,
+   "log": "logs/review_scripts_check_bridge.py.txt",
+   "log_sha256": "e019a501f81b2915dcf191bcbb2778bf4586cfc217399060cf358c7edb7eea67",
+   "upstream_record": "docs/checks/bridge.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:scripts/check_algebra.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/check_algebra.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:41+00:00",
+   "wall_s": 2.71,
+   "timeout_s": 1800,
+   "cpu_user_s": 2.64,
+   "cpu_sys_s": 0.04,
+   "max_rss_mb": 62.0,
+   "log": "logs/review_scripts_check_algebra.py.txt",
+   "log_sha256": "913b6e030277cfb298a974460cb8ff5f191cdccd6eb29c23eccae73a2ba11646",
+   "upstream_record": "docs/checks/algebra.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:scripts/check_assembly.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/check_assembly.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:44+00:00",
+   "wall_s": 2.86,
+   "timeout_s": 1800,
+   "cpu_user_s": 2.81,
+   "cpu_sys_s": 0.04,
+   "max_rss_mb": 60.6,
+   "log": "logs/review_scripts_check_assembly.py.txt",
+   "log_sha256": "10fe34932b18300892ed170c72b839eac13f4db2033425eacc830770474387ce",
+   "upstream_record": "docs/checks/assembly.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:research/check_tests.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON research/check_tests.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:47+00:00",
+   "wall_s": 1.96,
+   "timeout_s": 1800,
+   "cpu_user_s": 1.88,
+   "cpu_sys_s": 0.04,
+   "max_rss_mb": 60.7,
+   "log": "logs/review_research_check_tests.py.txt",
+   "log_sha256": "a124a836418b073e1b55b0aab86d2e81ff8ffe1a81251ec3d84570b29b1de622",
+   "upstream_record": "research/checks.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "review:research/check_force.py",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON research/check_force.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:49+00:00",
+   "wall_s": 3.97,
+   "timeout_s": 1800,
+   "cpu_user_s": 3.88,
+   "cpu_sys_s": 0.04,
+   "max_rss_mb": 60.7,
+   "log": "logs/review_research_check_force.py.txt",
+   "log_sha256": "f93fed4ab68751ee42ee8f9e66256ce899173e24523dd253169eb5df3dd3b5e8",
+   "upstream_record": "research/checks.txt",
+   "transcript": "IDENTICAL"
+  },
+  {
+   "id": "replay:H",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py H",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:53+00:00",
+   "wall_s": 44.24,
+   "timeout_s": 1800,
+   "cpu_user_s": 43.39,
+   "cpu_sys_s": 0.48,
+   "max_rss_mb": 265.1,
+   "log": "logs/replay_H.txt",
+   "log_sha256": "75226fba1b87144f8b258b219bae029ba8eb0fcc6a39b04684fc87df4f048dc4",
+   "transcript_file": "replays/H.txt",
+   "transcript_sha256": "6b900c260685aea311c5397114bbf2b9e3ae7064f669160f2dae6874d2727e64",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    44.12
+   ],
+   "normalised_sha256": "e0a367dbe440feebf07346fa88b82e5e1de4cbe7a97fc4d5cfc53d21e22f6c97",
+   "upstream_normalised_sha256": "e0a367dbe440feebf07346fa88b82e5e1de4cbe7a97fc4d5cfc53d21e22f6c97",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:I",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py I",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:40:53+00:00",
+   "wall_s": 35.41,
+   "timeout_s": 1800,
+   "cpu_user_s": 34.87,
+   "cpu_sys_s": 0.24,
+   "max_rss_mb": 88.1,
+   "log": "logs/replay_I.txt",
+   "log_sha256": "557a3ef19028ecdac66079dd6fe7071adf5e6254278e0c0ef2b8fee663382e3a",
+   "transcript_file": "replays/I.txt",
+   "transcript_sha256": "971eac7997491ce689c9891d93e51ca58543ee8ad869ad5bb68007d039c27ab4",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    35.33
+   ],
+   "normalised_sha256": "cf19b202fb0afe216273409924079442e5aea8100739a43f4006626de9264607",
+   "upstream_normalised_sha256": "cf19b202fb0afe216273409924079442e5aea8100739a43f4006626de9264607",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:J",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py J",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:41:28+00:00",
+   "wall_s": 18.82,
+   "timeout_s": 1800,
+   "cpu_user_s": 18.46,
+   "cpu_sys_s": 0.09,
+   "max_rss_mb": 91.3,
+   "log": "logs/replay_J.txt",
+   "log_sha256": "9abe44357bcbc582c46dce852ac5d1230e19be14242bca38f6f8fa5bf46ab9fb",
+   "transcript_file": "replays/J.txt",
+   "transcript_sha256": "3c55d149025fcdfddce031eead81a96d3858a78af1680b2314c56515e8fa0c60",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    18.72
+   ],
+   "normalised_sha256": "9ae5dadbb83823b783f2a406a65146e7d07ba07dacbd541f20cf8bd24743d2cd",
+   "upstream_normalised_sha256": "9ae5dadbb83823b783f2a406a65146e7d07ba07dacbd541f20cf8bd24743d2cd",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:K",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py K",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:41:37+00:00",
+   "wall_s": 114.65,
+   "timeout_s": 1800,
+   "cpu_user_s": 113.87,
+   "cpu_sys_s": 0.21,
+   "max_rss_mb": 128.1,
+   "log": "logs/replay_K.txt",
+   "log_sha256": "d411d51a7df5f7397a8a95dfc294126f6e8beefbb4f24b815b15dd860360a7f3",
+   "transcript_file": "replays/K.txt",
+   "transcript_sha256": "40c1dfac61f60838e9367d296f2469b19a5de31861417a8ec9a9d485610b1745",
+   "commands_planned": 3,
+   "command_exits": [
+    0,
+    0,
+    0
+   ],
+   "command_seconds": [
+    95.88,
+    11.82,
+    6.88
+   ],
+   "normalised_sha256": "75fbe9e649390a3d2f72e09844b415eeb087b3c1601c58c9157bcfe1a653279a",
+   "upstream_normalised_sha256": "75fbe9e649390a3d2f72e09844b415eeb087b3c1601c58c9157bcfe1a653279a",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:L",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py L",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:41:47+00:00",
+   "wall_s": 41.58,
+   "timeout_s": 1800,
+   "cpu_user_s": 41.07,
+   "cpu_sys_s": 0.09,
+   "max_rss_mb": 102.6,
+   "log": "logs/replay_L.txt",
+   "log_sha256": "ee9dad99c89229ace688b96e8a9a2c5d0c5ca14343a042661ad978afbc021d04",
+   "transcript_file": "replays/L.txt",
+   "transcript_sha256": "3cba0a95b228984b0a75af0b621c7d8891b5f2e3ef8ee9deead76e3bacfbb4a1",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    41.48
+   ],
+   "normalised_sha256": "4610a76e7ca4872e3c8f5d5de7542ec5fd4421769330dc0c56124a9b0b076d02",
+   "upstream_normalised_sha256": "4610a76e7ca4872e3c8f5d5de7542ec5fd4421769330dc0c56124a9b0b076d02",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:M",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py M",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:42:29+00:00",
+   "wall_s": 105.07,
+   "timeout_s": 1800,
+   "cpu_user_s": 104.24,
+   "cpu_sys_s": 0.18,
+   "max_rss_mb": 184.0,
+   "log": "logs/replay_M.txt",
+   "log_sha256": "03b0a163ce9b0bd27030990897bf8058bd88c7d6dfe5f76ea38ef5de907133a8",
+   "transcript_file": "replays/M.txt",
+   "transcript_sha256": "9c0a46ac44f27f4ad7fe78c20714f9cd47f34aa9c978893fa1a2a2c380c83d0b",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    104.99
+   ],
+   "normalised_sha256": "d088d43deb4d02236cfbbf2078894cfef8d01b2d2d34f252aedfc8578e227fd4",
+   "upstream_normalised_sha256": "d088d43deb4d02236cfbbf2078894cfef8d01b2d2d34f252aedfc8578e227fd4",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:N",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py N",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:43:32+00:00",
+   "wall_s": 32.71,
+   "timeout_s": 1800,
+   "cpu_user_s": 32.4,
+   "cpu_sys_s": 0.04,
+   "max_rss_mb": 94.5,
+   "log": "logs/replay_N.txt",
+   "log_sha256": "1782d94bea06a189dca167a311b7f8a0ad541acdaa1ef544df3688bd71d7366e",
+   "transcript_file": "replays/N.txt",
+   "transcript_sha256": "e46e4200dfe53f34a5a8e319baa495de2e55b32d7e10fe9e41163f0cffb98ad5",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    32.62
+   ],
+   "normalised_sha256": "e41a20ed09c33f9ba1fddfdeb2a71ffce6ad09b90ca666060581e8d4071d7d56",
+   "upstream_normalised_sha256": "e41a20ed09c33f9ba1fddfdeb2a71ffce6ad09b90ca666060581e8d4071d7d56",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:O",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py O",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:44:05+00:00",
+   "wall_s": 143.22,
+   "timeout_s": 1800,
+   "cpu_user_s": 142.07,
+   "cpu_sys_s": 0.23,
+   "max_rss_mb": 162.3,
+   "log": "logs/replay_O.txt",
+   "log_sha256": "b249b2dbd87dea7460a12f493f0c847013f395b4f2b46a4b0bf4627a8cacef4a",
+   "transcript_file": "replays/O.txt",
+   "transcript_sha256": "db61f46313e6246444531046474eecd57d2ea835340788846405372b824d1219",
+   "commands_planned": 2,
+   "command_exits": [
+    0,
+    0
+   ],
+   "command_seconds": [
+    128.05,
+    15.07
+   ],
+   "normalised_sha256": "e18b3b56b0ab5a39994d6c614125e6422cbc0cb0293d175488c64ec4a54639ab",
+   "upstream_normalised_sha256": "e18b3b56b0ab5a39994d6c614125e6422cbc0cb0293d175488c64ec4a54639ab",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:P-sources",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py P-sources",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:44:14+00:00",
+   "wall_s": 1.86,
+   "timeout_s": 1800,
+   "cpu_user_s": 1.8,
+   "cpu_sys_s": 0.03,
+   "max_rss_mb": 65.3,
+   "log": "logs/replay_P-sources.txt",
+   "log_sha256": "85a652f537c26feb9c236869f4161458dd709658012e1ca57f95b9857ebcc2c4",
+   "transcript_file": "replays/P-sources.txt",
+   "transcript_sha256": "0ccb5bdd6f7d19ee16d84792c197442970dca2fd3c6c4d229cff94be88ce33e2",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    1.81
+   ],
+   "normalised_sha256": "6c5901916244971d4370103166471e9ee2fbac215b6ffba147123a18ec52f0ef",
+   "upstream_normalised_sha256": "6c5901916244971d4370103166471e9ee2fbac215b6ffba147123a18ec52f0ef",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:P",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py P",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:44:16+00:00",
+   "wall_s": 6.62,
+   "timeout_s": 1800,
+   "cpu_user_s": 6.47,
+   "cpu_sys_s": 0.05,
+   "max_rss_mb": 69.0,
+   "log": "logs/replay_P.txt",
+   "log_sha256": "b7fd001d2f8ff52efe914a2d70a13dea48fad93154de0c346f924ef55d1f69b1",
+   "transcript_file": "replays/P.txt",
+   "transcript_sha256": "e4c06e71da32f42d4a3d1698c7ec3aca5d0d3e23d0d48234c46b8bc2fee346c3",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    6.57
+   ],
+   "normalised_sha256": "85edbccfb68da0852fef203fe312bc3d9393a974958f3142dd126e94bebff434",
+   "upstream_normalised_sha256": "85edbccfb68da0852fef203fe312bc3d9393a974958f3142dd126e94bebff434",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:Q-sources",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py Q-sources",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:44:22+00:00",
+   "wall_s": 39.48,
+   "timeout_s": 1800,
+   "cpu_user_s": 38.93,
+   "cpu_sys_s": 0.17,
+   "max_rss_mb": 98.0,
+   "log": "logs/replay_Q-sources.txt",
+   "log_sha256": "1617949fee22877aba3f97ca55803e650500fc7d802a04fde797117aa74bec43",
+   "transcript_file": "replays/Q-sources.txt",
+   "transcript_sha256": "4c42593617401a41d75ded84977cb73b1d76d441f0a55a51c7dfd3ac91cb72a8",
+   "commands_planned": 2,
+   "command_exits": [
+    0,
+    0
+   ],
+   "command_seconds": [
+    8.08,
+    31.29
+   ],
+   "normalised_sha256": "8e1bbba977733cecf13d8497838d7228eeeaaf16a6838ad5709e86e141b49e40",
+   "upstream_normalised_sha256": "8e1bbba977733cecf13d8497838d7228eeeaaf16a6838ad5709e86e141b49e40",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:Q",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py Q",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:45:02+00:00",
+   "wall_s": 30.54,
+   "timeout_s": 1800,
+   "cpu_user_s": 30.18,
+   "cpu_sys_s": 0.06,
+   "max_rss_mb": 97.6,
+   "log": "logs/replay_Q.txt",
+   "log_sha256": "3b629234d4eca2e4d734e16cf8db13e5a20f48826aaffb81aef0f94ead4d9fd7",
+   "transcript_file": "replays/Q.txt",
+   "transcript_sha256": "6ecb154d9f5b4d7d26200ecec01a9a7cb6b1b2542f00dc2851229ad4eabf74f3",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    30.44
+   ],
+   "normalised_sha256": "fe6ff53102c057bc2606d70134ba3e03cefcc346972171d5551df489ae984752",
+   "upstream_normalised_sha256": "fe6ff53102c057bc2606d70134ba3e03cefcc346972171d5551df489ae984752",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:R-sources",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py R-sources",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:45:32+00:00",
+   "wall_s": 4.06,
+   "timeout_s": 1800,
+   "cpu_user_s": 3.97,
+   "cpu_sys_s": 0.06,
+   "max_rss_mb": 74.9,
+   "log": "logs/replay_R-sources.txt",
+   "log_sha256": "2894d169b8a8c4bec9b3dcc3b7362970fd947a90d7136d7c578bfde8ec08abe7",
+   "transcript_file": "replays/R-sources.txt",
+   "transcript_sha256": "3839d843052164b0181f50471065d15536f0ddb7ccf58623331edc7ff77b911d",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    4.01
+   ],
+   "normalised_sha256": "05c66a6f079743137cfd112306d1bb520a651ee8c07b6997f462de7c7733b66c",
+   "upstream_normalised_sha256": "05c66a6f079743137cfd112306d1bb520a651ee8c07b6997f462de7c7733b66c",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:R",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py R",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:45:36+00:00",
+   "wall_s": 15.91,
+   "timeout_s": 1800,
+   "cpu_user_s": 15.71,
+   "cpu_sys_s": 0.05,
+   "max_rss_mb": 82.2,
+   "log": "logs/replay_R.txt",
+   "log_sha256": "bce473ef10bd4ba4ccfb62e973f877e7ac69495dba230e2a0a5a7378e8483341",
+   "transcript_file": "replays/R.txt",
+   "transcript_sha256": "eefda0478eb9582eac05fb26ce6e1e8e1313a2f7250d9bb334d5f9c964b9563a",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    15.83
+   ],
+   "normalised_sha256": "41f1a3cbd558500d6ed53a2218ccd7fd939f67b4770c2b102b0f47ff6a28a10d",
+   "upstream_normalised_sha256": "41f1a3cbd558500d6ed53a2218ccd7fd939f67b4770c2b102b0f47ff6a28a10d",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:S-sources",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py S-sources",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:45:52+00:00",
+   "wall_s": 15.81,
+   "timeout_s": 1800,
+   "cpu_user_s": 15.55,
+   "cpu_sys_s": 0.1,
+   "max_rss_mb": 106.0,
+   "log": "logs/replay_S-sources.txt",
+   "log_sha256": "d8868178fc2bdf750da4a6f2388da375a2175edf3dd6991d6590f468bea04228",
+   "transcript_file": "replays/S-sources.txt",
+   "transcript_sha256": "7d422cdbed3b2db46620b990232e7319a02802f0bd553feaf101fb605087edab",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    15.71
+   ],
+   "normalised_sha256": "d6b560e1a1ae8ed4f8812e03b7cf165416399669f532f3d74bcc137b2b76af2d",
+   "upstream_normalised_sha256": "d6b560e1a1ae8ed4f8812e03b7cf165416399669f532f3d74bcc137b2b76af2d",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:S",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py S",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:46:08+00:00",
+   "wall_s": 14.65,
+   "timeout_s": 1800,
+   "cpu_user_s": 14.44,
+   "cpu_sys_s": 0.08,
+   "max_rss_mb": 81.8,
+   "log": "logs/replay_S.txt",
+   "log_sha256": "c61d8f57b4f89efcb55a9f7cc0ba0ac4e75c2242cee4bdac901668b607778a0a",
+   "transcript_file": "replays/S.txt",
+   "transcript_sha256": "10b54fa9f0e5411aa6d16d4ff4adaf470cdfece14892a969680355471f0bdccd",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    14.58
+   ],
+   "normalised_sha256": "8966d4f0bfeaa25efc5348a20effbac976d8aad4ecdd8302501f6b5dc264a53b",
+   "upstream_normalised_sha256": "8966d4f0bfeaa25efc5348a20effbac976d8aad4ecdd8302501f6b5dc264a53b",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:T-sources",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py T-sources",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:46:23+00:00",
+   "wall_s": 7.08,
+   "timeout_s": 1800,
+   "cpu_user_s": 6.95,
+   "cpu_sys_s": 0.07,
+   "max_rss_mb": 78.3,
+   "log": "logs/replay_T-sources.txt",
+   "log_sha256": "8c31edfd3144be6129efa88c28edad4065e60ea1c75ec03593003a06e28d4339",
+   "transcript_file": "replays/T-sources.txt",
+   "transcript_sha256": "8bcab005e26801015b4216858e959725532e47faebe93a1069eee8d862b06634",
+   "commands_planned": 2,
+   "command_exits": [
+    0,
+    0
+   ],
+   "command_seconds": [
+    2.21,
+    4.81
+   ],
+   "normalised_sha256": "fa61e6e21c495a5f99fc8c939219dc7ddafc2646df8c975687f0f9b7bd5042ed",
+   "upstream_normalised_sha256": "fa61e6e21c495a5f99fc8c939219dc7ddafc2646df8c975687f0f9b7bd5042ed",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:T",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py T",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:46:28+00:00",
+   "wall_s": 35.13,
+   "timeout_s": 1800,
+   "cpu_user_s": 34.75,
+   "cpu_sys_s": 0.17,
+   "max_rss_mb": 119.7,
+   "log": "logs/replay_T.txt",
+   "log_sha256": "be528aa8851d304b9cc2791af2a6e57740bd7963cc51af254999de061f1cbe61",
+   "transcript_file": "replays/T.txt",
+   "transcript_sha256": "a9477fc187a5999e77c282da9af8a8293d9b2121e8f2ab62263f27fdfe709213",
+   "commands_planned": 3,
+   "command_exits": [
+    0,
+    0,
+    0
+   ],
+   "command_seconds": [
+    6.32,
+    24.51,
+    4.24
+   ],
+   "normalised_sha256": "2ef6f2ecfaf0b2107ccd4d2a0fa81aa9cbcf36fea3c08cfed355952a8f23cfbb",
+   "upstream_normalised_sha256": "2ef6f2ecfaf0b2107ccd4d2a0fa81aa9cbcf36fea3c08cfed355952a8f23cfbb",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:U-sources",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py U-sources",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:46:30+00:00",
+   "wall_s": 4.46,
+   "timeout_s": 1800,
+   "cpu_user_s": 4.37,
+   "cpu_sys_s": 0.04,
+   "max_rss_mb": 85.8,
+   "log": "logs/replay_U-sources.txt",
+   "log_sha256": "5c4b09375cdbe2604995b44d520a82fa9260af4dcd4b6039af8abb222248b2a0",
+   "transcript_file": "replays/U-sources.txt",
+   "transcript_sha256": "04046ab76da218ab322ee1ac5d54753eaedaacfb6939be41d10e290cce4e99b9",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    4.4
+   ],
+   "normalised_sha256": "96b9e1049b07003bd65fa392bb76a413ea81687577a3006609881b09387d84c0",
+   "upstream_normalised_sha256": "96b9e1049b07003bd65fa392bb76a413ea81687577a3006609881b09387d84c0",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:U",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py U",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:46:34+00:00",
+   "wall_s": 74.74,
+   "timeout_s": 1800,
+   "cpu_user_s": 74.13,
+   "cpu_sys_s": 0.24,
+   "max_rss_mb": 132.3,
+   "log": "logs/replay_U.txt",
+   "log_sha256": "65a0951b3333fdb21be390608e8bbed5a3638d14c164a13ca7c3a207a3b40966",
+   "transcript_file": "replays/U.txt",
+   "transcript_sha256": "73140f47bd91d5ee9ebf4d6bd5c428d972c3c873e11ddee81b1e7dabc759c31b",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    74.65
+   ],
+   "normalised_sha256": "f666d8033504c62061e88f66bbebd412546cda35a2f5cf4a56083fa4503ecad1",
+   "upstream_normalised_sha256": "f666d8033504c62061e88f66bbebd412546cda35a2f5cf4a56083fa4503ecad1",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:check",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py check",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:47:03+00:00",
+   "wall_s": 122.12,
+   "timeout_s": 1800,
+   "cpu_user_s": 120.54,
+   "cpu_sys_s": 0.9,
+   "max_rss_mb": 91.8,
+   "log": "logs/replay_check.txt",
+   "log_sha256": "6bb616c23f261849c21e4b02c13295d1af0d0067ee4b5ff3421fd298850881a2",
+   "transcript_file": "replays/check.txt",
+   "transcript_sha256": "5e694211f819b8a8cc01099d5e1d4b91404ab217e6f3157476955d339c6d99f6",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    122.04
+   ],
+   "normalised_sha256": "d3c2180cf7e5e5a5a85b1670decc7cc2e279fcbdc178e0bf43d649d55ba2f8c1",
+   "upstream_normalised_sha256": "d3c2180cf7e5e5a5a85b1670decc7cc2e279fcbdc178e0bf43d649d55ba2f8c1",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:fibre",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py fibre",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:47:49+00:00",
+   "wall_s": 3.01,
+   "timeout_s": 1800,
+   "cpu_user_s": 2.9,
+   "cpu_sys_s": 0.05,
+   "max_rss_mb": 61.9,
+   "log": "logs/replay_fibre.txt",
+   "log_sha256": "a3183ae45f0b59fcbef0d38f29716007575cb7631bbca99c368818c913e8a449",
+   "transcript_file": "replays/fibre.txt",
+   "transcript_sha256": "dbc95819a9ad4b5a23eefce4c8fe8b3f0a9dee5023cae119f15de570c8dae884",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    2.93
+   ],
+   "normalised_sha256": "88b3acc6139703c00d02df46d2503cefb5d8c3ce747b55c53d8c9b19f33fca06",
+   "upstream_normalised_sha256": "88b3acc6139703c00d02df46d2503cefb5d8c3ce747b55c53d8c9b19f33fca06",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:lines",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py lines",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:47:52+00:00",
+   "wall_s": 14.66,
+   "timeout_s": 1800,
+   "cpu_user_s": 14.29,
+   "cpu_sys_s": 0.26,
+   "max_rss_mb": 86.2,
+   "log": "logs/replay_lines.txt",
+   "log_sha256": "ee553ffccffb4f64a4805dfae339e1415752684a0977d454929d270c39241742",
+   "transcript_file": "replays/lines.txt",
+   "transcript_sha256": "67266f350b4c0bc1179d5e54a06810bdf8c05bf6be631ead95ed032c3ed92171",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    14.58
+   ],
+   "normalised_sha256": "585bb2579d4dde21ba2de25211e20a3c8b7ec535bb50e1409225d937463cb05b",
+   "upstream_normalised_sha256": "585bb2579d4dde21ba2de25211e20a3c8b7ec535bb50e1409225d937463cb05b",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:supplement",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "$PYTHON scripts/replay.py supplement",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:48:07+00:00",
+   "wall_s": 24.08,
+   "timeout_s": 1800,
+   "cpu_user_s": 23.57,
+   "cpu_sys_s": 0.4,
+   "max_rss_mb": 68.8,
+   "log": "logs/replay_supplement.txt",
+   "log_sha256": "6b3b01c0306b0f90bfdbca5906df787e814270db3471cf2d323ef9ab2bb0a98b",
+   "transcript_file": "replays/supplement.txt",
+   "transcript_sha256": "70e385fa336e4eebd0d6b50e3de502e1588f58be14877859c8add47b38190ca4",
+   "commands_planned": 1,
+   "command_exits": [
+    0
+   ],
+   "command_seconds": [
+    24.01
+   ],
+   "normalised_sha256": "658b5b14a68340ed1cb3c60f60647d32018d744f6416fc64cc8d28b35f615092",
+   "upstream_normalised_sha256": "658b5b14a68340ed1cb3c60f60647d32018d744f6416fc64cc8d28b35f615092",
+   "transcript": "IDENTICAL_EXCEPT_TIMINGS"
+  },
+  {
+   "id": "replay:make",
+   "kind": "computational",
+   "status": "PASS",
+   "command": "make replay PYTHON=$PYTHON",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:49:05+00:00",
+   "wall_s": 489.3,
+   "timeout_s": 7200,
+   "cpu_user_s": 946.32,
+   "cpu_sys_s": 4.17,
+   "max_rss_mb": 265.0,
+   "log": "logs/replay_make.txt",
+   "log_sha256": "bdd1ec23b8fc76a65595ea7064da3d90b04818b3b51b668bde1c22f99da6eccd",
+   "groups": {
+    "H": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "f22d6bc83c09e5b279fd497ba5c9df08114000da7d79c2987172be93c0f47198",
+     "matches_first_run": true
+    },
+    "I": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "0438e702c901f714302229cc32f165da7b616204b3da3a6a7ba60447ddbdd800",
+     "matches_first_run": true
+    },
+    "J": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "749e27c2be31fcb03ac378aedb9e963469546f1694ab5e6e0b388ba8dee5ff3f",
+     "matches_first_run": true
+    },
+    "K": {
+     "command_exits": [
+      0,
+      0,
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "8b561418ae5889af038c9271db6863fc48f304ba82ca44d3453deaa6fe02a876",
+     "matches_first_run": true
+    },
+    "L": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "c2d9b27501eb2baf356d93e82d51d280e1950b9b083496b0cbe448e68e5542e0",
+     "matches_first_run": true
+    },
+    "M": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "a8646474a819c5900b2f400d5c357dc84545555e598900d2dee34f445cbbe8e3",
+     "matches_first_run": true
+    },
+    "N": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "a7a0a3bd1a03b7ef0e8b2e8bd374dc8a2d5e96351ef7745169431fcb346ba01a",
+     "matches_first_run": true
+    },
+    "O": {
+     "command_exits": [
+      0,
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "4899fb2cbdb32186ba3eefcf3e8704445d7a897c2bd07578c10b8e5e3c0b8228",
+     "matches_first_run": true
+    },
+    "P-sources": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "605dc419f21d9048a53ee7a35a277b9072f10c6098ee9aa5846504a07a4dcfe1",
+     "matches_first_run": true
+    },
+    "P": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "64c5e750fc15170fd5184532f9a0ff370784b1cd851fd5de8e9788ffe8f45a11",
+     "matches_first_run": true
+    },
+    "Q-sources": {
+     "command_exits": [
+      0,
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "46386ffcb48fd81b37e9831c67f7d6200cc1f7b6fd6aacd179f5f540f794bc10",
+     "matches_first_run": true
+    },
+    "Q": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "065f9c10055cfffe862d5dad3195c75416e0a067483cdc635276258158992a19",
+     "matches_first_run": true
+    },
+    "R-sources": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "dccecf9075966b26151fdcd86abffc53de147696a1871b55a9ab606ab088410a",
+     "matches_first_run": true
+    },
+    "R": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "118852c3d0dbcfe6350d73dc93fa9247879dc272c4d1d09349ad463c46166c6e",
+     "matches_first_run": true
+    },
+    "S-sources": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "18e2b53f459d0c3d5f13f280fd490ca88021ec3caac579e10490b4881707ccfa",
+     "matches_first_run": true
+    },
+    "S": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "cd10fe388e50154904c17d494bbae500d1ec60407dabf1f3f421d3c2bce1725d",
+     "matches_first_run": true
+    },
+    "T-sources": {
+     "command_exits": [
+      0,
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "f2939d776973f6d5d967c15684b3fb9ec6358820ea0a20cac2c9fbab4efdcd40",
+     "matches_first_run": true
+    },
+    "T": {
+     "command_exits": [
+      0,
+      0,
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "01752342ea01f22fd7055c069cb5e800ecb3bc347ce0286a2c4a9bcde66b25c2",
+     "matches_first_run": true
+    },
+    "U-sources": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "0e3120de13d4b56befca4a932f4de88c80320929c57f026061ebb7cdfd917a05",
+     "matches_first_run": true
+    },
+    "U": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "b46ec7f03ddef78912440b47ce6c0a06e5b856dd0881e8ea901268a5a4462291",
+     "matches_first_run": true
+    },
+    "check": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "e057db650483a312b28fdd80fc4c416053af6e31a8a8279cac0f4350b1a19337",
+     "matches_first_run": true
+    },
+    "fibre": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "8db052a332b18786094af485ec39420976414cbb0d9b82c934937439c844e459",
+     "matches_first_run": true
+    },
+    "lines": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "e0934b07f5616ddb0e766ec15c81bc6dd4c62c2ec1151975a7ce26f00b20ef3f",
+     "matches_first_run": true
+    },
+    "supplement": {
+     "command_exits": [
+      0
+     ],
+     "transcript": "IDENTICAL_EXCEPT_TIMINGS",
+     "transcript_sha256": "abb284bd2b34e3c4cd6ee6d4ad4cfffb8f18fc99d3abcbf5351bec5435d52a2d",
+     "matches_first_run": true
+    }
+   }
+  },
+  {
+   "id": "manifest:after",
+   "kind": "integrity",
+   "status": "PASS",
+   "command": "$PYTHON scripts/manifest.py",
+   "exit_code": 0,
+   "started_utc": "2026-12-17T19:57:14+00:00",
+   "wall_s": 0.1,
+   "timeout_s": 300,
+   "cpu_user_s": 0.05,
+   "cpu_sys_s": 0.02,
+   "max_rss_mb": 19.9,
+   "log": "logs/manifest_after.txt",
+   "log_sha256": "173489596bc570ab68d9a18474bc9ec14fa29eb2f141f11bdfee64919374d84c",
+   "files_listed": 498
+  }
+ ],
+ "register_rows": [
+  {
+   "group": "H",
+   "driver": "verification/H/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix H, s:H9",
+   "arithmetic": "Q and F1009, F1013",
+   "checked_scope": "local cuts and stationary charts, no implication of incidence",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "I",
+   "driver": "verification/I/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix H, pole tests",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "relative pressure and tangency identities",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "J",
+   "driver": "verification/J/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix H, boundary table",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "44-row substitution and spin identities",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "K",
+   "driver": "verification/K/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix I, s:K3 and ratecurve",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "null direction, rank minors and special polynomials",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "K",
+   "driver": "verification/K/trial.py",
+   "command": "trial.py",
+   "consumer": "Appendix I, s:K3 and ratecurve",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "null direction, rank minors and special polynomials",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "K",
+   "driver": "verification/K/division.py",
+   "command": "division.py",
+   "consumer": "Appendix I, s:K3 and ratecurve",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "null direction, rank minors and special polynomials",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "L",
+   "driver": "verification/L/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix I, s:L2 to s:L21",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "spin alternatives, spectrum and B arcs",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "M",
+   "driver": "verification/M/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix I, s:M2 and s:M18",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "B weights, endpoints, derivative stacks and comparison rows",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "N",
+   "driver": "verification/N/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix I, s:N18 to s:N20",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "linear rates and pressure isolation",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "O",
+   "driver": "verification/O/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix J, s:O2",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "horizontal motion table and leading terms",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "O",
+   "driver": "verification/O/tables.py",
+   "command": "tables.py",
+   "consumer": "Appendix J, s:O2",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "horizontal motion table and leading terms",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "P-sources",
+   "driver": "verification/P/rebuild.py",
+   "command": "rebuild.py ../O/equations.txt",
+   "consumer": "Appendix J, s:P6",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "Upstream-array comparison only. angular linearization, matches O through comparison driver",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "P",
+   "driver": "verification/P/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix J, s:P6",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "angular linearization, matches O through comparison driver",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "Q-sources",
+   "driver": "verification/Q/rebuild.py",
+   "command": "rebuild.py ../O",
+   "consumer": "Appendix J, s:Q3",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "Upstream-array comparison only. transverse pressures and graded slot comparison",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "Q-sources",
+   "driver": "verification/Q/verify.py",
+   "command": "verify.py ../O",
+   "consumer": "Appendix J, s:Q3",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "Upstream-array comparison only. transverse pressures and graded slot comparison",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "Q",
+   "driver": "verification/Q/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix J, s:Q3",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "transverse pressures and graded slot comparison",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "R-sources",
+   "driver": "verification/R/rebuild.py",
+   "command": "rebuild.py ../O",
+   "consumer": "Appendix J, s:R3",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "Upstream-array comparison only. relative divisor calculations and exceptional translations",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "R",
+   "driver": "verification/R/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix J, s:R3",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "relative divisor calculations and exceptional translations",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "S-sources",
+   "driver": "verification/S/rebuild.py",
+   "command": "rebuild.py ../M",
+   "consumer": "Appendix J, s:S3",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "Upstream-array comparison only. comparison entries and order equations",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "S",
+   "driver": "verification/S/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix J, s:S3",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "comparison entries and order equations",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "T-sources",
+   "driver": "verification/T/source.py",
+   "command": "source.py ../O",
+   "consumer": "Appendix I, s:T11 and Appendix J, s:T3 and Appendix K",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "Upstream-array comparison only. common rates, center, signed ray and stationary comparisons",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "T-sources",
+   "driver": "verification/T/contact_source.py",
+   "command": "contact_source.py ../M",
+   "consumer": "Appendix I, s:T11 and Appendix J, s:T3 and Appendix K",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "Upstream-array comparison only. common rates, center, signed ray and stationary comparisons",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "T",
+   "driver": "verification/T/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix I, s:T11 and Appendix J, s:T3 and Appendix K",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "common rates, center, signed ray and stationary comparisons",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "T",
+   "driver": "verification/T/center.py",
+   "command": "center.py",
+   "consumer": "Appendix I, s:T11 and Appendix J, s:T3 and Appendix K",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "common rates, center, signed ray and stationary comparisons",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "T",
+   "driver": "verification/T/last_mark.py",
+   "command": "last_mark.py",
+   "consumer": "Appendix I, s:T11 and Appendix J, s:T3 and Appendix K",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "common rates, center, signed ray and stationary comparisons",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "U-sources",
+   "driver": "verification/U/audit.py",
+   "command": "audit.py ../T ../M",
+   "consumer": "Appendix K, s:U9",
+   "arithmetic": "Z certificates and Q",
+   "checked_scope": "Upstream-array comparison only. two membership identities, moving spectrum and final separation",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "U",
+   "driver": "verification/U/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix K, s:U9",
+   "arithmetic": "Z certificates and Q",
+   "checked_scope": "two membership identities, moving spectrum and final separation",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/atlas/check_radii.py",
+   "command": "check_radii.py",
+   "consumer": "Part III, radius and converse",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "radial derivatives, degeneracies and forces",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/atlas/check_forces.py",
+   "command": "check_forces.py",
+   "consumer": "Part III, radius and converse",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "radial derivatives, degeneracies and forces",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/atlas/check_axis.py",
+   "command": "check_axis.py",
+   "consumer": "Part III, radius and converse",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "radial derivatives, degeneracies and forces",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/B/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix D, s:B10 to s:B8",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "Christoffel, continuity, phase identities and rational compatibility",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/C/verify_radial_rotation.py",
+   "command": "verify_radial_rotation.py",
+   "consumer": "Appendix D, drift:rotation",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "radial determinant and polynomial identity",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/C/verify_leaf_obstructions.py",
+   "command": "verify_leaf_obstructions.py",
+   "consumer": "Appendix D, drift:axial through drift:variable",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "modes, curl and resultants",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/C/verify_rotation_center.py",
+   "command": "verify_rotation_center.py",
+   "consumer": "Appendix D, app:planar",
+   "arithmetic": "F101, integral nonvanishing witness",
+   "checked_scope": "one nonvanishing 106-row minor only",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/E/check_geometry.py",
+   "command": "check_geometry.py",
+   "consumer": "Appendix G",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "normal-force, discriminant and half-turn formulas",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/E4/check.py",
+   "command": "check.py",
+   "consumer": "Appendix G, s:compact and Appendix L",
+   "arithmetic": "F1009 and F1019",
+   "checked_scope": "rank 21 at degree five, generic implication for varying inclination only",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/F/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix F, s:F10",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "23-state rational reconstruction and bracket identities",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/G/verify.py",
+   "command": "verify.py",
+   "consumer": "Appendix H, s:G2",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "regular horizontal equations and normal pole data",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "check",
+   "driver": "verification/U/audit.py",
+   "command": "audit.py ../T ../M",
+   "consumer": "Appendix K, s:U9",
+   "arithmetic": "Z certificates and Q",
+   "checked_scope": "Upstream-array comparison only. two membership identities, moving spectrum and final separation",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "fibre",
+   "driver": "verification/atlas/assessor_fibre.py",
+   "command": "assessor_fibre.py",
+   "consumer": "tiltfinite, Qtilt",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "unit Hessian pivot, two resultants with coefficient gcd 1, incompatible azimuthal endpoints",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "lines",
+   "driver": "verification/E/check_geometry.py",
+   "command": "check_geometry.py",
+   "consumer": "Appendix G",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "normal-force, discriminant and half-turn formulas",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "lines",
+   "driver": "verification/E2/frames.py",
+   "command": "frames.py",
+   "consumer": "Appendix G",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "cylinder equations and resultants",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "lines",
+   "driver": "verification/E2/cylinder.py",
+   "command": "cylinder.py",
+   "consumer": "Appendix G",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "cylinder equations and resultants",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "lines",
+   "driver": "verification/E3/geometry.py",
+   "command": "geometry.py",
+   "consumer": "Appendix G",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "spherical equations and polar elimination",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "lines",
+   "driver": "verification/E3/pole_stress.py",
+   "command": "pole_stress.py",
+   "consumer": "Appendix G",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "spherical equations and polar elimination",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "lines",
+   "driver": "verification/E3/pole_elimination.py",
+   "command": "pole_elimination.py",
+   "consumer": "Appendix G",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "spherical equations and polar elimination",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "lines",
+   "driver": "verification/E4/check.py",
+   "command": "check.py",
+   "consumer": "Appendix G, s:compact and Appendix L",
+   "arithmetic": "F1009 and F1019",
+   "checked_scope": "rank 21 at degree five, generic implication for varying inclination only",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "supplement",
+   "driver": "verification/A/mono_normal_pressure_check.py",
+   "command": "mono_normal_pressure_check.py",
+   "consumer": "Appendix C",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "Cartan equations and sum of squares",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "supplement",
+   "driver": "verification/A/shearfree_normal_small_check.py",
+   "command": "shearfree_normal_small_check.py",
+   "consumer": "Appendix E, thm:normal",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "five commutator polynomials, two univariate tests",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "supplement",
+   "driver": "verification/A/check_azimuthal_normal.py",
+   "command": "check_azimuthal_normal.py",
+   "consumer": "Appendix B, meridianTest",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "local angle equations and obstruction in the named chart",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "supplement",
+   "driver": "verification/A/check_spherical_normal.py",
+   "command": "check_spherical_normal.py",
+   "consumer": "Appendix A, sphereTest",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "local angle equations and obstruction in the named chart",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "supplement",
+   "driver": "verification/A/screw_basic_scaled_algebra.py",
+   "command": "screw_basic_scaled_algebra.py",
+   "consumer": "Appendix E, screwTest",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "local angle equations and obstruction in the named chart",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "supplement",
+   "driver": "verification/A/check_screw_nonbasic.py",
+   "command": "check_screw_nonbasic.py",
+   "consumer": "Appendix E, parameterTest",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "local angle equations and obstruction in the named chart",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "supplement",
+   "driver": "verification/C/audit_moving_center.py",
+   "command": "audit_moving_center.py",
+   "consumer": "Appendix D, app:planar",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "entries agree, no claim about separating weights",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  },
+  {
+   "group": "supplement",
+   "driver": "verification/C/affine_radial_certificate.py",
+   "command": "affine_radial_certificate.py",
+   "consumer": "Appendix D, app:radial",
+   "arithmetic": "Q, symbolic identities after clearing",
+   "checked_scope": "integer minors and coefficient checks, separate high-order argument required",
+   "upstream_reported": "exit 0",
+   "reproduced": "PASS"
+  }
+ ],
+ "discrepancies": [],
+ "scope": "Exit status of finite programs at the pinned commit. No theorem, classification result or physical observation is established by these records."
+}

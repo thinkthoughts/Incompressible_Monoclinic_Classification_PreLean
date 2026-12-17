@@ -1,0 +1,6 @@
+Polar product law at identity, r>0. Cartesian divergence 2 q^2 e_r/r, curl 4 q q_prime e_theta/r, and normal opening gradient.
+For the same fixed law, zero plane force and radial shell force equal to the pressure gradient.
+For every constant polar inclination the two trace-free forces are tangential with length 2/r.
+In P, R, and Q the local reconstruction gives f plus the opening for the displayed normal and f minus the opening for its reverse.
+Plane and cylinder divergence formulas match the local pressure derivatives of Section 23.1.
+Scope limited to regular charts, local formulas, and orientation choices. No global classification or pressure conclusion.

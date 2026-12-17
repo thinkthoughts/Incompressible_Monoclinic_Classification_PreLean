@@ -1,0 +1,6 @@
+Centred curl in three coordinates and all nonlinear degrees checked.
+Identity example. Eight linear stresses pass and the square of the coupling fails for 0 < r < 1.
+17 square forms. 177 maximal zero patterns checked. Active-force ranks {4: 177}.
+Every active span contains H, K and U for every nonzero five-reading rate.
+Without the last square, rate (0,0,1,-1,1) leaves U outside this span.
+This is a linear-algebra witness only. No realizability or minimality is inferred.

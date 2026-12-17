@@ -1,0 +1,12 @@
+S python -Bu verify.py
+B chart. Three pivots and all four transport rows constructed.
+Corrected weight-five projection checked.
+Linear transverse equations and cancellation verified.
+All powers of x in the linear variation checked.
+Pressure and twist elimination checked.
+Transport terms of weights three through five verified.
+Ordinary quadratic terms verified.
+Straight set invariant under U. All 120 comparison entries checked.
+Order comparisons and exceptional ratios checked.
+All exact checks passed.
+Exit 0 seconds 22.6

@@ -1,0 +1,27 @@
+T python -Bu verify.py
+All three additional common-rate identities checked before any substitution.
+Six constant pivots and the weighted degree bounds checked.
+Only the a-axis can support a pole over a zero of the common scale.
+With all four quantities zero, the three-variable ideal contains T cubed.
+The constant-scale pole tests leave r=1/2.
+The last two univariate equations are coprime. All curve checks passed.
+The two stationary values on the finite chart checked independently.
+Exit 0 seconds 9.79
+T python -Bu center.py
+Contact, orbit slice and both spectra checked.
+Reconstructed signed columns through 14, keeping both possible Jordan blocks.
+Jordan corrections, the normal derivative of H(h0), and the b fourth power checked.
+Both motions recovered. All ten transport rows checked.
+All the required residuals verified by rational row membership.
+Nonzero multiple of d**4 at weight 16
+Nonzero multiple of h**3 at weight 15
+All 24 entries match the translating family through weight eight.
+D_0 spectrum and both signed ray tests verified.
+The positive linear form and the four zero directions agree.
+The 29 initial forms confine the zero-weight tangent cone to the c-axis.
+All linear and quadratic velocity coefficients used in the comparison checked.
+The comparison plane and all projected speeds agree with the shifted frame polynomials.
+Exit 0 seconds 38.11
+T python -Bu last_mark.py
+A_0(0) relative kernel of dimension eight, joint ranks 6,4,2,1,0 and both fixed directions checked.
+Exit 0 seconds 6.9

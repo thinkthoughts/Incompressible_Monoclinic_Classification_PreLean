@@ -1,0 +1,36 @@
+I python -Bu verify.py
+Checking audit.py b
+Verified the two pressure multipliers of the spin derivative.
+Determinant when T vanishes j*q5*(-j + q0)/4
+Single-pressure transport and both multiplier slopes verified.
+Terminal spin and twist multiplier identities verified.
+Checking audit.py c
+Verified the two pressure multipliers of the spin derivative.
+Nine rates and the full six-dimensional space of third horizontal equations verified.
+Remaining null-shear coordinates after the indicated phase factors
+[1/2, -1/2, 1/2*a, -1/2, -1/2, 1/2*a, a, a, s, -3/4*a**2 + 1/8*q2, -s - 1/4*q2, 1/2*a*s, -s - 1/4*q2, s + 1/4*q2, -1/2*a*s, a*s, -a*s, y, -3/2*a**2*s + 1/4*s*q2, 2*s**2 + s*q2 - y, 2*s**2 + s*q2 - y, -a*s**2 + a*y, -a*s**2 + a*y]
+All polynomial multipliers vanish at all three families and to first order on the exceptional direction.
+Checking exact.py
+Weight 1 rank 0
+Weight 2 rank 0
+Weight 3 rank 0
+Weight 4 rank 0
+Weight 5 rank 0
+Weight 6 rank 1
+Weight 7 rank 4
+Weight 8 rank 11
+Weight 9 rank 28
+Weight 10 rank 60
+Weight 11 rank 122
+Weight 12 rank 220
+The pure fourth power of U is an actual rational row.
+Checking relative.py
+Second type, two maximal minors [-5529600*(8*s**2 - 117), 179159040*(s - 2)*(s + 2)]
+Augmented minors -132710400*(120*s**2 + 952*s - 1755) 132710400*(32*s**2 + 140*s + 351)
+First type, two maximal minors [-21233664*s**2, 339738624*(s + 3)*(2*s - 3)]
+Both relative tests on the triangular locus verified.
+Checking triangular.py
+Verified the two pressure multipliers of the spin derivative.
+Full triangular family checked for horizontal, regular normal and translation tangency.
+All stated symbolic checks passed.
+Exit 0 seconds 35.33
