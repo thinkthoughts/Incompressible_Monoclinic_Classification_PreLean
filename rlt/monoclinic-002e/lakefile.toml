@@ -1,0 +1,10 @@
+name = "EvansRigidity"
+version = "0.1.0"
+defaultTargets = ["Rigidity"]
+
+[[require]]
+name = "EvansFamilies"
+path = "../monoclinic-002d"
+
+[[lean_lib]]
+name = "Rigidity"

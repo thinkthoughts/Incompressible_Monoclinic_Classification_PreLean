@@ -1,0 +1,281 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "packages": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+  },
+  "output_sha256": "faf7878d56a0e5e9a9593ce30c6ee6adf0db3bce3427b5983746daf5a73ecda0",
+  "records": [
+    {
+      "id": "force_trace",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "normal_closed",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "work_diff",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "work_self",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "unit_partial",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "normal_contractions",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "normal_gradient",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "tangent_zero",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "leaf_constant",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "offset_eigen",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "derivative_entry",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "straight_derivative",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "principal_trace",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "offset_trace",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "bend_derivative",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "trace_rigidity",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "regular_offset",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "joined_offset",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "principal_rigidity",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "transport_segment",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "uniform_transport",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "straight_rigidity",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "trace_alone_insufficient",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "plane_straight",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "wrongBend",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "type mismatch",
+      "input_sha256": "e1411231c9de4c90caa609eb3fd0aa4aeba259c722d587dbc890ee42011aa14d"
+    },
+    {
+      "id": "wrongTrace",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "unsolved goals",
+      "input_sha256": "5a956a8bcd83cc7eaf4720d1bfec9ada30c9e22f50ebb3153a9f8021f0127667"
+    },
+    {
+      "id": "wrongOffset",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "unsolved goals",
+      "input_sha256": "68122409c3dfb39b7a734dc2ac6b7d577967109c733ee9be60d11dc9ab0b56ec"
+    }
+  ]
+}
