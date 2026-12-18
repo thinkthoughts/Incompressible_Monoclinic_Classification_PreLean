@@ -1,0 +1,301 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "packages": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+  },
+  "output_sha256": "b32b007a977a0b176de955fb7c7085ea0fb56fe43491bf9461a27e5289fe03cb",
+  "records": [
+    {
+      "id": "work_swap",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "metric_rule",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "resolve_vector",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "commutation",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "scale_rule",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "mixed_axes",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "codazzi",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "principal_turn",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "gauss",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "bend_rate",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "offset_rates",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "rate_derivative",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "split_rates",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "stationary_frame",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "distinct_flat",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "invR_regular",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "radial_regular",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "radial_derivative",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "radius_unit",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "cylinder_principal",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "cylinder_chart",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "cylinder_straight",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "cylinder_check",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "chart_restrict",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "straight_restrict",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "curvature_alternatives",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "wrongGauss",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "type mismatch",
+      "input_sha256": "9187210b48e23c556fff1ab82ac4ce95c1214843785af99f29ca0d08786c6808"
+    },
+    {
+      "id": "wrongRate",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "unsolved goals",
+      "input_sha256": "48d30b9d54f24bb88a7ba0fcb43125456aacfe51314bec6c949e165e3c893f7f"
+    },
+    {
+      "id": "wrongNormal",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "unsolved goals",
+      "input_sha256": "21bb41b14551ca223dc9920435bc6b3b49b35017c72d0aad406cd2401e5d57a0"
+    }
+  ]
+}

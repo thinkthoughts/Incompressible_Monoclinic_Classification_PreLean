@@ -1,0 +1,10 @@
+name = "EvansGauss"
+version = "0.1.0"
+defaultTargets = ["Gauss"]
+
+[[require]]
+name = "EvansRigidity"
+path = "../monoclinic-002e"
+
+[[lean_lib]]
+name = "Gauss"
