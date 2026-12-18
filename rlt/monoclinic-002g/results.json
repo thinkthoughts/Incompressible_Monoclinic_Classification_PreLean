@@ -1,0 +1,271 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "packages": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+  },
+  "output_sha256": "882f2d83241dd3361b10fc219f45871f50fec801e5d1b2594679685649019aa7",
+  "records": [
+    {
+      "id": "alternatives",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "prefix_joined",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "fixed_labels",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "freeze",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "end_mem",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "work_dot",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "radial_length",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "tangent_split",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "umbilic_constant",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "plane_leaf",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "sphere_leaf",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "turns",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "first_axis",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "second_axis",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "fixed_axis",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "projected_focus",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "cylinder_leaf",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "reconstruct",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "standard_cylinder",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "base_mem",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "cylinder_center",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "constant_radius",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "separate_shells",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "wrongRadius",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "unsolved goals",
+      "input_sha256": "e291cde24c01dc1bee000a9cfdafc39b304e90ac8cde1408fd66454c045f14fc"
+    },
+    {
+      "id": "wrongCenter",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "unsolved goals",
+      "input_sha256": "065e700e1cad98b6592f14ae8be533408ac2648da9afc15ea9e9ae0ff82a4a6c"
+    },
+    {
+      "id": "sameShell",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "unsolved goals",
+      "input_sha256": "8beb513b03a713a4d0e87dd8720dedf215abdf0cba6f064e0c089f54725515d8"
+    }
+  ]
+}

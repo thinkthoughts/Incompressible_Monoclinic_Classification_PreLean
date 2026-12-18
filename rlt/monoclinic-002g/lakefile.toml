@@ -1,0 +1,10 @@
+name = "EvansSurfaces"
+version = "0.1.0"
+defaultTargets = ["Surfaces"]
+
+[[require]]
+name = "EvansGauss"
+path = "../monoclinic-002f"
+
+[[lean_lib]]
+name = "Surfaces"
