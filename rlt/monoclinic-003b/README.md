@@ -1,6 +1,6 @@
 # Theorem A.2 of Evans: a Lean 4 statement and a moving-frame proof
 
-This page accompanies J. A. Evans, *Universal Deformations of Incompressible Monoclinic Solids* (working manuscript, 16 December 2026; [source repository](https://github.com/johndtuesday/Ericksen_Classification)). It concerns one result of that manuscript: **Theorem A.2, the spherical normal exclusion** (Appendix A, p. 134; [LaTeX source at the pinned commit](https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean/blob/33a481ee7f978968c83fe0db9c82b553905501b8/paper/appendices/A.tex)).
+This page accompanies J. A. Evans, *Universal Deformations of Incompressible Monoclinic Solids* (working manuscript, [upstream commit `ad1b2a0`](https://github.com/johndtuesday/Incompressible_Monoclinic_Classification_PreLean/tree/ad1b2a08ae97b99386fe137b9d7bff0e97853fe7) of 16 December 2026; the manuscript files are identical at the pinned commit `33a481e` used below, where the [compiled manuscript](https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean/blob/33a481ee7f978968c83fe0db9c82b553905501b8/release/Monoclinic.pdf) is also available). It concerns one result of that manuscript: **Theorem A.2, the spherical normal exclusion** (Appendix A, p. 134; [LaTeX source at the pinned commit](https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean/blob/33a481ee7f978968c83fe0db9c82b553905501b8/paper/appendices/A.tex)).
 
 It offers two things:
 

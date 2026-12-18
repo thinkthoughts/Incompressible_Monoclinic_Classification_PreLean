@@ -77,7 +77,7 @@ rec("R09", "committed PDF has 2 letter-size pages",
 txt = " ".join(sh("pdftotext", "-layout", str(committed), "-").stdout.split())
 need = ["Theorem A.2", "Lemma A.1", "not peer reviewed", "prepared with AI assistance", "K G = 2K",
         "K = 1/(2R 2 )", "umbilic", "appendix_A", "signed_elimination", "Symbolic (SymPy)",
-        "complete on paper", "no claim of priority", "Ericksen_Classification", "1 / 2", "2 / 2"]
+        "complete on paper", "no claim of priority", "ad1b2a0", "johndtuesday/Incompressible_Monoclinic_Classification_PreLean", "1 / 2", "2 / 2"]
 norm = txt.replace("\u2009", " ")
 miss = [n for n in need if n.replace(" ", "") not in norm.replace(" ", "")]
 rec("R10", "PDF text carries the required statements (theorem, lemma, normalization, scope, disclosure, reference)",
@@ -123,11 +123,16 @@ rec("R14", f"{len(anchors)} pinned line anchors point at the named declarations"
     badA or "all match")
 # R15: file links to pinned commits exist in the repository
 paths = re.findall(r"https://github\.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean/(?:blob|tree)/([0-9a-f]{40})/([^)#\s]+)", readme)
+ups = re.findall(r"https://github\.com/johndtuesday/Incompressible_Monoclinic_Classification_PreLean/tree/([0-9a-f]{40})", readme)
+paths += [(u, "paper/appendices/A.tex") for u in ups]
 paths += [(PIN, p) for p in re.findall(r"\\repo/blob/\\pin/([^}#\\]+)", new)]
 miss = [f"{r[:7]}:{p}" for r, p in paths if sh("git", "cat-file", "-e", f"{r}:{p}").returncode]
 rels = [p for p in re.findall(r"\]\(([A-Za-z0-9_.-]+\.(?:pdf|tex|md|sh))\)", readme) if not (REL/p).exists()]
 rec("R15", f"{len(paths)} pinned file links and all relative links resolve in the repository", not miss and not rels,
     miss + rels or "all present")
+rec("R22", "manuscript (paper/, release/) at the pinned commit identical to Evans's upstream commit ad1b2a0",
+    sh("git", "diff", "--quiet", "ad1b2a08ae97b99386fe137b9d7bff0e97853fe7", PIN, "--", "paper", "release").returncode == 0,
+    "cited in README and note reference [1]")
 rec("R16", "complete 003A audit accessible at its commit",
     all(sh("git", "cat-file", "-e", f"{AUDIT}:rlt/monoclinic-003a/{f}").returncode == 0 for f in
         ["INDEPENDENT-DERIVATION.md", "MATHEMATICAL-RECONCILIATION.md", "LEAN-STATEMENT-AUDIT.md",
