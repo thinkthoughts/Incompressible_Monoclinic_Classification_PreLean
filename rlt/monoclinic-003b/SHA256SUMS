@@ -1,7 +1,8 @@
 74d5dea5f88f9ff96bdf1bea1e09fc82e326f4d28de52101ce41cc29273dccaf  ./CORRECTIONS.md
 2f7a8915b8701893b3de6a8cf00048c85b1052b71ba6963d4fcdc7ea7c0e3263  ./README.md
+198e1a1356d9caefd09193dd658637594a0e47e75d0ae83d51a1bcaec5d61862  ./RELEASE-REPORT.md
 a4920acd8759a78a43101b51a703a0926f614dd20fb6bc5f03fa35ce7e9231c6  ./Spherical-Exclusion-Theorem-A2.pdf
 90f48890c8606d2949abc685af86e4ef8e1778595f0427adb07f8baa764b1dc0  ./Spherical-Exclusion-Theorem-A2.tex
 f6f4ebfcf7fbe667e17f38e1dd44c7d98e8e541fd4c3933f8e5536b92240b726  ./VPS-REPLAY.md
-cf20649ad06a7c3efa5eb056c3d4c2543df4810fe772b4d2328a4d25d7c53af4  ./acceptance.sh
+85dfa0b1fdc97592aff439e2a35eb6e8bebcf20bbca196d6b0afdb96e87b9437  ./acceptance.sh
 75ff3e072ce8484b82beb375d9ff3dbc782ff23396268ecb9d981bf9a485a562  ./build.sh
