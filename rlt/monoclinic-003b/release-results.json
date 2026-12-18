@@ -1,0 +1,194 @@
+{
+  "release": "RLT-MONOCLINIC-003B",
+  "head": "57b7711f109563e10617cdf38d929fc1039c43a7",
+  "frozen_baseline": "33a481ee7f978968c83fe0db9c82b553905501b8",
+  "outreach_commit": "aae5429eddcac46e3bde3b7274f90624128da0ed",
+  "audit_commit": "1d5377b552f36055fa37549024dd66cbb2dcacfb",
+  "pdf_sha256": "a4920acd8759a78a43101b51a703a0926f614dd20fb6bc5f03fa35ce7e9231c6",
+  "tools": {
+    "python": "3.13.18",
+    "sympy": "1.14.0",
+    "pdflatex": "pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)"
+  },
+  "vocabulary": [
+    "VERIFIED_PASS",
+    "VERIFIED_FAIL",
+    "NOT_RUN"
+  ],
+  "overall": "VERIFIED_PASS",
+  "blocking_failures": [],
+  "checks": [
+    {
+      "id": "R01",
+      "claim": "003A audit commit 1d5377b is an ancestor of HEAD",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "HEAD=57b7711f109563e10617cdf38d929fc1039c43a7"
+    },
+    {
+      "id": "R02",
+      "claim": "only rlt/monoclinic-003b/ changed since the 003A audit (commits and working tree)",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "9 files"
+    },
+    {
+      "id": "R03",
+      "claim": "003A audit directory unchanged (working tree vs 1d5377b)",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "1d5377b552f36055fa37549024dd66cbb2dcacfb"
+    },
+    {
+      "id": "R04",
+      "claim": "upstream manuscript, 001*/002*/evans material unchanged since the outreach commit",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "aae5429eddcac46e3bde3b7274f90624128da0ed"
+    },
+    {
+      "id": "R05",
+      "claim": "Lean, symbolic and note sources of 002A-002I byte-identical to frozen baseline 33a481e",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "33a481ee7f978968c83fe0db9c82b553905501b8"
+    },
+    {
+      "id": "R06",
+      "claim": "12 evidence manifests valid (top-level, 002A-I, 003A, 003B)",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "all OK"
+    },
+    {
+      "id": "R07",
+      "claim": "note compiles: exactly 2 pages, no overfull boxes",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "built: 2 pages, no overfull boxes"
+    },
+    {
+      "id": "R08",
+      "claim": "rebuilt PDF byte-identical to committed PDF (TeX Live version dependent)",
+      "status": "VERIFIED_PASS",
+      "blocking": false,
+      "evidence": "pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)"
+    },
+    {
+      "id": "R09",
+      "claim": "committed PDF has 2 letter-size pages",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "Title: Theorem A.2 of Evans by moving frames Subject: Companion note to J. A. Evans, Universal Deformations of Incompressible Monoclinic Solids, Theorem A.2 Key"
+    },
+    {
+      "id": "R10",
+      "claim": "PDF text carries the required statements (theorem, lemma, normalization, scope, disclosure, reference)",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "16 phrases found"
+    },
+    {
+      "id": "R11",
+      "claim": "all 10 displayed formulas and key inline formulas of the 002I note retained verbatim",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "retained"
+    },
+    {
+      "id": "R12",
+      "claim": "curvature normalization stated once and the superseded wording removed",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "R13",
+      "claim": "published totals 190 / 27 / 21 (4 mutations) match pinned evidence and the 003A replay log",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": {
+        "lean": 190,
+        "negative": 27,
+        "symbolic": 21,
+        "symbolic_mutations": 4
+      }
+    },
+    {
+      "id": "R14",
+      "claim": "12 pinned line anchors point at the named declarations",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "all match"
+    },
+    {
+      "id": "R15",
+      "claim": "24 pinned file links and all relative links resolve in the repository",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "all present"
+    },
+    {
+      "id": "R22",
+      "claim": "manuscript (paper/, release/) at the pinned commit identical to Evans's upstream commit ad1b2a0",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "cited in README and note reference [1]"
+    },
+    {
+      "id": "R16",
+      "claim": "complete 003A audit accessible at its commit",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "1d5377b552f36055fa37549024dd66cbb2dcacfb"
+    },
+    {
+      "id": "R17",
+      "claim": "note identities reconfirmed symbolically (003A phase_b_reconcile.py)",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": [
+        "25 Phase B reconciliation checks passed."
+      ]
+    },
+    {
+      "id": "R18",
+      "claim": "002I check.py reruns: 21 checks, checks.json unchanged",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": "PASS 21 exact checks including 4 mutations"
+    },
+    {
+      "id": "R19",
+      "claim": "003A independent Phase A checks rerun",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": [
+        "26 Phase A checks passed."
+      ]
+    },
+    {
+      "id": "R20",
+      "claim": "25 distinct https links resolve (HTTP 200, or git-protocol fallback for GitHub repo links)",
+      "status": "VERIFIED_PASS",
+      "blocking": true,
+      "evidence": [
+        "HTTP 403; confirmed by git fetch: https://github.com/johndtuesday/Incompressible_Monoclinic_Classification_PreLean",
+        "HTTP 403; confirmed by git fetch: https://github.com/johndtuesday/Incompressible_Monoclinic_Classification_PreLean/tree/ad1b2a08ae97b99386fe137b9d7bff0e97853fe7"
+      ]
+    },
+    {
+      "id": "R21",
+      "claim": "Lean rebuild of 002A-002I",
+      "status": "NOT_RUN",
+      "blocking": false,
+      "evidence": "editorial release; reuses 003A replay evidence (R13); run rlt/evans/replay.sh --all"
+    }
+  ]
+}
