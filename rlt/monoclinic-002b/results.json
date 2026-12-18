@@ -1,0 +1,291 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "packages": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+  },
+  "output_sha256": "5632c4df947336ba9aa1dbb13f8ee5d743bace7879ae111724a9a48747ce4002",
+  "records": [
+    {
+      "id": "work_axis",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "line_velocity",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "partial_of_fderiv",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "pressure_grad",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "expand_point",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "partial_work",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "curl_iff_symm",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "pressure_iff",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "pressure_balance",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ray_mem",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "endpoint_derivative",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "time_derivative",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "punctured_open",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "vortex_closed",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "edge_velocity",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "edge_rate",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "pressure_closed",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "pressure_unique",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "segment_pressure",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "pressure_test",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "three_dyads",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "vortex_regular",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "vortex_no_pressure",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "local_vortex",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "round_test",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "workSign",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "unsolved goals",
+      "input_sha256": "387d85c33594acaa21f88ffa4ee1c5f2316f61483ded015d46d957894d35dcf8"
+    },
+    {
+      "id": "edgeRate",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "ring expressions not equal",
+      "input_sha256": "d9a5573f90104a4fe7a056affcb3bcbc2b9a9069275ecd24e72710400a63173a"
+    },
+    {
+      "id": "missingDiagonal",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "unsolved goals",
+      "input_sha256": "11c9437c7c333f82066074fc48125487414f32786c7be787f7c244e37d8713c3"
+    }
+  ]
+}

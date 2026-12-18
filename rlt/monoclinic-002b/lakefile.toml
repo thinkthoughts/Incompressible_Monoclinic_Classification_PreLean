@@ -1,0 +1,10 @@
+name = "EvansPressure"
+version = "0.1.0"
+defaultTargets = ["Pressure"]
+
+[[require]]
+name = "EvansCartesian"
+path = "../monoclinic-002a"
+
+[[lean_lib]]
+name = "Pressure"
