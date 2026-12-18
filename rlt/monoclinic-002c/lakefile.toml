@@ -1,0 +1,10 @@
+name = "EvansFrame"
+version = "0.1.0"
+defaultTargets = ["Frame"]
+
+[[require]]
+name = "EvansPressure"
+path = "../monoclinic-002b"
+
+[[lean_lib]]
+name = "Frame"
