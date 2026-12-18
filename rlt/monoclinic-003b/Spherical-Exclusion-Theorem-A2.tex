@@ -1,0 +1,118 @@
+% Spherical-Exclusion-Theorem-A2.tex  (RLT-MONOCLINIC-003B release note)
+% Mathematical content (equations (1)-(5), sections 1-3) is that of
+% rlt/monoclinic-002i/Spherical-exclusion.tex at 33a481e; editorial changes
+% follow rlt/monoclinic-003a/REFEREE-REPORT.md (R1-R12). See CORRECTIONS.md.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.85in,right=0.85in,top=0.8in,bottom=0.75in,headsep=14pt,footskip=24pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,lmodern,microtype,xcolor,fancyhdr}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks,pdftitle={Theorem A.2 of Evans by moving frames},pdfauthor={thinkthoughts},
+  pdfsubject={Companion note to J. A. Evans, Universal Deformations of Incompressible Monoclinic Solids, Theorem A.2}]{hyperref}
+\definecolor{sea}{RGB}{13,97,102}
+\newcommand{\dv}{\operatorname{div}}
+\newcommand{\head}[1]{\par\smallskip{\color{sea}\sffamily\bfseries #1}\par\nopagebreak}
+\newcommand{\repo}{https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean}
+\newcommand{\pin}{33a481ee7f978968c83fe0db9c82b553905501b8}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}\renewcommand{\footrulewidth}{0.4pt}
+\fancyhead[L]{\color{sea}\sffamily\scriptsize Informal note for discussion \,\textperiodcentered\, not peer reviewed \,\textperiodcentered\, prepared with AI assistance}
+\fancyfoot[L]{\color{sea}\sffamily\scriptsize Companion note to J.\,A.~Evans, \emph{Universal Deformations of Incompressible Monoclinic Solids}, Theorem A.2}
+\fancyfoot[R]{\color{sea}\sffamily\scriptsize\thepage\ / 2}
+\fancypagestyle{plain}{}
+\linespread{1.02}\setlength\parindent{0pt}\setlength\parskip{4pt}
+\theoremstyle{plain}\newtheorem*{prop}{Proposition}
+\begin{document}
+{\LARGE\bfseries Theorem A.2 of Evans by moving frames\par}
+\vspace{2pt}
+{\large An alternative local proof of the spherical normal exclusion\par}
+\vspace{3pt}
+{\small thinkthoughts \,\textperiodcentered\, 18 December 2026\par}
+
+\head{Context}
+Theorem A.2 of Evans [1, Appendix A, p.~134] states that no smooth orthonormal frame $(u,v,n)$ on an open set $\Omega\subset\mathbb{R}^3\setminus\{0\}$, with $n=e_r$ and $u,v$ tangent to the spheres $|x|=\mathrm{const}$, makes all three stress divergences $\dv(u\otimes u)$, $\dv(v\otimes v)$, $\dv(u\otimes v+v\otimes u)$ local gradients. Evans proves it with a stereographic chart and Lemma A.1 on unimodular polyanalytic functions. This note gives a chart-free local proof by the Cartan structure equations, commuting frame derivatives until an algebraic constraint appears. The method is standard; no claim of priority is made. Lemma A.1 remains necessary in [1] for the plane families P and Q, so the note offers an alternative proof of Theorem A.2 rather than a shortening of Appendix A.
+
+\head{Intrinsic statement and curvature normalization}
+Throughout, $K_G=\langle R(X,Y)Y,X\rangle$ with $R(X,Y)=[\nabla_X,\nabla_Y]-\nabla_{[X,Y]}$ is the Gaussian curvature, and, to simplify coefficients, $K$ denotes one half of it: $K_G=2K$. On a sphere of radius $R$, $K_G=1/R^2$ and $K=1/(2R^2)$.
+
+\begin{prop}
+On a surface of constant Gaussian curvature $K_G\ne0$, no $C^4$ \textup{(}in particular no smooth\textup{)} local orthonormal frame $u,v$ on a nonempty open patch makes both one-forms
+\[
+ (\dv (u\otimes u-v\otimes v))^\flat,\qquad
+ (\dv (u\otimes v+v\otimes u))^\flat
+\]
+closed. Here divergence and metric duality are intrinsic to the surface.
+\end{prop}
+
+\head{From the ambient Theorem A.2 to the intrinsic statement}
+In [1, \S24] the two oblique marked directions $N_1,N_2$ with opening $q$ determine the orthonormal Gram frame $u=N_1$, $v=(N_2-qu)/\sqrt{1-q^2}$; Theorem A.2 concerns this frame, tangent to concentric spheres. Restrict to an open patch of one sphere, of radius $R$. For either trace-free tensor above, the tangential part of the ambient divergence equals the surface divergence: the normal derivative contributes zero because the tensor annihilates the radial normal and that normal is constant along radial rays, and the tangential derivatives project to the surface covariant derivatives. The normal component vanishes by trace-freeness and umbilicity. Local pressure gradients pull back to closed forms. The difference of the dyads of $u$ and $v$ gives the first tensor; subtracting both from the dyad of $u+v$ gives the second. The Proposition with $K_G=1/R^2$ therefore implies Theorem A.2, without a global choice of angle or pressure, and uses only the two trace-free tests on a single leaf.
+
+\emph{Relevance of the sign.} The argument below does not use the sign of $K$. For the classification in [1] only $K_G>0$ arises: Theorem A.2 is applied to umbilic leaves, and umbilic surfaces in $\mathbb{R}^3$ have $K_G\ge0$. The case $K_G<0$ is a remark about surface geometry with no role in that classification.
+
+\head{1\quad Resolve the closedness equations}
+Write $X=u$, $Y=v$ as differential operators. Define $A,B$ by $\nabla_X u=A v$ and $\nabla_Y u=B v$. Metric compatibility gives $\nabla_X v=-A u$, $\nabla_Y v=-B u$, hence
+\[
+ [X,Y]=-A X-B Y.
+\]
+Since $\dv u=B$ and $\dv v=-A$, the two divergences are $2(Bu+Av)$ and $2(-Au+Bv)$. For a one-form with frame components $P,Q$, its exterior derivative on $X,Y$ is $XQ-YP+AP+BQ$. Closedness therefore gives
+\begin{equation}
+ XA-YB=-2AB,\qquad XB+YA=A^2-B^2. \tag{1}
+\end{equation}
+With the conventions above, the $v$ component of $R(X,Y)u$ gives
+\begin{equation}
+ XB-YA+A^2+B^2=-2K. \tag{2}
+\end{equation}
+\textbf{A check on the mixed term.} On a sphere, take $u=e_\theta$ and $v=e_\varphi$, with $\theta$ the colatitude. Then $A=0$ and $B=\cot\theta/R$. The mixed form is $2\cos\theta\,d\varphi$, with exterior derivative $-2\sin\theta\,d\theta\wedge d\varphi$. This recovers the near-example in Appendix A of [1] and checks the factor of two.
+
+
+\head{2\quad Commute derivatives to recover the missing equation}
+Put $C=(XA+YB)/2$ and $S=A^2+B^2$. Equations (1) and (2) yield
+\begin{equation}
+ \begin{aligned}
+ XA&=C-AB,&\qquad YA&=A^2+K,\\
+ XB&=-B^2-K,& YB&=C+AB.
+ \end{aligned}\tag{3}
+\end{equation}
+Apply $XY-YX+AX+BY$, which annihilates functions, to $A$ and $B$. For instance, on $A$ the result is
+$2A(XA)-YC+B(YA)+A(YB)+A(XA)+B(YA)=0$.
+Substitution gives
+\begin{equation}
+ XC=-4BC+2AK,\qquad YC=4AC+2BK.\tag{4}
+\end{equation}
+Now apply the same operator to $C$. From (3) and (4),
+\[
+ X(YC)-Y(XC)=8C^2+6KS-4K^2,\qquad A(XC)+B(YC)=2KS.
+\]
+Adding and dividing by four gives the necessary constraint
+\begin{equation}
+ F=2C^2+2KS-K^2=0.\tag{5}
+\end{equation}
+
+\head{3\quad A sign-independent contradiction}
+Set $H=4C^2+K(S+K)$. Differentiating (5) and using (3) and (4) yields
+\[
+ XF/4=3KAC-BH,\qquad YF/4=3KBC+AH.
+\]
+Consequently $0=(A\,YF-B\,XF)/4=SH$. The useful cancellation is
+\[
+ \boxed{\quad 2H-F=3(2C^2+K^2)>0.\quad}
+\]
+Since $F=0$, this gives $2H=3(2C^2+K^2)>0$, so $H>0$ and $SH=0$ forces $S=0$ throughout the patch. In particular $A$ vanishes identically, whereas (3) gives $YA=K\ne0$. This contradiction proves the Proposition.\hfill$\square$
+
+\textbf{Why the patch matters.} The values $A=B=0$, $C=\sqrt{2}$, $K=2$ satisfy (5) and its two first-derivative constraints at a point. Only after showing that $A$ vanishes on an open set may one conclude that $YA=0$.
+
+\head{Verification status}
+{\small
+\textbf{Lean 4} (Mathlib, axioms \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound} only).
+\href{\repo/blob/\pin/rlt/monoclinic-002i/Review.lean\#L67}{\texttt{appendix\_A}} states Theorem A.2 for $C^\infty$ fields $u,v$ on a nonempty open set avoiding the center, assuming $u\otimes u+v\otimes v+e_r\otimes e_r=I$; orthonormality and tangency are derived. Equations (1)--(5) and the contradiction are formalized for $K>0$ in the ambient setting
+(\href{\repo/blob/\pin/rlt/monoclinic-002h/Exclusion.lean}{\texttt{Exclusion.lean}}). For either sign, Lean checks only the final real-algebraic step of \S3
+(\href{\repo/blob/\pin/rlt/monoclinic-002i/Review.lean\#L8}{\texttt{signed\_elimination}}).
+
+\textbf{Symbolic (SymPy).} Identities (3)--(5) and the expressions for $XF$, $YF$ are checked for either sign of $K$.
+
+\textbf{Informal.} The Proposition for $K_G<0$: the argument above is complete on paper; its Lean formalization is not done.
+
+\textbf{AI assistance.} This note, the Lean development and the symbolic checks were prepared with AI assistance. An independent audit by an AI model (Claude, Anthropic) re-derived the argument and replayed the evidence; it is not human peer review. Overview and replay instructions:
+\href{\repo/tree/rlt-monoclinic-003b-outreach-release/rlt/monoclinic-003b}{\texttt{rlt/monoclinic-003b}}.
+
+\textbf{Reference.} [1] J.\,A.~Evans, \emph{Universal Deformations of Incompressible Monoclinic Solids}, working manuscript, 16 December 2026, \url{https://github.com/johndtuesday/Ericksen_Classification}.\par}
+\end{document}
