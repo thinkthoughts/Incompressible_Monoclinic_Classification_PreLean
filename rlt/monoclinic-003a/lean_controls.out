@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+== T1-T3 positive controls (must compile, standard axioms only)
+'Evans.Cartesian.constant_normal_analogue_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evans.Cartesian.appendix_A_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evans.Cartesian.appendix_A_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Hypothesis mutations of appendix_A (each must FAIL to compile)
+PASS constantNormal rejected: error: application type mismatch
+PASS dropSumTest rejected: error: type mismatch
+PASS dropSecondMark rejected: error: type mismatch
+PASS signedPositive rejected: error: ring failed, ring expressions not equal
+PASS all 003A Lean controls

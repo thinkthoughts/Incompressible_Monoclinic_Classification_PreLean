@@ -1,0 +1,28 @@
+PASS B1 note (1a): XA - YB = -2AB  <=> Re of (L)
+PASS B1 note (1b): XB + YA = A^2 - B^2 <=> Im of (L)
+PASS B2 note (2) == Phase A Gauss relation with K_G = 2K
+PASS B3 Phase A constraint (s=2C, K_G=2K) == 4 * note F
+PASS B4 note (4a): XC = -4BC + 2AK
+PASS B4 note (4b): YC = 4AC + 2BK
+PASS B5 note (3) consistent with (1): XA - YB = -2AB
+PASS B5 note (3) consistent with (1): XB + YA = A^2-B^2
+PASS B5 note (3) consistent with (2)
+PASS B5 note (3) C = (XA+YB)/2
+PASS B6 bracket on A: XY-YX+AX+BY = 0
+PASS B6 bracket on B: XY-YX+AX+BY = 0
+PASS B7 note: X(YC)-Y(XC) = 8C^2 + 6KS - 4K^2
+PASS B7 note: A XC + B YC = 2KS
+PASS B7 bracket on C == 4F
+PASS B8 XF/4 = 3KAC - BH
+PASS B8 YF/4 = 3KBC + AH
+PASS B8 (A YF - B XF)/4 = S H
+PASS B9 2H - F = 3(2C^2 + K^2)
+PASS B10 isolated point: F = 0
+PASS B10 isolated point: XF = 0
+PASS B10 isolated point: YF = 0
+PASS B10 isolated point: YA = K != 0 there
+PASS B11 Re div(m m) = div(uu - vv) = 2B u + 2A v
+PASS B11 Im div(m m) = div(uv + vu) = -2A u + 2B v
+INFO sphere of radius R: note's K = 1/(2*R**2) (half the Gaussian curvature)
+
+25 Phase B reconciliation checks passed.

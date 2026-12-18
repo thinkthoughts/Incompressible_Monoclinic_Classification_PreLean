@@ -1,0 +1,239 @@
+{
+  "audit": "RLT-MONOCLINIC-003A",
+  "auditor": "Claude (Anthropic), AI referee; not human peer review",
+  "base_commit": "aae5429",
+  "frozen_baseline": "33a481ee7f978968c83fe0db9c82b553905501b8",
+  "independence_boundary": "ce09029",
+  "verdict_vocabulary": {
+    "VERIFIED_PASS": "claim checked in this audit and holds",
+    "VERIFIED_FAIL": "claim checked and does not hold as worded",
+    "CLAIMED_PASS": "asserted; holds only in a narrower sense than a reader would take",
+    "UNSUPPORTED": "no evidence supports the claim as presented",
+    "NOT_APPLICABLE": "disclosure, not a claim"
+  },
+  "severity_scale": [
+    "CRITICAL",
+    "MAJOR",
+    "MINOR",
+    "INFORMATIONAL"
+  ],
+  "counts": {
+    "CRITICAL": 0,
+    "MAJOR": 5,
+    "MINOR": 7,
+    "INFORMATIONAL": 9
+  },
+  "outreach_recommendation": "READY_AFTER_MINOR_CORRECTIONS",
+  "findings": [
+    {
+      "id": "F-01",
+      "severity": "INFORMATIONAL",
+      "reference": "rlt/monoclinic-002i/Spherical-exclusion.tex (whole note); paper/appendices/A.tex:36 (Theorem A.2)",
+      "claim": "The moving-frame argument proves the intrinsic claim and hence Evans Theorem A.2.",
+      "evidence": "Independent complex derivation (INDEPENDENT-DERIVATION.md §2-3, 26 checks) and line-by-line reconciliation (phase_b_reconcile.py, 25 checks); check.py 21/21 rerun.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "None.",
+      "outreach_effect": "Supports outreach."
+    },
+    {
+      "id": "F-02",
+      "severity": "MAJOR",
+      "reference": "rlt/monoclinic-002i/Spherical-exclusion.tex:80 (Scope); draft email paragraph 3",
+      "claim": "The calculation extends to either sign of nonzero constant Gaussian curvature (offered as an extension of the spherical exclusion).",
+      "evidence": "Intrinsic statement is correct (Phase A §3; check.py 'elimination'). But Theorem A.2 is applied only to umbilic leaves, which have K_G >= 0 in R^3, and straight-normal leaves are plane/sphere/cylinder (A.tex §offsets). Negative K plays no role in the classification.",
+      "verdict": "UNSUPPORTED",
+      "recommended_correction": "State in the note (R12) and the email that only K>0 arises in Evans's problem; present the negative case as a side remark.",
+      "outreach_effect": "Must fix before sending."
+    },
+    {
+      "id": "F-03",
+      "severity": "MAJOR",
+      "reference": "rlt/monoclinic-002i/Spherical-exclusion.tex:37 (p.1, before eq. 2)",
+      "claim": "'Write 2K for the Gaussian curvature.'",
+      "evidence": "K in (2)-(5) is half the Gaussian curvature (K=1/(2R^2) on the sphere), while p.1 says 'Gaussian curvature 1/R^2'. Substituting K=1/R^2 into (3) gives wrong equations.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "Replace per REFEREE-REPORT R6, R7.",
+      "outreach_effect": "Must fix before sending (likely first objection)."
+    },
+    {
+      "id": "F-04",
+      "severity": "MINOR",
+      "reference": "rlt/monoclinic-002i/Spherical-exclusion.tex:37-41 (eq. 2)",
+      "claim": "v-component of R(X,Y)u equals -2K.",
+      "evidence": "Correct with K_G=<R(X,Y)Y,X> (phase_b B2, phase_a A4b), but the convention is not stated.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "State the convention (R7).",
+      "outreach_effect": "Worthwhile."
+    },
+    {
+      "id": "F-05",
+      "severity": "MAJOR",
+      "reference": "rlt/monoclinic-002i/Review.lean:8-33; rlt/monoclinic-002h/Exclusion.lean:61; draft email paragraph 3; rlt/monoclinic-002i/Spherical-exclusion.tex:80",
+      "claim": "'The signed algebra has been verified in Lean.'",
+      "evidence": "signed_elimination / signed_turns are statements about real numbers (final step of §3). Equations (3)-(5), XF, YF for K<0 are not in Lean; Lean's System requires pos: 0<K. They are verified by SymPy (check.py) and this audit.",
+      "verdict": "CLAIMED_PASS",
+      "recommended_correction": "Email: 'the final algebraic step for either sign is checked in Lean; the differential identities for K<0 are checked symbolically.' Note: R10.",
+      "outreach_effect": "Must fix before sending."
+    },
+    {
+      "id": "F-06",
+      "severity": "MAJOR",
+      "reference": "draft email paragraph 3",
+      "claim": "'The complete intrinsic extension remains unfinished.'",
+      "evidence": "The note's intrinsic proof is complete and correct (F-01). What is unfinished is its Lean formalization.",
+      "verdict": "VERIFIED_FAIL",
+      "recommended_correction": "Say: 'the intrinsic argument is complete on paper and checked symbolically; its Lean formalization is not done.'",
+      "outreach_effect": "Must fix before sending."
+    },
+    {
+      "id": "F-07",
+      "severity": "MINOR",
+      "reference": "rlt/monoclinic-002i/Spherical-exclusion.tex:24 (p.1, Application)",
+      "claim": "'the marked directions are tangent to concentric spheres'",
+      "evidence": "Evans's marks are oblique (0<q^2<1); the tangent orthonormal pair is the Gram frame of §24 (Lemma 24.1 for variable q).",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "R4.",
+      "outreach_effect": "Worthwhile."
+    },
+    {
+      "id": "F-08",
+      "severity": "MAJOR",
+      "reference": "rlt/monoclinic-002i/Spherical-exclusion.tex:8-9,14-15 (header/footer/front matter); PDF pp.1-2",
+      "claim": "Presentation of the attachment.",
+      "evidence": "Header 'DIFFERENTIAL GEOMETRY / RESEARCH NOTE', footer 'Incompressible monoclinic solids / Appendix A', no author, date or AI-assistance statement in the PDF.",
+      "verdict": "VERIFIED_FAIL",
+      "recommended_correction": "R1-R3: informal-note header, author/date/AI line, footer naming it a companion note.",
+      "outreach_effect": "Must fix before sending (credibility)."
+    },
+    {
+      "id": "F-09",
+      "severity": "MINOR",
+      "reference": "rlt/monoclinic-002i/Spherical-exclusion.tex:80",
+      "claim": "'Its full formalization and any question of priority remain open.'",
+      "evidence": "Invites a priority discussion; contradicts rlt/evans/README.md ('No claim of priority is made'). No literature search was done; technique is standard (Cartan structure equations, prolongation).",
+      "verdict": "UNSUPPORTED",
+      "recommended_correction": "R11.",
+      "outreach_effect": "Worthwhile."
+    },
+    {
+      "id": "F-10",
+      "severity": "MINOR",
+      "reference": "rlt/monoclinic-002i/Spherical-exclusion.tex:75 (p.2, §3)",
+      "claim": "'Thus S=0 throughout the patch.'",
+      "evidence": "Requires H>0, which follows from F=0 and 2H-F>0; step is implicit.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "R9.",
+      "outreach_effect": "Worthwhile."
+    },
+    {
+      "id": "F-11",
+      "severity": "INFORMATIONAL",
+      "reference": "rlt/evans/README.md:17; paper/appendices/A.tex:126-133",
+      "claim": "Usefulness as a simplification.",
+      "evidence": "Lemma A.1 is still needed for Families P and Q, so the manuscript does not shorten; the gain is a chart-free alternative proof with an explicit certificate.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "Email should frame it as an alternative proof of Theorem A.2, not a simplification of Appendix A as a whole.",
+      "outreach_effect": "Calibrates expectations."
+    },
+    {
+      "id": "F-12",
+      "severity": "INFORMATIONAL",
+      "reference": "rlt/monoclinic-002i/Review.lean:67",
+      "claim": "appendix_A formalizes Theorem A.2.",
+      "evidence": "Hypotheses: open, nonempty, c not in U, C^inf u v, u⊗u+v⊗v+n⊗n=I with n outward. Orthonormality/tangency derived (orthogonal_marks); sign of n irrelevant. Conclusion identical. Axioms: propext, Classical.choice, Quot.sound. No sorry/axiom/unsafe in any 002 source.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "None.",
+      "outreach_effect": "Supports outreach claim E4."
+    },
+    {
+      "id": "F-13",
+      "severity": "INFORMATIONAL",
+      "reference": "rlt/monoclinic-003a/lean/AuditTests.lean",
+      "claim": "appendix_A is not vacuous and depends on the spherical normal.",
+      "evidence": "New Lean proofs: hypotheses jointly satisfiable on {x0>0} (appendix_A_nonvacuous); constant-normal analogue is false (constant_normal_analogue_false); 4 hypothesis mutations rejected.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "None.",
+      "outreach_effect": "Supports outreach."
+    },
+    {
+      "id": "F-14",
+      "severity": "MINOR",
+      "reference": "rlt/evans/README.md:41-52; rlt/evans/replay.sh:10-24",
+      "claim": "Replay instructions.",
+      "evidence": "replay.sh needs history back to 98bcf2c (a --depth clone fails); without the Mathlib binary cache the first build compiles Mathlib for hours.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "Add 'do not use --depth' and an optional 'lake exe cache get' note.",
+      "outreach_effect": "Worthwhile for the reader who tries to replay."
+    },
+    {
+      "id": "F-15",
+      "severity": "INFORMATIONAL",
+      "reference": "rlt/monoclinic-003a/replay_all.log",
+      "claim": "190 declarations, 27 rejected mutations, 21 symbolic checks including 4 mutations.",
+      "evidence": "replay.sh --all rerun in a second environment (Anthropic cloud container; not the VPS): all stages PASS, results.json and axioms.txt matched byte-for-byte, checks.json reproduced.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "README may cite this independent replay.",
+      "outreach_effect": "Supports outreach claim E7."
+    },
+    {
+      "id": "F-16",
+      "severity": "INFORMATIONAL",
+      "reference": "rlt/monoclinic-002?/audit.py (mutation lists); EVIDENCE_SHA256SUMS",
+      "claim": "Strength of existing negative controls and manifests.",
+      "evidence": "The 27 mutations perturb constants in statements (meaningful but narrow) and none tests necessity of appendix_A hypotheses; audits certify axioms, not faithfulness; manifests are co-located (integrity, not authenticity).",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "Keep 003A hypothesis controls with the evidence.",
+      "outreach_effect": "None."
+    },
+    {
+      "id": "F-17",
+      "severity": "INFORMATIONAL",
+      "reference": "rlt/monoclinic-002h/Exclusion.lean:53-145",
+      "claim": "Scope of the Lean differential system.",
+      "evidence": "System.pos: 0<K is used only in zero_turn; third_rates and invariant_eq do not use it. A signed variant is a small change, but is unnecessary for Evans.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "Optional; not required for outreach.",
+      "outreach_effect": "None."
+    },
+    {
+      "id": "F-18",
+      "severity": "MINOR",
+      "reference": "draft email paragraphs 2 and 4",
+      "claim": "Locating the result and the evidence.",
+      "evidence": "Email names 'Appendix A' and 'the accompanying repository' without Theorem A.2 or a link/branch.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "Cite Theorem A.2 (p.134) and link rlt/evans/README.md on rlt-monoclinic-outreach.",
+      "outreach_effect": "Worthwhile."
+    },
+    {
+      "id": "F-19",
+      "severity": "INFORMATIONAL",
+      "reference": "rlt/monoclinic-003a/INDEPENDENT-DERIVATION.md §0",
+      "claim": "Independence of Phase A.",
+      "evidence": "The brief disclosed theorem names, topics, and that the RLT argument covers either sign; no rlt/ solution file was opened before commit ce09029.",
+      "verdict": "NOT_APPLICABLE",
+      "recommended_correction": "None.",
+      "outreach_effect": "Limits the weight of 'independent' to the derivation, not to the hint."
+    },
+    {
+      "id": "F-20",
+      "severity": "INFORMATIONAL",
+      "reference": "rlt/monoclinic-003a/REPRODUCIBILITY.md",
+      "claim": "Trust boundary of the replay.",
+      "evidence": "Lean kernel 4.19.0 plus Mathlib c44e0c8 oleans downloaded via lake exe cache get (not compiled from source); Python 3.13.18 rather than 3.12.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "None.",
+      "outreach_effect": "None."
+    },
+    {
+      "id": "F-21",
+      "severity": "MINOR",
+      "reference": "rlt/monoclinic-002i/Spherical-exclusion.tex:16 (Claim)",
+      "claim": "'no smooth local orthonormal frame'",
+      "evidence": "Proof needs C^4 (XC involves third derivatives of the frame and the bracket on C a fourth); Lean assumes C^inf. Correct as stated.",
+      "verdict": "VERIFIED_PASS",
+      "recommended_correction": "R8 (optional).",
+      "outreach_effect": "Worthwhile."
+    }
+  ]
+}

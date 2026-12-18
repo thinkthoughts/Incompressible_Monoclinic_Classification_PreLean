@@ -1,0 +1,147 @@
+Replay directory: /tmp/tmp.S3UqKOVAzW
+Fri Dec 18 14:16:39 UTC 2026
+Linux x86_64
+002a 98bcf2c6cbd7c1ddbca733575af4439e107b765a
+.gitignore: OK
+Cartesian.lean: OK
+Checks.lean: OK
+README.md: OK
+accept.sh: OK
+audit.py: OK
+axioms.txt: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+results.json: OK
+✔ [1786/1787] Built Cartesian
+Build completed successfully.
+PASS 18 declarations, 3 rejected mutations
+002b 57bcda468d2678cd3f6fef3c7cba9f36cef37f4c
+.gitignore: OK
+Pressure.lean: OK
+Pressure/Coordinates.lean: OK
+Pressure/Poincare.lean: OK
+Pressure/Ray.lean: OK
+Pressure/Vortex.lean: OK
+README.md: OK
+accept.sh: OK
+audit.py: OK
+axioms.txt: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+results.json: OK
+✔ [2332/2337] Built Pressure.Coordinates
+✔ [2333/2337] Built Pressure.Vortex
+✔ [2334/2337] Built Pressure.Ray
+✔ [2335/2337] Built Pressure.Poincare
+✔ [2336/2337] Built Pressure
+Build completed successfully.
+PASS 25 declarations, 3 rejected mutations
+002c 15c61474c44cbe0e8c7f8635c14c264bdda5d599
+.gitignore: OK
+Frame.lean: OK
+README.md: OK
+accept.sh: OK
+audit.py: OK
+axioms.txt: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+results.json: OK
+✔ [2338/2339] Built Frame
+Build completed successfully.
+PASS 14 declarations, 3 rejected mutations
+002d 569eaf33552115afca4ff2d4914eb9723eeb6290
+.gitignore: OK
+Families.lean: OK
+README.md: OK
+accept.sh: OK
+audit.py: OK
+axioms.txt: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+results.json: OK
+✔ [2341/2342] Built Families
+Build completed successfully.
+PASS 16 declarations, 3 rejected mutations
+002e ab4d5e4b2e2d61a85a108c7faa2f15373b15a5d3
+.gitignore: OK
+README.md: OK
+Rigidity.lean: OK
+accept.sh: OK
+audit.py: OK
+axioms.txt: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+results.json: OK
+✔ [2357/2358] Built Rigidity
+Build completed successfully.
+PASS 24 declarations, 3 rejected mutations
+002f 43bb5fd2a991decc77bbd24b348fdca085a58847
+.gitignore: OK
+Gauss.lean: OK
+README.md: OK
+accept.sh: OK
+audit.py: OK
+axioms.txt: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+results.json: OK
+✔ [2359/2360] Built Gauss
+Build completed successfully.
+PASS 26 declarations, 3 rejected mutations
+002g fd9886395e819163098141167ec18f6e86da957a
+.gitignore: OK
+README.md: OK
+Surfaces.lean: OK
+accept.sh: OK
+audit.py: OK
+axioms.txt: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+results.json: OK
+✔ [2361/2362] Built Surfaces
+Build completed successfully.
+PASS 23 declarations, 3 rejected mutations
+002h 20cc9542ead9fb6f8c401c1bdfaad0cff237bf57
+.gitignore: OK
+Exclusion.lean: OK
+README.md: OK
+accept.sh: OK
+audit.py: OK
+axioms.txt: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+results.json: OK
+✔ [2363/2364] Built Exclusion
+Build completed successfully.
+PASS 37 declarations, 3 rejected mutations
+002i 33a481ee7f978968c83fe0db9c82b553905501b8
+.gitignore: OK
+README.md: OK
+Review.lean: OK
+Spherical-exclusion.pdf: OK
+Spherical-exclusion.tex: OK
+accept.sh: OK
+audit.py: OK
+axioms.txt: OK
+check.py: OK
+checks.json: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+results.json: OK
+typeset.py: OK
+✔ [2365/2366] Built Review
+Build completed successfully.
+PASS 7 declarations, 3 rejected mutations
+PASS 21 exact checks including 4 mutations
+Recorded declarations across 002A–I: 190
+PASS acceptance stages abcdefghi at 33a481ee7f978968c83fe0db9c82b553905501b8
+exit=0
