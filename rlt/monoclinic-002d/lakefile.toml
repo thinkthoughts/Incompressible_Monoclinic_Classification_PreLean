@@ -1,0 +1,10 @@
+name = "EvansFamilies"
+version = "0.1.0"
+defaultTargets = ["Families"]
+
+[[require]]
+name = "EvansFrame"
+path = "../monoclinic-002c"
+
+[[lean_lib]]
+name = "Families"
