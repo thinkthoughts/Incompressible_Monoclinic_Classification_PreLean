@@ -1,0 +1,131 @@
+{
+  "sympy": "1.14.0",
+  "records": [
+    {
+      "id": "bracket0",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "bracket1",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "differenceU",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "differenceV",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "differenceExterior",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "mixedU",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "mixedV",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "mixedExterior",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "Gauss",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "mixedHalf",
+      "status": "PASS",
+      "kind": "mutation",
+      "numerator": "2*K*c*q*x**2 + 2*K*c*q*y**2 - 4*K*c*x - 2*K*p*s*x**2 - 2*K*p*s*y**2 - 4*K*s*y + c*q - p*s"
+    },
+    {
+      "id": "signFlip",
+      "status": "PASS",
+      "kind": "mutation",
+      "numerator": "-16*K"
+    },
+    {
+      "id": "XC",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "YC",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "commutatorC",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "lostFactor",
+      "status": "PASS",
+      "kind": "mutation",
+      "numerator": "K*(A**2 + B**2)"
+    },
+    {
+      "id": "radialContraction",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "angularContraction",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "firstOrderOnly",
+      "status": "PASS",
+      "kind": "mutation",
+      "numerator": "1"
+    },
+    {
+      "id": "elimination",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "flatConsistency",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    },
+    {
+      "id": "mixedExterior",
+      "status": "PASS",
+      "kind": "identity",
+      "numerator": "0"
+    }
+  ]
+}

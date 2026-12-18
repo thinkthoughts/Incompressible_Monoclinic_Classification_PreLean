@@ -1,0 +1,81 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[letterpaper,left=60bp,right=60bp,top=72bp,bottom=68bp]{geometry}
+\usepackage{amsmath,amssymb,lmodern,microtype,graphicx,eso-pic,xcolor}
+\usepackage[bookmarks=false,hidelinks,pdftitle={A moving-frame proof of spherical exclusion}]{hyperref}
+\definecolor{sea}{RGB}{13,97,102}
+\definecolor{ink}{RGB}{22,40,55}
+\pagestyle{empty}
+\IfFileExists{page.pdf}{\AddToShipoutPictureBG{\AtPageLowerLeft{\includegraphics{page.pdf}}}}{}
+\AddToShipoutPictureFG{\AtPageLowerLeft{\put(518,33){\color{sea}\sffamily\small\thepage\ / 2}}}
+\linespread{1.08}\setlength\parindent{0pt}\setlength\parskip{5pt}
+\newcommand{\head}[1]{\par\medskip{\color{sea}\sffamily\bfseries #1}\par}
+\newcommand{\dv}{\operatorname{div}}
+\begin{document}\color{ink}
+{\fontsize{22}{26}\selectfont\bfseries A moving-frame proof of spherical exclusion\par}
+{\large A local compatibility argument for the two trace-free stresses\par}
+\medskip
+\textbf{Claim.} On a surface of constant nonzero Gaussian curvature, no smooth local orthonormal frame $u,v$ on a nonempty open patch can make both one-forms
+\[
+ (\dv (u\otimes u-v\otimes v))^\flat,\qquad
+ (\dv (u\otimes v+v\otimes u))^\flat
+\]
+closed. Here divergence and metric duality are intrinsic to the surface.
+
+\textbf{Application to a sphere.} In Appendix A of John A. Evans's \emph{Universal Deformations of Incompressible Monoclinic Solids}, the marked directions are tangent to concentric spheres. Restrict to a patch of radius $R$. For either tensor above, the tangential part of the ambient divergence equals the surface divergence. Indeed the normal derivative contributes zero since the tensor annihilates the radial normal and that normal is constant along radial rays. The tangential derivatives project to the surface covariant derivatives. The normal component also vanishes by trace-freeness and umbilicity.
+
+Local pressure gradients pull back to closed forms. The difference of the first two dyads gives the first tensor. Subtracting both from the dyad of $u+v$ gives the second. Thus the claim applies with Gaussian curvature $1/R^2$, without a global choice of angle or pressure.
+
+\head{1 \quad Resolve the closedness equations}
+Write $X=u$, $Y=v$ as differential operators. Define $A,B$ by $\nabla_X u=A v$ and $\nabla_Y u=B v$. Metric compatibility gives $\nabla_X v=-A u$, $\nabla_Y v=-B u$, hence
+\[
+ [X,Y]=-A X-B Y.
+\]
+Since $\dv u=B$ and $\dv v=-A$, the two divergences are $2(Bu+Av)$ and $2(-Au+Bv)$. For a one-form with frame components $P,Q$, its exterior derivative on $X,Y$ is $XQ-YP+AP+BQ$. Closedness therefore gives
+\begin{equation}
+ XA-YB=-2AB,\qquad XB+YA=A^2-B^2. \tag{1}
+\end{equation}
+Write $2K$ for the Gaussian curvature. With $R(X,Y)=[\nabla_X,\nabla_Y]-\nabla_{[X,Y]}$, the $v$ component of $R(X,Y)u$ gives
+\begin{equation}
+ XB-YA+A^2+B^2=-2K. \tag{2}
+\end{equation}
+\textbf{A check on the mixed term.} On a sphere, take $u=e_\theta$ and $v=e_\varphi$, with $\theta$ the colatitude. Then $A=0$ and $B=\cot\theta/R$. The mixed form is $2\cos\theta\,d\varphi$, with exterior derivative $-2\sin\theta\,d\theta\wedge d\varphi$. This recovers the near-example in Appendix A and checks the factor of two.
+\newpage
+\head{2 \quad Commute derivatives to recover the missing equation}
+Put $C=(XA+YB)/2$ and $S=A^2+B^2$. Equations (1) and (2) yield
+\begin{equation}
+ \begin{aligned}
+ XA&=C-AB,&\qquad YA&=A^2+K,\\
+ XB&=-B^2-K,& YB&=C+AB.
+ \end{aligned}\tag{3}
+\end{equation}
+Apply $XY-YX+AX+BY$ to $A$ and $B$. For instance, on $A$ the result is
+$2A(XA)-YC+B(YA)+A(YB)+A(XA)+B(YA)=0$.
+Substitution gives
+\begin{equation}
+ XC=-4BC+2AK,\qquad YC=4AC+2BK.\tag{4}
+\end{equation}
+Now apply the same operator to $C$. From (3) and (4),
+\[
+ X(YC)-Y(XC)=8C^2+6KS-4K^2,\qquad A(XC)+B(YC)=2KS.
+\]
+Adding and dividing by four gives the necessary constraint
+\begin{equation}
+ F=2C^2+2KS-K^2=0.\tag{5}
+\end{equation}
+
+\head{3 \quad A sign-independent contradiction}
+Set $H=4C^2+K(S+K)$. Differentiating (5) and using (3) and (4) yields
+\[
+ XF/4=3KAC-BH,\qquad YF/4=3KBC+AH.
+\]
+Consequently $0=(A\,YF-B\,XF)/4=SH$. The useful cancellation is
+\[
+ \boxed{\quad 2H-F=3(2C^2+K^2)>0.\quad}
+\]
+Thus $S=0$ throughout the patch. In particular $A$ vanishes identically, whereas (3) gives $YA=K\ne0$. This contradiction proves the claim.\hfill$\square$
+
+\textbf{Why the patch matters.} The values $A=B=0$, $C=\sqrt{2}$, $K=2$ satisfy (5) and its two first derivative constraints at a point. Only after showing that $A$ vanishes on an open set may one conclude that $YA=0$.
+
+\head{Scope of the formal check}
+{\small The Lean development 002H proves the Euclidean radial obstruction using real derivatives. Its positivity argument has $K=k^2/2$ for principal curvature $k$. Review 002I checks the signed elimination above and specializes the radial theorem to the usual outward normal. The general intrinsic surface argument here is a mathematical extension. Its full formalization and any question of priority remain open.\par}
+\end{document}

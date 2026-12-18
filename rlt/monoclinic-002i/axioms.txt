@@ -1,0 +1,7 @@
+'Evans.Cartesian.signed_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evans.Cartesian.signed_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evans.Cartesian.isolated_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evans.Cartesian.distance_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evans.Cartesian.distance_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evans.Cartesian.outward_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evans.Cartesian.appendix_A' depends on axioms: [propext, Classical.choice, Quot.sound]

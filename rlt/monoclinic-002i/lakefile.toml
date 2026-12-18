@@ -1,0 +1,10 @@
+name = "EvansReview"
+version = "0.1.0"
+defaultTargets = ["Review"]
+
+[[require]]
+name = "EvansExclusion"
+path = "../monoclinic-002h"
+
+[[lean_lib]]
+name = "Review"
