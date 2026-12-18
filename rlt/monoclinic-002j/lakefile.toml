@@ -1,0 +1,10 @@
+name = "EvansSigned"
+version = "0.1.0"
+defaultTargets = ["Signed"]
+
+[[require]]
+name = "EvansReview"
+path = "../monoclinic-002i"
+
+[[lean_lib]]
+name = "Signed"
