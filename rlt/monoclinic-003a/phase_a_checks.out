@@ -1,0 +1,34 @@
+PASS A1a normal component of Div(m(x)m) vanishes (numeric-exact, 4 random instances, max |res| = 1.62E-173)
+PASS A1b Div(m(x)m) . m = 0 (force is a multiple of m) (numeric-exact, 4 random instances, max |res| = 7.90E-177)
+PASS A1c Div(m(x)m) = -2 i omega(m) m  (pairing with conj m) (numeric-exact, 4 random instances, max |res| = 1.58E-176)
+PASS A1d nabla_n u has no normal part (radial lines straight) (numeric-exact, 4 random instances, max |res| = 6.47E-173)
+PASS A1e Div(U+V) = -(2/r) e_r (numeric-exact, 4 random instances, max |res| = 4.73E-287)
+PASS A1f Div(e_th e_th) = grad(-log r + log sin th)
+PASS A1g Div(e_ph e_ph) = grad(-log r - log sin th)
+PASS A1h mixed force one-form = 2 cos(th) dphi
+PASS A1i mixed force not closed (d = -2 sin th dth^dphi)
+PASS A2a (div_g T)^flat_x = DW + 2 W D sigma
+PASS A2b (div_g T)^flat_y = i (DW + 2 W D sigma)
+PASS A3a clo - e^{-s} d_zb^2(e^s W) = (s_zbzb - s_zb^2) W
+PASS A3b sphere: s_zbzb = s_zb^2 (so closedness <=> d_zb^2(e^s W)=0)
+      sphere: K = R**(-2)
+PASS A3b hyperbolic disk: s_zbzb = s_zb^2 (so closedness <=> d_zb^2(e^s W)=0)
+      hyperbolic disk: K = -1/R**2
+PASS A3b plane: s_zbzb = s_zb^2 (so closedness <=> d_zb^2(e^s W)=0)
+      plane: K = 0
+PASS A4a sphere: [m,mbar] = i rho mbar + i rhob m (numeric-exact, 4 random instances, max |res| = 1.66E-170)
+PASS A4b sphere: Im(mbar rho) = -K - |rho|^2 (numeric-exact, 4 random instances, max |res| = 1.04E-171)
+PASS A4c sphere: d_zb(W_zb+2 s_zb W) = (-i e^{2s}/2)(m(rho) - i rho^2), W=e^{2ib} (numeric-exact, 4 random instances, max |res| = 2.47E-178)
+PASS A4a hyperbolic: [m,mbar] = i rho mbar + i rhob m (numeric-exact, 4 random instances, max |res| = 4.14E-171)
+PASS A4b hyperbolic: Im(mbar rho) = -K - |rho|^2 (numeric-exact, 4 random instances, max |res| = 3.23E-173)
+PASS A4c hyperbolic: d_zb(W_zb+2 s_zb W) = (-i e^{2s}/2)(m(rho) - i rho^2), W=e^{2ib} (numeric-exact, 4 random instances, max |res| = 2.47E-178)
+PASS A5a m(s) = rho(4 i s + 2K)
+PASS A5b constraint  s^2 - K^2/2 + 2 K |rho|^2 = 0
+      m(constraint)/rho = 2*I*K_r**2 + 6*K_r*s_r + 4*I*K_r*t + 8*I*s_r**2
+      real solutions (s, K, |rho|^2): [{K_r: 0, s_r: 0}, {K_r: 0, s_r: 0}]
+PASS A5c elimination forces K = 0 (either sign excluded)
+PASS A6 plane Q frame: m(rho) - i rho^2 = 0
+PASS A6 sphere with Q angle: m(rho) - i rho^2 = -6.01853107621011204079993107058e-36 - 1.0*I != 0 (negative control)
+PASS A6 plane P frame b = const: m(rho) - i rho^2 = 0
+
+26 Phase A checks passed.
