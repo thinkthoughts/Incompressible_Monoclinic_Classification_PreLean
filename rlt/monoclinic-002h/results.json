@@ -1,0 +1,411 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "packages": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+  },
+  "output_sha256": "8a173f2b55e76bb9b536135af88d7cdf2f0819396749da56046c2ad12714c541",
+  "records": [
+    {
+      "id": "smooth_rate",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "bracket_rate",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "pathD_zero",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "pathD_vel",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "rate_deriv",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "read_rate",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "comm_scalar",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "third_rates",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "invariant_eq",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "invariant_rate",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "zero_turn",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "system_impossible",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "smooth_along",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "smooth_work",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "work_direction",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "pairing",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "closed_pair",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "cart_advect",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "frame_rates",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "frame_div",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "forces",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "intrinsic",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "turns_smooth",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "projected_closed",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "balance_rates",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "curvature_rate",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "no_round",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "orthogonal_marks",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "marked_principal",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "zero_product",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "plane_or_cylinder",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "radial_shape",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "radial_exclusion",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "smooth_partial",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "pressure_dyad_test",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "spherical_pressure_exclusion",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "flat_control",
+      "status": "PASS",
+      "kind": "Lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "wrongRate",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "ring expressions not equal",
+      "input_sha256": "e37f8b5e0fdcd43ec8e77008dd6ddf44d806da5ba1255a5e9f637639961b8bc5"
+    },
+    {
+      "id": "wrongInvariant",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "ring expressions not equal",
+      "input_sha256": "10a8a942f4ef2f63749cc12d272411aedba0567a717074ab03c1bf6b01ab8d4f"
+    },
+    {
+      "id": "wrongCurvature",
+      "kind": "negative",
+      "status": "PASS",
+      "exit_code": 1,
+      "diagnostic": "ring expressions not equal",
+      "input_sha256": "1a6c85cac66d5da47098def144cd698820a5cef244accb34d701ab7b694391fb"
+    }
+  ]
+}

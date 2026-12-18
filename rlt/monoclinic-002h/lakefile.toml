@@ -1,0 +1,10 @@
+name = "EvansExclusion"
+version = "0.1.0"
+defaultTargets = ["Exclusion"]
+
+[[require]]
+name = "EvansSurfaces"
+path = "../monoclinic-002g"
+
+[[lean_lib]]
+name = "Exclusion"
