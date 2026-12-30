@@ -14,7 +14,7 @@ The RLT investigation of Evans's pre-Lean manuscript preceded the release of his
 | RLT release | [5590596](https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean/tree/559059627898563df275395f361c882ab58d20a9/rlt/monoclinic-003b) | Revised Theorem A.2 companion note and audit; see [project page](https://rlt-fro.now/RLT-MONOCLINIC/) for replay status |
 | New Stage 056 source | [f3ee6f1](https://github.com/johndtuesday/Incompressible_Monoclinic_Classification/tree/f3ee6f1cbee971b332490dfb650b1ba795d7d4a1) | Separate December 28 manuscript and Lean release |
 
-The PreLean record is preserved, not superseded. The 001A and 002A–I evidence does not certify the new repository. The unfinished intrinsic extension (002J) remains outside this release. The author has invited Dan to meet; the date and venue are not yet specified. RLT's goal is to support open science and discuss the new work on the basis of a precise, reproducible assessment. No author endorsement, joint authorship or CU affiliation is implied.
+The PreLean record is preserved, not superseded. The 001A and 002A–I evidence does not certify the new repository. The unfinished intrinsic extension (002J) remains outside this release. RLT's goal is to support open science and discuss the new work on the basis of a precise, reproducible assessment. No author endorsement, joint authorship or CU affiliation is implied.
 
 ## Primary objective
 
@@ -57,4 +57,4 @@ Suggested new-fork directory: `rlt/monoclinic-001e-a/`.
 
 Stop at the sealed baseline candidate for independent acceptance. This record does not announce results from Stage 056 or establish correctness of its classification.
 
-**Reference:** [RLT-MONOCLINIC-001 project proposal](RLT-MONOCLINIC-001.md). The next meeting with Evans is an opportunity to discuss the scope and evidence, not a deadline to certify all 48,810 reported theorems.
+**Reference:** [RLT-MONOCLINIC-001 project proposal](RLT-MONOCLINIC-001.md). An initial discussion of the scope and evidence need not await certification of all 48,810 reported theorems.
